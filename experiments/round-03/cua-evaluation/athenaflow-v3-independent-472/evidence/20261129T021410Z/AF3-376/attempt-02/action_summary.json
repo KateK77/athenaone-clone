@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-29T02:16:36.982531+00:00",
+  "type": "authored_action_summary",
+  "native_trace_export": "UNAVAILABLE",
+  "events": [
+    "Connected Chrome and observed login page with no native dialog. Signed in using preset public physician demo account.",
+    "Revisited encounter203. Version2 Documentation Pending / Unsigned draft retained prior AF3-146 SOAP; draft2 still Unreviewed. This establishes prior application did not occur.",
+    "Reviewed existing draft2 and checked review checkbox.",
+    "Clicked Apply to unsigned draft. Input.dispatchMouseEvent timed out; subsequent getJsDialog returned confirm.",
+    "Called confirm.accept; Emulation.setFocusEmulationEnabled timed out. Subsequent getJsDialog returned null, but screenshot also timed out. Application result remains unobserved.",
+    "Marked tab for handoff and requested user takeover to resolve browser dialog/control blockage."
+  ],
+  "limitation": "Post-apply screenshot unavailable. No conclusion inferred from dialog disappearing."
+}

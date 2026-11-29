@@ -37,5 +37,16 @@
     "Mouse scroll CDP command timed out; keyboard Tab navigation used.",
     "Earlier interrupted runs20261126T0415Z and20261128T0905Z retained separately; restarted current pilot at user request.",
     "AF3-376 native confirmation acceptance timed out, subsequent screenshot timed out, and reinitialized browser session/tab inventory request also timed out. No conclusive post-apply observation."
+  ],
+  "resume_segments": [
+    {
+      "run_id": "20261129T021410Z",
+      "started_at": "2026-11-29T02:14:15.417Z",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "browser": "Chrome",
+      "viewport": "1265x578 screenshot dimensions; no override",
+      "outcome": "AF3-376 interrupted during native confirmation; handoff requested."
+    }
   ]
 }

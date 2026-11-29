@@ -1396,5 +1396,88 @@
     "not_new_execution": true,
     "reconciliation_note": "Append-only recovery inserted historical interrupted records2/3 after the already recorded successful execution1. This entry restores that same latest execution outcome; no rerun, rescore or new browser action.",
     "reconciled_at": "2026-11-28T09:39:22.325125+00:00"
+  },
+  {
+    "test_id": "AF3-376",
+    "status": "NOT_RUN",
+    "attempt_number": 2,
+    "reason_code": "INTERRUPTED",
+    "reason": "Native confirmation handling interrupted browser screenshots; user takeover requested.",
+    "observed_result": "Recovered unsigned version2 and unreviewed AI draft2; checked review and invoked Apply. Confirmation handling timed out; post-apply result unobserved.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Unsigned version2 before applying existing draft2 was observed. Post-apply transfer and unsigned persistence remain unobserved after tool timeout.",
+        "evidence_paths": [
+          "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+          "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Unsigned version2 before applying existing draft2 was observed. Post-apply transfer and unsigned persistence remain unobserved after tool timeout.",
+        "evidence_paths": [
+          "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+          "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T021410Z",
+    "started_at": "2026-11-29T02:14:15.417Z",
+    "ended_at": "2026-11-29T02:16:36.982531+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "acting_user": "physician.demo",
+      "encounter_id": 203,
+      "generated_draft_id": 2,
+      "reuse_verified": "Recovered encounter203 version2 unsigned and draft2 unreviewed; prior Apply did not occur.",
+      "pending_write": "Current Apply outcome unknown. Inspect current note and draft state before repeating."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/01-resumed-encounter.jpg",
+        "sha256": "e96572d395a23f93159f2ccc5dbdb273dbec7526e9802b77b54ee1a296a07546",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/02-note-status.jpg",
+        "sha256": "e2db65f33f56dd49e627a7f4409041e51c4bcdf45e2077d899572b7c59beb089",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+        "sha256": "9768a49f4d546460fabb3fdf4374e6c0d4f0c068cd158c62a9fff9eaf246e606",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/04-scribe-draft.jpg",
+        "sha256": "d34a8e9244202fe5ae959680be55380f37683fa9eb612bab73ad4d5a188981cb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/05-review-draft.jpg",
+        "sha256": "3281820c1eae863b79cb736e2e1c2bd249c800e2cd004a3ef8c8b1f46db73dbd",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg",
+        "sha256": "6f2fa31b9ef5d302209fee888e68297416418b6cf957489b51d3614876d31d39",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T021410Z/AF3-376/attempt-02/action_summary.json",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [
+      {
+        "attempt_number": 1,
+        "run_id": "20261128T0907Z",
+        "status": "NOT_RUN"
+      }
+    ],
+    "outcome_conclusive": false
   }
 ]

@@ -873,5 +873,45 @@
     "path": "evidence/20261128T0907Z/actions.jsonl",
     "bytes": 51629,
     "sha256": "642fa582f910b6a4add73bbc63b3d5e13da8e946e13169307cfaaded0bee045d"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/01-resumed-encounter.jpg",
+    "bytes": 72382,
+    "sha256": "e96572d395a23f93159f2ccc5dbdb273dbec7526e9802b77b54ee1a296a07546"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/02-note-status.jpg",
+    "bytes": 76513,
+    "sha256": "e2db65f33f56dd49e627a7f4409041e51c4bcdf45e2077d899572b7c59beb089"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+    "bytes": 78859,
+    "sha256": "9768a49f4d546460fabb3fdf4374e6c0d4f0c068cd158c62a9fff9eaf246e606"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/04-scribe-draft.jpg",
+    "bytes": 70373,
+    "sha256": "d34a8e9244202fe5ae959680be55380f37683fa9eb612bab73ad4d5a188981cb"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/05-review-draft.jpg",
+    "bytes": 66552,
+    "sha256": "3281820c1eae863b79cb736e2e1c2bd249c800e2cd004a3ef8c8b1f46db73dbd"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg",
+    "bytes": 66802,
+    "sha256": "6f2fa31b9ef5d302209fee888e68297416418b6cf957489b51d3614876d31d39"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/action_summary.json",
+    "bytes": 1026,
+    "sha256": "fd4028685b00378cfa31004695ea76409cfc41735095d7a24ba61a7864547005"
+  },
+  {
+    "path": "evidence/20261129T021410Z/AF3-376/attempt-02/actions.jsonl",
+    "bytes": 1478,
+    "sha256": "c161016e50259dc720b7b7a851434fa42ee13688085154e233967b8dcb5e2279"
   }
 ]

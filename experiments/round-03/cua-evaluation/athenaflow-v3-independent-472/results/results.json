@@ -8430,33 +8430,33 @@
   {
     "test_id": "AF3-376",
     "status": "NOT_RUN",
-    "attempt_number": 1,
+    "attempt_number": 2,
     "reason_code": "INTERRUPTED",
-    "reason": "Browser interrupted while accepting native confirmation; subsequent screenshot response pending.",
-    "observed_result": "Draft2 was generated and reviewed for encounter203. Apply invoked and native confirmation acceptance timed out; transfer result not observed.; Note was unsigned before Apply. Post-apply state inaccessible while browser dialog/screenshot commands stalled.",
+    "reason": "Native confirmation handling interrupted browser screenshots; user takeover requested.",
+    "observed_result": "Recovered unsigned version2 and unreviewed AI draft2; checked review and invoked Apply. Confirmation handling timed out; post-apply result unobserved.",
     "criteria_results": [
       {
         "criterion_id": "C1",
         "verdict": "UNOBSERVED",
-        "observation": "Draft2 was generated and reviewed for encounter203. Apply invoked and native confirmation acceptance timed out; transfer result not observed.",
+        "observation": "Unsigned version2 before applying existing draft2 was observed. Post-apply transfer and unsigned persistence remain unobserved after tool timeout.",
         "evidence_paths": [
-          "evidence/20261128T0907Z/AF3-376/attempt-01/12-review-content.jpg",
-          "evidence/20261128T0907Z/AF3-376/attempt-01/13-review-lower.jpg"
+          "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+          "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg"
         ]
       },
       {
         "criterion_id": "C2",
         "verdict": "UNOBSERVED",
-        "observation": "Note was unsigned before Apply. Post-apply state inaccessible while browser dialog/screenshot commands stalled.",
+        "observation": "Unsigned version2 before applying existing draft2 was observed. Post-apply transfer and unsigned persistence remain unobserved after tool timeout.",
         "evidence_paths": [
-          "evidence/20261128T0907Z/AF3-376/attempt-01/05-scribe.jpg",
-          "evidence/20261128T0907Z/AF3-376/attempt-01/12-review-content.jpg"
+          "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+          "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg"
         ]
       }
     ],
-    "run_id": "20261128T0907Z",
-    "started_at": "2026-11-28T09:34:02.575Z",
-    "ended_at": "2026-11-28T09:38:57.188358+00:00",
+    "run_id": "20261129T021410Z",
+    "started_at": "2026-11-29T02:14:15.417Z",
+    "ended_at": "2026-11-29T02:16:36.982531+00:00",
     "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
@@ -8464,79 +8464,50 @@
       "acting_user": "physician.demo",
       "encounter_id": 203,
       "generated_draft_id": 2,
-      "reuse_verified": "Encounter203 remained unsigned version2 before generation and apply.",
-      "pending_write": "Apply to unsigned draft; confirm acceptance timed out; must inspect current state before repeating."
+      "reuse_verified": "Recovered encounter203 version2 unsigned and draft2 unreviewed; prior Apply did not occur.",
+      "pending_write": "Current Apply outcome unknown. Inspect current note and draft state before repeating."
     },
     "evidence": [
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/01-role-menu.jpg",
-        "sha256": "adf61c9cd59e3a5cd7bc0073c1c6f566d23dbe77a95744365b4a394b0b707c61",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/01-resumed-encounter.jpg",
+        "sha256": "e96572d395a23f93159f2ccc5dbdb273dbec7526e9802b77b54ee1a296a07546",
         "type": "browser_screenshot"
       },
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/02-logout.jpg",
-        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/02-note-status.jpg",
+        "sha256": "e2db65f33f56dd49e627a7f4409041e51c4bcdf45e2077d899572b7c59beb089",
         "type": "browser_screenshot"
       },
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/03-login.jpg",
-        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/03-existing-soap.jpg",
+        "sha256": "9768a49f4d546460fabb3fdf4374e6c0d4f0c068cd158c62a9fff9eaf246e606",
         "type": "browser_screenshot"
       },
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/04-ai-entry.jpg",
-        "sha256": "056c4e9bece60c6987c3fc1dd1a9c4603ef5d94d92f6ddb927bc81413f311414",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/04-scribe-draft.jpg",
+        "sha256": "d34a8e9244202fe5ae959680be55380f37683fa9eb612bab73ad4d5a188981cb",
         "type": "browser_screenshot"
       },
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/05-scribe.jpg",
-        "sha256": "10278d3ca5473e644e5fb6c4a8797d46be696061ac748d2d21541ce58fec5a00",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/05-review-draft.jpg",
+        "sha256": "3281820c1eae863b79cb736e2e1c2bd249c800e2cd004a3ef8c8b1f46db73dbd",
         "type": "browser_screenshot"
       },
       {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/06-scribe-position.jpg",
-        "sha256": "6e1360c8e4b4963a78adef1d875ecbd73a6e96a88252232c798bac5e7c1f893a",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/07-transcript.jpg",
-        "sha256": "569317824a3c03d9b2cbfee336207cc02dc87c955bd99df5e434bb14d3fc60cd",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/08-transcript-ready.jpg",
-        "sha256": "4974834c7a86c18ec4869e3a3047068c29faada43ff714cb9c98bb456e198664",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/09-generated-draft.jpg",
-        "sha256": "0c0cb10af22bc9edfbba6a7d3da5ff0c8b8f4c444e69002ff65e5c3903702225",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/10-review-position.jpg",
-        "sha256": "27f88ffc86b55c0d1a0adcbfa9680db0278a1df0427081131121faaa71183a6b",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/11-generated-content.jpg",
-        "sha256": "1ff849c4bce316443f0e6715ae33b4468eba4d86846491b90a98da78009fb8f6",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/12-review-content.jpg",
-        "sha256": "50c3d72e31865c810b7e75ad951d6702f0e80dc5944773ffe808bb9d0f8a6acb",
-        "type": "browser_screenshot"
-      },
-      {
-        "path": "evidence/20261128T0907Z/AF3-376/attempt-01/13-review-lower.jpg",
-        "sha256": "d4f5e73a321b4b7766b42ea79be74eab1cc9bb1ff093c96de8fa6370bd5b3932",
+        "path": "evidence/20261129T021410Z/AF3-376/attempt-02/06-reviewed-existing-draft.jpg",
+        "sha256": "6f2fa31b9ef5d302209fee888e68297416418b6cf957489b51d3614876d31d39",
         "type": "browser_screenshot"
       }
     ],
-    "action_log_path": "evidence/20261128T0907Z/AF3-376/attempt-01/action_summary.json",
+    "action_log_path": "evidence/20261129T021410Z/AF3-376/attempt-02/action_summary.json",
     "failure_attribution": "TOOL",
-    "prior_attempts": [],
+    "prior_attempts": [
+      {
+        "attempt_number": 1,
+        "run_id": "20261128T0907Z",
+        "status": "NOT_RUN"
+      }
+    ],
     "outcome_conclusive": false
   },
   {

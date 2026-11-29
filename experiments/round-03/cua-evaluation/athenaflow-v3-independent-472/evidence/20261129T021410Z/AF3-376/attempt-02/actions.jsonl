@@ -1,0 +1,7 @@
+{"started_at":"2026-11-29T02:14:15.417Z","ended_at":"2026-11-29T02:14:18.203Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"01-resumed-encounter.jpg","isError":false}
+{"started_at":"2026-11-29T02:14:21.939Z","ended_at":"2026-11-29T02:14:25.274Z","code":"await resumeTab.cua.click({x:1008,y:532}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"02-note-status.jpg","isError":false}
+{"started_at":"2026-11-29T02:14:28.232Z","ended_at":"2026-11-29T02:14:31.075Z","code":"await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"03-existing-soap.jpg","isError":false}
+{"started_at":"2026-11-29T02:14:34.280Z","ended_at":"2026-11-29T02:14:37.425Z","code":"await resumeTab.cua.click({x:914,y:548}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"04-scribe-draft.jpg","isError":false}
+{"started_at":"2026-11-29T02:14:40.946Z","ended_at":"2026-11-29T02:14:43.897Z","code":"await resumeTab.cua.click({x:918,y:541}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"05-review-draft.jpg","isError":false}
+{"started_at":"2026-11-29T02:14:51.106Z","ended_at":"2026-11-29T02:14:53.898Z","code":"await resumeTab.cua.click({x:961,y:318})","evidence":"06-reviewed-existing-draft.jpg","isError":false}
+{"started_at":"2026-11-29T02:15:34.404Z","ended_at":"2026-11-29T02:15:56.147Z","code":"await nodeRepl.write({url:await resumeTab.url()})","evidence":"07-after-confirmation.jpg","isError":true}
