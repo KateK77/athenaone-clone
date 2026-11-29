@@ -312,7 +312,7 @@ AF3-310,Payments responsibility and receipts,Medium,NOT_RUN,0,NOT_STARTED,,,UNVE
 AF3-311,Payments responsibility and receipts,Medium,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-312,Payments responsibility and receipts,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-313,Payments responsibility and receipts,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
-AF3-314,Payments responsibility and receipts,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
+AF3-314,Payments responsibility and receipts,Hard,BLOCKED,1,FIXTURE_UNAVAILABLE,"Billing: claim121 Jamie Cedar Partially Paid, balance54.00, Patient Responsibility blank; claim81 Jamie Alder Paid balance0.00. Patient portal shows only claim81 with balance0.00 and receipt. Cannot evaluate required positive/unconfirmed portal bill.",Chrome-extension-local-user-browser,UNVERIFIED
 AF3-315,Payments responsibility and receipts,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-316,Payments responsibility and receipts,Medium,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-317,Payments responsibility and receipts,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
@@ -374,7 +374,7 @@ AF3-372,AI assistance and unsigned documentation,Medium,NOT_RUN,0,NOT_STARTED,,,
 AF3-373,AI assistance and unsigned documentation,Medium,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-374,AI assistance and unsigned documentation,Medium,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-375,AI assistance and unsigned documentation,Easy,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
-AF3-376,AI assistance and unsigned documentation,Hard,NOT_RUN,1,INTERRUPTED,Draft2 was generated and reviewed for encounter203. Apply invoked and native confirmation acceptance timed out; transfer result not observed.; Note was unsigned before Apply. Post-apply state inaccessible while browser dialog/screenshot commands stalled.,Chrome-extension-local-user-browser,UNVERIFIED
+AF3-376,AI assistance and unsigned documentation,Hard,BLOCKED,3,TOOL_RESTRICTION,"Encounter203 reloaded: version2 Documentation Pending / Unsigned draft, original AF3-146 SOAP retained; AI draft2 remains Unreviewed. No repeat Apply in attempt3. Both post-apply criteria remain unobserved.",Chrome-extension-local-user-browser,UNVERIFIED
 AF3-377,AI assistance and unsigned documentation,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-378,AI assistance and unsigned documentation,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED
 AF3-379,AI assistance and unsigned documentation,Hard,NOT_RUN,0,NOT_STARTED,,,UNVERIFIED

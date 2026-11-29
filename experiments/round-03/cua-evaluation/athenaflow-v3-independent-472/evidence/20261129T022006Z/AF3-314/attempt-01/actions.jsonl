@@ -1,0 +1,30 @@
+{"started_at":"2026-11-29T02:21:34.915Z","ended_at":"2026-11-29T02:21:38.703Z","code":"await resumeTab.cua.click({x:1295,y:54})","evidence":"01-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:21:42.019Z","ended_at":"2026-11-29T02:21:44.990Z","code":"await resumeTab.cua.click({x:1255,y:154})","evidence":"02-logout.jpg","isError":false}
+{"started_at":"2026-11-29T02:21:50.239Z","ended_at":"2026-11-29T02:21:53.249Z","code":"await resumeTab.cua.click({x:889,y:721})","evidence":"03-billing-selected.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:08.125Z","ended_at":"2026-11-29T02:22:11.801Z","code":"await resumeTab.cua.click({x:1051,y:432})","evidence":"04-billing-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:15.238Z","ended_at":"2026-11-29T02:22:18.428Z","code":"await resumeTab.cua.click({x:76,y:564})","evidence":"05-claims-list.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:22.539Z","ended_at":"2026-11-29T02:22:26.548Z","code":"await resumeTab.cua.click({x:450,y:278}); await resumeTab.cua.type({text:\"Jamie Alder\"}); await resumeTab.cua.click({x:968,y:278})","evidence":"06-patient-claims.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:30.764Z","ended_at":"2026-11-29T02:22:34.861Z","code":"await resumeTab.cua.click({x:434,y:279}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.type({text:\"Jamie\"}); await resumeTab.cua.click({x:978,y:279})","evidence":"07-jamie-search.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:40.525Z","ended_at":"2026-11-29T02:22:43.232Z","code":"await resumeTab.cua.click({x:1350,y:588})","evidence":"08-jamie-claim.jpg","isError":false}
+{"started_at":"2026-11-29T02:22:49.244Z","ended_at":"2026-11-29T02:22:52.772Z","code":"await nodeRepl.write({url:await resumeTab.url()}); await resumeTab.cua.click({x:993,y:684}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"09-claim-balance.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:04.454Z","ended_at":"2026-11-29T02:23:07.892Z","code":"await resumeTab.cua.click({x:996,y:697}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"10-claim-details.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:18.225Z","ended_at":"2026-11-29T02:23:21.357Z","code":"await resumeTab.cua.click({x:79,y:563})","evidence":"11-claims-return.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:26.682Z","ended_at":"2026-11-29T02:23:31.323Z","code":"await resumeTab.cua.click({x:442,y:277}); await resumeTab.cua.type({text:\"Jamie\"}); await resumeTab.cua.click({x:970,y:277})","evidence":"12-positive-balance-list.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:35.545Z","ended_at":"2026-11-29T02:23:38.608Z","code":"await resumeTab.cua.click({x:1348,y:467})","evidence":"13-legacy-unconfirmed-claim.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:42.267Z","ended_at":"2026-11-29T02:23:45.561Z","code":"await nodeRepl.write({url:await resumeTab.url()}); await resumeTab.cua.click({x:1296,y:53})","evidence":"14-claim-binding.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:52.066Z","ended_at":"2026-11-29T02:23:55.047Z","code":"await resumeTab.cua.click({x:1250,y:154})","evidence":"15-switch-admin.jpg","isError":false}
+{"started_at":"2026-11-29T02:23:58.314Z","ended_at":"2026-11-29T02:24:01.479Z","code":"await resumeTab.cua.click({x:890,y:590})","evidence":"16-admin-selected.jpg","isError":false}
+{"started_at":"2026-11-29T02:24:05.343Z","ended_at":"2026-11-29T02:24:08.427Z","code":"await resumeTab.cua.click({x:1054,y:432})","evidence":"17-admin-workspace.jpg","isError":false}
+{"started_at":"2026-11-29T02:24:12.878Z","ended_at":"2026-11-29T02:24:16.144Z","code":"await resumeTab.cua.click({x:174,y:852}); await resumeTab.cua.keypress({keys:[\"TAB\"]})","evidence":"18-admin-navigation.jpg","isError":false}
+{"started_at":"2026-11-29T02:24:20.949Z","ended_at":"2026-11-29T02:24:32.204Z","code":"await resumeTab.cua.scroll({x:168,y:757,scrollY:592,scrollX:0})","evidence":"19-admin-navigation-lower.jpg","isError":true}
+{"started_at":"2026-11-29T02:24:42.026Z","ended_at":"2026-11-29T02:24:45.351Z","code":"await resumeTab.cua.click({x:245,y:799})","evidence":"20-admin-sidebar.jpg","isError":false}
+{"started_at":"2026-11-29T02:24:50.703Z","ended_at":"2026-11-29T02:24:53.621Z","code":"await resumeTab.cua.click({x:110,y:681})","evidence":"21-administration.jpg","isError":false}
+{"started_at":"2026-11-29T02:24:56.810Z","ended_at":"2026-11-29T02:25:03.916Z","code":"await resumeTab.cua.click({x:1307,y:133})","evidence":"22-account-form.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:08.651Z","ended_at":"2026-11-29T02:25:12.019Z","code":"await resumeTab.cua.click({x:1032,y:408}); await resumeTab.cua.keypress({keys:[\"END\"]}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"23-account-role-limit.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:15.740Z","ended_at":"2026-11-29T02:25:18.308Z","code":"","evidence":"24-account-role-observed.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:23.223Z","ended_at":"2026-11-29T02:25:26.140Z","code":"await resumeTab.cua.click({x:1072,y:712})","evidence":"25-cancel-staff-setup.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:32.926Z","ended_at":"2026-11-29T02:25:35.970Z","code":"await resumeTab.cua.click({x:1288,y:53})","evidence":"26-admin-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:40.054Z","ended_at":"2026-11-29T02:25:43.048Z","code":"await resumeTab.cua.click({x:1258,y:154})","evidence":"27-patient-login-page.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:47.985Z","ended_at":"2026-11-29T02:25:50.986Z","code":"await resumeTab.cua.click({x:1270,y:722})","evidence":"28-patient-selected.jpg","isError":false}
+{"started_at":"2026-11-29T02:25:54.354Z","ended_at":"2026-11-29T02:25:57.763Z","code":"await resumeTab.cua.click({x:1050,y:432})","evidence":"29-patient-portal.jpg","isError":false}
+{"started_at":"2026-11-29T02:26:00.780Z","ended_at":"2026-11-29T02:26:04.363Z","code":"await resumeTab.cua.click({x:1280,y:399})","evidence":"30-portal-bills.jpg","isError":false}

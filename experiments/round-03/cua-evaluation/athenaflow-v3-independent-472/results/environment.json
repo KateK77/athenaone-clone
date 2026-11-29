@@ -47,6 +47,15 @@
       "browser": "Chrome",
       "viewport": "1265x578 screenshot dimensions; no override",
       "outcome": "AF3-376 interrupted during native confirmation; handoff requested."
+    },
+    {
+      "run_id": "20261129T022006Z",
+      "recorded_at": "2026-11-29T02:27:15.777975+00:00",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "browser": "Chrome",
+      "viewport": "1440x900 requested; screenshot1440x900 or1425x891 with scrollbar; zoom UNKNOWN_UNEXPOSED",
+      "outcomes": "AF3-376 BLOCKED TOOL_RESTRICTION; AF3-314 BLOCKED FIXTURE_UNAVAILABLE"
     }
   ]
 }

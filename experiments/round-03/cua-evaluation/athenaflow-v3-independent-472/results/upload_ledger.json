@@ -16,5 +16,23 @@
     "pilot_complete": false,
     "uploaded_at": "2026-11-28T09:45:18.049059+00:00",
     "url": "https://github.com/KateK77/athenaone-clone/commit/7f934a53475d57df453ed839188a88b3111b4360"
+  },
+  {
+    "kind": "resume_checkpoint",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "c436daa9a38671eac8db570ef89a254279e4f52a",
+    "verification": "git ls-remote",
+    "results": "AF3-376 attempt2 interrupted"
+  },
+  {
+    "kind": "pilot_completed",
+    "status": "UPLOAD_PENDING",
+    "recorded_at": "2026-11-29T02:27:15.777975+00:00",
+    "run_id": "20261129T022006Z",
+    "counts": {
+      "PASS": 6,
+      "FAIL": 0,
+      "BLOCKED": 4
+    }
   }
 ]

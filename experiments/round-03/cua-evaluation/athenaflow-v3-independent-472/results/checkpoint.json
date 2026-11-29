@@ -8,12 +8,12 @@
     "AF3-115",
     "AF3-146",
     "AF3-261",
-    "AF3-351"
-  ],
-  "next_test_id": "AF3-376",
-  "pending_ids": [
-    "AF3-376",
     "AF3-314",
+    "AF3-351",
+    "AF3-376"
+  ],
+  "next_test_id": "AF3-001",
+  "pending_ids": [
     "AF3-001",
     "AF3-002",
     "AF3-003",
@@ -477,13 +477,13 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261128T0907Z",
+  "run_id": "20261129T022006Z",
   "last_remote_commit": "7f934a53475d57df453ed839188a88b3111b4360",
   "last_uploaded_batch": "batch-001-partial",
-  "status": "INTERRUPTED",
-  "resume_instruction": "After user returns control, inspect encounter203 current SOAP/version and unsigned state before repeating Apply.",
-  "last_observed_state": "Generated draft2 reviewed; Apply clicked; native confirm acceptance timed out; screenshot timed out.",
+  "status": "IN_PROGRESS",
+  "resume_instruction": "Resume earliest pending test; do not rerun PASS/FAIL.",
+  "last_observed_state": "Billing: claim121 Jamie Cedar Partially Paid, balance54.00, Patient Responsibility blank; claim81 Jamie Alder Paid balance0.00. Patient portal shows only claim81 with balance0.00 and receipt. Cannot evaluate required positive/unconfirmed portal bill.",
   "browser_recovery": "Reinitialized browser runtime, then session naming/documentation/tab inventory request timed out. Browser work paused; user asked to inspect connection/confirmation.",
-  "updated_at": "2026-11-29T02:16:36.982531+00:00",
-  "pending_write": "Current Apply outcome unknown. Inspect current note and draft state before repeating."
+  "updated_at": "2026-11-29T02:26:31.194790+00:00",
+  "pending_write": null
 }
