@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-11-29T02:08:25.236959+00:00",
+  "record_type": "session_connection_recovery",
+  "source_results_commit": "04aba29ba556e3daea849725350f6d4d7d10c569",
+  "local_recovery": "Fetched verified evaluation branch into a separate worktree; earlier workspace left unchanged.",
+  "validation": {
+    "valid": true,
+    "frozen_cases": 472,
+    "file_hashes_checked": 15,
+    "results_checked": true,
+    "application_tests_executed_by_validator": 0
+  },
+  "browser_connection": {
+    "tool": "mcp__codex_apps__browser_js",
+    "bootstrap": "MCP request timed out",
+    "page_observed": false,
+    "application_actions": 0
+  },
+  "new_test_outcomes": 0,
+  "next_test_id": "AF3-376",
+  "resume_instruction": "Reconnect the original Chrome browser. Inspect encounter203 and generated draft2 before repeating Apply; prior native confirmation acceptance outcome remains unknown.",
+  "counts_unchanged": {
+    "PASS": 6,
+    "FAIL": 0,
+    "BLOCKED": 2,
+    "NOT_RUN": 464
+  },
+  "note": "Connection recovery is not a new case attempt and is not counted as CUA execution."
+}
