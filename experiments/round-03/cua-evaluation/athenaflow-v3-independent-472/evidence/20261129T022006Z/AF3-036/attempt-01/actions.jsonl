@@ -1,0 +1,9 @@
+{"started_at":"2026-11-29T03:50:32.165Z","ended_at":"2026-11-29T03:50:35.835Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/patients/202/\")","evidence":"01-existing-fixture.jpg","isError":false}
+{"started_at":"2026-11-29T03:50:41.723Z","ended_at":"2026-11-29T03:50:44.459Z","code":"await resumeTab.cua.click({x:414,y:375})","evidence":"02-appointments.jpg","isError":false}
+{"started_at":"2026-11-29T03:50:48.886Z","ended_at":"2026-11-29T03:50:51.749Z","code":"await resumeTab.cua.click({x:641,y:593})","evidence":"03-scheduled-appointment.jpg","isError":false}
+{"started_at":"2026-11-29T03:50:56.834Z","ended_at":"2026-11-29T03:51:01.061Z","code":"await nodeRepl.write(await resumeTab.url()); await resumeTab.cua.click({x:1220,y:469})","evidence":"04-cancel-confirmation-open.jpg","isError":true}
+{"started_at":"2026-11-29T03:51:12.131Z","ended_at":"2026-11-29T03:52:13.933Z","code":"await cancelDialog.dismiss()","evidence":"05-dismiss-cancellation.jpg","isError":true}
+{"started_at":"2026-11-29T03:52:25.139Z","ended_at":"2026-11-29T03:54:25.445Z","code":"await resumeTab.cua.keypress({keys:[\"ESC\"]})","evidence":"06-escape-dismiss-fallback.jpg","isError":true}
+{"started_at":"2026-11-29T05:19:25.656Z","ended_at":"2026-11-29T05:19:28.510Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900}); await resumeTab.reload()","evidence":"07-recovered-appointment.jpg","isError":false}
+{"started_at":"2026-11-29T05:19:32.765Z","ended_at":"2026-11-29T05:19:36.796Z","code":"await resumeTab.cua.click({x:1270,y:590}); await resumeTab.cua.click({x:1052,y:432})","evidence":"08-session-login.jpg","isError":false}
+{"started_at":"2026-11-29T05:19:42.856Z","ended_at":"2026-11-29T05:19:46.071Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/records/schedule/305/\")","evidence":"09-persisted-scheduled.jpg","isError":false}

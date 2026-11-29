@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T02:49:30.230Z","ended_at":"2026-11-29T02:49:34.175Z","code":"await resumeTab.cua.click({x:1052,y:432})","evidence":"01-staff-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:49:37.653Z","ended_at":"2026-11-29T02:49:40.129Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:390,height:844})","evidence":"02-narrow-staff.jpg","isError":false}
+{"started_at":"2026-11-29T02:49:44.395Z","ended_at":"2026-11-29T02:49:48.213Z","code":"await resumeTab.cua.click({x:308,y:43})","evidence":"03-narrow-account-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:49:52.297Z","ended_at":"2026-11-29T02:49:56.068Z","code":"await resumeTab.cua.keypress({keys:[\"TAB\"]})","evidence":"04-signout-keyboard-focus.jpg","isError":false}
+{"started_at":"2026-11-29T02:50:01.312Z","ended_at":"2026-11-29T02:50:04.222Z","code":"await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"05-narrow-signout.jpg","isError":false}

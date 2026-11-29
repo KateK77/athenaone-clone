@@ -71,6 +71,29 @@
         "AF3-016 denied foreign chart via DEBUG 404 that disclosed route patterns, without foreign clinical content.",
         "AF3-021 tested schedule department filter, not a global context switch."
       ]
+    },
+    {
+      "run_id": "20261129T022006Z",
+      "batch": "batch-003",
+      "recorded_at": "2026-11-29T05:28:27.408668+00:00",
+      "browser": "Chrome extension; screenshots and CUA only",
+      "requested_viewports": [
+        "1440x900",
+        "768x1024",
+        "390x844"
+      ],
+      "actual_screenshot_sizes_note": "Viewport screenshots include 1440x900,1425x891,375x812; original files retain exact dimensions. Temporary viewport reset after batch.",
+      "zoom": "Control+0 requested for typography case; numerical zoom not independently exposed",
+      "outcomes": "18 PASS, 2 BLOCKED",
+      "limitations": [
+        "Native confirmation dismiss/keypress timed out in AF3-036; later recovered appointment unchanged, BLOCKED retained.",
+        "AF3-042 cannot submit existing MRN through absent input.",
+        "AF3-043 used new registration with system-generated MRN; duplicate name/DOB rejected before new MRN exposed.",
+        "Actual role is logged per case; several generic UX cases used frontdesk/billing forms instead of frozen broad physician/patient role tags.",
+        "Screenshot lag and full-page screenshot timeout retained in actual action logs; only existing screenshots cited."
+      ],
+      "application_modified": false,
+      "paid_api_calls": 0
     }
   ]
 }

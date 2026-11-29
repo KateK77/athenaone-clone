@@ -50,5 +50,22 @@
       "PASS": 19,
       "BLOCKED": 1
     }
+  },
+  {
+    "kind": "batch-002-receipt",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "aff89ecb730cb4153adb7eb143af79eca7de17f3",
+    "files": 154,
+    "verification": "exact Git blob SHA and git ls-remote",
+    "recorded_at": "2026-11-29T02:53:55.718097+00:00"
+  },
+  {
+    "kind": "batch-003",
+    "status": "UPLOAD_PENDING",
+    "recorded_at": "2026-11-29T05:28:27.408668+00:00",
+    "counts": {
+      "PASS": 18,
+      "BLOCKED": 2
+    }
   }
 ]

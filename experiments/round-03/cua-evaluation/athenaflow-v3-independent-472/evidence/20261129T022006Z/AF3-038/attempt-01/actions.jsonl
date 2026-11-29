@@ -1,0 +1,7 @@
+{"started_at":"2026-11-29T05:21:03.346Z","ended_at":"2026-11-29T05:21:06.220Z","code":"await resumeTab.cua.click({x:1336,y:134})","evidence":"01-new-selector-form.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:11.164Z","ended_at":"2026-11-29T05:21:13.326Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:390,height:844})","evidence":"02-mobile-selector.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:17.639Z","ended_at":"2026-11-29T05:21:19.701Z","code":"","evidence":"03-mobile-selector-settled.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:25.551Z","ended_at":"2026-11-29T05:21:28.822Z","code":"await resumeTab.cua.click({x:153,y:506}); await resumeTab.cua.type({text:\"AF-2AFE27F93C\"})","evidence":"04-mobile-patient-search.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:32.417Z","ended_at":"2026-11-29T05:21:35.820Z","code":"await resumeTab.cua.click({x:173,y:619})","evidence":"05-mobile-patient-selected.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:38.897Z","ended_at":"2026-11-29T05:21:41.213Z","code":"","evidence":"06-mobile-summary-settled.jpg","isError":false}
+{"started_at":"2026-11-29T05:21:48.791Z","ended_at":"2026-11-29T05:21:51.438Z","code":"await resumeTab.cua.click({x:180,y:254})","evidence":"07-discard-empty-compose.jpg","isError":false}

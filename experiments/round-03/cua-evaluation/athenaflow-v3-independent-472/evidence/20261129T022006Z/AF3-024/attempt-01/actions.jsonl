@@ -1,0 +1,6 @@
+{"started_at":"2026-11-29T02:50:13.304Z","ended_at":"2026-11-29T02:50:17.740Z","code":"await resumeTab.cua.click({x:154,y:527}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.type({text:\"patient.demo\"}); await resumeTab.cua.click({x:174,y:695})","evidence":"01-patient-narrow-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:50:21.493Z","ended_at":"2026-11-29T02:50:24.510Z","code":"","evidence":"02-patient-narrow-loaded.jpg","isError":false}
+{"started_at":"2026-11-29T02:50:34.613Z","ended_at":"2026-11-29T02:50:42.497Z","code":"await resumeTab.cua.keypress({keys:[\"TAB\"]}); await resumeTab.cua.keypress({keys:[\"TAB\"]}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"03-patient-keyboard-submit.jpg","isError":false}
+{"started_at":"2026-11-29T02:50:46.203Z","ended_at":"2026-11-29T02:50:50.706Z","code":"await resumeTab.cua.click({x:309,y:51})","evidence":"04-patient-account-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:50:54.928Z","ended_at":"2026-11-29T02:50:59.039Z","code":"await resumeTab.cua.keypress({keys:[\"TAB\"]})","evidence":"05-patient-signout-focus.jpg","isError":false}
+{"started_at":"2026-11-29T02:51:03.954Z","ended_at":"2026-11-29T02:51:07.303Z","code":"await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"06-patient-signout.jpg","isError":false}

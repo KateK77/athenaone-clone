@@ -1,0 +1,22 @@
+{"started_at":"2026-11-29T03:44:13.411Z","ended_at":"2026-11-29T03:44:16.008Z","code":"await resumeTab.cua.click({x:180,y:286})","evidence":"01-claims-table.jpg","isError":false}
+{"started_at":"2026-11-29T03:44:22.282Z","ended_at":"2026-11-29T03:44:25.463Z","code":"await resumeTab.cua.click({x:191,y:266}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"02-claims-table-lower.jpg","isError":false}
+{"started_at":"2026-11-29T03:44:33.630Z","ended_at":"2026-11-29T03:44:42.562Z","code":"await resumeTab.cua.click({x:155,y:66}); await resumeTab.cua.type({text:\"Jamie Cedar\"}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"03-filter-claims.jpg","isError":false}
+{"started_at":"2026-11-29T03:44:46.882Z","ended_at":"2026-11-29T03:44:49.061Z","code":"await resumeTab.cua.keypress({keys:[\"Control\",\"HOME\"]})","evidence":"04-claims-top.jpg","isError":false}
+{"started_at":"2026-11-29T03:44:52.785Z","ended_at":"2026-11-29T03:44:55.120Z","code":"","evidence":"05-claims-top-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:44:58.723Z","ended_at":"2026-11-29T03:45:01.578Z","code":"await resumeTab.cua.click({x:153,y:350}); await resumeTab.cua.type({text:\"Jamie Cedar\"}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"06-claims-search-submitted.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:07.228Z","ended_at":"2026-11-29T03:45:11.027Z","code":"await resumeTab.cua.click({x:153,y:350}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.type({text:\"00121\"}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"07-claim-number-search.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:15.029Z","ended_at":"2026-11-29T03:45:17.031Z","code":"","evidence":"08-filter-result-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:20.582Z","ended_at":"2026-11-29T03:45:23.093Z","code":"await resumeTab.cua.click({x:142,y:532})","evidence":"09-clear-claims-filter.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:26.209Z","ended_at":"2026-11-29T03:45:28.322Z","code":"await resumeTab.cua.keypress({keys:[\"Control\",\"END\"]})","evidence":"10-claims-table-bottom.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:34.843Z","ended_at":"2026-11-29T03:45:37.187Z","code":"","evidence":"11-table-bottom-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:44.370Z","ended_at":"2026-11-29T03:45:46.615Z","code":"await resumeTab.cua.drag({path:[{x:150,y:591},{x:210,y:591},{x:290,y:591},{x:340,y:591}]})","evidence":"12-claims-horizontal-scroll.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:49.594Z","ended_at":"2026-11-29T03:45:52.056Z","code":"await resumeTab.cua.click({x:314,y:429})","evidence":"13-open-claim-row.jpg","isError":false}
+{"started_at":"2026-11-29T03:45:56.189Z","ended_at":"2026-11-29T03:45:58.540Z","code":"await resumeTab.cua.click({x:34,y:34})","evidence":"14-mobile-navigation.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:01.298Z","ended_at":"2026-11-29T03:46:03.325Z","code":"","evidence":"15-navigation-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:07.637Z","ended_at":"2026-11-29T03:46:09.898Z","code":"await resumeTab.cua.click({x:86,y:307})","evidence":"16-patient-directory.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:13.899Z","ended_at":"2026-11-29T03:46:16.585Z","code":"await resumeTab.cua.click({x:149,y:352}); await resumeTab.cua.type({text:\"AF-DAD3C8ECAB\"}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"17-filter-patient.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:19.791Z","ended_at":"2026-11-29T03:46:22.491Z","code":"await resumeTab.cua.click({x:194,y:270}); await resumeTab.cua.keypress({keys:[\"Control\",\"END\"]})","evidence":"18-patient-table-bottom.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:25.965Z","ended_at":"2026-11-29T03:46:27.935Z","code":"","evidence":"19-patient-row-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:31.255Z","ended_at":"2026-11-29T03:46:33.823Z","code":"await resumeTab.cua.drag({path:[{x:112,y:617},{x:210,y:617},{x:330,y:617}]})","evidence":"20-patient-table-actions.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:41.037Z","ended_at":"2026-11-29T03:46:43.230Z","code":"","evidence":"21-patient-table-right-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:46:47.202Z","ended_at":"2026-11-29T03:46:49.917Z","code":"await resumeTab.cua.click({x:315,y:518})","evidence":"22-open-patient-row.jpg","isError":false}

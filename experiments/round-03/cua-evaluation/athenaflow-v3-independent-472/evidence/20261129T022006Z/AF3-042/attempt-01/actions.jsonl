@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T05:25:12.524Z","ended_at":"2026-11-29T05:25:16.969Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/patients/205/\")","evidence":"01-existing-mrn.jpg","isError":false}
+{"started_at":"2026-11-29T05:25:24.949Z","ended_at":"2026-11-29T05:25:28.087Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/\")","evidence":"02-registration-entry.jpg","isError":false}
+{"started_at":"2026-11-29T05:25:33.559Z","ended_at":"2026-11-29T05:25:36.648Z","code":"await resumeTab.cua.click({x:1102,y:135})","evidence":"03-new-form-no-mrn.jpg","isError":false}
+{"started_at":"2026-11-29T05:25:41.417Z","ended_at":"2026-11-29T05:25:44.664Z","code":"await resumeTab.cua.click({x:1000,y:230}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"04-form-lower.jpg","isError":false}
+{"started_at":"2026-11-29T05:25:54.119Z","ended_at":"2026-11-29T05:25:56.884Z","code":"","evidence":"05-no-mrn-at-bottom.jpg","isError":false}

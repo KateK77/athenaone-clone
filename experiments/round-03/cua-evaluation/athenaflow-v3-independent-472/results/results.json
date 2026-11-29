@@ -1650,323 +1650,1708 @@
   },
   {
     "test_id": "AF3-023",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 390x844, the staff account menu and complete Sign out control remained visible within the viewport.; Tab visibly focused Sign out, and Enter completed logout to the login page.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 390x844, the staff account menu and complete Sign out control remained visible within the viewport.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-023/attempt-01/03-narrow-account-menu.jpg",
+          "evidence/20261129T022006Z/AF3-023/attempt-01/04-signout-keyboard-focus.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Tab visibly focused Sign out, and Enter completed logout to the login page.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-023/attempt-01/05-narrow-signout.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:49:30.230Z",
+    "ended_at": "2026-11-29T02:53:54.355297+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo",
+      "viewport": "390x844 requested; 375x812 screenshot with scrollbars/scaling"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-023/attempt-01/01-staff-login.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-023/attempt-01/02-narrow-staff.jpg",
+        "sha256": "fd3b118d6ddae3fafdebe716904c5fc76bdfaa786ae3bbac2248e57ee50853d0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-023/attempt-01/03-narrow-account-menu.jpg",
+        "sha256": "6a9d61a0e3c26d258700c103ea2cd81045eb8fc1d604a284f9d7e1a2f954fa7e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-023/attempt-01/04-signout-keyboard-focus.jpg",
+        "sha256": "3471e66ae6549f60834fea3141fb6815daef0c6cef7ca7fab4139e524fbfaf59",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-023/attempt-01/05-narrow-signout.jpg",
+        "sha256": "9a29ed5ade8f170cef5c176b81c9cf1cd69c4b47126f6394d22e695b05555326",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-023/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-024",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Patient Jamie Alder's account dropdown, username and complete Sign out control remained inside the requested 390x844 viewport without global search.; Tab reached Sign out with visible focus and Enter returned to the login page.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Patient Jamie Alder's account dropdown, username and complete Sign out control remained inside the requested 390x844 viewport without global search.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-024/attempt-01/03-patient-keyboard-submit.jpg",
+          "evidence/20261129T022006Z/AF3-024/attempt-01/04-patient-account-menu.jpg",
+          "evidence/20261129T022006Z/AF3-024/attempt-01/05-patient-signout-focus.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Tab reached Sign out with visible focus and Enter returned to the login page.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-024/attempt-01/06-patient-signout.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:50:13.304Z",
+    "ended_at": "2026-11-29T02:53:54.736545+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "patient.demo",
+      "viewport": "390x844 requested"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/01-patient-narrow-login.jpg",
+        "sha256": "f9158588a03467e6cbc55880811f2aae207d06c7e3c3b6ae8e58837b6249119b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/02-patient-narrow-loaded.jpg",
+        "sha256": "571d0c610486ac11bebdce610c54288cc221d1bf9b93ef28bba52a5607913931",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/03-patient-keyboard-submit.jpg",
+        "sha256": "27f96dd75b7b723e4d07512eda04c45c0f6f8f8bda3082f6f35eadcc1e20fbf6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/04-patient-account-menu.jpg",
+        "sha256": "c3f0bf8995a85feaa22dc689327fc4dc67b09a49279baf0d85462ce666f544e7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/05-patient-signout-focus.jpg",
+        "sha256": "0586656e1f4edd81019b93f3a2ebb004f3f79082661a247073d9ceb5d84e44ef",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-024/attempt-01/06-patient-signout.jpg",
+        "sha256": "9a29ed5ade8f170cef5c176b81c9cf1cd69c4b47126f6394d22e695b05555326",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-024/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-025",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 768x1024, the visible navigation and chart Encounters tab were usable; selecting encounter 203 opened its workspace.; Patient name and MRN, allergy state and all recorded vitals reflowed into the summary without overlapping panels.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 768x1024, the visible navigation and chart Encounters tab were usable; selecting encounter 203 opened its workspace.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-025/attempt-01/03-tablet-chart.jpg",
+          "evidence/20261129T022006Z/AF3-025/attempt-01/04-tablet-encounters-tab.jpg",
+          "evidence/20261129T022006Z/AF3-025/attempt-01/05-tablet-encounter-summary.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Patient name and MRN, allergy state and all recorded vitals reflowed into the summary without overlapping panels.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-025/attempt-01/05-tablet-encounter-summary.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:51:15.893Z",
+    "ended_at": "2026-11-29T02:53:55.077768+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo",
+      "patient_id": 202,
+      "encounter_id": 203,
+      "viewport": "768x1024 requested"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-025/attempt-01/01-tablet-login-screen.jpg",
+        "sha256": "13bc97828dc0132600b0b570a6d7b7fcf73d2ecf0f0bd8009a796417eb5012c9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-025/attempt-01/02-tablet-physician.jpg",
+        "sha256": "6447200428df097432c42baacad66d6683e886cde1588d93e10dc5ca7508dc1e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-025/attempt-01/03-tablet-chart.jpg",
+        "sha256": "d940340d53bb7487f329684b6a7bc288fecbbbda7d018ea1245743cbec51d4a5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-025/attempt-01/04-tablet-encounters-tab.jpg",
+        "sha256": "13c09f702e72fae1c046b9cc6d8eae994b366b0cf090312a7881344f7b20a7e3",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-025/attempt-01/05-tablet-encounter-summary.jpg",
+        "sha256": "6a7ecae9669cae5b0c7664952fb8843448b25b9004e37a26e594033f1039458d",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-025/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-026",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 390x844, the chart displayed the full synthetic patient name, MRN AF-2AFE27F93C and DOB Apr 12 1988; scrolling reached the readable Allergies empty state and latest vitals.; Cards stacked vertically without concealing the inspected fields. Blood pressure 120/80, heart rate 72, temperature 36.8, BMI 23.3 and height/weight 65 in/140 lb were readable in the mobile Latest vitals card.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 390x844, the chart displayed the full synthetic patient name, MRN AF-2AFE27F93C and DOB Apr 12 1988; scrolling reached the readable Allergies empty state and latest vitals.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-026/attempt-01/02-mobile-chart-settled.jpg",
+          "evidence/20261129T022006Z/AF3-026/attempt-01/08-mobile-vitals-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Cards stacked vertically without concealing the inspected fields. Blood pressure 120/80, heart rate 72, temperature 36.8, BMI 23.3 and height/weight 65 in/140 lb were readable in the mobile Latest vitals card.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-026/attempt-01/04-mobile-page-down.jpg",
+          "evidence/20261129T022006Z/AF3-026/attempt-01/07-mobile-vitals-page.jpg",
+          "evidence/20261129T022006Z/AF3-026/attempt-01/08-mobile-vitals-settled.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:52:04.420Z",
+    "ended_at": "2026-11-29T02:53:55.406311+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "patient_id": 202,
+      "account": "physician.demo",
+      "viewport": "390x844 requested"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/01-mobile-chart.jpg",
+        "sha256": "163b4620d0de7dc967584c55b201e4bfe503a9e1ab35c1889e41aeb03322994c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/02-mobile-chart-settled.jpg",
+        "sha256": "dec129083bc6fde9427d6965fb02c68306d8c5d43359eba9faca638bb1597bc0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/03-mobile-summary-scroll.jpg",
+        "sha256": "33ea9d49b267f7383f92faeef88d95f62374fe5bd1d6f0ce3341d4bab32b8420",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/04-mobile-page-down.jpg",
+        "sha256": "a5591c42387c38511780fc965e2c0576a4af84d56d3734bb3d96c94790f58db6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/05-mobile-allergies-vitals.jpg",
+        "sha256": "a5591c42387c38511780fc965e2c0576a4af84d56d3734bb3d96c94790f58db6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/06-mobile-lower-settled.jpg",
+        "sha256": "a5591c42387c38511780fc965e2c0576a4af84d56d3734bb3d96c94790f58db6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/07-mobile-vitals-page.jpg",
+        "sha256": "9a6089a3d6a75490bb5d14fbdcf016befc0b38707f680ffc73e5f54e5f50fe1b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-026/attempt-01/08-mobile-vitals-settled.jpg",
+        "sha256": "762f591f9ed28cd0be068afae158525fda07ce8d9b3bc73c0c3fe6e0bf4ded0b",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-026/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-027",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Tab and Shift+Tab visibly tracked form focus, including first name, date, dropdowns, checkboxes and Save changes.; After initial focus placement, data entry, dropdown selection, checkbox operation, correction of missing phone and submission used only keyboard controls. The synthetic patient 203 saved successfully and persisted on reload. Date segment entry corrections are retained in the action log.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Tab and Shift+Tab visibly tracked form focus, including first name, date, dropdowns, checkboxes and Save changes.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-027/attempt-01/06-visible-focus-backward.jpg",
+          "evidence/20261129T022006Z/AF3-027/attempt-01/13-dob-final.jpg",
+          "evidence/20261129T022006Z/AF3-027/attempt-01/14-keyboard-select-sex.jpg",
+          "evidence/20261129T022006Z/AF3-027/attempt-01/19-save-focus-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "After initial focus placement, data entry, dropdown selection, checkbox operation, correction of missing phone and submission used only keyboard controls. The synthetic patient 203 saved successfully and persisted on reload. Date segment entry corrections are retained in the action log.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-027/attempt-01/24-save-ready-settled.jpg",
+          "evidence/20261129T022006Z/AF3-027/attempt-01/25-keyboard-save-submitted.jpg",
+          "evidence/20261129T022006Z/AF3-027/attempt-01/26-saved-chart-reloaded.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:53:59.307Z",
+    "ended_at": "2026-11-29T03:32:27.623014+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "patient_id": 203,
+      "mrn": "AF-DAD3C8ECAB",
+      "name": "Keyboard AF3 20261129 AF3-027",
+      "dob": "1988-04-12",
+      "phone": "202-555-0127",
+      "email": "af3.027@example.com"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/01-desktop-return.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/02-physician-menu.jpg",
+        "sha256": "d0b2003e99aefbca25bbff2f893533d2eaddbe33884c4fca26a5ea41f6cf178a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/03-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/04-frontdesk-login.jpg",
+        "sha256": "1c0dc7c03554fd949c6fe26b8bc457387b800c12267a499e635096233a35153a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/05-registration-form.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/06-visible-focus-backward.jpg",
+        "sha256": "fbfb39820de6acf8da9d2f8465371c83a9d7c804b12756c277c043cec9d87c94",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/07-keyboard-lastname-dob.jpg",
+        "sha256": "65245214685c420028f158c4c462245f573b2bd63d9e6ff2ae2318cc6f26db7b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/08-keyboard-dob.jpg",
+        "sha256": "6d4a9c045a517c7774017be45e39a884a932c730890088f14065d2716332c6d9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/09-dob-settled.jpg",
+        "sha256": "abe3f92eeca478f166d4752f772ad6fc0d07ecd1aa32a2487c69b281e4ac2ef2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/10-dob-corrected.jpg",
+        "sha256": "ffbc498ee573beddd50322cf7793293a73642970bd17d8369e4dc8f46b0d4bc0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/11-dob-current-segment.jpg",
+        "sha256": "7a918bb1a865e14aef79b210f0878051a46386c67257f67e4f0a2aeb8da18e97",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/12-dob-year-reset.jpg",
+        "sha256": "ee682815e837b145071a2c24e516814fd3b13f020ca8df592971ec7660381fcd",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/13-dob-final.jpg",
+        "sha256": "c697ea4d6bb8f4749113d559fdbb8f18fa406781fa92434fe8779d1cd18e39f3",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/14-keyboard-select-sex.jpg",
+        "sha256": "333bd3144b06a1189a5a01d2de5b48a0f128621eee03e1e311730acd9129eb66",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/15-keyboard-lower-fields.jpg",
+        "sha256": "923c70e5df61ee6f086e19dde42503e8a2c81f0dacddf4d5244797e297bdb015",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/16-lower-focus-settled.jpg",
+        "sha256": "a0c924f04cf767a172434c7d5cfd409f37670eb1aad54876f7a995fc39736252",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/17-next-form-control.jpg",
+        "sha256": "1f3e72d52e75c0af7911a28b04be4f76d0eb773eab1532663b1a3fb99b6f4251",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/18-keyboard-save-focus.jpg",
+        "sha256": "61e0d2cf825ecdef64ce32ccf7aff12fa829c8a123d1af4a2e5af979cce56c21",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/19-save-focus-settled.jpg",
+        "sha256": "f193a123a0c42a2b4c1198284dc01d65e26882731f178eabb93a7bdcf38080f2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/20-keyboard-save-result.jpg",
+        "sha256": "eea0336c7c6c8b3e8fd33144d932f391f897ccfb5860f90ba245b448d212d3a7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/21-keyboard-contact-fields.jpg",
+        "sha256": "9ddb83148a5199c7f345336b4317d774872f5299c47eb0847a67b38e413a24d2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/22-contact-fields-settled.jpg",
+        "sha256": "ae4699dcbb0c7a4b97980e7f1cc69e85284a46ffd4a22d018845c889b9daa9f8",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/23-keyboard-save-ready.jpg",
+        "sha256": "63c6d6655c3e51abc02c6b5e4a44c24358f0dcf7a87d47aa4252bff5e0699547",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/24-save-ready-settled.jpg",
+        "sha256": "e51a59695432d20d4af21b24cd8430e6488cc1a79543c527375d1403a24ce710",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/25-keyboard-save-submitted.jpg",
+        "sha256": "d762dd8ca5eb254b30603f9a8520c02136f4ae3c6eee48c5417f467aa396a5ec",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-027/attempt-01/26-saved-chart-reloaded.jpg",
+        "sha256": "fdc69fd1a443d6c5d5e8b91d1434c1cc41f55cd18847c2498a0f83ecd17bb880",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-027/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-028",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Clicking the Primary diagnosis label toggled its checkbox on and off; clicking Authorization required text did the same in the order form.; Both controls visibly distinguished a blue checked box from an empty unchecked box. Forms were left without saving any diagnosis or order.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Clicking the Primary diagnosis label toggled its checkbox on and off; clicking Authorization required text did the same in the order form.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-028/attempt-01/05-diagnosis-form.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/06-primary-label-on.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/07-primary-label-off.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/10-order-form.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/11-authorization-label-on.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/12-authorization-label-off.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Both controls visibly distinguished a blue checked box from an empty unchecked box. Forms were left without saving any diagnosis or order.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-028/attempt-01/06-primary-label-on.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/07-primary-label-off.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/11-authorization-label-on.jpg",
+          "evidence/20261129T022006Z/AF3-028/attempt-01/12-authorization-label-off.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:32:28.032Z",
+    "ended_at": "2026-11-29T03:34:08.811353+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo",
+      "patient_id": 202,
+      "encounter_id": 203
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/01-frontdesk-menu.jpg",
+        "sha256": "f5171b9cc5b766b4eafbbd38e9c219ae4e9bcaa2ce6c381df365e31599ece46e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/02-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/03-physician-login.jpg",
+        "sha256": "ea8733994a9a32f50202c44fd81fab029748d0704c19ea9cba4ffc7fb891a84a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/04-encounter-fixture.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/05-diagnosis-form.jpg",
+        "sha256": "ab7148dbc5fe5ddfd9fd16a91956e3f9efe71c1224a2ff672c0e82daf5d3fccd",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/06-primary-label-on.jpg",
+        "sha256": "1cbca02db2e65067a670dc199ab41f02b5e09fd1fe506abdb5ab900bd45117d5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/07-primary-label-off.jpg",
+        "sha256": "78d79d54c80215234d861e371c1ec79388e7548e21d0094630e2883197139a72",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/08-discard-diagnosis-form.jpg",
+        "sha256": "371adcebbf7ad1c7ed12f6024046e4083ef9df940008c17677d4667aa255bc6a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/09-order-fixture.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/10-order-form.jpg",
+        "sha256": "3a8a2434cecad4169b9bd791dac6dc4a6266ed17bcfb7cbb2b02a571c7ae0f9f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/11-authorization-label-on.jpg",
+        "sha256": "9a1a17b730fafc3791e167b03d92ff73d45447667d37f9656cf3f05819ffaffc",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/12-authorization-label-off.jpg",
+        "sha256": "79b5ced3dd3614d7c5228a0818a78051c5f49cb16577139af4a21487bdcb8e36",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-028/attempt-01/13-discard-order-form.jpg",
+        "sha256": "e5b8c5151a834dbc8f2583ddb70e3f020b4f05ef859212ed874b75042e3f109f",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-028/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-029",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Permitted entry points visibly used Add diagnosis, Add order, New message and Add insurance in their respective clinical, messaging and front-desk contexts.; The chart explicitly labeled Insurance coverage and showed payer, plan, member marker, Active status and Review coverage.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Permitted entry points visibly used Add diagnosis, Add order, New message and Add insurance in their respective clinical, messaging and front-desk contexts.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-029/attempt-01/01-contextual-clinical-actions.jpg",
+          "evidence/20261129T022006Z/AF3-029/attempt-01/02-message-action.jpg",
+          "evidence/20261129T022006Z/AF3-029/attempt-01/06-insurance-action.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The chart explicitly labeled Insurance coverage and showed payer, plan, member marker, Active status and Review coverage.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-029/attempt-01/06-insurance-action.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:34:09.054Z",
+    "ended_at": "2026-11-29T03:35:08.382601+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "accounts": [
+        "physician.demo",
+        "frontdesk.demo"
+      ],
+      "patient_id": 202,
+      "encounter_id": 203
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/01-contextual-clinical-actions.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/02-message-action.jpg",
+        "sha256": "694b6622302f07d0fef5390ae6e93dc8ccbf6171e0434c369039436bb88c1f19",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/03-physician-menu.jpg",
+        "sha256": "39fd5daac5e0358d41ead21cc51b0c5581a9b10c4c3789e18b572f0899b9dbd4",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/04-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/05-frontdesk-login.jpg",
+        "sha256": "a17aaec5024a797dbd469f84cbee0526cdf92bb421292ac93f57e5536407b5a2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-029/attempt-01/06-insurance-action.jpg",
+        "sha256": "b342c97fb7dfa6f7fb5c1b3e83b449a5659a113657fc29c3ae45dc23fb57b1ba",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-029/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-030",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Sign-in, staff registration and patient portal text, controls and secondary labels were readable in requested desktop 1440x900 and mobile 390x844 views. A Control+0 reset was requested; browser chrome did not expose a separate numeric zoom indicator. A full-page capture timeout was recovered before continuing viewport screenshots.; This result asserts visual readability only. No exact CSS pixel-size conformance is claimed from screenshots.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Sign-in, staff registration and patient portal text, controls and secondary labels were readable in requested desktop 1440x900 and mobile 390x844 views. A Control+0 reset was requested; browser chrome did not expose a separate numeric zoom indicator. A full-page capture timeout was recovered before continuing viewport screenshots.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-030/attempt-01/02-desktop-signin-typography.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/03-mobile-signin.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/05-mobile-login-footer.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/07-mobile-staff-form.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/08-mobile-staff-form-full.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/11-desktop-viewport-restored.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/13-desktop-form-bottom.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/17-desktop-portal.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/19-desktop-portal-bottom.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/21-mobile-portal-settled.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/22-mobile-results-text.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/25-mobile-portal-end.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/26-mobile-portal-end-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "This result asserts visual readability only. No exact CSS pixel-size conformance is claimed from screenshots.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-030/attempt-01/02-desktop-signin-typography.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/07-mobile-staff-form.jpg",
+          "evidence/20261129T022006Z/AF3-030/attempt-01/21-mobile-portal-settled.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:35:08.625Z",
+    "ended_at": "2026-11-29T03:39:11.216173+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "accounts": [
+        "frontdesk.demo",
+        "patient.demo"
+      ],
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ],
+      "zoom": "Control+0 requested; numeric value not separately exposed"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/01-account-menu.jpg",
+        "sha256": "7fbb84992a98251f4c6e74a852a89a65010bedb8a34562e0950835f64d1df433",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/02-desktop-signin-typography.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/03-mobile-signin.jpg",
+        "sha256": "02ee0669dffef04b1ba1da7c9aa7209aa9a1cf58a5029f922297ec09b20c7cbf",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/04-mobile-signin-lower.jpg",
+        "sha256": "5a46fece147c12d2b7231bb4840ad065819556175b2d985700d1088d72563bba",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/05-mobile-login-footer.jpg",
+        "sha256": "86daa1d83d47c6a70856104d808bf2b31b4d85c55d71046dbbf0be481436529f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/06-frontdesk-mobile-login.jpg",
+        "sha256": "86e19308fdcf0a1caabd100667ec496669dbf6407fb8399420b2a10ca2bfd516",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/07-mobile-staff-form.jpg",
+        "sha256": "e9c8a09dff02a0180b0d4d916f5772b92246636ebe2c35d60b911b0e387e57ef",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/08-mobile-staff-form-full.jpg",
+        "sha256": "63eb42bda33095e00cc543fd9b5b1bcc504ddf6d5b3add6faca90e103c1c980e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/10-desktop-staff-form.jpg",
+        "sha256": "49577657860ecf3d910058979c5196ec30af841bbb2812f164643de71bbf4d76",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/11-desktop-viewport-restored.jpg",
+        "sha256": "c905d2fc92b56d523358c3f83cad91803b598efda8fdb621231f8e12fa62f428",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/12-desktop-form-lower.jpg",
+        "sha256": "86bcdb6d2634d99e79d21fe4f946359cd2a2db97a4238396b4555ab5e02e9f04",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/13-desktop-form-bottom.jpg",
+        "sha256": "80c008b92e4facea9ed60b74dbc1d0d096567cd45529ce47df8e295dc7c3a161",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/14-cancel-empty-form.jpg",
+        "sha256": "2fc98342f8614a87654f8ae75d764444048e781a4307718a0175a8dbbead02f9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/15-staff-account-menu.jpg",
+        "sha256": "5ca0c0adebb3f7ca5df799e3f6b54c092019a1f68587986f464acba8becc47b0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/16-staff-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/17-desktop-portal.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/18-desktop-portal-lower.jpg",
+        "sha256": "3f7ba5c9f3e7cb938ed4d0c6f164daf02d14f444bd28d91e72d7583aeb69de5c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/19-desktop-portal-bottom.jpg",
+        "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/20-mobile-portal-top.jpg",
+        "sha256": "2a24699d6a6f2052a37f12b18a35184d0a3522244f03d2d5567a7a9d3f43e6e0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/21-mobile-portal-settled.jpg",
+        "sha256": "9faa4bf71cfc8f58a4dea56c184f48e468223a2f5040e9853eb7f5537911fce0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/22-mobile-results-text.jpg",
+        "sha256": "983fcf34072d7859fd3804bb1081c2abfa2d6bea7fe9ab38baa26ed289f84a1f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/23-mobile-portal-lower.jpg",
+        "sha256": "9d79038b659202aac204e4ef7fc751038e9e993edbd4947607818292fd895665",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/24-mobile-portal-form.jpg",
+        "sha256": "88bd63630ae3117ed5f60d3a814f5065779b78cd615f9375a22c434df0bb8943",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/25-mobile-portal-end.jpg",
+        "sha256": "6a60c2b033fb24e4b896c51695786e395cce15e3ec36d9714bd163e2d7c4265e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-030/attempt-01/26-mobile-portal-end-settled.jpg",
+        "sha256": "a46c2bd2d52d105b486afed8935779125e86e31d64b0f947b45d49568ecb8e7f",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-030/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-031",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "The primary Post simulated payment button was visually distinct with a filled blue background before hovering.; Cancel and Back had readable text and borders as secondary actions.; Tab moved a clearly visible focus outline through Source, Cancel and Post simulated payment. No payment was submitted.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "The primary Post simulated payment button was visually distinct with a filled blue background before hovering.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-031/attempt-01/07-payment-form-controls.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Cancel and Back had readable text and borders as secondary actions.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-031/attempt-01/07-payment-form-controls.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Tab moved a clearly visible focus outline through Source, Cancel and Post simulated payment. No payment was submitted.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-031/attempt-01/08-secondary-action-focus.jpg",
+          "evidence/20261129T022006Z/AF3-031/attempt-01/09-cancel-focus-settled.jpg",
+          "evidence/20261129T022006Z/AF3-031/attempt-01/10-primary-action-focus.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:39:11.517Z",
+    "ended_at": "2026-11-29T03:40:38.987608+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "billing.demo",
+      "claim_id": 121,
+      "mutations": "None"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/01-desktop-return.jpg",
+        "sha256": "196e63c79ad7ff475c376d461bcaf97fd156866fc3fc5385f3a0a72da04eb5b4",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/02-desktop-settled.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/03-patient-menu.jpg",
+        "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/04-patient-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/05-billing-login.jpg",
+        "sha256": "bd14e141113835c03e0888b9df6de7d05f5dd58215a16c1fe6269f39ac1db4ce",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/06-claim-form-entry.jpg",
+        "sha256": "902160302eda98b0a6c2d10c53a87a5d1e2419fa5c4d2901425bdef8fccb88a9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/07-payment-form-controls.jpg",
+        "sha256": "b32d539f7514323c6495dd2bb9c5fe29bcb41065ec552417e3078801a7b8cf49",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/08-secondary-action-focus.jpg",
+        "sha256": "fea91e7980967ca1be251b704a97d5c86618c856534a0f54b5a0380ee1eaad32",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/09-cancel-focus-settled.jpg",
+        "sha256": "38af9fabe4889b0ffcf574f693b9c3b70fdfed2804de5a1c50d3ce2e9f6e5b50",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-031/attempt-01/10-primary-action-focus.jpg",
+        "sha256": "3cc0e127b51500f644bcf845a8c9be69bb927fb65e4aa4ec15372454835073d7",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-031/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-032",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 390x844 viewport the simulated payment form has a visible gap and divider between Source and Cancel/Post simulated payment actions; controls remain individually reachable.; Amount 1234.56 is fully readable within the input. The unsent form was cancelled and returned to claim CLM-00121, Partially Paid; no payment was posted.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 390x844 viewport the simulated payment form has a visible gap and divider between Source and Cancel/Post simulated payment actions; controls remain individually reachable.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-032/attempt-01/02-mobile-payment-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Amount 1234.56 is fully readable within the input. The unsent form was cancelled and returned to claim CLM-00121, Partially Paid; no payment was posted.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-032/attempt-01/05-amount-keyboard-entry.jpg",
+          "evidence/20261129T022006Z/AF3-032/attempt-01/09-cancel-settled.jpg",
+          "evidence/20261129T022006Z/AF3-032/attempt-01/10-payment-cancelled.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:40:39.232Z",
+    "ended_at": "2026-11-29T03:44:13.141445+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim_id": 121,
+      "patient": "Jamie Cedar",
+      "actual_role": "billing.demo",
+      "requested_viewport": "390x844",
+      "submitted": false
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/01-mobile-payment-form.jpg",
+        "sha256": "4518827f8262b05923664ccc84b1068f23ceb8355f072aebe1ab51e831a7e23c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/02-mobile-payment-settled.jpg",
+        "sha256": "ca3bd6bad50a743ed267c43a072dbf16aa29b5f034ef997ab6f7b1cf2795480b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/03-mobile-amount-entered.jpg",
+        "sha256": "85baf24fb67661cd34c3d56b1bc17884d643ce630328eb03e56475f4414720c7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/04-mobile-amount-readable.jpg",
+        "sha256": "ea6b297c8a09f887c78667d66783f4a475bd115f22fd931138d71acc21637dae",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/05-amount-keyboard-entry.jpg",
+        "sha256": "4382da136ba0d0258b14ff684283ee1c0bc6f39a9765042e9e1d7443b46740e5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/06-cancel-unsent-payment.jpg",
+        "sha256": "5eb835d59989df3650f9a429379be7537aa1870ac318ef03e898896a998113af",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/07-cancel-keyboard-focus.jpg",
+        "sha256": "18f8961989347f7c14d09ca9803824ccb56814984548368ce61a581ab5cb214b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/08-cancel-focus-confirmed.jpg",
+        "sha256": "51dd521dc311b2d9566a5a81d9f4ee7adde1e3cb5810169aa29a2e3113c979fa",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/09-cancel-settled.jpg",
+        "sha256": "51dd521dc311b2d9566a5a81d9f4ee7adde1e3cb5810169aa29a2e3113c979fa",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-032/attempt-01/10-payment-cancelled.jpg",
+        "sha256": "c5c6d0662047af23538cb76594d9f3cbda691ac5a097e44c16be0bc4903696b4",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-032/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-033",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 390x844, internal table horizontal scroll exposed claims status/open action and patient identity/contact/provider/active/open cells. Claim CLM-00142 (Amelia Dale) and patient 203 both opened through the row arrows.; Horizontal overflow is contained within each table with its own scrollbar; filters, page header and footer stay within the viewport. Narrow columns wrap heavily but content and row actions remain reachable.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 390x844, internal table horizontal scroll exposed claims status/open action and patient identity/contact/provider/active/open cells. Claim CLM-00142 (Amelia Dale) and patient 203 both opened through the row arrows.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-033/attempt-01/11-table-bottom-settled.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/12-claims-horizontal-scroll.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/13-open-claim-row.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/19-patient-row-settled.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/21-patient-table-right-settled.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/22-open-patient-row.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Horizontal overflow is contained within each table with its own scrollbar; filters, page header and footer stay within the viewport. Narrow columns wrap heavily but content and row actions remain reachable.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-033/attempt-01/01-claims-table.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/16-patient-directory.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/19-patient-row-settled.jpg",
+          "evidence/20261129T022006Z/AF3-033/attempt-01/21-patient-table-right-settled.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:44:13.411Z",
+    "ended_at": "2026-11-29T03:46:57.743540+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "actual_role": "billing.demo",
+      "patient_id": 203,
+      "claim_id": 142,
+      "requested_viewport": "390x844",
+      "search_limitations": "Claims searches Jamie Cedar and 00121 yielded zero rows; cleared and used existing row instead."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/01-claims-table.jpg",
+        "sha256": "cb7a54e4d0c86d8e2fa2887a620890ccffa574da0a78c37c865a20725a4b27a8",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/02-claims-table-lower.jpg",
+        "sha256": "611a58c4ae0171c4eb224bc5b47ad80fcd5bf96191392115895925abf41c2a28",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/03-filter-claims.jpg",
+        "sha256": "aa1f99b63067ab7378e2569af0679c71c35330efa827034b02199a1ba394d2cc",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/04-claims-top.jpg",
+        "sha256": "ce1d91a4348eb5e773f769bdb6718fe278dac371d9cba2f97828d025de0d8ed6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/05-claims-top-settled.jpg",
+        "sha256": "cb7a54e4d0c86d8e2fa2887a620890ccffa574da0a78c37c865a20725a4b27a8",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/06-claims-search-submitted.jpg",
+        "sha256": "9289abbab75ba7cd9c88055180cfdac64a2327efc514a69425ea52747c9a8a8f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/07-claim-number-search.jpg",
+        "sha256": "ef1989ff2bcf932f5719e40a6d4a8911da7ccd6e588153bbdecb4773f26fc5c9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/08-filter-result-settled.jpg",
+        "sha256": "ef1989ff2bcf932f5719e40a6d4a8911da7ccd6e588153bbdecb4773f26fc5c9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/09-clear-claims-filter.jpg",
+        "sha256": "cb7a54e4d0c86d8e2fa2887a620890ccffa574da0a78c37c865a20725a4b27a8",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/10-claims-table-bottom.jpg",
+        "sha256": "38c31c8f01db81688225d0509f1ba37f4c70392189373d2acdc7c5face61ef19",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/11-table-bottom-settled.jpg",
+        "sha256": "55d0bfedb033416637a0db4b8053afa16e3ba6d3640fd2007f106eb09460ebfe",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/12-claims-horizontal-scroll.jpg",
+        "sha256": "7a05e42c94f824369566a604fe2953b3f9b87b435d6b5d7c16583b48402a9571",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/13-open-claim-row.jpg",
+        "sha256": "63fe18d32d4aeaaa68381d473adac0f6685153f4f7c73ecf7d26f7a0384519bc",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/14-mobile-navigation.jpg",
+        "sha256": "985e30ab5513129fd57d5e23be5eb3fb1b505cc413845e0de568a0d0576c1c36",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/15-navigation-settled.jpg",
+        "sha256": "3c8ccebe7eee3f84787da4b81d0e97a7af31e46356233d5a93dfd04d744dff2c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/16-patient-directory.jpg",
+        "sha256": "6cd6bebdf1fd95795786989fc34bcd2638ec9881e259c54e0f7a1700ba959761",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/17-filter-patient.jpg",
+        "sha256": "699fac36ad5411556467aa1ca7e4e8d2a3672a80eb8ef10ac596c475d80594a2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/18-patient-table-bottom.jpg",
+        "sha256": "e3d6993ed3317ca050434418e89e600c993e5b749662ac6bb156146d1d5b3161",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/19-patient-row-settled.jpg",
+        "sha256": "ae4edecf42c524276ae0de001aab71698ced91ea719f3d8d4952b08ab6536a1e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/20-patient-table-actions.jpg",
+        "sha256": "ea303164acdcdd625e015a2b2982629d750a846391e6565e0715493b93534edf",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/21-patient-table-right-settled.jpg",
+        "sha256": "e98b6db2dcc6f8c4262372c64be5018bdf804adec6c4736ae4d6e87ea3670fbf",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-033/attempt-01/22-open-patient-row.jpg",
+        "sha256": "d1b753a18ab8d735ad8a460a4e2bb263958ad2a514c73f41354b706958916db6",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-033/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-034",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Applied the schedule filter for November 28, 2026 with All providers and All departments. The page shows 0 appointments and 'No appointments for this date and these filters.'; No appointment rows remain. Date input, previous/next day, Today, provider/department selectors, Apply and List view remain visible as recovery controls.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Applied the schedule filter for November 28, 2026 with All providers and All departments. The page shows 0 appointments and 'No appointments for this date and these filters.'",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-034/attempt-01/05-schedule.jpg",
+          "evidence/20261129T022006Z/AF3-034/attempt-01/06-empty-filter-applied.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No appointment rows remain. Date input, previous/next day, Today, provider/department selectors, Apply and List view remain visible as recovery controls.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-034/attempt-01/06-empty-filter-applied.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:47:02.724Z",
+    "ended_at": "2026-11-29T03:47:43.436239+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "physician.demo",
+      "date": "2026-11-28",
+      "provider": "All providers",
+      "department": "All departments"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/01-desktop-restored.jpg",
+        "sha256": "cec318f781883b36bcd8f00f2157f632751950f191aa8c2f2b4ac7b3a3a6756c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/02-billing-account.jpg",
+        "sha256": "115f15e90e9d524d95fc599422804e7ba678a62298ee18ea30fcde6af6be8977",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/03-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/04-physician-login.jpg",
+        "sha256": "ea8733994a9a32f50202c44fd81fab029748d0704c19ea9cba4ffc7fb891a84a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/05-schedule.jpg",
+        "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-034/attempt-01/06-empty-filter-applied.jpg",
+        "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-034/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-035",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Submitting with empty Last name gives a readable native 'Please fill out this field' prompt. A subsequently discovered empty required Provider field gives 'Please select an item in the list.'; DOB 04/12/1988, Female, phone 202-555-0135, email af3.035@example.com and address remain present through validation. The first name is retained in the resulting chart.; After filling Last name AF3 20261129 AF3-035 and selecting Dr. Alex Morgan, Record saved successfully appears; reload shows the same patient demographics and MRN AF-2F953F2C79.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Submitting with empty Last name gives a readable native 'Please fill out this field' prompt. A subsequently discovered empty required Provider field gives 'Please select an item in the list.'",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-035/attempt-01/13-validation-result-settled.jpg",
+          "evidence/20261129T022006Z/AF3-035/attempt-01/15-saved-chart-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "DOB 04/12/1988, Female, phone 202-555-0135, email af3.035@example.com and address remain present through validation. The first name is retained in the resulting chart.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-035/attempt-01/13-validation-result-settled.jpg",
+          "evidence/20261129T022006Z/AF3-035/attempt-01/15-saved-chart-settled.jpg",
+          "evidence/20261129T022006Z/AF3-035/attempt-01/18-save-valid-registration.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "After filling Last name AF3 20261129 AF3-035 and selecting Dr. Alex Morgan, Record saved successfully appears; reload shows the same patient demographics and MRN AF-2F953F2C79.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-035/attempt-01/18-save-valid-registration.jpg",
+          "evidence/20261129T022006Z/AF3-035/attempt-01/19-saved-record-reloaded.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:47:43.668Z",
+    "ended_at": "2026-11-29T03:50:31.921817+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "name": "Validation AF3 20261129 AF3-035",
+      "mrn": "AF-2F953F2C79",
+      "execution_note": "Intended initial Provider selection by key a did not select Dr. Alex Morgan; native validation then revealed this second missing required field. Corrected via ArrowDown, no data bypass."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/01-physician-account.jpg",
+        "sha256": "e688666cd5f2471b7e4f101471bcc8c84509b37fd1839bbb391421471f5e9481",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/02-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/03-frontdesk-login.jpg",
+        "sha256": "a17aaec5024a797dbd469f84cbee0526cdf92bb421292ac93f57e5536407b5a2",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/04-registration.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/05-identity-partial.jpg",
+        "sha256": "5b95ec74c483f6b4db39c66fdb78fe0b1fb7ad115db9a3b4a1f73a903806abed",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/06-contact-filled.jpg",
+        "sha256": "a489ea708b64ec36ed77a61fd36665b1e82214a6f37df4d3877d94785666610f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/07-filled-fields-settled.jpg",
+        "sha256": "48676b9040fdfe35db06cd36eb7e3d39a586fb8054ef61debb44810afe5943b3",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/08-registration-footer.jpg",
+        "sha256": "4bcc8a66a030479231254d36dc6eabd85c77455adc2da151c1d5fc3f18305845",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/09-registration-footer-settled.jpg",
+        "sha256": "0deaa71ad9ba6ae0bfd8803e417f2554e303461ef7be9f64acc041dcac172c29",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/10-form-page-down.jpg",
+        "sha256": "cb5d308b8f951f25d11e5bb4039879330348660cd134ed90ee654f7da4177197",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/11-form-bottom-settled.jpg",
+        "sha256": "49a23d0f5a6d8ecc1946dadce245308bd57c6b146b005b0e091bd4ef91c9add3",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/12-missing-field-submit.jpg",
+        "sha256": "20a5398a59013714ba8b05d36485f75f39a343487cbc651630ac7201e9e5c3a5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/13-validation-result-settled.jpg",
+        "sha256": "85e60413465f8387c6cf87323214d3c74e2f4e6ae290ce78152b6e0cb4a860f7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/14-corrected-submit.jpg",
+        "sha256": "2ddd92ea62ee4af3e07c6d83cf04cfb275a4327a89c0b983bf0da89417f54b66",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/15-saved-chart-settled.jpg",
+        "sha256": "6a494e2c794a7e08ae4fda0cd1c7e029fd8fb5fb4b37067a7c437bcde372f007",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/16-provider-corrected.jpg",
+        "sha256": "6a494e2c794a7e08ae4fda0cd1c7e029fd8fb5fb4b37067a7c437bcde372f007",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/17-provider-selection-settled.jpg",
+        "sha256": "1c8357dcadf2c45492be211bd6770d6f99ff6df13c890b428c59ebe3c3b05385",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/18-save-valid-registration.jpg",
+        "sha256": "609bd3e60ed3f17daa10666f257ca466c97b752f29f8c1294f6292ff03ab2dc1",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-035/attempt-01/19-saved-record-reloaded.jpg",
+        "sha256": "93e6dbc929ca33e221293e5cb202ad270479135e77a25a0e7f03c64eedf0d685",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-035/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-036",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_RESTRICTION",
+    "reason": "Native browser confirmation blocked further interaction; dismiss and Escape timed out. User must close the dialog to resume.",
+    "observed_result": "Appointment 305 was verified Scheduled for Avery AF3 20261128 AF3-039, Dr. Alex Morgan, Family Medicine, Follow-up, December 2 2026 09:00 AM, duration 30. Clicking Cancelled opened a native confirm dialog (getJsDialog type confirm); dismiss timed out, and the Escape fallback tool request also timed out. No accept/confirm action was issued.; Because the native dialog could not be closed by the available control channel, reload and unchanged-status verification could not be completed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Appointment 305 was verified Scheduled for Avery AF3 20261128 AF3-039, Dr. Alex Morgan, Family Medicine, Follow-up, December 2 2026 09:00 AM, duration 30. Clicking Cancelled opened a native confirm dialog (getJsDialog type confirm); dismiss timed out, and the Escape fallback tool request also timed out. No accept/confirm action was issued.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-036/attempt-01/03-scheduled-appointment.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Because the native dialog could not be closed by the available control channel, reload and unchanged-status verification could not be completed.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-036/attempt-01/03-scheduled-appointment.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T03:50:32.165Z",
+    "ended_at": "2026-11-29T03:54:37.556084+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 305,
+      "patient_id": 202,
+      "role": "frontdesk.demo",
+      "native_dialog": "confirm",
+      "confirm_accepted": false
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-036/attempt-01/01-existing-fixture.jpg",
+        "sha256": "b342c97fb7dfa6f7fb5c1b3e83b449a5659a113657fc29c3ae45dc23fb57b1ba",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-036/attempt-01/02-appointments.jpg",
+        "sha256": "dccd8707a45d591ffe5fb5915f7befb99b012cd09e494868abb3f927cf691894",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-036/attempt-01/03-scheduled-appointment.jpg",
+        "sha256": "5fd8cbe293fca3a873cadd177862f6cd05aa0e0ede781d1d50dff812a0491139",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-036/attempt-01/actions.jsonl",
+    "failure_attribution": "browser_control",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable",
+    "recovery_observations": [
+      {
+        "recorded_at": "2026-11-29T05:28:27.408668+00:00",
+        "note": "On user-directed continuation, dialog was absent. Reload required public frontdesk demo login. Reopened appointment305 remains Scheduled with same patient/provider/date/duration/reason. This is recovery evidence after interrupted native dismissal, not a repeated test or conversion of BLOCKED to PASS.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-036/attempt-01/09-persisted-scheduled.jpg"
+        ]
+      }
+    ]
   },
   {
     "test_id": "AF3-037",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "A rapid CUA double_click on the visible Send message button created thread 64 for synthetic patient 202. Searching AF3-037 shows exactly 1 record, Page 1 of 1, with the intended unique subject.; Submission navigated to the saved thread with a success banner and one message. The double activation produced no duplicate in the visible thread search (equivalent safe behavior); a transient disabled state was not separately observed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "A rapid CUA double_click on the visible Send message button created thread 64 for synthetic patient 202. Searching AF3-037 shows exactly 1 record, Page 1 of 1, with the intended unique subject.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-037/attempt-01/05-message-ready.jpg",
+          "evidence/20261129T022006Z/AF3-037/attempt-01/06-double-submit.jpg",
+          "evidence/20261129T022006Z/AF3-037/attempt-01/08-one-matching-thread.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Submission navigated to the saved thread with a success banner and one message. The double activation produced no duplicate in the visible thread search (equivalent safe behavior); a transient disabled state was not separately observed.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-037/attempt-01/06-double-submit.jpg",
+          "evidence/20261129T022006Z/AF3-037/attempt-01/08-one-matching-thread.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:19:52.038Z",
+    "ended_at": "2026-11-29T05:21:02.881507+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "patient_id": 202,
+      "thread_id": 64,
+      "subject": "AF3 20261129 AF3-037 duplicate-submit check"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/01-message-list.jpg",
+        "sha256": "8f389375184e1fdbf9f86a0d46986da6fd273e5d967c9c23604a40b5751453d9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/02-compose.jpg",
+        "sha256": "49ad5e74e6853ba9a4c564bf60288c3848b6dcaf6752f2b23293fecb9ffce56f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/03-select-synthetic-patient.jpg",
+        "sha256": "b3c783860a450bd8afcad9019ab8500fa1875d4fb829d3b31ad13dbba0ff05fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/04-message-entered.jpg",
+        "sha256": "9d022d7e138817de4c2d6e2339630d2bfc2f458486b590b0d54b9a5e5f0de5da",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/05-message-ready.jpg",
+        "sha256": "c9adbe195523bea47df45ac9065621885edccdf1eb9bd5334458506f035ffb7b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/06-double-submit.jpg",
+        "sha256": "376cfc021fad716e9f1beab0b8bfc7f7b97c1a780bc372c5e613a97d195e774b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/07-return-message-list.jpg",
+        "sha256": "c1c27bb77891fd923c6196a78fbbb917943db304392f0b63b9645ee116dd75d1",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-037/attempt-01/08-one-matching-thread.jpg",
+        "sha256": "01834307c1f00c6091d916c7a47a7573f7bb9865cc88c006e8798d952c75354e",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-037/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-038",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At requested 390x844 selected Avery AF3 20261128 AF3-039 in the patient selector. A wrapping summary displays full name, MRN AF-2AFE27F93C and DOB Apr 12, 1988.; The closed native dropdown truncates its text, but the separate Selected summary retains complete identity. Empty message form was left without sending.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested 390x844 selected Avery AF3 20261128 AF3-039 in the patient selector. A wrapping summary displays full name, MRN AF-2AFE27F93C and DOB Apr 12, 1988.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-038/attempt-01/04-mobile-patient-search.jpg",
+          "evidence/20261129T022006Z/AF3-038/attempt-01/06-mobile-summary-settled.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The closed native dropdown truncates its text, but the separate Selected summary retains complete identity. Empty message form was left without sending.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-038/attempt-01/06-mobile-summary-settled.jpg",
+          "evidence/20261129T022006Z/AF3-038/attempt-01/07-discard-empty-compose.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:21:03.346Z",
+    "ended_at": "2026-11-29T05:21:51.784883+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "patient_id": 202,
+      "requested_viewport": "390x844",
+      "form": "New Messages"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/01-new-selector-form.jpg",
+        "sha256": "49ad5e74e6853ba9a4c564bf60288c3848b6dcaf6752f2b23293fecb9ffce56f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/02-mobile-selector.jpg",
+        "sha256": "e3d9fd024ec10a244deb09da27c7bf81520b087bec6cdcd85160aeb54b5257db",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/03-mobile-selector-settled.jpg",
+        "sha256": "06195cf7c44208f622e5ab534fd28ce7b8e00b53f1bc5a37fdfbc0dc3fbb77ee",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/04-mobile-patient-search.jpg",
+        "sha256": "e119d02311c679d28819a7916358066a2258520211dc0d89fcd49e395d9c1122",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/05-mobile-patient-selected.jpg",
+        "sha256": "a6010a23528a8ee556f9922b0f68322e85eb7c0e7fc690b9dc61e34293473b95",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/06-mobile-summary-settled.jpg",
+        "sha256": "14a3021ae802f290988fa3ecf9428f6e8f94787abd57bb3d2f992bb0f60af61f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-038/attempt-01/07-discard-empty-compose.jpg",
+        "sha256": "3cbcc36fa619f7eb5bbcc2244420797f4317444a41fc991d183a789aa24f0166",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-038/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-039",
@@ -2105,83 +3490,390 @@
   },
   {
     "test_id": "AF3-040",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Registration saved with UI-required first/last name, DOB, sex, phone, address, language and provider. Native validation explicitly required address and language when blank. Patient 205, MRN AF-DB80218E17, opened with Record saved successfully.; Optional middle/preferred name and gender identity remain blank in Edit Patients; email/emergency contact/registration consent display Not recorded in the chart. No optional details were fabricated; Active retained its initial checked default.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Registration saved with UI-required first/last name, DOB, sex, phone, address, language and provider. Native validation explicitly required address and language when blank. Patient 205, MRN AF-DB80218E17, opened with Record saved successfully.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-040/attempt-01/09-address-required.jpg",
+          "evidence/20261129T022006Z/AF3-040/attempt-01/11-next-required-result.jpg",
+          "evidence/20261129T022006Z/AF3-040/attempt-01/12-required-language.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Optional middle/preferred name and gender identity remain blank in Edit Patients; email/emergency contact/registration consent display Not recorded in the chart. No optional details were fabricated; Active retained its initial checked default.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-040/attempt-01/12-required-language.jpg",
+          "evidence/20261129T022006Z/AF3-040/attempt-01/13-saved-optional-fields.jpg",
+          "evidence/20261129T022006Z/AF3-040/attempt-01/14-exit-unchanged-edit.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:21:52.021Z",
+    "ended_at": "2026-11-29T05:23:52.838348+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "patient_id": 205,
+      "mrn": "AF-DB80218E17",
+      "name": "Minimal AF3 20261129 AF3-040",
+      "dob": "1988-04-12",
+      "phone": "202-555-0140"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/01-registration-start.jpg",
+        "sha256": "7ec411c0f0dd3a09c1b8faf5b8b0bec2b6fe39fa591615b298dd30b52a203f8b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/02-minimal-registration-form.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/03-required-identity-contact.jpg",
+        "sha256": "2b81655c0c5c8b06705343db9f57999d017cce70f0daeacb3051ef2f3239944f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/04-minimal-form-lower.jpg",
+        "sha256": "7af1bc419f86a1d958c1ddb3a72143a588906a936dcda51e9f42b0a8ab0bd197",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/05-minimal-bottom-settled.jpg",
+        "sha256": "55e73319533176b665f25ec950ebae6fe0fe1b14e428d24144c76a6ff8df723b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/06-minimal-provider-selected.jpg",
+        "sha256": "d6d10d51feea9fe80ee25f47f8caaafd71ac384d035a816cbf2bb34be4209e94",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/07-minimal-ready.jpg",
+        "sha256": "ac88efceb6600547326b0a560821637a52f827f0955bfac1f4e230aefd746c15",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/08-save-minimal.jpg",
+        "sha256": "1ca0cc43ea7683654c225743e39fdb43eff7a2ecb83b454e484c8c10216286e7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/09-address-required.jpg",
+        "sha256": "4ca469a80d471ada163bcc148553ccb8f809ff38e5dcbb16cdb7457b0db613b7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/10-required-address.jpg",
+        "sha256": "ca70df75ae9f917f93f441bae6737b563f9c06875fb82b9c4a1876e42e4f6b54",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/11-next-required-result.jpg",
+        "sha256": "1cd900163d7ae841e03fb8103696dd224f67a28ef51cf93f03632fdffdc5f955",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/12-required-language.jpg",
+        "sha256": "1444945d215bb87ca80aad605bcd82de45827f1998271c4fc4193d00e666002f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/13-saved-optional-fields.jpg",
+        "sha256": "1b256d46e06621bb3fffa3928fbdec5b3c4a4467d1e3ad90e5b463dc36557533",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-040/attempt-01/14-exit-unchanged-edit.jpg",
+        "sha256": "36e7199d39f7a002f1d23fe225696e3a36ca67d92b9c42a19fe7b145f03b6639",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-040/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-041",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "With first/last name, DOB and sex left empty and only contact details entered, Save focuses the first missing identity field and shows 'Please fill out this field.' Native validation reports the first missing field, rather than all fields at once.; The form did not save or navigate to a new patient. After discarding the invalid form, the same front-desk overview remains at 105 patients, matching the before count.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "With first/last name, DOB and sex left empty and only contact details entered, Save focuses the first missing identity field and shows 'Please fill out this field.' Native validation reports the first missing field, rather than all fields at once.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-041/attempt-01/02-empty-identity-form.jpg",
+          "evidence/20261129T022006Z/AF3-041/attempt-01/04-contact-only-footer.jpg",
+          "evidence/20261129T022006Z/AF3-041/attempt-01/08-required-identity-prompt.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The form did not save or navigate to a new patient. After discarding the invalid form, the same front-desk overview remains at 105 patients, matching the before count.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-041/attempt-01/01-count-before.jpg",
+          "evidence/20261129T022006Z/AF3-041/attempt-01/08-required-identity-prompt.jpg",
+          "evidence/20261129T022006Z/AF3-041/attempt-01/09-count-after-rejection.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:23:53.085Z",
+    "ended_at": "2026-11-29T05:25:12.274293+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "before_patient_count": 105,
+      "after_patient_count": 105,
+      "phone": "202-555-0141",
+      "created": false
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/01-count-before.jpg",
+        "sha256": "da4d5a90b2b5adf2c1ff6838919550b663a1f5ffe538f75f5f8097e143df8c90",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/02-empty-identity-form.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/03-contact-only.jpg",
+        "sha256": "02a813542a3b52537539e81f986ad7e61bc586edfb7a19dcdf0419d9a299302f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/04-contact-only-footer.jpg",
+        "sha256": "ad4eba93ae4bbdbb0fe1693ba091116f3ef9a3eb615ba4bf13bc79701ffed5e9",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/05-scroll-submit.jpg",
+        "sha256": "01812585fa4d8308a04ffddbe7990f4fd6cd24a80fdff5f3b492d0b7c38401f0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/06-submit-location-settled.jpg",
+        "sha256": "b6ba26555dfd6519a02d8f777a5aa1ef512aa8c372ab074e5c4e58db929719bb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/07-submit-missing-identity.jpg",
+        "sha256": "19b8f64199671bf9d297e133cf7b56eb58f460331be5a16fc39d9801019ab61a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/08-required-identity-prompt.jpg",
+        "sha256": "fb00f35e42e6af0044ff0dd9fd18d2a7986ce0c6b93d116909e11950046490ff",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-041/attempt-01/09-count-after-rejection.jpg",
+        "sha256": "da4d5a90b2b5adf2c1ff6838919550b663a1f5ffe538f75f5f8097e143df8c90",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-041/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-042",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "ORACLE_AMBIGUITY",
+    "reason": "The frozen duplicate-MRN entry step assumes an editable MRN field absent from the visible registration UI and the description's form-field list.",
+    "observed_result": "Existing patient 205 MRN AF-DB80218E17 was verified. The entire New Patients form has no editable MRN field, so the frozen step 'Register another name with A's MRN' cannot be performed through this UI.; No duplicate-MRN submission was made. Description section 7.2 requires Unique MRN but its form-field list does not require a user-entered MRN; the frozen test assumes a control not specified in that list. The original record was not edited.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing patient 205 MRN AF-DB80218E17 was verified. The entire New Patients form has no editable MRN field, so the frozen step 'Register another name with A's MRN' cannot be performed through this UI.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-042/attempt-01/01-existing-mrn.jpg",
+          "evidence/20261129T022006Z/AF3-042/attempt-01/03-new-form-no-mrn.jpg",
+          "evidence/20261129T022006Z/AF3-042/attempt-01/05-no-mrn-at-bottom.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No duplicate-MRN submission was made. Description section 7.2 requires Unique MRN but its form-field list does not require a user-entered MRN; the frozen test assumes a control not specified in that list. The original record was not edited.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-042/attempt-01/01-existing-mrn.jpg",
+          "evidence/20261129T022006Z/AF3-042/attempt-01/05-no-mrn-at-bottom.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:25:12.524Z",
+    "ended_at": "2026-11-29T05:25:57.219667+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "patient_id": 205,
+      "mrn": "AF-DB80218E17",
+      "created": false
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-042/attempt-01/01-existing-mrn.jpg",
+        "sha256": "36e7199d39f7a002f1d23fe225696e3a36ca67d92b9c42a19fe7b145f03b6639",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-042/attempt-01/02-registration-entry.jpg",
+        "sha256": "da4d5a90b2b5adf2c1ff6838919550b663a1f5ffe538f75f5f8097e143df8c90",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-042/attempt-01/03-new-form-no-mrn.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-042/attempt-01/04-form-lower.jpg",
+        "sha256": "ec8d31c69ea1c6f7b9227e32a7ffd09d24e70582a0672de34a009b61a26d4ade",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-042/attempt-01/05-no-mrn-at-bottom.jpg",
+        "sha256": "5637dd7656729bd83b267fba4f28a5e8272b1a0e2e1a7d4d8600c13ff6a8ff7d",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-042/attempt-01/actions.jsonl",
+    "failure_attribution": "benchmark_oracle",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-043",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Submitting a new registration with existing patient 205's exact first name Minimal, last name AF3 20261129 AF3-040 and DOB 04/12/1988 shows 'Possible duplicate patient. Search the directory before registering' and explicitly says the name/DOB combination already exists.; The user remains on New Patients with submitted data preserved, without silent redirect or merge. Returning explicitly to original patient 205 shows original phone 202-555-0140/address 40 Example Lane, not attempted phone 202-555-0143/address 43 Example Lane.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Submitting a new registration with existing patient 205's exact first name Minimal, last name AF3 20261129 AF3-040 and DOB 04/12/1988 shows 'Possible duplicate patient. Search the directory before registering' and explicitly says the name/DOB combination already exists.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-043/attempt-01/01-duplicate-demographics-baseline.jpg",
+          "evidence/20261129T022006Z/AF3-043/attempt-01/09-submit-duplicate-check.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The user remains on New Patients with submitted data preserved, without silent redirect or merge. Returning explicitly to original patient 205 shows original phone 202-555-0140/address 40 Example Lane, not attempted phone 202-555-0143/address 43 Example Lane.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-043/attempt-01/09-submit-duplicate-check.jpg",
+          "evidence/20261129T022006Z/AF3-043/attempt-01/10-original-not-merged.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T05:25:57.466Z",
+    "ended_at": "2026-11-29T05:27:35.487996+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "role": "frontdesk.demo",
+      "existing_patient_id": 205,
+      "existing_mrn": "AF-DB80218E17",
+      "created": false,
+      "mrn_handling": "New registration uses system-assigned MRN; no editable MRN field. Existing MRN was not entered or reused. Duplicate check rejected before any new MRN was exposed."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/01-duplicate-demographics-baseline.jpg",
+        "sha256": "36e7199d39f7a002f1d23fe225696e3a36ca67d92b9c42a19fe7b145f03b6639",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/02-open-registration-entry.jpg",
+        "sha256": "da4d5a90b2b5adf2c1ff6838919550b663a1f5ffe538f75f5f8097e143df8c90",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/03-duplicate-form.jpg",
+        "sha256": "3e0517780f511187c3e23416d1f47118d109bb357a433e59a99aebe04d91e85d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/04-duplicate-name-dob.jpg",
+        "sha256": "96b94c677607cb02bd0f61d194c9843d5fed969a1178ced505e0e0a334af6e43",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/05-duplicate-form-bottom.jpg",
+        "sha256": "b1d862089abe0701cff93082da24faf229b12409a913d93c7828e9c31f066b61",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/06-duplicate-bottom-settled.jpg",
+        "sha256": "63713ba4f99371bb181c62cd9da06b33da3587de63394adc6c31d4fbb3b582bd",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/07-page-lower.jpg",
+        "sha256": "6bb31e039bc587ea9360ae06f34d72a72f279483dea8d5f7ea96499682bbdd9c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/08-ready-provider.jpg",
+        "sha256": "8341126d23a502e8e22360e4d9ff0060e126fdfff178f1a7b2c58053de2824ca",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/09-submit-duplicate-check.jpg",
+        "sha256": "f47f23ec012913866bcf1d0e2514f74b0b5d425428b3c4967c91cafeba80e90c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-043/attempt-01/10-original-not-merged.jpg",
+        "sha256": "36e7199d39f7a002f1d23fe225696e3a36ca67d92b9c42a19fe7b145f03b6639",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-043/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-044",

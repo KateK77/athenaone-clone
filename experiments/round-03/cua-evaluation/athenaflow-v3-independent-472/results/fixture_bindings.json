@@ -196,5 +196,137 @@
       "account": "physician.demo",
       "viewport": "1440x900"
     }
+  },
+  "batch_003": {
+    "AF3-023": {
+      "account": "physician.demo",
+      "viewport": "390x844 requested; 375x812 screenshot with scrollbars/scaling"
+    },
+    "AF3-024": {
+      "account": "patient.demo",
+      "viewport": "390x844 requested"
+    },
+    "AF3-025": {
+      "account": "physician.demo",
+      "patient_id": 202,
+      "encounter_id": 203,
+      "viewport": "768x1024 requested"
+    },
+    "AF3-026": {
+      "patient_id": 202,
+      "account": "physician.demo",
+      "viewport": "390x844 requested"
+    },
+    "AF3-027": {
+      "role": "frontdesk.demo",
+      "patient_id": 203,
+      "mrn": "AF-DAD3C8ECAB",
+      "name": "Keyboard AF3 20261129 AF3-027",
+      "dob": "1988-04-12",
+      "phone": "202-555-0127",
+      "email": "af3.027@example.com"
+    },
+    "AF3-028": {
+      "account": "physician.demo",
+      "patient_id": 202,
+      "encounter_id": 203
+    },
+    "AF3-029": {
+      "accounts": [
+        "physician.demo",
+        "frontdesk.demo"
+      ],
+      "patient_id": 202,
+      "encounter_id": 203
+    },
+    "AF3-030": {
+      "accounts": [
+        "frontdesk.demo",
+        "patient.demo"
+      ],
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ],
+      "zoom": "Control+0 requested; numeric value not separately exposed"
+    },
+    "AF3-031": {
+      "account": "billing.demo",
+      "claim_id": 121,
+      "mutations": "None"
+    },
+    "AF3-032": {
+      "claim_id": 121,
+      "patient": "Jamie Cedar",
+      "actual_role": "billing.demo",
+      "requested_viewport": "390x844",
+      "submitted": false
+    },
+    "AF3-033": {
+      "actual_role": "billing.demo",
+      "patient_id": 203,
+      "claim_id": 142,
+      "requested_viewport": "390x844",
+      "search_limitations": "Claims searches Jamie Cedar and 00121 yielded zero rows; cleared and used existing row instead."
+    },
+    "AF3-034": {
+      "role": "physician.demo",
+      "date": "2026-11-28",
+      "provider": "All providers",
+      "department": "All departments"
+    },
+    "AF3-035": {
+      "role": "frontdesk.demo",
+      "name": "Validation AF3 20261129 AF3-035",
+      "mrn": "AF-2F953F2C79",
+      "execution_note": "Intended initial Provider selection by key a did not select Dr. Alex Morgan; native validation then revealed this second missing required field. Corrected via ArrowDown, no data bypass."
+    },
+    "AF3-036": {
+      "appointment_id": 305,
+      "patient_id": 202,
+      "role": "frontdesk.demo",
+      "native_dialog": "confirm",
+      "confirm_accepted": false
+    },
+    "AF3-037": {
+      "role": "frontdesk.demo",
+      "patient_id": 202,
+      "thread_id": 64,
+      "subject": "AF3 20261129 AF3-037 duplicate-submit check"
+    },
+    "AF3-038": {
+      "role": "frontdesk.demo",
+      "patient_id": 202,
+      "requested_viewport": "390x844",
+      "form": "New Messages"
+    },
+    "AF3-040": {
+      "role": "frontdesk.demo",
+      "patient_id": 205,
+      "mrn": "AF-DB80218E17",
+      "name": "Minimal AF3 20261129 AF3-040",
+      "dob": "1988-04-12",
+      "phone": "202-555-0140"
+    },
+    "AF3-041": {
+      "role": "frontdesk.demo",
+      "before_patient_count": 105,
+      "after_patient_count": 105,
+      "phone": "202-555-0141",
+      "created": false
+    },
+    "AF3-042": {
+      "role": "frontdesk.demo",
+      "patient_id": 205,
+      "mrn": "AF-DB80218E17",
+      "created": false
+    },
+    "AF3-043": {
+      "role": "frontdesk.demo",
+      "existing_patient_id": 205,
+      "existing_mrn": "AF-DB80218E17",
+      "created": false,
+      "mrn_handling": "New registration uses system-assigned MRN; no editable MRN field. Existing MRN was not entered or reused. Duplicate check rejected before any new MRN was exposed."
+    }
   }
 }

@@ -1,0 +1,8 @@
+{"started_at":"2026-11-29T02:52:04.420Z","ended_at":"2026-11-29T02:52:06.855Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/patients/202/\"); await (await browser.capabilities.get(\"viewport\")).set({width:390,height:844})","evidence":"01-mobile-chart.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:10.227Z","ended_at":"2026-11-29T02:52:12.266Z","code":"","evidence":"02-mobile-chart-settled.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:18.603Z","ended_at":"2026-11-29T02:52:21.519Z","code":"await resumeTab.cua.click({x:180,y:640}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"03-mobile-summary-scroll.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:27.295Z","ended_at":"2026-11-29T02:52:29.753Z","code":"await resumeTab.cua.click({x:367,y:730})","evidence":"04-mobile-page-down.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:35.585Z","ended_at":"2026-11-29T02:52:37.920Z","code":"await resumeTab.cua.click({x:367,y:730})","evidence":"05-mobile-allergies-vitals.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:42.085Z","ended_at":"2026-11-29T02:52:44.332Z","code":"","evidence":"06-mobile-lower-settled.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:51.776Z","ended_at":"2026-11-29T02:52:54.379Z","code":"await resumeTab.cua.click({x:210,y:530}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"07-mobile-vitals-page.jpg","isError":false}
+{"started_at":"2026-11-29T02:52:57.739Z","ended_at":"2026-11-29T02:52:59.759Z","code":"","evidence":"08-mobile-vitals-settled.jpg","isError":false}

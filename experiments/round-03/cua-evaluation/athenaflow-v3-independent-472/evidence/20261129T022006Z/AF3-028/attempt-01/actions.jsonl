@@ -1,0 +1,13 @@
+{"started_at":"2026-11-29T03:32:28.032Z","ended_at":"2026-11-29T03:32:31.177Z","code":"await resumeTab.cua.click({x:1338,y:53})","evidence":"01-frontdesk-menu.jpg","isError":false}
+{"started_at":"2026-11-29T03:32:36.029Z","ended_at":"2026-11-29T03:32:38.812Z","code":"await resumeTab.cua.click({x:1285,y:156})","evidence":"02-signout.jpg","isError":false}
+{"started_at":"2026-11-29T03:32:42.089Z","ended_at":"2026-11-29T03:32:45.220Z","code":"await resumeTab.cua.click({x:1052,y:432})","evidence":"03-physician-login.jpg","isError":false}
+{"started_at":"2026-11-29T03:32:50.451Z","ended_at":"2026-11-29T03:32:53.599Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"04-encounter-fixture.jpg","isError":false}
+{"started_at":"2026-11-29T03:32:58.075Z","ended_at":"2026-11-29T03:33:00.799Z","code":"await resumeTab.cua.click({x:1172,y:664})","evidence":"05-diagnosis-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:04.462Z","ended_at":"2026-11-29T03:33:07.446Z","code":"await resumeTab.cua.click({x:856,y:630})","evidence":"06-primary-label-on.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:11.889Z","ended_at":"2026-11-29T03:33:14.883Z","code":"await resumeTab.cua.click({x:856,y:630})","evidence":"07-primary-label-off.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:20.122Z","ended_at":"2026-11-29T03:33:23.427Z","code":"await resumeTab.cua.click({x:1338,y:134})","evidence":"08-discard-diagnosis-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:27.523Z","ended_at":"2026-11-29T03:33:30.620Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"09-order-fixture.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:35.226Z","ended_at":"2026-11-29T03:33:39.046Z","code":"await resumeTab.cua.click({x:1315,y:823})","evidence":"10-order-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:44.971Z","ended_at":"2026-11-29T03:33:47.919Z","code":"await resumeTab.cua.click({x:920,y:652})","evidence":"11-authorization-label-on.jpg","isError":false}
+{"started_at":"2026-11-29T03:33:51.812Z","ended_at":"2026-11-29T03:33:54.852Z","code":"await resumeTab.cua.click({x:920,y:652})","evidence":"12-authorization-label-off.jpg","isError":false}
+{"started_at":"2026-11-29T03:34:05.102Z","ended_at":"2026-11-29T03:34:08.488Z","code":"await resumeTab.cua.click({x:1338,y:134})","evidence":"13-discard-order-form.jpg","isError":false}

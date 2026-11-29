@@ -1,0 +1,10 @@
+{"started_at":"2026-11-29T03:39:11.517Z","ended_at":"2026-11-29T03:39:14.498Z","code":"await resumeTab.cua.keypress({keys:[\"Control\",\"HOME\"]}); await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900})","evidence":"01-desktop-return.jpg","isError":false}
+{"started_at":"2026-11-29T03:39:19.447Z","ended_at":"2026-11-29T03:39:22.179Z","code":"","evidence":"02-desktop-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:39:28.132Z","ended_at":"2026-11-29T03:39:35.546Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"03-patient-menu.jpg","isError":false}
+{"started_at":"2026-11-29T03:39:43.212Z","ended_at":"2026-11-29T03:39:46.900Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"04-patient-signout.jpg","isError":false}
+{"started_at":"2026-11-29T03:39:52.360Z","ended_at":"2026-11-29T03:39:56.521Z","code":"await resumeTab.cua.click({x:889,y:722}); await resumeTab.cua.click({x:1052,y:432})","evidence":"05-billing-login.jpg","isError":false}
+{"started_at":"2026-11-29T03:40:02.118Z","ended_at":"2026-11-29T03:40:05.082Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/records/claims/121/\")","evidence":"06-claim-form-entry.jpg","isError":false}
+{"started_at":"2026-11-29T03:40:09.003Z","ended_at":"2026-11-29T03:40:11.556Z","code":"await resumeTab.cua.click({x:1190,y:567})","evidence":"07-payment-form-controls.jpg","isError":false}
+{"started_at":"2026-11-29T03:40:16.097Z","ended_at":"2026-11-29T03:40:19.252Z","code":"await resumeTab.cua.click({x:525,y:354}); await resumeTab.cua.keypress({keys:[\"TAB\"]}); await resumeTab.cua.keypress({keys:[\"TAB\"]})","evidence":"08-secondary-action-focus.jpg","isError":false}
+{"started_at":"2026-11-29T03:40:22.857Z","ended_at":"2026-11-29T03:40:25.307Z","code":"","evidence":"09-cancel-focus-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:40:29.655Z","ended_at":"2026-11-29T03:40:32.475Z","code":"await resumeTab.cua.keypress({keys:[\"TAB\"]})","evidence":"10-primary-action-focus.jpg","isError":false}

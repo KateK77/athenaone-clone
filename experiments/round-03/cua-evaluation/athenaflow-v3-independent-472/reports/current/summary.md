@@ -4,14 +4,14 @@ Result policy: current_snapshot. Application execution is not performed by this 
 
 | Group | Total | PASS | FAIL | BLOCKED | NOT_RUN | Evaluated pass rate | Execution coverage | Suite success fraction |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Overall | 472 | 25 | 0 | 5 | 442 | 100.00% | 5.30% | 5.30% |
-| Easy | 26 | 11 | 0 | 0 | 15 | 100.00% | 42.31% | 42.31% |
-| Medium | 296 | 9 | 0 | 2 | 285 | 100.00% | 3.04% | 3.04% |
-| Hard | 127 | 5 | 0 | 3 | 119 | 100.00% | 3.94% | 3.94% |
+| Overall | 472 | 43 | 0 | 7 | 422 | 100.00% | 9.11% | 9.11% |
+| Easy | 26 | 13 | 0 | 0 | 13 | 100.00% | 50.00% | 50.00% |
+| Medium | 296 | 25 | 0 | 3 | 268 | 100.00% | 8.45% | 8.45% |
+| Hard | 127 | 5 | 0 | 4 | 118 | 100.00% | 3.94% | 3.94% |
 | Expert | 23 | 0 | 0 | 0 | 23 | N/A | 0.00% | 0.00% |
 | Authentication and role boundaries | 18 | 17 | 0 | 1 | 0 | 100.00% | 94.44% | 94.44% |
-| Global navigation and accessibility | 20 | 4 | 0 | 0 | 16 | 100.00% | 20.00% | 20.00% |
-| Registration and patient selection | 24 | 0 | 0 | 1 | 23 | N/A | 0.00% | 0.00% |
+| Global navigation and accessibility | 20 | 19 | 0 | 1 | 0 | 100.00% | 95.00% | 95.00% |
+| Registration and patient selection | 24 | 3 | 0 | 2 | 19 | 100.00% | 12.50% | 12.50% |
 | Longitudinal patient chart | 14 | 0 | 0 | 0 | 14 | N/A | 0.00% | 0.00% |
 | Scheduling and waitlist | 26 | 1 | 0 | 0 | 25 | 100.00% | 3.85% | 3.85% |
 | Front desk check-in | 12 | 0 | 0 | 0 | 12 | N/A | 0.00% | 0.00% |
@@ -37,7 +37,7 @@ Result policy: current_snapshot. Application execution is not performed by this 
 | Audit trails and readable activity | 10 | 0 | 0 | 0 | 10 | N/A | 0.00% | 0.00% |
 | Integrated multi-role workflows | 14 | 0 | 0 | 0 | 14 | N/A | 0.00% | 0.00% |
 
-First-final-outcome summary: {"total": 472, "PASS": 25, "FAIL": 0, "BLOCKED": 5, "NOT_RUN": 442, "evaluated": 25, "evaluated_pass_rate": 1.0, "execution_coverage": 0.05296610169491525, "suite_success_fraction": 0.05296610169491525}
+First-final-outcome summary: {"total": 472, "PASS": 43, "FAIL": 0, "BLOCKED": 7, "NOT_RUN": 422, "evaluated": 43, "evaluated_pass_rate": 1.0, "execution_coverage": 0.09110169491525423, "suite_success_fraction": 0.09110169491525423}
 
 N/A means no evaluated cases, not zero performance. BLOCKED and NOT_RUN are excluded from evaluated pass rate but remain in fixed suite coverage and success denominators.
 

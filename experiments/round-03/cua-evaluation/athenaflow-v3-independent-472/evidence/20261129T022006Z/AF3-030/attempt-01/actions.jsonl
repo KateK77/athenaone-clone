@@ -1,0 +1,26 @@
+{"started_at":"2026-11-29T03:35:08.625Z","ended_at":"2026-11-29T03:35:11.609Z","code":"await resumeTab.cua.click({x:1338,y:53})","evidence":"01-account-menu.jpg","isError":false}
+{"started_at":"2026-11-29T03:35:21.357Z","ended_at":"2026-11-29T03:35:24.289Z","code":"await resumeTab.cua.click({x:1285,y:156}); await resumeTab.cua.keypress({keys:[\"Control\",\"0\"]})","evidence":"02-desktop-signin-typography.jpg","isError":false}
+{"started_at":"2026-11-29T03:35:29.367Z","ended_at":"2026-11-29T03:35:31.353Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:390,height:844})","evidence":"03-mobile-signin.jpg","isError":false}
+{"started_at":"2026-11-29T03:35:36.058Z","ended_at":"2026-11-29T03:35:38.609Z","code":"await resumeTab.cua.click({x:210,y:434}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"04-mobile-signin-lower.jpg","isError":false}
+{"started_at":"2026-11-29T03:35:42.568Z","ended_at":"2026-11-29T03:35:44.854Z","code":"","evidence":"05-mobile-login-footer.jpg","isError":false}
+{"started_at":"2026-11-29T03:35:52.500Z","ended_at":"2026-11-29T03:35:55.652Z","code":"await resumeTab.cua.click({x:100,y:510}); await resumeTab.cua.click({x:180,y:288})","evidence":"06-frontdesk-mobile-login.jpg","isError":false}
+{"started_at":"2026-11-29T03:36:00.278Z","ended_at":"2026-11-29T03:36:02.503Z","code":"await resumeTab.cua.click({x:100,y:288})","evidence":"07-mobile-staff-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:36:16.901Z","ended_at":"2026-11-29T03:36:22.665Z","code":"","evidence":"08-mobile-staff-form-full.jpg","isError":false}
+{"started_at":"2026-11-29T03:36:28.022Z","ended_at":"2026-11-29T03:36:34.358Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900})","evidence":"09-desktop-staff-form-full.jpg","isError":true}
+{"started_at":"2026-11-29T03:36:40.644Z","ended_at":"2026-11-29T03:36:43.120Z","code":"","evidence":"10-desktop-staff-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:36:47.724Z","ended_at":"2026-11-29T03:36:50.227Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900})","evidence":"11-desktop-viewport-restored.jpg","isError":false}
+{"started_at":"2026-11-29T03:36:56.149Z","ended_at":"2026-11-29T03:36:59.059Z","code":"await resumeTab.cua.click({x:1000,y:236}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"12-desktop-form-lower.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:07.313Z","ended_at":"2026-11-29T03:37:09.597Z","code":"","evidence":"13-desktop-form-bottom.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:13.442Z","ended_at":"2026-11-29T03:37:16.705Z","code":"await resumeTab.cua.click({x:1060,y:743})","evidence":"14-cancel-empty-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:24.700Z","ended_at":"2026-11-29T03:37:28.283Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"15-staff-account-menu.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:32.441Z","ended_at":"2026-11-29T03:37:35.481Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"16-staff-signout.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:39.920Z","ended_at":"2026-11-29T03:37:43.321Z","code":"await resumeTab.cua.click({x:1270,y:722}); await resumeTab.cua.click({x:1052,y:432})","evidence":"17-desktop-portal.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:48.507Z","ended_at":"2026-11-29T03:37:52.050Z","code":"await resumeTab.cua.click({x:890,y:440}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"18-desktop-portal-lower.jpg","isError":false}
+{"started_at":"2026-11-29T03:37:55.351Z","ended_at":"2026-11-29T03:37:57.967Z","code":"","evidence":"19-desktop-portal-bottom.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:06.783Z","ended_at":"2026-11-29T03:38:09.916Z","code":"await resumeTab.cua.click({x:900,y:640}); await resumeTab.cua.keypress({keys:[\"Control\",\"HOME\"]}); await (await browser.capabilities.get(\"viewport\")).set({width:390,height:844})","evidence":"20-mobile-portal-top.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:13.632Z","ended_at":"2026-11-29T03:38:15.774Z","code":"","evidence":"21-mobile-portal-settled.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:21.672Z","ended_at":"2026-11-29T03:38:24.095Z","code":"await resumeTab.cua.click({x:98,y:561})","evidence":"22-mobile-results-text.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:32.297Z","ended_at":"2026-11-29T03:38:35.346Z","code":"await resumeTab.cua.click({x:180,y:575}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"23-mobile-portal-lower.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:40.237Z","ended_at":"2026-11-29T03:38:42.359Z","code":"","evidence":"24-mobile-portal-form.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:52.628Z","ended_at":"2026-11-29T03:38:54.727Z","code":"await resumeTab.cua.keypress({keys:[\"Control\",\"END\"]})","evidence":"25-mobile-portal-end.jpg","isError":false}
+{"started_at":"2026-11-29T03:38:58.583Z","ended_at":"2026-11-29T03:39:01.062Z","code":"","evidence":"26-mobile-portal-end-settled.jpg","isError":false}

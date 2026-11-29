@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T02:51:15.893Z","ended_at":"2026-11-29T02:51:20.209Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:768,height:1024})","evidence":"01-tablet-login-screen.jpg","isError":false}
+{"started_at":"2026-11-29T02:51:25.377Z","ended_at":"2026-11-29T02:51:30.450Z","code":"await resumeTab.cua.click({x:577,y:455})","evidence":"02-tablet-physician.jpg","isError":false}
+{"started_at":"2026-11-29T02:51:36.996Z","ended_at":"2026-11-29T02:51:41.495Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/patients/202/\")","evidence":"03-tablet-chart.jpg","isError":false}
+{"started_at":"2026-11-29T02:51:44.825Z","ended_at":"2026-11-29T02:51:48.780Z","code":"await resumeTab.cua.click({x:394,y:505})","evidence":"04-tablet-encounters-tab.jpg","isError":false}
+{"started_at":"2026-11-29T02:51:52.572Z","ended_at":"2026-11-29T02:51:56.961Z","code":"await resumeTab.cua.click({x:506,y:665})","evidence":"05-tablet-encounter-summary.jpg","isError":false}
