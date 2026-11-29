@@ -94,6 +94,26 @@
       ],
       "application_modified": false,
       "paid_api_calls": 0
+    },
+    {
+      "run_id": "20261129T022006Z",
+      "batch": "batch-004",
+      "recorded_at": "2026-11-29T06:05:53.971899+00:00",
+      "browser": "Chrome extension; screenshot and CUA only",
+      "requested_viewport": "1440x900",
+      "actual_screenshot_sizes": "1440x900 or1425x891; originals retain dimensions",
+      "outcomes": "18 PASS, 2 BLOCKED",
+      "actual_roles": "frontdesk for registration/selector workflows; physician for clinical baselines, AF3-062 diagnostic observation and AF3-063",
+      "limitations": [
+        "AF3-061/062 frozen role conflicts disclosed; no permission PASS inferred from missing controls/search results.",
+        "AF3-048 saved/unsaved consent distinction only.",
+        "AF3-055 pagination observation limited to inspected boundary.",
+        "Screenshot lag resolved using fresh screenshots; original intermediate captures retained."
+      ],
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "application_modified": false,
+      "paid_api_calls": 0
     }
   ]
 }

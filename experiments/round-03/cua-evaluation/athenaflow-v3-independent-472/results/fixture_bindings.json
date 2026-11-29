@@ -328,5 +328,116 @@
       "created": false,
       "mrn_handling": "New registration uses system-assigned MRN; no editable MRN field. Existing MRN was not entered or reused. Duplicate check rejected before any new MRN was exposed."
     }
+  },
+  "batch_004": {
+    "AF3-044": {
+      "role": "frontdesk.demo",
+      "patient_id": 205,
+      "mrn": "AF-DB80218E17",
+      "before_count": 105,
+      "after_count": 105
+    },
+    "AF3-045": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "acting_role": "frontdesk.demo editing; physician.demo clinical comparison"
+    },
+    "AF3-046": {
+      "patient_id": 202,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-047": {
+      "patient_id": 202,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-048": {
+      "patient_id": 205,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-049": {
+      "attempted_name": "Malformed AF3 20261129 AF3-049",
+      "created": false,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-050": {
+      "patient_id": 202,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-051": {
+      "patient_a_mrn": "AF-100062",
+      "patient_b_mrn": "AF-100065",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-052": {
+      "patient_mrn": "AF-100062",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-053": {
+      "provider_a": "Dr. Alex Morgan / Family Medicine",
+      "provider_b": "Dr. Maya Sterling / Internal Medicine",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-054": {
+      "patient_id": 205,
+      "active_fixture_patient_id": 202,
+      "temporary_change": "205 Active -> Inactive -> Active restored",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-055": {
+      "boundary_before": "AF-100080",
+      "boundary_after": "AF-100100",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-056": {
+      "patient_mrn": "AF-100062",
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-057": {
+      "patient_id": 205,
+      "insurance_id": 203,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-058": {
+      "patient_a_id": 202,
+      "patient_b_id": 205,
+      "task_id": 227,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-059": {
+      "patient_id": 202,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-060": {
+      "patient_id": 203,
+      "insurance_id": 204,
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-061": {
+      "acting_role": "frontdesk.demo"
+    },
+    "AF3-062": {
+      "actual_role": "physician",
+      "frozen_acting_role": "frontdesk",
+      "in_scope_patient_id": 202,
+      "in_scope_mrn": "AF-2AFE27F93C",
+      "out_of_scope_name": "Amelia Dale",
+      "out_of_scope_mrn": "AF-100062",
+      "out_of_scope_provider": "Dr. Leah Rowan",
+      "fixture_evidence": "AF3-051/052 captured directory identity and assigned provider",
+      "proposed_amendment": "Set acting_roles to physician consistently with the precondition and bind an observed B-specific clinical form URL; evaluate a separately versioned amended case."
+    },
+    "AF3-063": {
+      "patient_id": 202,
+      "mrn": "AF-2AFE27F93C",
+      "actual_role": "physician",
+      "demographic_baselines": [
+        "AF3-045",
+        "AF3-046",
+        "AF3-047"
+      ],
+      "clinical_baseline": "evidence/20261129T022006Z/AF3-045/attempt-01/05-clinical-chart-baseline.jpg",
+      "insurance_id": 202,
+      "clinical_after": "evidence/20261129T022006Z/AF3-045/attempt-01/20-clinical-chart-after.jpg"
+    }
   }
 }

@@ -1,0 +1,10 @@
+{"started_at":"2026-11-29T05:50:37.478Z","ended_at":"2026-11-29T05:50:40.605Z","code":"await resumeTab.cua.click({x:923,y:135})","evidence":"01-directory-entry.jpg","isError":false}
+{"started_at":"2026-11-29T05:50:48.041Z","ended_at":"2026-11-29T05:50:52.255Z","code":"await resumeTab.cua.click({x:1295,y:277}); await resumeTab.cua.keypress({keys:['ARROWDOWN']}); await resumeTab.cua.keypress({keys:['ENTER']})","evidence":"02-sort-option.jpg","isError":false}
+{"started_at":"2026-11-29T05:50:55.386Z","ended_at":"2026-11-29T05:50:58.596Z","code":"","evidence":"03-sort-label.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:03.154Z","ended_at":"2026-11-29T05:51:06.939Z","code":"await resumeTab.cua.click({x:1295,y:277}); await resumeTab.cua.keypress({keys:['F']}); await resumeTab.cua.keypress({keys:['ENTER']})","evidence":"04-name-sort-option.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:11.342Z","ended_at":"2026-11-29T05:51:14.727Z","code":"await resumeTab.cua.click({x:341,y:336})","evidence":"05-name-ascending.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:19.129Z","ended_at":"2026-11-29T05:51:23.252Z","code":"await resumeTab.cua.click({x:836,y:200}); await resumeTab.cua.keypress({keys:['PAGEDOWN']})","evidence":"06-page-one-middle.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:26.779Z","ended_at":"2026-11-29T05:51:30.522Z","code":"await resumeTab.cua.keypress({keys:['Control','END']})","evidence":"07-page-one-boundary.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:36.415Z","ended_at":"2026-11-29T05:51:39.834Z","code":"await resumeTab.cua.click({x:1317,y:808})","evidence":"08-page-two-start.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:43.920Z","ended_at":"2026-11-29T05:51:50.873Z","code":"await resumeTab.cua.click({x:1317,y:751})","evidence":"09-page-two.jpg","isError":false}
+{"started_at":"2026-11-29T05:51:55.427Z","ended_at":"2026-11-29T05:51:58.850Z","code":"await resumeTab.back()","evidence":"10-return-page-one.jpg","isError":false}

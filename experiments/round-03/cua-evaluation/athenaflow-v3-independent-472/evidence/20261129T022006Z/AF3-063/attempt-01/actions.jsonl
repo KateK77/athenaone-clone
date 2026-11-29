@@ -1,0 +1,4 @@
+{"started_at":"2026-11-29T06:04:11.585Z","ended_at":"2026-11-29T06:04:15.823Z","code":"await resumeTab.cua.click({x:85,y:390});","evidence":"01-patient-directory.jpg","isError":false}
+{"started_at":"2026-11-29T06:04:21.751Z","ended_at":"2026-11-29T06:04:24.677Z","code":"await resumeTab.cua.click({x:351,y:459});","evidence":"02-chart-summary.jpg","isError":false}
+{"started_at":"2026-11-29T06:04:29.769Z","ended_at":"2026-11-29T06:04:33.729Z","code":"await resumeTab.cua.click({x:739,y:165}); await resumeTab.cua.keypress({keys:['PAGEDOWN']});","evidence":"03-summary-clinical-context.jpg","isError":false}
+{"started_at":"2026-11-29T06:04:40.800Z","ended_at":"2026-11-29T06:04:43.694Z","code":"","evidence":"04-summary-lower-visible.jpg","isError":false}

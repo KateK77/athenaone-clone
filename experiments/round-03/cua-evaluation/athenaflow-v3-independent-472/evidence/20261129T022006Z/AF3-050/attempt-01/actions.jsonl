@@ -1,0 +1,2 @@
+{"started_at":"2026-11-29T05:44:33.777Z","ended_at":"2026-11-29T05:44:37.601Z","code":"await resumeTab.cua.click({x:560,y:42}); await resumeTab.cua.type({text:'AF-2AFE27F93C'}); await resumeTab.cua.keypress({keys:['ENTER']})","evidence":"01-exact-mrn-result.jpg","isError":false}
+{"started_at":"2026-11-29T05:44:43.214Z","ended_at":"2026-11-29T05:44:47.003Z","code":"await resumeTab.cua.click({x:355,y:465})","evidence":"02-exact-patient-opened.jpg","isError":false}

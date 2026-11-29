@@ -1,0 +1,7 @@
+{"started_at":"2026-11-29T05:55:54.208Z","ended_at":"2026-11-29T05:55:57.169Z","code":"await resumeTab.cua.click({x:85,y:278})","evidence":"01-scheduling-entry.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:02.138Z","ended_at":"2026-11-29T05:56:05.462Z","code":"await resumeTab.cua.click({x:1287,y:135})","evidence":"02-scheduling-form.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:09.590Z","ended_at":"2026-11-29T05:56:12.933Z","code":"await resumeTab.cua.click({x:510,y:388}); await resumeTab.cua.type({text:'AF3-NO-SUCH-PATIENT-059-ZZZ'})","evidence":"03-empty-search.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:19.361Z","ended_at":"2026-11-29T05:56:22.225Z","code":"await resumeTab.cua.keypress({keys:['Control','A']}); await resumeTab.cua.type({text:'AF-2AFE27F93C'})","evidence":"04-keyboard-candidate.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:28.595Z","ended_at":"2026-11-29T05:56:31.307Z","code":"","evidence":"05-keyboard-candidate-visible.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:36.799Z","ended_at":"2026-11-29T05:56:40.716Z","code":"await resumeTab.cua.keypress({keys:['TAB']}); await resumeTab.cua.keypress({keys:['ARROWDOWN']}); await resumeTab.cua.keypress({keys:['ENTER']})","evidence":"06-keyboard-selected.jpg","isError":false}
+{"started_at":"2026-11-29T05:56:44.415Z","ended_at":"2026-11-29T05:56:46.944Z","code":"","evidence":"07-keyboard-summary.jpg","isError":false}

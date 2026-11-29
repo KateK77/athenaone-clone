@@ -44,16 +44,6 @@
     "AF3-041",
     "AF3-042",
     "AF3-043",
-    "AF3-078",
-    "AF3-115",
-    "AF3-146",
-    "AF3-261",
-    "AF3-314",
-    "AF3-351",
-    "AF3-376"
-  ],
-  "next_test_id": "AF3-044",
-  "pending_ids": [
     "AF3-044",
     "AF3-045",
     "AF3-046",
@@ -74,6 +64,16 @@
     "AF3-061",
     "AF3-062",
     "AF3-063",
+    "AF3-078",
+    "AF3-115",
+    "AF3-146",
+    "AF3-261",
+    "AF3-314",
+    "AF3-351",
+    "AF3-376"
+  ],
+  "next_test_id": "AF3-064",
+  "pending_ids": [
     "AF3-064",
     "AF3-065",
     "AF3-066",
@@ -478,13 +478,14 @@
     "AF3-447"
   ],
   "run_id": "20261129T022006Z",
-  "last_remote_commit": "aff89ecb730cb4153adb7eb143af79eca7de17f3",
-  "last_uploaded_batch": "batch-002",
-  "status": "BATCH_COMPLETE_UPLOAD_PENDING",
+  "last_remote_commit": "866098506fbd4bff30c01e8840ffef90f5d919dd",
+  "last_uploaded_batch": "batch-003",
+  "status": "IN_PROGRESS",
   "resume_instruction": "Resume earliest pending test; do not rerun PASS/FAIL.",
-  "last_observed_state": "Submitting a new registration with existing patient 205's exact first name Minimal, last name AF3 20261129 AF3-040 and DOB 04/12/1988 shows 'Possible duplicate patient. Search the directory before registering' and explicitly says the name/DOB combination already exists.; The user remains on New Patients with submitted data preserved, without silent redirect or merge. Returning explicitly to original patient 205 shows original phone 202-555-0140/address 40 Example Lane, not attempted phone 202-555-0143/address 43 Example Lane.",
-  "browser_recovery": "Native confirmation absent after reconnection; appointment305 Scheduled verified after login. Current page patient205, frontdesk.demo.",
-  "updated_at": "2026-11-29T05:28:27.408668+00:00",
+  "last_observed_state": "Physician Alex Morgan opened patient 202 Summary. Full legal name Avery AF3 20261128 AF3-039, MRN AF-2AFE27F93C, DOB Apr 12 1988, Female and primary provider Dr. Alex Morgan match the patient directory row and previously saved demographics.; The entire visible Summary contains this patient's updated contact/address/language/emergency-contact markers, baseline vitals 120/80, 72 bpm, 36.8 C, BMI 23.3, 65 in/140 lb and original AF3 Demo Payer/member AF261128115. Problems, medications and allergies show no records; no other patient's identity or markers appeared. This is a visible-summary comparison, not a backend isolation proof.",
+  "browser_recovery": "No modal visible. Current page patient202 Summary, physician.demo; next AF3-064.",
+  "updated_at": "2026-11-29T06:05:53.971899+00:00",
   "pending_write": null,
-  "completed_batch": "batch-003"
+  "completed_batch": "batch-004",
+  "upload_status": "UPLOAD_PENDING"
 }

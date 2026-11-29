@@ -1,0 +1,4 @@
+{"started_at":"2026-11-29T05:52:07.058Z","ended_at":"2026-11-29T05:52:10.194Z","code":"await resumeTab.cua.click({x:83,y:279})","evidence":"01-scheduling-entry.jpg","isError":false}
+{"started_at":"2026-11-29T05:52:18.286Z","ended_at":"2026-11-29T05:52:21.379Z","code":"await resumeTab.cua.click({x:1287,y:135})","evidence":"02-appointment-form.jpg","isError":false}
+{"started_at":"2026-11-29T05:52:26.097Z","ended_at":"2026-11-29T05:52:30.612Z","code":"await resumeTab.cua.click({x:496,y:388}); await resumeTab.cua.type({text:'Amelia Dale'}); await resumeTab.cua.click({x:534,y:443})","evidence":"03-full-name-filter.jpg","isError":false}
+{"started_at":"2026-11-29T05:52:34.354Z","ended_at":"2026-11-29T05:52:38.205Z","code":"await resumeTab.cua.click({x:511,y:488})","evidence":"04-selected-identity.jpg","isError":false}

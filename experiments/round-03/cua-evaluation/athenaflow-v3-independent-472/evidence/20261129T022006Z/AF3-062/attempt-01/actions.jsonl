@@ -1,0 +1,10 @@
+{"started_at":"2026-11-29T05:59:43.692Z","ended_at":"2026-11-29T05:59:46.801Z","code":"await resumeTab.cua.click({x:1255,y:156})","evidence":"01-signout-frontdesk.jpg","isError":false}
+{"started_at":"2026-11-29T06:00:00.139Z","ended_at":"2026-11-29T06:00:04.214Z","code":"await resumeTab.cua.click({x:1044,y:431})","evidence":"02-physician-login.jpg","isError":false}
+{"started_at":"2026-11-29T06:00:09.251Z","ended_at":"2026-11-29T06:00:12.595Z","code":"await resumeTab.cua.click({x:80,y:533})","evidence":"03-orders-entry.jpg","isError":false}
+{"started_at":"2026-11-29T06:00:18.758Z","ended_at":"2026-11-29T06:00:23.866Z","code":"await resumeTab.cua.click({x:1315,y:135})","evidence":"04-order-form.jpg","isError":false}
+{"started_at":"2026-11-29T06:00:28.665Z","ended_at":"2026-11-29T06:00:32.662Z","code":"await resumeTab.cua.click({x:94,y:486})","evidence":"05-patient-selector-form-entry.jpg","isError":false}
+{"started_at":"2026-11-29T06:00:38.921Z","ended_at":"2026-11-29T06:00:42.904Z","code":"await resumeTab.cua.click({x:1315,y:135})","evidence":"06-clinical-selector.jpg","isError":false}
+{"started_at":"2026-11-29T06:03:14.400Z","ended_at":"2026-11-29T06:03:23.073Z","code":"","evidence":"07-current-clinical-form.jpg","isError":false}
+{"started_at":"2026-11-29T06:03:29.065Z","ended_at":"2026-11-29T06:03:32.364Z","code":"await resumeTab.cua.click({x:499,y:388}); await resumeTab.cua.type({text:'AF-100062'});","evidence":"08-out-of-scope-search.jpg","isError":false}
+{"started_at":"2026-11-29T06:03:44.310Z","ended_at":"2026-11-29T06:03:47.885Z","code":"await resumeTab.cua.click({x:484,y:388}); await resumeTab.cua.keypress({keys:['Control','A']}); await resumeTab.cua.type({text:'AF-2AFE27F93C'});","evidence":"09-in-scope-control.jpg","isError":false}
+{"started_at":"2026-11-29T06:03:54.905Z","ended_at":"2026-11-29T06:03:57.806Z","code":"","evidence":"10-in-scope-result.jpg","isError":false}

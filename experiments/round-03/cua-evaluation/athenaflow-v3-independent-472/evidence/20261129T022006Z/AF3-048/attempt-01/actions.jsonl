@@ -1,0 +1,16 @@
+{"started_at":"2026-11-29T05:40:08.273Z","ended_at":"2026-11-29T05:40:11.671Z","code":"await resumeTab.cua.click({x:546,y:42}); await resumeTab.cua.type({text:'AF-DB80218E17'}); await resumeTab.cua.keypress({keys:['ENTER']})","evidence":"01-find-consent-fixture.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:16.103Z","ended_at":"2026-11-29T05:40:18.907Z","code":"await resumeTab.cua.click({x:353,y:466})","evidence":"02-consent-baseline.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:22.129Z","ended_at":"2026-11-29T05:40:25.274Z","code":"await resumeTab.cua.click({x:1140,y:135})","evidence":"03-consent-edit.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:29.823Z","ended_at":"2026-11-29T05:40:33.841Z","code":"await resumeTab.cua.click({x:970,y:786}); for(let i=0;i<4;i++) await resumeTab.cua.keypress({keys:['TAB']})","evidence":"04-consent-control.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:36.995Z","ended_at":"2026-11-29T05:40:39.933Z","code":"","evidence":"05-consent-control-visible.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:45.544Z","ended_at":"2026-11-29T05:40:49.507Z","code":"await resumeTab.cua.click({x:803,y:545}); await resumeTab.cua.click({x:1181,y:744})","evidence":"06-recorded-saved.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:52.492Z","ended_at":"2026-11-29T05:40:55.762Z","code":"await resumeTab.reload()","evidence":"07-recorded-reloaded.jpg","isError":false}
+{"started_at":"2026-11-29T05:40:59.166Z","ended_at":"2026-11-29T05:41:02.404Z","code":"await resumeTab.cua.click({x:1137,y:135})","evidence":"08-reedit-consent.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:05.948Z","ended_at":"2026-11-29T05:41:09.794Z","code":"await resumeTab.cua.click({x:970,y:786}); for(let i=0;i<4;i++) await resumeTab.cua.keypress({keys:['TAB']})","evidence":"09-consent-checked.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:12.857Z","ended_at":"2026-11-29T05:41:15.612Z","code":"","evidence":"10-checked-state-visible.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:20.275Z","ended_at":"2026-11-29T05:41:24.233Z","code":"await resumeTab.cua.click({x:803,y:545})","evidence":"11-unsaved-unchecked.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:33.697Z","ended_at":"2026-11-29T05:41:40.028Z","code":"await resumeTab.cua.click({x:1061,y:743})","evidence":"12-unsaved-cancelled.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:43.861Z","ended_at":"2026-11-29T05:41:46.712Z","code":"await resumeTab.cua.click({x:1137,y:135})","evidence":"13-reopen-before-state-change.jpg","isError":false}
+{"started_at":"2026-11-29T05:41:52.254Z","ended_at":"2026-11-29T05:41:57.250Z","code":"await resumeTab.cua.click({x:970,y:786}); for(let i=0;i<4;i++) await resumeTab.cua.keypress({keys:['TAB']})","evidence":"14-locate-saved-consent.jpg","isError":false}
+{"started_at":"2026-11-29T05:42:00.927Z","ended_at":"2026-11-29T05:42:04.996Z","code":"await resumeTab.cua.click({x:803,y:545}); await resumeTab.cua.click({x:1181,y:744})","evidence":"15-not-recorded-saved.jpg","isError":false}
+{"started_at":"2026-11-29T05:42:08.726Z","ended_at":"2026-11-29T05:42:12.417Z","code":"await resumeTab.reload()","evidence":"16-not-recorded-reloaded.jpg","isError":false}

@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T05:29:25.473Z","ended_at":"2026-11-29T05:29:37.626Z","code":"await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900}); await resumeTab.goto(\"http://127.0.0.1:18310/\")","evidence":"01-search-before-registration.jpg","isError":false}
+{"started_at":"2026-11-29T05:29:42.470Z","ended_at":"2026-11-29T05:29:51.298Z","code":"await resumeTab.cua.click({x:1102,y:135})","evidence":"02-registration-entry-search.jpg","isError":false}
+{"started_at":"2026-11-29T05:29:56.615Z","ended_at":"2026-11-29T05:30:06.013Z","code":"await resumeTab.cua.click({x:581,y:42}); await resumeTab.cua.type({text:\"AF-DB80218E17\"}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"03-existing-mrn-search.jpg","isError":false}
+{"started_at":"2026-11-29T05:30:10.836Z","ended_at":"2026-11-29T05:30:20.421Z","code":"await resumeTab.cua.click({x:1364,y:467})","evidence":"04-open-existing-patient.jpg","isError":false}
+{"started_at":"2026-11-29T05:30:31.128Z","ended_at":"2026-11-29T05:30:39.768Z","code":"await resumeTab.cua.click({x:88,y:281})","evidence":"05-count-after-search.jpg","isError":false}
