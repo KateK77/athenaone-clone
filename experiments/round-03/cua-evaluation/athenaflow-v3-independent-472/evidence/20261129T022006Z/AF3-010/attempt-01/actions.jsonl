@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T02:34:34.617Z","ended_at":"2026-11-29T02:34:37.469Z","code":"await resumeTab.cua.click({x:88,y:278})","evidence":"01-before-logout.jpg","isError":false}
+{"started_at":"2026-11-29T02:34:43.868Z","ended_at":"2026-11-29T02:34:46.843Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"02-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:34:53.177Z","ended_at":"2026-11-29T02:34:56.449Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"03-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:01.266Z","ended_at":"2026-11-29T02:35:06.128Z","code":"await resumeTab.cua.click({x:1008,y:357}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.type({text:\"WrongAF3-010Password!\"}); await resumeTab.cua.click({x:1052,y:432})","evidence":"04-invalid-password.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:09.701Z","ended_at":"2026-11-29T02:35:16.225Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"05-no-authenticated-access.jpg","isError":false}

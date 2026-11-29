@@ -1,0 +1,4 @@
+{"started_at":"2026-11-29T02:31:26.017Z","ended_at":"2026-11-29T02:31:29.341Z","code":"await resumeTab.cua.click({x:1338,y:54})","evidence":"01-logout-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:31:34.697Z","ended_at":"2026-11-29T02:31:37.612Z","code":"await resumeTab.cua.click({x:1283,y:157})","evidence":"02-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:31:41.217Z","ended_at":"2026-11-29T02:31:44.816Z","code":"await resumeTab.cua.click({x:1079,y:662}); await resumeTab.cua.click({x:1052,y:432})","evidence":"03-nurse-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:31:48.550Z","ended_at":"2026-11-29T02:31:51.638Z","code":"await resumeTab.cua.click({x:1280,y:135})","evidence":"04-nursing-worklist.jpg","isError":false}

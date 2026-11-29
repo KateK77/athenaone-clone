@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T02:33:19.538Z","ended_at":"2026-11-29T02:33:22.747Z","code":"await resumeTab.cua.click({x:1308,y:53})","evidence":"01-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:33:28.497Z","ended_at":"2026-11-29T02:33:31.209Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"02-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:33:34.948Z","ended_at":"2026-11-29T02:33:39.211Z","code":"await resumeTab.cua.click({x:1080,y:722}); await resumeTab.cua.click({x:1052,y:432})","evidence":"03-coder-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:33:48.364Z","ended_at":"2026-11-29T02:33:51.597Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/records/claims/121/\")","evidence":"04-coder-claim.jpg","isError":false}
+{"started_at":"2026-11-29T02:33:55.762Z","ended_at":"2026-11-29T02:33:58.716Z","code":"await resumeTab.cua.click({x:1190,y:567}); await nodeRepl.write({url:await resumeTab.url()})","evidence":"05-coding-workspace.jpg","isError":false}

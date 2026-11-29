@@ -1,0 +1,8 @@
+{"started_at":"2026-11-29T02:43:54.711Z","ended_at":"2026-11-29T02:43:57.593Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"01-admin-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:02.911Z","ended_at":"2026-11-29T02:44:05.940Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"02-admin-signout.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:10.099Z","ended_at":"2026-11-29T02:44:13.243Z","code":"await resumeTab.cua.click({x:1052,y:432})","evidence":"03-physician-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:16.424Z","ended_at":"2026-11-29T02:44:19.969Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"04-physician-access.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:26.743Z","ended_at":"2026-11-29T02:44:29.995Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"05-physician-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:33.868Z","ended_at":"2026-11-29T02:44:37.205Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"06-physician-signout.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:41.135Z","ended_at":"2026-11-29T02:44:44.592Z","code":"await resumeTab.cua.click({x:1270,y:722}); await resumeTab.cua.click({x:1052,y:432})","evidence":"07-patient-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:44:48.057Z","ended_at":"2026-11-29T02:44:50.703Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"08-former-staff-page-denied.jpg","isError":false}

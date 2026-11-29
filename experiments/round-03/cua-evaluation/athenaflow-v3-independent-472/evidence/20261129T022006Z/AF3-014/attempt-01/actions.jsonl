@@ -1,0 +1,6 @@
+{"started_at":"2026-11-29T02:37:27.553Z","ended_at":"2026-11-29T02:37:31.032Z","code":"await resumeTab.cua.click({x:1268,y:590}); await resumeTab.cua.click({x:1052,y:432})","evidence":"01-frontdesk-session.jpg","isError":false}
+{"started_at":"2026-11-29T02:37:36.033Z","ended_at":"2026-11-29T02:37:38.687Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"02-frontdesk-encounter-denial.jpg","isError":false}
+{"started_at":"2026-11-29T02:37:43.313Z","ended_at":"2026-11-29T02:37:45.903Z","code":"await resumeTab.cua.click({x:1338,y:53})","evidence":"03-switch-role.jpg","isError":false}
+{"started_at":"2026-11-29T02:37:49.714Z","ended_at":"2026-11-29T02:37:52.481Z","code":"await resumeTab.cua.click({x:1285,y:156})","evidence":"04-frontdesk-logout.jpg","isError":false}
+{"started_at":"2026-11-29T02:37:55.864Z","ended_at":"2026-11-29T02:37:58.864Z","code":"await resumeTab.cua.click({x:1052,y:432})","evidence":"05-physician-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:02.667Z","ended_at":"2026-11-29T02:38:05.717Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"06-still-unsigned.jpg","isError":false}

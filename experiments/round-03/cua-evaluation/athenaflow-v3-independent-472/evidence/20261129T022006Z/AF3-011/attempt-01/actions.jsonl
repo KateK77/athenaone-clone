@@ -1,0 +1,6 @@
+{"started_at":"2026-11-29T02:35:23.337Z","ended_at":"2026-11-29T02:35:27.826Z","code":"await resumeTab.cua.click({x:1000,y:258}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.keypress({keys:[\"BACKSPACE\"]}); await resumeTab.cua.click({x:1000,y:357}); await resumeTab.cua.keypress({keys:[\"Control\",\"A\"]}); await resumeTab.cua.keypress({keys:[\"BACKSPACE\"]})","evidence":"01-empty-form.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:31.897Z","ended_at":"2026-11-29T02:35:34.403Z","code":"","evidence":"02-empty-confirmed.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:38.044Z","ended_at":"2026-11-29T02:35:41.698Z","code":"await resumeTab.cua.click({x:1052,y:431})","evidence":"03-empty-submit.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:45.921Z","ended_at":"2026-11-29T02:35:48.518Z","code":"","evidence":"04-required-username.jpg","isError":false}
+{"started_at":"2026-11-29T02:35:53.292Z","ended_at":"2026-11-29T02:35:56.983Z","code":"await resumeTab.cua.type({text:\"physician.demo\"}); await resumeTab.cua.click({x:1052,y:432})","evidence":"05-username-only-submit.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:01.847Z","ended_at":"2026-11-29T02:36:05.006Z","code":"","evidence":"06-required-password.jpg","isError":false}

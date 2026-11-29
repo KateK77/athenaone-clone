@@ -34,5 +34,21 @@
       "FAIL": 0,
       "BLOCKED": 4
     }
+  },
+  {
+    "kind": "pilot_completed_receipt",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "885828fcf952961efb72b0c745842697a94c363e",
+    "verification": "git ls-remote and exact Git blob SHA checks",
+    "recorded_at": "2026-11-29T02:48:17.151357+00:00"
+  },
+  {
+    "kind": "batch-002",
+    "status": "UPLOAD_PENDING",
+    "recorded_at": "2026-11-29T02:48:17.151357+00:00",
+    "counts": {
+      "PASS": 19,
+      "BLOCKED": 1
+    }
   }
 ]

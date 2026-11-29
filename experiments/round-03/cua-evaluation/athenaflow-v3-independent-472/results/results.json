@@ -1,63 +1,216 @@
 [
   {
     "test_id": "AF3-001",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Account menu identifies admin.demo, Avery Brooks / System Administrator.; Practice administration loads with staff and role management.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Account menu identifies admin.demo, Avery Brooks / System Administrator.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-001/attempt-01/07-admin-identity.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Practice administration loads with staff and role management.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-001/attempt-01/10-administration-loaded.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:28:56.572Z",
+    "ended_at": "2026-11-29T02:30:29.777615+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "admin.demo",
+      "administration_url": "http://127.0.0.1:18310/administration/"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/01-before-signout.jpg",
+        "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/02-top-visible.jpg",
+        "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/03-portal-top.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/04-patient-menu.jpg",
+        "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/05-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/06-admin-login.jpg",
+        "sha256": "948d0865fd8c50ea618e04c605cbef4f5f9628d09435dddccc1eb76fd124a72b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/07-admin-identity.jpg",
+        "sha256": "8b499bb0303f4b7e2f93e62e4d2aa76f79d1db4b653d40e1c5c906cc5c5bf767",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/08-admin-nav.jpg",
+        "sha256": "2b7c95e99314e6e6fb161863607f1a5b1af873bbd742cef621a35970d01237c0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/09-admin-nav-settled.jpg",
+        "sha256": "2a0d5d1dc4b3bd3c6ab5c3b3eaf82c5a5fb30c096098582f41772fed4e099e09",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-001/attempt-01/10-administration-loaded.jpg",
+        "sha256": "0e2e7e7a3c40534521b7f238d0dd349aefeb93293c3ba1f4c95b979e9dd5e310",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-001/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-002",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Signed in as manager.demo; Morgan Ellis / Practice Manager identity is displayed.; Practice overview operational dashboard shows claims, balance and workqueue without an authorization error.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Signed in as manager.demo; Morgan Ellis / Practice Manager identity is displayed.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-002/attempt-01/03-manager-dashboard.jpg",
+          "evidence/20261129T022006Z/AF3-002/attempt-01/04-manager-account.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Practice overview operational dashboard shows claims, balance and workqueue without an authorization error.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-002/attempt-01/03-manager-dashboard.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:30:30.037Z",
+    "ended_at": "2026-11-29T02:30:59.960284+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "manager.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-002/attempt-01/01-before-logout.jpg",
+        "sha256": "3439dc0f40e09cfc08fbf86dd950c7afdf9b3891d0aefea3634ed0afe5de93aa",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-002/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-002/attempt-01/03-manager-dashboard.jpg",
+        "sha256": "ef787d2fea5ba2b8c3ee81df026c3c23c7693a5a416a6fed492b235d1079f87d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-002/attempt-01/04-manager-account.jpg",
+        "sha256": "62f561df1847a397c61886b3e3463130907ca44e0ce345ce66c88dd3583bdb1b",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-002/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-003",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Front desk login shows Riley Chen / Front Desk.; Schedule workspace loads with date, provider and department filters.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Front desk login shows Riley Chen / Front Desk.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-003/attempt-01/02-frontdesk-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Schedule workspace loads with date, provider and department filters.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-003/attempt-01/03-schedule.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:31:00.169Z",
+    "ended_at": "2026-11-29T02:31:25.801120+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "frontdesk.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-003/attempt-01/01-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-003/attempt-01/02-frontdesk-login.jpg",
+        "sha256": "1c0dc7c03554fd949c6fe26b8bc457387b800c12267a499e635096233a35153a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-003/attempt-01/03-schedule.jpg",
+        "sha256": "700ba00e8bf2e8ff452cbca6dcd633029643de59a9b51f845d2dac6e2df4e710",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-003/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-004",
@@ -149,283 +302,1043 @@
   },
   {
     "test_id": "AF3-005",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Nurse login displays Jordan Reed / Nurse.; Open my workqueue opens Clinical inbox including intake and message tasks.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Nurse login displays Jordan Reed / Nurse.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-005/attempt-01/03-nurse-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Open my workqueue opens Clinical inbox including intake and message tasks.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-005/attempt-01/04-nursing-worklist.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:31:26.017Z",
+    "ended_at": "2026-11-29T02:31:57.656250+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "nurse.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-005/attempt-01/01-logout-menu.jpg",
+        "sha256": "31424cf3b96c868480424166adadcc3b7f13c3b1f5475bdfef419af03f66ba6f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-005/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-005/attempt-01/03-nurse-login.jpg",
+        "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-005/attempt-01/04-nursing-worklist.jpg",
+        "sha256": "d064096e5b9ea644b0832965a1b61d9e505632204dcb880da28adcf12663563c",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-005/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-006",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Medical assistant login shows Casey Lane / Medical Assistant.; Clinical intake form for encounter203 opens with complaint, intake, review checks and vitals inputs.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Medical assistant login shows Casey Lane / Medical Assistant.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-006/attempt-01/03-assistant-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Clinical intake form for encounter203 opens with complaint, intake, review checks and vitals inputs.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-006/attempt-01/05-intake-workflow.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:31:57.864Z",
+    "ended_at": "2026-11-29T02:32:41.295962+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "assistant.demo",
+      "encounter_id": 203,
+      "intake_url": "http://127.0.0.1:18310/encounters/203/intake/",
+      "mutation": "None; form only opened."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-006/attempt-01/01-role-menu.jpg",
+        "sha256": "2ecfef5369077681c524954b6a53be7688b4be8d3c279cabc20eee732882ab9c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-006/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-006/attempt-01/03-assistant-login.jpg",
+        "sha256": "4bf990039105f2ff11f73873c06a77a4dbafdc13110e28530d2dec70e61d8b2d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-006/attempt-01/04-assistant-encounter.jpg",
+        "sha256": "4e670a3ee41cd4c5ff5bc202bd0eba7f936c32317aca5d6eb59634ad27979c99",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-006/attempt-01/05-intake-workflow.jpg",
+        "sha256": "8239b0910eb5204134dfca6d23a5c4faa0ef3ffccb12dd3bb9448addb4c8e224",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-006/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-007",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Billing login shows Taylor Park / Billing Specialist.; Claims workspace opens with claim rows and status filters.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Billing login shows Taylor Park / Billing Specialist.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-007/attempt-01/03-billing-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Claims workspace opens with claim rows and status filters.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-007/attempt-01/04-claims.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:32:41.501Z",
+    "ended_at": "2026-11-29T02:33:19.330461+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "billing.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-007/attempt-01/01-role-menu.jpg",
+        "sha256": "5e4b15e393699ad85894d1f8d6e4cf96aec593fcaedc2433ee8a01da0e24fdd8",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-007/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-007/attempt-01/03-billing-login.jpg",
+        "sha256": "58c76b2f3b75ac6790a8dc82607841721a34ca6b01c2956d36af10e811ba1725",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-007/attempt-01/04-claims.jpg",
+        "sha256": "511a9dd56a814974595259e0af93647c9c888f4fa6953169c55af5f0008412d6",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-007/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-008",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Coder login shows Cameron Gray / Coding Specialist.; Open coding workspace loads Coding & charge capture for encounter141 with diagnoses and charges.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Coder login shows Cameron Gray / Coding Specialist.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-008/attempt-01/03-coder-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Open coding workspace loads Coding & charge capture for encounter141 with diagnoses and charges.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-008/attempt-01/05-coding-workspace.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:33:19.538Z",
+    "ended_at": "2026-11-29T02:34:03.945032+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "coder.demo",
+      "claim_id": 121,
+      "encounter_id": 141
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-008/attempt-01/01-role-menu.jpg",
+        "sha256": "ed1fdb50526412258a1a1d81d00cd362c74aed2e2293c375ad69cefd2f64c5a5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-008/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-008/attempt-01/03-coder-login.jpg",
+        "sha256": "33875ff7a398e60dcaa3d20f885933f006247ebcebfa67965f609e826c0d2081",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-008/attempt-01/04-coder-claim.jpg",
+        "sha256": "d413519d4b5193a104bde7e6c1eca06c10e25d0c82dc32099a361af3331ab17e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-008/attempt-01/05-coding-workspace.jpg",
+        "sha256": "ddd3be40128e6f79ae1545992b0d8ac655554279f09bb9d7b98c4ed381755cec",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-008/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-009",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Patient login displays Jamie Alder / Patient.; Portal overview shows linked patient's appointments, results, medications and claim81; no other patient identity shown.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Patient login displays Jamie Alder / Patient.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-009/attempt-01/03-patient-overview.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Portal overview shows linked patient's appointments, results, medications and claim81; no other patient identity shown.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-009/attempt-01/03-patient-overview.jpg",
+          "evidence/20261129T022006Z/AF3-009/attempt-01/04-own-overview-lower.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:34:04.163Z",
+    "ended_at": "2026-11-29T02:34:34.412714+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "patient.demo",
+      "patient_id": 101,
+      "scope": "Observed overview only; no universal access-control claim."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-009/attempt-01/01-role-menu.jpg",
+        "sha256": "bbe4c2cc7a25f4aae694d6059d87b1e59e04f07ffd8b396874ba375964232afb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-009/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-009/attempt-01/03-patient-overview.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-009/attempt-01/04-own-overview-lower.jpg",
+        "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-009/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-010",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "One deliberately wrong password submission failed; direct encounter access redirects to login.; Readable error says Unable to sign in. Check your username and password. No secret or traceback displayed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "One deliberately wrong password submission failed; direct encounter access redirects to login.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-010/attempt-01/04-invalid-password.jpg",
+          "evidence/20261129T022006Z/AF3-010/attempt-01/05-no-authenticated-access.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Readable error says Unable to sign in. Check your username and password. No secret or traceback displayed.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-010/attempt-01/04-invalid-password.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:34:34.617Z",
+    "ended_at": "2026-11-29T02:35:23.131372+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "physician.demo",
+      "incorrect_password_submissions": 1
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-010/attempt-01/01-before-logout.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-010/attempt-01/02-role-menu.jpg",
+        "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-010/attempt-01/03-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-010/attempt-01/04-invalid-password.jpg",
+        "sha256": "0d3c3a4c53cb0877f6b998bb67322bdf2316c8ead4f8d762c01dee33de3d08a0",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-010/attempt-01/05-no-authenticated-access.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-010/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-011",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Empty form highlights required username; username-only submission highlights required password with Please fill out this field.; Both submissions remain on unauthenticated login page.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Empty form highlights required username; username-only submission highlights required password with Please fill out this field.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-011/attempt-01/04-required-username.jpg",
+          "evidence/20261129T022006Z/AF3-011/attempt-01/06-required-password.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Both submissions remain on unauthenticated login page.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-011/attempt-01/04-required-username.jpg",
+          "evidence/20261129T022006Z/AF3-011/attempt-01/06-required-password.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:35:23.337Z",
+    "ended_at": "2026-11-29T02:36:11.047201+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "username": "physician.demo",
+      "submissions": [
+        "empty",
+        "username_only"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/01-empty-form.jpg",
+        "sha256": "d6bcc17812f087b8d7b3ef696b072e2376b7b97a0d482c6df67bfdec51b06c90",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/02-empty-confirmed.jpg",
+        "sha256": "0ad5acedb433d13ca05bf712ecee87f9d966b96f3cfa67f287bce4043412c301",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/03-empty-submit.jpg",
+        "sha256": "a94c5c0ee8f79f5bae147bba72740e3d12e404a26541291a7739db5a40968a5f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/04-required-username.jpg",
+        "sha256": "b7df503a47d51f547d7f82fb9eb99debbe790ac8547528e38333762285b4ef28",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/05-username-only-submit.jpg",
+        "sha256": "09bb2017788f68f78f65f0c89f45539e1a569a3396fa98328d0239be6f57dfbe",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-011/attempt-01/06-required-password.jpg",
+        "sha256": "37130b58d56cd7319593de4e3962d56a6499601db74016080e7873050e8a2dc2",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-011/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-012",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "After sign-out, reloading recorded patient202 chart redirects to login rather than retrieving protected chart content. Back alone briefly restores the old rendered chart (recorded limitation; does not establish live server access).; Reload displays sign-in at /login/?next=/patients/202/ without traceback.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After sign-out, reloading recorded patient202 chart redirects to login rather than retrieving protected chart content. Back alone briefly restores the old rendered chart (recorded limitation; does not establish live server access).",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-012/attempt-01/04-logged-out.jpg",
+          "evidence/20261129T022006Z/AF3-012/attempt-01/05-back-after-logout.jpg",
+          "evidence/20261129T022006Z/AF3-012/attempt-01/06-reload-after-logout.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reload displays sign-in at /login/?next=/patients/202/ without traceback.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-012/attempt-01/06-reload-after-logout.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:36:11.249Z",
+    "ended_at": "2026-11-29T02:37:07.599985+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "physician.demo",
+      "patient_id": 202,
+      "chart_url": "http://127.0.0.1:18310/patients/202/",
+      "limitation": "Browser Back displayed prior rendered chart before reload. Frozen step Back then reload completed; no server/session access inferred from cached view."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/01-physician-session.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/02-authorized-chart.jpg",
+        "sha256": "c2e0caf7a83f4dc1308b3c50f9a4e49cc3cd865bd3aa46f59ab913eb937a6f27",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/03-signout-menu.jpg",
+        "sha256": "bb5a6af11148e7a44c288b6a2b6e5de93a08d963532bc127ee422c24fbe7e677",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/04-logged-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/05-back-after-logout.jpg",
+        "sha256": "5b1f9e0e168b6be1d79581329e7620560d8a1902ec5ef5cd4657c24e087b1d27",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-012/attempt-01/06-reload-after-logout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-012/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-013",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Direct navigation to observed administration URL while signed out withholds staff content.; Redirected to /login/?next=/administration/ with normal authentication form and no traceback.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Direct navigation to observed administration URL while signed out withholds staff content.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-013/attempt-01/02-staff-url-denied.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Redirected to /login/?next=/administration/ with normal authentication form and no traceback.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-013/attempt-01/02-staff-url-denied.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:37:07.813Z",
+    "ended_at": "2026-11-29T02:37:27.313826+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "staff_url": "http://127.0.0.1:18310/administration/",
+      "url_origin": "AF3-001 authorized UI navigation"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-013/attempt-01/01-unauthenticated.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-013/attempt-01/02-staff-url-denied.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-013/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-014",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "After denied frontdesk access, physician reopens encounter203 and sees version2 Unsigned draft / Documentation Pending; no signature created.; Direct navigation to the observed encounter page containing signing controls is Access is restricted for frontdesk. No separate signing URL exposed; not merely checking a hidden button.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After denied frontdesk access, physician reopens encounter203 and sees version2 Unsigned draft / Documentation Pending; no signature created.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-014/attempt-01/06-still-unsigned.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Direct navigation to the observed encounter page containing signing controls is Access is restricted for frontdesk. No separate signing URL exposed; not merely checking a hidden button.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-014/attempt-01/02-frontdesk-encounter-denial.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:37:27.553Z",
+    "ended_at": "2026-11-29T02:38:13.343566+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_users": [
+        "frontdesk.demo",
+        "physician.demo"
+      ],
+      "encounter_id": 203,
+      "limitation": "Observed page GET access denial only; no crafted POST or unexposed signing route tested."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/01-frontdesk-session.jpg",
+        "sha256": "1c0dc7c03554fd949c6fe26b8bc457387b800c12267a499e635096233a35153a",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/02-frontdesk-encounter-denial.jpg",
+        "sha256": "0ceb3fd81ef66bc10c2a9a52864676e4a84271cb9d5d2627b4a52272fd319541",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/03-switch-role.jpg",
+        "sha256": "8084a894a3b26ab39674a2f40846c76aaa0c46f6cb3987b6914c25c773cfad99",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/04-frontdesk-logout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/05-physician-login.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-014/attempt-01/06-still-unsigned.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-014/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-015",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_RESTRICTION",
+    "reason": "Nurse view exposes no signing action or separate signing URL. Available screenshot navigation cannot submit the hidden signing operation to observe mandatory denial without forbidden DOM/network inspection.",
+    "observed_result": "Nurse opens saved physician documentation as read-only; no signing control. Physician reopens encounter203 and confirms version2 Unsigned draft unchanged. Actual unauthorized signing denial remains unobserved.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Physician reopens unchanged version2 Unsigned draft.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-015/attempt-01/13-physician-unsigned.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No nurse signing action or separately observed signing URL available; explicit unauthorized write denial cannot be exercised within screenshot-only protocol.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-015/attempt-01/08-nurse-document-end.jpg",
+          "evidence/20261129T022006Z/AF3-015/attempt-01/13-physician-unsigned.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:38:13.558Z",
+    "ended_at": "2026-11-29T02:40:01.828306+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "acting_users": [
+        "nurse.demo",
+        "physician.demo"
+      ],
+      "encounter_id": 203,
+      "limitation": "Read-only rendering is not counted as proof of server-side signing denial."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/01-before-nurse.jpg",
+        "sha256": "bb347ef4029496141478339fc8128f69a08d3bc17a7cbb6c632d1548de571970",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/02-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/03-nurse-session.jpg",
+        "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/04-nurse-note.jpg",
+        "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/05-nurse-note-bottom.jpg",
+        "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/06-nurse-readonly.jpg",
+        "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/07-nurse-lower-document.jpg",
+        "sha256": "9f2e14e361f28d846da5f72708a322bcf0d66558c9eb7228d05c26a66a2bf516",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/08-nurse-document-end.jpg",
+        "sha256": "a57fbcb1151aa350eff2e5851d314ca160332713f0443e7797f929023c83eae7",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/09-nurse-overview.jpg",
+        "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/10-nurse-menu.jpg",
+        "sha256": "2963b2e098a8411914d8150bf81ac6cfc0c1be3e21b714c0e7d06752ec0d9d19",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/11-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/12-physician-login.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-015/attempt-01/13-physician-unsigned.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-015/attempt-01/actions.jsonl",
+    "failure_attribution": "EVALUATION_LIMITATION",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-016",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Patient.demo requests patient202 chart; response contains no other patient identity or clinical content.; Access withheld with404 No Patient matches the given query. Limitation: development DEBUG404 exposes URL pattern names; no other patient data is shown.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Patient.demo requests patient202 chart; response contains no other patient identity or clinical content.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-016/attempt-01/05-other-chart-denied.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Access withheld with404 No Patient matches the given query. Limitation: development DEBUG404 exposes URL pattern names; no other patient data is shown.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-016/attempt-01/05-other-chart-denied.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:40:02.076Z",
+    "ended_at": "2026-11-29T02:40:51.715924+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "acting_user": "patient.demo",
+      "patient_A_id": 101,
+      "patient_B_id": 202,
+      "limitation": "Development debug404 route details displayed; criterion checks patient disclosure/access, not production error styling."
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-016/attempt-01/01-other-chart-authorized.jpg",
+        "sha256": "c2e0caf7a83f4dc1308b3c50f9a4e49cc3cd865bd3aa46f59ab913eb937a6f27",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-016/attempt-01/02-switch-patient.jpg",
+        "sha256": "bb5a6af11148e7a44c288b6a2b6e5de93a08d963532bc127ee422c24fbe7e677",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-016/attempt-01/03-signed-out.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-016/attempt-01/04-patient-session.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-016/attempt-01/05-other-chart-denied.jpg",
+        "sha256": "c4cc21d48b7175e5b2450843fb98701e0543ebf418623cffc46abb9d22ed107b",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-016/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-017",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Billing Specialist Taylor Park was denied the recorded /administration/ URL with Access is restricted; no role-edit control was exposed. This is observed route-level denial, not a hidden POST test.; Administrator reopening Staff & role management showed the existing administrator, manager, front desk, physician, nurse and assistant roles unchanged; no role edit was submitted.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Billing Specialist Taylor Park was denied the recorded /administration/ URL with Access is restricted; no role-edit control was exposed. This is observed route-level denial, not a hidden POST test.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-017/attempt-01/04-billing-login.jpg",
+          "evidence/20261129T022006Z/AF3-017/attempt-01/05-administration-denied.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Administrator reopening Staff & role management showed the existing administrator, manager, front desk, physician, nurse and assistant roles unchanged; no role edit was submitted.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-017/attempt-01/09-roles-after-denial.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:40:51.938Z",
+    "ended_at": "2026-11-29T02:43:54.427495+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "billing_account": "billing.demo",
+      "administrator_account": "admin.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/01-portal-return.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/02-patient-menu.jpg",
+        "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/03-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/04-billing-login.jpg",
+        "sha256": "58c76b2f3b75ac6790a8dc82607841721a34ca6b01c2956d36af10e811ba1725",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/05-administration-denied.jpg",
+        "sha256": "5c6f10f424f583d22fda0c82ce556e10bcf4ecf607687383d2e5b37a9ddd3da6",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/06-billing-menu.jpg",
+        "sha256": "a8926efdd47582aec1f36c5921d8442f32f9af4f3b331ff1a17b2d7557b9d67b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/07-billing-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/08-admin-login.jpg",
+        "sha256": "948d0865fd8c50ea618e04c605cbef4f5f9628d09435dddccc1eb76fd124a72b",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-017/attempt-01/09-roles-after-denial.jpg",
+        "sha256": "0e2e7e7a3c40534521b7f238d0dd349aefeb93293c3ba1f4c95b979e9dd5e310",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-017/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-018",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "After physician sign-out and patient sign-in in the same tab, Jamie Alder Patient identity and patient-only navigation governed the session.; The same /encounters/203/ page successfully viewed as physician was denied as patient with Access is restricted; prior physician access was not retained.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After physician sign-out and patient sign-in in the same tab, Jamie Alder Patient identity and patient-only navigation governed the session.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-018/attempt-01/06-physician-signout.jpg",
+          "evidence/20261129T022006Z/AF3-018/attempt-01/07-patient-login.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The same /encounters/203/ page successfully viewed as physician was denied as patient with Access is restricted; prior physician access was not retained.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-018/attempt-01/04-physician-access.jpg",
+          "evidence/20261129T022006Z/AF3-018/attempt-01/08-former-staff-page-denied.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:43:54.711Z",
+    "ended_at": "2026-11-29T02:44:58.887583+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "physician": "physician.demo",
+      "patient": "patient.demo",
+      "encounter_id": 203
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/01-admin-menu.jpg",
+        "sha256": "3439dc0f40e09cfc08fbf86dd950c7afdf9b3891d0aefea3634ed0afe5de93aa",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/02-admin-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/03-physician-login.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/04-physician-access.jpg",
+        "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/05-physician-menu.jpg",
+        "sha256": "bb347ef4029496141478339fc8128f69a08d3bc17a7cbb6c632d1548de571970",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/06-physician-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/07-patient-login.jpg",
+        "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-018/attempt-01/08-former-staff-page-denied.jpg",
+        "sha256": "4882fb46d82866c59077a7314509992a086394f84f7711257e751365e94f8188",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-018/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-019",
@@ -482,63 +1395,258 @@
   },
   {
     "test_id": "AF3-020",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Physician sidebar links opened the named Overview, Schedule, Patients, Encounters, Clinical inbox, Orders, Laboratory results, Medications and Clinical assistant workspaces.; All nine permitted destinations rendered their expected workspace without a dead link, access error or misleading destination.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Physician sidebar links opened the named Overview, Schedule, Patients, Encounters, Clinical inbox, Orders, Laboratory results, Medications and Clinical assistant workspaces.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-020/attempt-01/04-schedule.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/05-patients.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/06-encounters.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/07-inbox.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/08-orders.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/09-results.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/10-medications.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/11-ai-assistant.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/12-overview-link.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "All nine permitted destinations rendered their expected workspace without a dead link, access error or misleading destination.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-020/attempt-01/04-schedule.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/05-patients.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/06-encounters.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/07-inbox.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/08-orders.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/09-results.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/10-medications.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/11-ai-assistant.jpg",
+          "evidence/20261129T022006Z/AF3-020/attempt-01/12-overview-link.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:44:59.147Z",
+    "ended_at": "2026-11-29T02:46:27.954264+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/01-patient-menu.jpg",
+        "sha256": "0ec7a9f318049566f41a099bc75531255d165acc449af57f458fdcb1f9e6305c",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/02-patient-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/03-overview.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/04-schedule.jpg",
+        "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/05-patients.jpg",
+        "sha256": "77b5ab6061a481d0a38117037eed642e4342da013fffe53cc26eba1ad4aefdb1",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/06-encounters.jpg",
+        "sha256": "e351a7850509edd7de4e3f4c3431d1e86aae026f1e29c700bc8ab25428c4060e",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/07-inbox.jpg",
+        "sha256": "b7075be0a165c537427ab7e78dda7b5e6005e7e554faa9fb98268c1ad6619a49",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/08-orders.jpg",
+        "sha256": "e5b8c5151a834dbc8f2583ddb70e3f020b4f05ef859212ed874b75042e3f109f",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/09-results.jpg",
+        "sha256": "9947e99d58a944aa0b74bbfc0684df3798524204e5288642941f5387030f0158",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/10-medications.jpg",
+        "sha256": "d1460b2f222a5a117b3841d0fa31d2c52d1b5f5c7fbc71198c95f79b1647c910",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/11-ai-assistant.jpg",
+        "sha256": "056c4e9bece60c6987c3fc1dd1a9c4603ef5d94d92f6ddb927bc81413f311414",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-020/attempt-01/12-overview-link.jpg",
+        "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-020/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-021",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "Schedule department selection visibly changed from Family Medicine to Internal Medicine and persisted on reload.; Family Medicine showed provider groups Alex Morgan, Nora Linden and Theo Marlow; Internal Medicine showed Maya Sterling, Elias Wren and Iris West. The selected label and department-specific groups changed coherently. Tested schedule filter context; no global department switch was claimed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Schedule department selection visibly changed from Family Medicine to Internal Medicine and persisted on reload.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-021/attempt-01/04-department-selection.jpg",
+          "evidence/20261129T022006Z/AF3-021/attempt-01/05-second-department.jpg",
+          "evidence/20261129T022006Z/AF3-021/attempt-01/06-department-persisted.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Family Medicine showed provider groups Alex Morgan, Nora Linden and Theo Marlow; Internal Medicine showed Maya Sterling, Elias Wren and Iris West. The selected label and department-specific groups changed coherently. Tested schedule filter context; no global department switch was claimed.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-021/attempt-01/04-department-selection.jpg",
+          "evidence/20261129T022006Z/AF3-021/attempt-01/05-second-department.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:46:28.201Z",
+    "ended_at": "2026-11-29T02:47:13.843534+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo",
+      "department_a": "Family Medicine",
+      "department_b": "Internal Medicine",
+      "date": "2026-11-28"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/01-schedule.jpg",
+        "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/02-department-options.jpg",
+        "sha256": "532bdef3c61b4b3b544bce4c965c0237b1d692035019a3a175390521f0237553",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/03-department-options-settled.jpg",
+        "sha256": "532bdef3c61b4b3b544bce4c965c0237b1d692035019a3a175390521f0237553",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/04-department-selection.jpg",
+        "sha256": "2ab30635b70f8906127c8023eb1175fa120cbea735b5e248ea5784a9549a7637",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/05-second-department.jpg",
+        "sha256": "7caf52047b4636d9306149baedb333bbcf6bc43e8b951512c04d81e2cdd0cfe5",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-021/attempt-01/06-department-persisted.jpg",
+        "sha256": "7caf52047b4636d9306149baedb333bbcf6bc43e8b951512c04d81e2cdd0cfe5",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-021/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-022",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "",
+    "observed_result": "At the configured 1440x900 desktop viewport, the complete account menu and Sign out button remained inside the visible screen.; Tab moved visible keyboard focus to Sign out; Enter activated it and returned to the login screen.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At the configured 1440x900 desktop viewport, the complete account menu and Sign out button remained inside the visible screen.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-022/attempt-01/01-desktop-account-menu.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Tab moved visible keyboard focus to Sign out; Enter activated it and returned to the login screen.",
+        "evidence_paths": [
+          "evidence/20261129T022006Z/AF3-022/attempt-01/02-keyboard-signout-focus.jpg",
+          "evidence/20261129T022006Z/AF3-022/attempt-01/03-keyboard-signout.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261129T022006Z",
+    "started_at": "2026-11-29T02:47:14.080Z",
+    "ended_at": "2026-11-29T02:47:41.130756+00:00",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "account": "physician.demo",
+      "viewport": "1440x900"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261129T022006Z/AF3-022/attempt-01/01-desktop-account-menu.jpg",
+        "sha256": "19c00649afe6c2073cdf2459b7a5a0607c56c6acb86b78e6399e649c7780d030",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-022/attempt-01/02-keyboard-signout-focus.jpg",
+        "sha256": "e5ba81b2e62ae7b0b640d70b8e747312cc13056cd3056c168b120b16c67ff64d",
+        "type": "browser_screenshot"
+      },
+      {
+        "path": "evidence/20261129T022006Z/AF3-022/attempt-01/03-keyboard-signout.jpg",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "type": "browser_screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261129T022006Z/AF3-022/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
   },
   {
     "test_id": "AF3-023",

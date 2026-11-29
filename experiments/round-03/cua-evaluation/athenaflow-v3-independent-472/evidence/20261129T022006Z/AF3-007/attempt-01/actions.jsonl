@@ -1,0 +1,4 @@
+{"started_at":"2026-11-29T02:32:41.501Z","ended_at":"2026-11-29T02:32:44.834Z","code":"await resumeTab.cua.click({x:1313,y:53})","evidence":"01-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:49.536Z","ended_at":"2026-11-29T02:32:52.847Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"02-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:57.325Z","ended_at":"2026-11-29T02:33:01.462Z","code":"await resumeTab.cua.click({x:891,y:722}); await resumeTab.cua.click({x:1051,y:432})","evidence":"03-billing-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:33:08.949Z","ended_at":"2026-11-29T02:33:12.326Z","code":"await resumeTab.cua.click({x:76,y:563})","evidence":"04-claims.jpg","isError":false}

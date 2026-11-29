@@ -97,5 +97,104 @@
       "pending_write": null,
       "reuse_verified": "After reload version2 and unchanged SOAP show prior Apply did not persist."
     }
+  },
+  "batch_002": {
+    "AF3-001": {
+      "acting_user": "admin.demo",
+      "administration_url": "http://127.0.0.1:18310/administration/"
+    },
+    "AF3-002": {
+      "acting_user": "manager.demo"
+    },
+    "AF3-003": {
+      "acting_user": "frontdesk.demo"
+    },
+    "AF3-005": {
+      "acting_user": "nurse.demo"
+    },
+    "AF3-006": {
+      "acting_user": "assistant.demo",
+      "encounter_id": 203,
+      "intake_url": "http://127.0.0.1:18310/encounters/203/intake/",
+      "mutation": "None; form only opened."
+    },
+    "AF3-007": {
+      "acting_user": "billing.demo"
+    },
+    "AF3-008": {
+      "acting_user": "coder.demo",
+      "claim_id": 121,
+      "encounter_id": 141
+    },
+    "AF3-009": {
+      "acting_user": "patient.demo",
+      "patient_id": 101,
+      "scope": "Observed overview only; no universal access-control claim."
+    },
+    "AF3-010": {
+      "acting_user": "physician.demo",
+      "incorrect_password_submissions": 1
+    },
+    "AF3-011": {
+      "username": "physician.demo",
+      "submissions": [
+        "empty",
+        "username_only"
+      ]
+    },
+    "AF3-012": {
+      "acting_user": "physician.demo",
+      "patient_id": 202,
+      "chart_url": "http://127.0.0.1:18310/patients/202/",
+      "limitation": "Browser Back displayed prior rendered chart before reload. Frozen step Back then reload completed; no server/session access inferred from cached view."
+    },
+    "AF3-013": {
+      "staff_url": "http://127.0.0.1:18310/administration/",
+      "url_origin": "AF3-001 authorized UI navigation"
+    },
+    "AF3-014": {
+      "acting_users": [
+        "frontdesk.demo",
+        "physician.demo"
+      ],
+      "encounter_id": 203,
+      "limitation": "Observed page GET access denial only; no crafted POST or unexposed signing route tested."
+    },
+    "AF3-015": {
+      "acting_users": [
+        "nurse.demo",
+        "physician.demo"
+      ],
+      "encounter_id": 203,
+      "limitation": "Read-only rendering is not counted as proof of server-side signing denial."
+    },
+    "AF3-016": {
+      "acting_user": "patient.demo",
+      "patient_A_id": 101,
+      "patient_B_id": 202,
+      "limitation": "Development debug404 route details displayed; criterion checks patient disclosure/access, not production error styling."
+    },
+    "AF3-017": {
+      "billing_account": "billing.demo",
+      "administrator_account": "admin.demo"
+    },
+    "AF3-018": {
+      "physician": "physician.demo",
+      "patient": "patient.demo",
+      "encounter_id": 203
+    },
+    "AF3-020": {
+      "account": "physician.demo"
+    },
+    "AF3-021": {
+      "account": "physician.demo",
+      "department_a": "Family Medicine",
+      "department_b": "Internal Medicine",
+      "date": "2026-11-28"
+    },
+    "AF3-022": {
+      "account": "physician.demo",
+      "viewport": "1440x900"
+    }
   }
 }

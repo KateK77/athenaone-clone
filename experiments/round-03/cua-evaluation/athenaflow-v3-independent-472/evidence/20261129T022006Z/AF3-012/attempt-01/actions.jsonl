@@ -1,0 +1,6 @@
+{"started_at":"2026-11-29T02:36:11.249Z","ended_at":"2026-11-29T02:36:15.612Z","code":"await resumeTab.cua.click({x:887,y:663}); await resumeTab.cua.click({x:1052,y:432})","evidence":"01-physician-session.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:19.747Z","ended_at":"2026-11-29T02:36:22.864Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/patients/202/\"); await nodeRepl.write({url:await resumeTab.url()})","evidence":"02-authorized-chart.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:26.333Z","ended_at":"2026-11-29T02:36:29.951Z","code":"await resumeTab.cua.click({x:1295,y:53})","evidence":"03-signout-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:33.318Z","ended_at":"2026-11-29T02:36:36.206Z","code":"await resumeTab.cua.click({x:1256,y:155})","evidence":"04-logged-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:39.592Z","ended_at":"2026-11-29T02:36:42.869Z","code":"await resumeTab.back(); await nodeRepl.write({url:await resumeTab.url()})","evidence":"05-back-after-logout.jpg","isError":false}
+{"started_at":"2026-11-29T02:36:53.571Z","ended_at":"2026-11-29T02:36:56.446Z","code":"await resumeTab.reload(); await nodeRepl.write({url:await resumeTab.url()})","evidence":"06-reload-after-logout.jpg","isError":false}

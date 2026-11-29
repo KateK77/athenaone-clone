@@ -915,6 +915,706 @@
     "sha256": "c161016e50259dc720b7b7a851434fa42ee13688085154e233967b8dcb5e2279"
   },
   {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/01-before-signout.jpg",
+    "bytes": 104917,
+    "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/02-top-visible.jpg",
+    "bytes": 104917,
+    "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/03-portal-top.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/04-patient-menu.jpg",
+    "bytes": 103497,
+    "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/05-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/06-admin-login.jpg",
+    "bytes": 106717,
+    "sha256": "948d0865fd8c50ea618e04c605cbef4f5f9628d09435dddccc1eb76fd124a72b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/07-admin-identity.jpg",
+    "bytes": 106931,
+    "sha256": "8b499bb0303f4b7e2f93e62e4d2aa76f79d1db4b653d40e1c5c906cc5c5bf767"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/08-admin-nav.jpg",
+    "bytes": 105251,
+    "sha256": "2b7c95e99314e6e6fb161863607f1a5b1af873bbd742cef621a35970d01237c0"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/09-admin-nav-settled.jpg",
+    "bytes": 106020,
+    "sha256": "2a0d5d1dc4b3bd3c6ab5c3b3eaf82c5a5fb30c096098582f41772fed4e099e09"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/10-administration-loaded.jpg",
+    "bytes": 109018,
+    "sha256": "0e2e7e7a3c40534521b7f238d0dd349aefeb93293c3ba1f4c95b979e9dd5e310"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-001/attempt-01/actions.jsonl",
+    "bytes": 1917,
+    "sha256": "608b30132c7fb5976b629cd79a18e73ddbb5596e66e148d4b660ea2de6f89f75"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-002/attempt-01/01-before-logout.jpg",
+    "bytes": 110488,
+    "sha256": "3439dc0f40e09cfc08fbf86dd950c7afdf9b3891d0aefea3634ed0afe5de93aa"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-002/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-002/attempt-01/03-manager-dashboard.jpg",
+    "bytes": 105149,
+    "sha256": "ef787d2fea5ba2b8c3ee81df026c3c23c7693a5a416a6fed492b235d1079f87d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-002/attempt-01/04-manager-account.jpg",
+    "bytes": 105601,
+    "sha256": "62f561df1847a397c61886b3e3463130907ca44e0ce345ce66c88dd3583bdb1b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-002/attempt-01/actions.jsonl",
+    "bytes": 768,
+    "sha256": "b3eb1849db6ce3ba61f08e3fe7e9874b1c67460280b03c3e5ed836d97240d11f"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-003/attempt-01/01-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-003/attempt-01/02-frontdesk-login.jpg",
+    "bytes": 101371,
+    "sha256": "1c0dc7c03554fd949c6fe26b8bc457387b800c12267a499e635096233a35153a"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-003/attempt-01/03-schedule.jpg",
+    "bytes": 91957,
+    "sha256": "700ba00e8bf2e8ff452cbca6dcd633029643de59a9b51f845d2dac6e2df4e710"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-003/attempt-01/actions.jsonl",
+    "bytes": 578,
+    "sha256": "667bfaa6defe9eb6eecb86929a3eb58c7465b718e8f2b86be45db9ff8bb19260"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-005/attempt-01/01-logout-menu.jpg",
+    "bytes": 93406,
+    "sha256": "31424cf3b96c868480424166adadcc3b7f13c3b1f5475bdfef419af03f66ba6f"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-005/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-005/attempt-01/03-nurse-login.jpg",
+    "bytes": 104296,
+    "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-005/attempt-01/04-nursing-worklist.jpg",
+    "bytes": 105965,
+    "sha256": "d064096e5b9ea644b0832965a1b61d9e505632204dcb880da28adcf12663563c"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-005/attempt-01/actions.jsonl",
+    "bytes": 762,
+    "sha256": "77e4278442b82c4992a4dd2fb935a94cf7e767074a36c7e91db55919e60e1d12"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/01-role-menu.jpg",
+    "bytes": 107667,
+    "sha256": "2ecfef5369077681c524954b6a53be7688b4be8d3c279cabc20eee732882ab9c"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/03-assistant-login.jpg",
+    "bytes": 102692,
+    "sha256": "4bf990039105f2ff11f73873c06a77a4dbafdc13110e28530d2dec70e61d8b2d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/04-assistant-encounter.jpg",
+    "bytes": 113074,
+    "sha256": "4e670a3ee41cd4c5ff5bc202bd0eba7f936c32317aca5d6eb59634ad27979c99"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/05-intake-workflow.jpg",
+    "bytes": 101401,
+    "sha256": "8239b0910eb5204134dfca6d23a5c4faa0ef3ffccb12dd3bb9448addb4c8e224"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-006/attempt-01/actions.jsonl",
+    "bytes": 1023,
+    "sha256": "ea0b9820971731e44ee7614dc8132388a2a60643306bddfbc86c1d402b10efb9"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-007/attempt-01/01-role-menu.jpg",
+    "bytes": 103955,
+    "sha256": "5e4b15e393699ad85894d1f8d6e4cf96aec593fcaedc2433ee8a01da0e24fdd8"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-007/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-007/attempt-01/03-billing-login.jpg",
+    "bytes": 103915,
+    "sha256": "58c76b2f3b75ac6790a8dc82607841721a34ca6b01c2956d36af10e811ba1725"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-007/attempt-01/04-claims.jpg",
+    "bytes": 117148,
+    "sha256": "511a9dd56a814974595259e0af93647c9c888f4fa6953169c55af5f0008412d6"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-007/attempt-01/actions.jsonl",
+    "bytes": 749,
+    "sha256": "65acc1d84fefac3bfc6e7ec971a895ac173a9cf3f8a9c6017e89358f1578783e"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/01-role-menu.jpg",
+    "bytes": 120722,
+    "sha256": "ed1fdb50526412258a1a1d81d00cd362c74aed2e2293c375ad69cefd2f64c5a5"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/03-coder-login.jpg",
+    "bytes": 100713,
+    "sha256": "33875ff7a398e60dcaa3d20f885933f006247ebcebfa67965f609e826c0d2081"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/04-coder-claim.jpg",
+    "bytes": 92409,
+    "sha256": "d413519d4b5193a104bde7e6c1eca06c10e25d0c82dc32099a361af3331ab17e"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/05-coding-workspace.jpg",
+    "bytes": 75166,
+    "sha256": "ddd3be40128e6f79ae1545992b0d8ac655554279f09bb9d7b98c4ed381755cec"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-008/attempt-01/actions.jsonl",
+    "bytes": 1017,
+    "sha256": "240a638e4b043b6f2b61d9ccb6546e25f10593050e346b111dd1f022b939e7ff"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-009/attempt-01/01-role-menu.jpg",
+    "bytes": 78649,
+    "sha256": "bbe4c2cc7a25f4aae694d6059d87b1e59e04f07ffd8b396874ba375964232afb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-009/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-009/attempt-01/03-patient-overview.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-009/attempt-01/04-own-overview-lower.jpg",
+    "bytes": 104917,
+    "sha256": "3cf7cf2f9e9c6a117ecb84302f5f4a94814cb2d73e41fd2157a12e9ae0774316"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-009/attempt-01/actions.jsonl",
+    "bytes": 767,
+    "sha256": "4d45d77a429cb4015eae9a084308b788647733feb6ad08bf915a1a17ce0a75de"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/01-before-logout.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/02-role-menu.jpg",
+    "bytes": 103497,
+    "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/03-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/04-invalid-password.jpg",
+    "bytes": 91533,
+    "sha256": "0d3c3a4c53cb0877f6b998bb67322bdf2316c8ead4f8d762c01dee33de3d08a0"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/05-no-authenticated-access.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-010/attempt-01/actions.jsonl",
+    "bytes": 1092,
+    "sha256": "eba873baf3c9053f30db07cc7dc9c612d875aa7a10fdacab8a016e1f4e2df0a0"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/01-empty-form.jpg",
+    "bytes": 83703,
+    "sha256": "d6bcc17812f087b8d7b3ef696b072e2376b7b97a0d482c6df67bfdec51b06c90"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/02-empty-confirmed.jpg",
+    "bytes": 82884,
+    "sha256": "0ad5acedb433d13ca05bf712ecee87f9d966b96f3cfa67f287bce4043412c301"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/03-empty-submit.jpg",
+    "bytes": 82545,
+    "sha256": "a94c5c0ee8f79f5bae147bba72740e3d12e404a26541291a7739db5a40968a5f"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/04-required-username.jpg",
+    "bytes": 84859,
+    "sha256": "b7df503a47d51f547d7f82fb9eb99debbe790ac8547528e38333762285b4ef28"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/05-username-only-submit.jpg",
+    "bytes": 83415,
+    "sha256": "09bb2017788f68f78f65f0c89f45539e1a569a3396fa98328d0239be6f57dfbe"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/06-required-password.jpg",
+    "bytes": 85484,
+    "sha256": "37130b58d56cd7319593de4e3962d56a6499601db74016080e7873050e8a2dc2"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-011/attempt-01/actions.jsonl",
+    "bytes": 1296,
+    "sha256": "83543567791b62a28b5a2e9bb01b799865d883952c56d748a3a57f156304a07b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/01-physician-session.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/02-authorized-chart.jpg",
+    "bytes": 111269,
+    "sha256": "c2e0caf7a83f4dc1308b3c50f9a4e49cc3cd865bd3aa46f59ab913eb937a6f27"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/03-signout-menu.jpg",
+    "bytes": 112547,
+    "sha256": "bb5a6af11148e7a44c288b6a2b6e5de93a08d963532bc127ee422c24fbe7e677"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/04-logged-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/05-back-after-logout.jpg",
+    "bytes": 112271,
+    "sha256": "5b1f9e0e168b6be1d79581329e7620560d8a1902ec5ef5cd4657c24e087b1d27"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/06-reload-after-logout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-012/attempt-01/actions.jsonl",
+    "bytes": 1278,
+    "sha256": "d0831511bd0107411351ac84448a853b4b132c1f80d5dda8072abd8b87ca4669"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-013/attempt-01/01-unauthenticated.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-013/attempt-01/02-staff-url-denied.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-013/attempt-01/actions.jsonl",
+    "bytes": 449,
+    "sha256": "79fc4928db7851bbb69092605800d70d78412049f9eab2df89b209710d0ca403"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/01-frontdesk-session.jpg",
+    "bytes": 101371,
+    "sha256": "1c0dc7c03554fd949c6fe26b8bc457387b800c12267a499e635096233a35153a"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/02-frontdesk-encounter-denial.jpg",
+    "bytes": 55723,
+    "sha256": "0ceb3fd81ef66bc10c2a9a52864676e4a84271cb9d5d2627b4a52272fd319541"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/03-switch-role.jpg",
+    "bytes": 59084,
+    "sha256": "8084a894a3b26ab39674a2f40846c76aaa0c46f6cb3987b6914c25c773cfad99"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/04-frontdesk-logout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/05-physician-login.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/06-still-unsigned.jpg",
+    "bytes": 116388,
+    "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-014/attempt-01/actions.jsonl",
+    "bytes": 1195,
+    "sha256": "2cb2cbfd3a021b6c7a5a1ca0918216c64935fa25fa44e3978678969279bd38a7"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/01-before-nurse.jpg",
+    "bytes": 119385,
+    "sha256": "bb347ef4029496141478339fc8128f69a08d3bc17a7cbb6c632d1548de571970"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/02-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/03-nurse-session.jpg",
+    "bytes": 104296,
+    "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/04-nurse-note.jpg",
+    "bytes": 112651,
+    "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/05-nurse-note-bottom.jpg",
+    "bytes": 112651,
+    "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/06-nurse-readonly.jpg",
+    "bytes": 112651,
+    "sha256": "44ead303e02e4ff0ba4237f3e6868c1cd712e6c5177f6ddd3b35c2adb3396430"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/07-nurse-lower-document.jpg",
+    "bytes": 116767,
+    "sha256": "9f2e14e361f28d846da5f72708a322bcf0d66558c9eb7228d05c26a66a2bf516"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/08-nurse-document-end.jpg",
+    "bytes": 105560,
+    "sha256": "a57fbcb1151aa350eff2e5851d314ca160332713f0443e7797f929023c83eae7"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/09-nurse-overview.jpg",
+    "bytes": 104296,
+    "sha256": "eeafd2c0b7108760b6046d499000a5cd15d6ade417f52d54492592a4e7ed8869"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/10-nurse-menu.jpg",
+    "bytes": 105084,
+    "sha256": "2963b2e098a8411914d8150bf81ac6cfc0c1be3e21b714c0e7d06752ec0d9d19"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/11-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/12-physician-login.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/13-physician-unsigned.jpg",
+    "bytes": 116388,
+    "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-015/attempt-01/actions.jsonl",
+    "bytes": 2421,
+    "sha256": "f54da9f3d1cb89f78e74d28d5174a604cd10ca9c21d527e4ed27ceec391b9038"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/01-other-chart-authorized.jpg",
+    "bytes": 111269,
+    "sha256": "c2e0caf7a83f4dc1308b3c50f9a4e49cc3cd865bd3aa46f59ab913eb937a6f27"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/02-switch-patient.jpg",
+    "bytes": 112547,
+    "sha256": "bb5a6af11148e7a44c288b6a2b6e5de93a08d963532bc127ee422c24fbe7e677"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/03-signed-out.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/04-patient-session.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/05-other-chart-denied.jpg",
+    "bytes": 75659,
+    "sha256": "c4cc21d48b7175e5b2450843fb98701e0543ebf418623cffc46abb9d22ed107b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-016/attempt-01/actions.jsonl",
+    "bytes": 1003,
+    "sha256": "9e591ae39af656a2ed1570ff42b5af119da30dfec7adce7d8632bbba47ab26fe"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/01-portal-return.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/02-patient-menu.jpg",
+    "bytes": 103497,
+    "sha256": "7d58ae02946fc8f3a6691385c1815436c061d86bc768e5dcef28aab06767a97b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/03-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/04-billing-login.jpg",
+    "bytes": 103915,
+    "sha256": "58c76b2f3b75ac6790a8dc82607841721a34ca6b01c2956d36af10e811ba1725"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/05-administration-denied.jpg",
+    "bytes": 57301,
+    "sha256": "5c6f10f424f583d22fda0c82ce556e10bcf4ecf607687383d2e5b37a9ddd3da6"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/06-billing-menu.jpg",
+    "bytes": 60434,
+    "sha256": "a8926efdd47582aec1f36c5921d8442f32f9af4f3b331ff1a17b2d7557b9d67b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/07-billing-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/08-admin-login.jpg",
+    "bytes": 106717,
+    "sha256": "948d0865fd8c50ea618e04c605cbef4f5f9628d09435dddccc1eb76fd124a72b"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/09-roles-after-denial.jpg",
+    "bytes": 109018,
+    "sha256": "0e2e7e7a3c40534521b7f238d0dd349aefeb93293c3ba1f4c95b979e9dd5e310"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-017/attempt-01/actions.jsonl",
+    "bytes": 1770,
+    "sha256": "50e70b5944958a008ee2599e8db191444a985727cf6e100f559e22bac93d04ac"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/01-admin-menu.jpg",
+    "bytes": 110488,
+    "sha256": "3439dc0f40e09cfc08fbf86dd950c7afdf9b3891d0aefea3634ed0afe5de93aa"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/02-admin-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/03-physician-login.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/04-physician-access.jpg",
+    "bytes": 116388,
+    "sha256": "c733283de17314849ad44cf6e414fdd56b7add799fdbea2a4782ed5b9c359384"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/05-physician-menu.jpg",
+    "bytes": 119385,
+    "sha256": "bb347ef4029496141478339fc8128f69a08d3bc17a7cbb6c632d1548de571970"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/06-physician-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/07-patient-login.jpg",
+    "bytes": 103083,
+    "sha256": "058907cb879f37644d58e2cf87ca37d6a2dc1add9dd8fab087786e0258a5f6fb"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/08-former-staff-page-denied.jpg",
+    "bytes": 49251,
+    "sha256": "4882fb46d82866c59077a7314509992a086394f84f7711257e751365e94f8188"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-018/attempt-01/actions.jsonl",
+    "bytes": 1553,
+    "sha256": "f4082babe957f693e65d72b23833b65e98c9624d90d94c81909bf0d659d09cbf"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/01-patient-menu.jpg",
+    "bytes": 52496,
+    "sha256": "0ec7a9f318049566f41a099bc75531255d165acc449af57f458fdcb1f9e6305c"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/02-patient-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/03-overview.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/04-schedule.jpg",
+    "bytes": 91820,
+    "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/05-patients.jpg",
+    "bytes": 118526,
+    "sha256": "77b5ab6061a481d0a38117037eed642e4342da013fffe53cc26eba1ad4aefdb1"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/06-encounters.jpg",
+    "bytes": 110741,
+    "sha256": "e351a7850509edd7de4e3f4c3431d1e86aae026f1e29c700bc8ab25428c4060e"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/07-inbox.jpg",
+    "bytes": 104021,
+    "sha256": "b7075be0a165c537427ab7e78dda7b5e6005e7e554faa9fb98268c1ad6619a49"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/08-orders.jpg",
+    "bytes": 109541,
+    "sha256": "e5b8c5151a834dbc8f2583ddb70e3f020b4f05ef859212ed874b75042e3f109f"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/09-results.jpg",
+    "bytes": 112991,
+    "sha256": "9947e99d58a944aa0b74bbfc0684df3798524204e5288642941f5387030f0158"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/10-medications.jpg",
+    "bytes": 109538,
+    "sha256": "d1460b2f222a5a117b3841d0fa31d2c52d1b5f5c7fbc71198c95f79b1647c910"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/11-ai-assistant.jpg",
+    "bytes": 118977,
+    "sha256": "056c4e9bece60c6987c3fc1dd1a9c4603ef5d94d92f6ddb927bc81413f311414"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/12-overview-link.jpg",
+    "bytes": 105986,
+    "sha256": "5ee89d37c0eb9a1e62646727f43ed3cdf9e0bde84fc23e08bc86c13176e0a64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-020/attempt-01/actions.jsonl",
+    "bytes": 2112,
+    "sha256": "22c7c16e9ade020ea36503b12f0be04554f1b7c32e5cf5832f426c0be96e59c1"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/01-schedule.jpg",
+    "bytes": 91820,
+    "sha256": "5ded6dbe4333a51bb99b0108277a3c65f9da6d4dde862926732644bbe9a64008"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/02-department-options.jpg",
+    "bytes": 92985,
+    "sha256": "532bdef3c61b4b3b544bce4c965c0237b1d692035019a3a175390521f0237553"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/03-department-options-settled.jpg",
+    "bytes": 92985,
+    "sha256": "532bdef3c61b4b3b544bce4c965c0237b1d692035019a3a175390521f0237553"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/04-department-selection.jpg",
+    "bytes": 84640,
+    "sha256": "2ab30635b70f8906127c8023eb1175fa120cbea735b5e248ea5784a9549a7637"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/05-second-department.jpg",
+    "bytes": 84131,
+    "sha256": "7caf52047b4636d9306149baedb333bbcf6bc43e8b951512c04d81e2cdd0cfe5"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/06-department-persisted.jpg",
+    "bytes": 84131,
+    "sha256": "7caf52047b4636d9306149baedb333bbcf6bc43e8b951512c04d81e2cdd0cfe5"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-021/attempt-01/actions.jsonl",
+    "bytes": 1220,
+    "sha256": "31f0e88219172be9c4a78e998742bb1eab9ef9e87cf23e5899527593f1af7db8"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-022/attempt-01/01-desktop-account-menu.jpg",
+    "bytes": 87824,
+    "sha256": "19c00649afe6c2073cdf2459b7a5a0607c56c6acb86b78e6399e649c7780d030"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-022/attempt-01/02-keyboard-signout-focus.jpg",
+    "bytes": 89165,
+    "sha256": "e5ba81b2e62ae7b0b640d70b8e747312cc13056cd3056c168b120b16c67ff64d"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-022/attempt-01/03-keyboard-signout.jpg",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261129T022006Z/AF3-022/attempt-01/actions.jsonl",
+    "bytes": 573,
+    "sha256": "dc4d887ffa99753934368b3ca043345fc323902abcb79db08ae24f205c1eff3d"
+  },
+  {
     "path": "evidence/20261129T022006Z/AF3-314/attempt-01/01-role-menu.jpg",
     "bytes": 119385,
     "sha256": "bb347ef4029496141478339fc8128f69a08d3bc17a7cbb6c632d1548de571970"

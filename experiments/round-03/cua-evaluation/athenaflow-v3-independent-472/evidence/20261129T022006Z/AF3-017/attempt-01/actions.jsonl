@@ -1,0 +1,9 @@
+{"started_at":"2026-11-29T02:40:51.938Z","ended_at":"2026-11-29T02:40:55.253Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/\")","evidence":"01-portal-return.jpg","isError":false}
+{"started_at":"2026-11-29T02:42:52.806Z","ended_at":"2026-11-29T02:42:56.125Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"02-patient-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:00.768Z","ended_at":"2026-11-29T02:43:03.681Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"03-signout.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:08.024Z","ended_at":"2026-11-29T02:43:11.843Z","code":"await resumeTab.cua.click({x:889,y:722}); await resumeTab.cua.click({x:1052,y:432})","evidence":"04-billing-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:16.280Z","ended_at":"2026-11-29T02:43:18.948Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/administration/\")","evidence":"05-administration-denied.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:21.904Z","ended_at":"2026-11-29T02:43:24.717Z","code":"await resumeTab.cua.click({x:1338,y:53})","evidence":"06-billing-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:28.472Z","ended_at":"2026-11-29T02:43:32.103Z","code":"await resumeTab.cua.click({x:1285,y:156})","evidence":"07-billing-signout.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:35.402Z","ended_at":"2026-11-29T02:43:39.855Z","code":"await resumeTab.cua.click({x:889,y:590}); await resumeTab.cua.click({x:1052,y:432})","evidence":"08-admin-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:43:44.650Z","ended_at":"2026-11-29T02:43:47.794Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/administration/\")","evidence":"09-roles-after-denial.jpg","isError":false}

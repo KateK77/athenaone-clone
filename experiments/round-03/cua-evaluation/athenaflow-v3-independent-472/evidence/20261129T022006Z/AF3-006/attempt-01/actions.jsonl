@@ -1,0 +1,5 @@
+{"started_at":"2026-11-29T02:31:57.864Z","ended_at":"2026-11-29T02:32:00.938Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"01-role-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:04.321Z","ended_at":"2026-11-29T02:32:07.157Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"02-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:11.512Z","ended_at":"2026-11-29T02:32:15.432Z","code":"await resumeTab.cua.click({x:1270,y:663}); await resumeTab.cua.click({x:1051,y:431})","evidence":"03-assistant-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:19.596Z","ended_at":"2026-11-29T02:32:23.525Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"04-assistant-encounter.jpg","isError":false}
+{"started_at":"2026-11-29T02:32:28.192Z","ended_at":"2026-11-29T02:32:31.781Z","code":"await resumeTab.cua.click({x:967,y:194}); await nodeRepl.write({url:await resumeTab.url()})","evidence":"05-intake-workflow.jpg","isError":false}

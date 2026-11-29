@@ -1,0 +1,13 @@
+{"started_at":"2026-11-29T02:38:13.558Z","ended_at":"2026-11-29T02:38:16.880Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"01-before-nurse.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:20.645Z","ended_at":"2026-11-29T02:38:23.519Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"02-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:28.775Z","ended_at":"2026-11-29T02:38:32.350Z","code":"await resumeTab.cua.click({x:1078,y:663}); await resumeTab.cua.click({x:1052,y:432})","evidence":"03-nurse-session.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:36.179Z","ended_at":"2026-11-29T02:38:39.846Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"04-nurse-note.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:44.323Z","ended_at":"2026-11-29T02:38:47.610Z","code":"await resumeTab.cua.click({x:1417,y:788})","evidence":"05-nurse-note-bottom.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:51.400Z","ended_at":"2026-11-29T02:38:54.354Z","code":"","evidence":"06-nurse-readonly.jpg","isError":false}
+{"started_at":"2026-11-29T02:38:59.793Z","ended_at":"2026-11-29T02:39:03.421Z","code":"await resumeTab.cua.click({x:1080,y:792}); await resumeTab.cua.keypress({keys:[\"PAGEDOWN\"]})","evidence":"07-nurse-lower-document.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:07.607Z","ended_at":"2026-11-29T02:39:10.244Z","code":"","evidence":"08-nurse-document-end.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:17.694Z","ended_at":"2026-11-29T02:39:20.680Z","code":"await resumeTab.cua.click({x:86,y:278})","evidence":"09-nurse-overview.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:24.443Z","ended_at":"2026-11-29T02:39:28.061Z","code":"await resumeTab.cua.click({x:1298,y:53})","evidence":"10-nurse-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:31.474Z","ended_at":"2026-11-29T02:39:34.306Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"11-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:38.534Z","ended_at":"2026-11-29T02:39:41.746Z","code":"await resumeTab.cua.click({x:1052,y:432})","evidence":"12-physician-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:39:45.743Z","ended_at":"2026-11-29T02:39:48.957Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/encounters/203/\")","evidence":"13-physician-unsigned.jpg","isError":false}

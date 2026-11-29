@@ -1,0 +1,2 @@
+{"started_at":"2026-11-29T02:37:07.813Z","ended_at":"2026-11-29T02:37:10.677Z","code":"await nodeRepl.write({url:await resumeTab.url()})","evidence":"01-unauthenticated.jpg","isError":false}
+{"started_at":"2026-11-29T02:37:15.141Z","ended_at":"2026-11-29T02:37:18.134Z","code":"await resumeTab.goto(\"http://127.0.0.1:18310/administration/\"); await nodeRepl.write({url:await resumeTab.url()})","evidence":"02-staff-url-denied.jpg","isError":false}

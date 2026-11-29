@@ -1,0 +1,6 @@
+{"started_at":"2026-11-29T02:46:28.201Z","ended_at":"2026-11-29T02:46:30.999Z","code":"await resumeTab.cua.click({x:90,y:342})","evidence":"01-schedule.jpg","isError":false}
+{"started_at":"2026-11-29T02:46:33.964Z","ended_at":"2026-11-29T02:46:37.237Z","code":"await resumeTab.cua.click({x:933,y:363})","evidence":"02-department-options.jpg","isError":false}
+{"started_at":"2026-11-29T02:46:40.267Z","ended_at":"2026-11-29T02:46:42.925Z","code":"","evidence":"03-department-options-settled.jpg","isError":false}
+{"started_at":"2026-11-29T02:46:50.357Z","ended_at":"2026-11-29T02:46:53.335Z","code":"await resumeTab.cua.keypress({keys:[\"ARROWDOWN\"]}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"04-department-selection.jpg","isError":false}
+{"started_at":"2026-11-29T02:46:57.054Z","ended_at":"2026-11-29T02:47:00.369Z","code":"await resumeTab.cua.click({x:933,y:363}); await resumeTab.cua.keypress({keys:[\"ARROWDOWN\"]}); await resumeTab.cua.keypress({keys:[\"ENTER\"]})","evidence":"05-second-department.jpg","isError":false}
+{"started_at":"2026-11-29T02:47:04.765Z","ended_at":"2026-11-29T02:47:07.402Z","code":"await resumeTab.reload()","evidence":"06-department-persisted.jpg","isError":false}

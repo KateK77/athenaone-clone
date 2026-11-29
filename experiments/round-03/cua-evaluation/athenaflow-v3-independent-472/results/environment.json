@@ -56,6 +56,21 @@
       "browser": "Chrome",
       "viewport": "1440x900 requested; screenshot1440x900 or1425x891 with scrollbar; zoom UNKNOWN_UNEXPOSED",
       "outcomes": "AF3-376 BLOCKED TOOL_RESTRICTION; AF3-314 BLOCKED FIXTURE_UNAVAILABLE"
+    },
+    {
+      "run_id": "20261129T022006Z",
+      "batch": "batch-002",
+      "recorded_at": "2026-11-29T02:48:17.151357+00:00",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "browser": "Chrome",
+      "viewport": "1440x900 requested",
+      "outcomes": "19 PASS; AF3-015 BLOCKED TOOL_RESTRICTION; no application source modifications",
+      "limitations": [
+        "AF3-012 Back displayed cached chart before reload redirected to login.",
+        "AF3-016 denied foreign chart via DEBUG 404 that disclosed route patterns, without foreign clinical content.",
+        "AF3-021 tested schedule department filter, not a global context switch."
+      ]
     }
   ]
 }

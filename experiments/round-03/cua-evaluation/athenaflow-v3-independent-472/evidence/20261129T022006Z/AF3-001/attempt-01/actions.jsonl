@@ -1,0 +1,10 @@
+{"started_at":"2026-11-29T02:28:56.572Z","ended_at":"2026-11-29T02:29:00.101Z","code":"await resumeTab.cua.click({x:902,y:530}); await resumeTab.cua.keypress({keys:[\"Control\",\"HOME\"]})","evidence":"01-before-signout.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:04.556Z","ended_at":"2026-11-29T02:29:07.205Z","code":"","evidence":"02-top-visible.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:13.126Z","ended_at":"2026-11-29T02:29:16.745Z","code":"await resumeTab.cua.click({x:90,y:279})","evidence":"03-portal-top.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:20.058Z","ended_at":"2026-11-29T02:29:23.450Z","code":"await resumeTab.cua.click({x:1295,y:53})","evidence":"04-patient-menu.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:29.474Z","ended_at":"2026-11-29T02:29:33.038Z","code":"await resumeTab.cua.click({x:1255,y:155})","evidence":"05-signed-out.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:37.772Z","ended_at":"2026-11-29T02:29:42.173Z","code":"await resumeTab.cua.click({x:889,y:590}); await resumeTab.cua.click({x:1052,y:432})","evidence":"06-admin-login.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:45.806Z","ended_at":"2026-11-29T02:29:49.140Z","code":"await resumeTab.cua.click({x:1290,y:53})","evidence":"07-admin-identity.jpg","isError":false}
+{"started_at":"2026-11-29T02:29:52.831Z","ended_at":"2026-11-29T02:29:56.767Z","code":"await resumeTab.cua.click({x:1059,y:191}); await resumeTab.cua.click({x:245,y:800})","evidence":"08-admin-nav.jpg","isError":false}
+{"started_at":"2026-11-29T02:30:02.041Z","ended_at":"2026-11-29T02:30:07.973Z","code":"","evidence":"09-admin-nav-settled.jpg","isError":false}
+{"started_at":"2026-11-29T02:30:19.339Z","ended_at":"2026-11-29T02:30:22.606Z","code":"await resumeTab.cua.click({x:110,y:679}); await nodeRepl.write({url:await resumeTab.url()})","evidence":"10-administration-loaded.jpg","isError":false}
