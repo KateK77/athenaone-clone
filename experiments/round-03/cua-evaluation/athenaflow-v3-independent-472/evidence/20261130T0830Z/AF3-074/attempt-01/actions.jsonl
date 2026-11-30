@@ -1,0 +1,25 @@
+{"test": "AF3-074", "start": "2026-11-30T08:46:15.691Z", "end": "2026-11-30T08:46:17.377Z", "code": "await testTab.cua.click({x:1370,y:373});"}
+{"test": "AF3-074", "start": "2026-11-30T08:46:25.783Z", "end": "2026-11-30T08:46:27.120Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:46:36.403Z", "end": "2026-11-30T08:46:38.718Z", "code": "await testTab.cua.drag({path:[{x:1096,y:405},{x:1172,y:405},{x:1270,y:405},{x:1365,y:405}]});"}
+{"test": "AF3-074", "start": "2026-11-30T08:46:44.887Z", "end": "2026-11-30T08:46:46.190Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:46:51.135Z", "end": "2026-11-30T08:46:52.959Z", "code": "await testTab.cua.click({x:1278,y:373});"}
+{"test": "AF3-074", "start": "2026-11-30T08:46:58.312Z", "end": "2026-11-30T08:46:59.637Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:06.669Z", "end": "2026-11-30T08:47:07.897Z", "code": "await testTab.cua.click({x:84,y:388});"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:14.802Z", "end": "2026-11-30T08:47:16.328Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:21.927Z", "end": "2026-11-30T08:47:23.372Z", "code": "await testTab.cua.click({x:1334,y:749});"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:31.572Z", "end": "2026-11-30T08:47:32.894Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:42.607Z", "end": "2026-11-30T08:47:44.477Z", "code": "await testTab.cua.click({x:350,y:746});"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:51.205Z", "end": "2026-11-30T08:47:52.729Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-074", "start": "2026-11-30T08:47:58.018Z", "end": "2026-11-30T08:47:59.531Z", "code": "await testTab.cua.drag({path:[{x:1097,y:405},{x:1253,y:405},{x:1363,y:405}]});"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:07.743Z", "end": "2026-11-30T08:48:09.156Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:16.433Z", "end": "2026-11-30T08:48:17.576Z", "code": "await testTab.cua.click({x:1277,y:374});"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:23.992Z", "end": "2026-11-30T08:48:26.966Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:32.326Z", "end": "2026-11-30T08:48:33.722Z", "code": "await testTab.cua.click({x:545,y:529});"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:40.680Z", "end": "2026-11-30T08:48:42.776Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url()); await testTab.back();"}
+{"test": "AF3-074", "start": "2026-11-30T08:48:53.271Z", "end": "2026-11-30T08:48:54.798Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:01.480Z", "end": "2026-11-30T08:49:04.115Z", "code": "await testTab.cua.click({x:538,y:586});"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:11.545Z", "end": "2026-11-30T08:49:13.513Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url()); await testTab.back();"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:20.578Z", "end": "2026-11-30T08:49:22.413Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:26.904Z", "end": "2026-11-30T08:49:28.719Z", "code": "await testTab.cua.click({x:546,y:647});"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:34.630Z", "end": "2026-11-30T08:49:36.240Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url()); await testTab.back();"}
+{"test": "AF3-074", "start": "2026-11-30T08:49:47.597Z", "end": "2026-11-30T08:49:49.282Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}

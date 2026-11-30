@@ -1,7 +1,5 @@
-# AthenaFlow V3 CUA — partial
+# AthenaFlow V3 independent CUA evaluation
 
-472 frozen tests:65 PASS,1 FAIL,9 BLOCKED,397 NOT_RUN. Evaluated pass rate98.48%;coverage13.98%.
+472 frozen cases. Current: 68 PASS, 3 FAIL, 11 BLOCKED, 390 NOT_RUN. Evaluated pass rate: 68/71 (95.77%). Execution coverage: 71/472 (15.04%). Suite success fraction: 68/472 (14.41%).
 
-[Statistics](reports/current/summary.md) · [Partial batch005 and evidence gaps](reports/batch-005/README.md) · [Checkpoint](results/checkpoint.json)
-
-Next AF3-069. Chrome connection interrupted. No application source changes. Batch005 original screenshot exports unavailable following environment restart; recovered text results retained.
+Incomplete. Next AF3-076. Batch005 in progress. Actual Chrome screenshot-driven computer use. Historical AF3-064–068 screenshot export loss remains explicitly disclosed; recovered outcomes are not evidence-complete.

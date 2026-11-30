@@ -1,0 +1,9 @@
+{"test": "AF3-073", "start": "2026-11-30T08:44:46.004Z", "end": "2026-11-30T08:44:47.852Z", "code": "await testTab.cua.click({x:1176,y:135});"}
+{"test": "AF3-073", "start": "2026-11-30T08:44:53.598Z", "end": "2026-11-30T08:44:55.860Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:03.753Z", "end": "2026-11-30T08:45:06.094Z", "code": "await testTab.cua.click({x:459,y:279}); await testTab.cua.type({text:\"Immunization\"}); await testTab.cua.click({x:826,y:277});"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:15.240Z", "end": "2026-11-30T08:45:16.724Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:26.892Z", "end": "2026-11-30T08:45:28.251Z", "code": "await testTab.goto(\"http://127.0.0.1:18310/patients/201/?tab=Medications\");"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:35.177Z", "end": "2026-11-30T08:45:36.631Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:41.722Z", "end": "2026-11-30T08:45:43.056Z", "code": "await testTab.cua.click({x:1291,y:372});"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:49.804Z", "end": "2026-11-30T08:45:51.259Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload();"}
+{"test": "AF3-073", "start": "2026-11-30T08:45:59.336Z", "end": "2026-11-30T08:46:04.855Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
