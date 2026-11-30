@@ -1,0 +1,24 @@
+{"test": "AF3-116", "start": "2026-11-30T22:55:10.408Z", "end": "2026-11-30T22:55:12.006Z", "code": "await testTab.cua.keypress({keys:['Control','Home']});"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:18.070Z", "end": "2026-11-30T22:55:19.816Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:23.776Z", "end": "2026-11-30T22:55:26.118Z", "code": "await testTab.cua.click({x:1308,y:43});"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:32.957Z", "end": "2026-11-30T22:55:34.872Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:41.670Z", "end": "2026-11-30T22:55:43.171Z", "code": "await testTab.cua.click({x:1257,y:155});"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:49.768Z", "end": "2026-11-30T22:55:51.488Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:55:55.673Z", "end": "2026-11-30T22:55:59.222Z", "code": "await testTab.cua.click({x:1080,y:662}); await testTab.cua.click({x:1080,y:431});"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:05.210Z", "end": "2026-11-30T22:56:07.118Z", "code": "await testTab.goto('http://127.0.0.1:18310/encounters/205/');"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:13.284Z", "end": "2026-11-30T22:56:15.171Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:21.593Z", "end": "2026-11-30T22:56:23.085Z", "code": "await testTab.cua.click({x:1283,y:134});"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:30.875Z", "end": "2026-11-30T22:56:32.709Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:37.186Z", "end": "2026-11-30T22:56:39.626Z", "code": "await testTab.cua.click({x:1303,y:666}); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:45.828Z", "end": "2026-11-30T22:56:47.766Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:56:55.040Z", "end": "2026-11-30T22:57:00.619Z", "code": "await testTab.cua.click({x:1020,y:345}); await testTab.cua.keypress({keys:['c']}); await testTab.cua.keypress({keys:['Enter']}); await testTab.cua.click({x:510,y:346}); await testTab.cua.type({text:'170'}); await testTab.cua.click({x:513,y:482}); await testTab.cua.type({text:'150'}); await testTab.cua.click({x:776,y:688});"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:06.043Z", "end": "2026-11-30T22:57:08.139Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:13.576Z", "end": "2026-11-30T22:57:15.406Z", "code": "await testTab.cua.click({x:1179,y:743});"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:20.642Z", "end": "2026-11-30T22:57:23.096Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:35.326Z", "end": "2026-11-30T22:57:42.484Z", "code": "await testTab.cua.type({text:'120'}); await testTab.cua.click({x:1013,y:25}); await testTab.cua.type({text:'80'}); await testTab.cua.click({x:510,y:161}); await testTab.cua.type({text:'72'}); await testTab.cua.click({x:509,y:297}); await testTab.cua.type({text:'36.7'}); await testTab.cua.click({x:1015,y:297}); await testTab.cua.type({text:'98'}); await testTab.cua.click({x:1182,y:830});"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:48.442Z", "end": "2026-11-30T22:57:50.372Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-116", "start": "2026-11-30T22:57:55.718Z", "end": "2026-11-30T22:57:57.619Z", "code": "await testTab.reload();"}
+{"test": "AF3-116", "start": "2026-11-30T22:58:04.868Z", "end": "2026-11-30T22:58:06.647Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-116", "start": "2026-11-30T22:58:12.259Z", "end": "2026-11-30T22:58:13.702Z", "code": "await testTab.cua.click({x:1283,y:134});"}
+{"test": "AF3-116", "start": "2026-11-30T22:58:19.234Z", "end": "2026-11-30T22:58:20.919Z", "code": "await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-116", "start": "2026-11-30T22:58:27.861Z", "end": "2026-11-30T22:58:29.625Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

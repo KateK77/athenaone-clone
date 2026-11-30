@@ -1028,5 +1028,167 @@
       "phone_after": "202-555-0145",
       "fixture_verification": "Patient demographics edit exposes the enabled phone field. It was inspected but not changed outside check-in."
     }
+  },
+  "batch_007_completed": {
+    "AF3-105": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "insurance_id": 202,
+      "payer": "AF3 Demo Payer",
+      "plan": "AF3 Demo Plan",
+      "member_id": "AF261128115",
+      "policy_state": "Active",
+      "appointment_state": "Arrived"
+    },
+    "AF3-106": {
+      "patient_id": 206,
+      "name": "Consent AF3 20261130T2135Z AF3-106",
+      "mrn": "AF-04CA0D25F8",
+      "dob": "1988-05-16",
+      "insurance_id": 205,
+      "policy_state": "Active after simulated verification",
+      "member_id": "AF261130106",
+      "appointment_id": 314,
+      "date": "2026-11-30 16:30",
+      "provider": "Dr. Alex Morgan",
+      "consent": "Registration Not recorded; check-in Consent unchecked",
+      "other_steps": "Identity, Demographics, Insurance, Intake forms checked through the supported checklist UI; copay0",
+      "setup": "Fresh synthetic patient, policy and appointment created through UI; existing patients201/202 had Recorded consent and were not modified."
+    },
+    "AF3-107": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "state_before": "Arrived; fresh check-in has all five items unchecked",
+      "supported_control": "Required Intake forms checkbox; no answer fields or form link exposed"
+    },
+    "AF3-108": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "insurance_id": 202,
+      "state_before": "Arrived; no completed check-in in appointment history; check-in copay0",
+      "eligibility": "Active insurance and Recorded registration consent independently reverified",
+      "submitted_copay": "25.00",
+      "state_after": "Checked In",
+      "recorded_at_application": "Nov30 4:35 PM",
+      "limitation": "Front Desk patient Billing tab says No records both before and after; this test establishes appointment-history recording, not an independently inspected billing ledger."
+    },
+    "AF3-109": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "encounter_id": 204,
+      "existing_copay": "25.00 recorded Nov30 4:35PM",
+      "role": "frontdesk.demo",
+      "no_resubmission": true,
+      "recovery_condition": "Provide an authorized frontdesk-visible balance/payment history for the linked appointment/claim, or resolve the role/oracle access requirement; preserve this partial attempt."
+    },
+    "AF3-110": {
+      "appointment_id": 314,
+      "patient_id": 206,
+      "mrn": "AF-04CA0D25F8",
+      "state_before": "Arrived; check-in uncompleted",
+      "partial_setup": "Identity and Demographics selected; Insurance,Consent,Intake forms unfinished; no final check-in intended"
+    },
+    "AF3-111": {
+      "patient_id": 201,
+      "appointment_id": 308,
+      "encounter_id": 205,
+      "nurse": "nurse.demo"
+    },
+    "AF3-112": {
+      "patient_id": 201,
+      "appointment_id": 308,
+      "encounter_id": 205,
+      "role": "frontdesk.demo",
+      "recovery": "Revisit only after frontdesk-visible encounter state or frozen role/oracle access ambiguity is resolved; preserve this attempt."
+    },
+    "AF3-113": {
+      "patient_id": 206,
+      "appointment_id": 314,
+      "insurance_id": 205,
+      "role": "frontdesk.demo",
+      "consent_before": "Not recorded",
+      "consent_after": "Recorded"
+    },
+    "AF3-114": {
+      "patient_id": 202,
+      "appointment_id": 306,
+      "role": "frontdesk.demo",
+      "copay": "25.00"
+    },
+    "AF3-116": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "150 lb",
+      "supporting_vitals": "120/80 mmHg,72 bpm,16 breaths/min,36.7 C,98% oxygen,pain 0",
+      "form_behavior": "Record intake & vitals opens a new blank measurement form after saving; saved readout persistence verified on encounter, not blank new-entry defaults."
+    },
+    "AF3-117": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "form": "New unsaved measurement in existing encounter; prior saved measurements untouched"
+    },
+    "AF3-118": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "form": "Unsaved measurement; values independently replaced and verified before conversion"
+    },
+    "AF3-119": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "65.37 in",
+      "weight": "147.29 lb",
+      "round_trips": 5,
+      "saved": false
+    },
+    "AF3-120": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "saved_at_display": "Nov 30 2026 05:04 PM",
+      "height": "65.37 in",
+      "weight": "147.29 lb",
+      "internal_precision_verified": false
+    },
+    "AF3-121": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height_sequence": "65 in ->165.1 cm ->edited170 cm ->saved/reloaded170 cm",
+      "supporting_weight": "150 lb"
+    },
+    "AF3-122": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "weight_sequence": "150 lb ->68.04 kg ->edited70 kg ->saved/reloaded70 kg",
+      "supporting_height": "65 in"
+    },
+    "AF3-123": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "70 kg",
+      "supporting_vitals": "120/80,72 bpm,RR16,36.7 C,SpO2 98,pain0"
+    },
+    "AF3-124": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "baseline": "Fresh unsaved170 cm/70 kg with observed BMI preview24.2",
+      "final": "66.93 in/154.32 lb/BMI24.2"
+    },
+    "AF3-125": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "entered_height": "65.00",
+      "entered_weight": "150.00"
+    }
   }
 }

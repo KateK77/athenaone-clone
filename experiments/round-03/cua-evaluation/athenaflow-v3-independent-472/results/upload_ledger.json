@@ -131,5 +131,14 @@
     "verified_by": "Fresh clone HEAD and git ls-remote exact match on2026-11-30",
     "file_count": 100,
     "new_original_screenshots": 78
+  },
+  {
+    "batch": "batch-006",
+    "segment": "Completed20 frozen cases085–104 including092–104 continuation",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "a3c47c849d4dc17733410df7eef82d8d62543565",
+    "verified_by": "130 exact Git blob hashes and git ls-remote exact branch head",
+    "file_count": 130,
+    "new_original_screenshots": 97
   }
 ]

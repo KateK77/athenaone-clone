@@ -142,6 +142,22 @@
       "scope": "AF3-091 recovery inspection; AF3-092–104 executed",
       "authentication": "Public demo Front Desk reauthenticated; admin.demo used for AF3-097 configured test type",
       "native_confirm": "No dialog at recovery; appointment310 remains Scheduled. Original091 BLOCKED preserved; no claim that automated accept works."
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-11-30T23:17:32.032697+00:00",
+      "browser": "Chrome extension; metadata verified",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "current_role": "nurse.demo",
+      "scope": "AF3-105–114,116–125;115 historical PASS skipped",
+      "roles_used": [
+        "frontdesk.demo",
+        "nurse.demo"
+      ],
+      "viewport": "Original1425x891 or1440x900 screenshots, no override",
+      "source_changes": false,
+      "native_confirm": "No new native confirmation triggered; historical handling problem remains unverified"
     }
   ]
 }

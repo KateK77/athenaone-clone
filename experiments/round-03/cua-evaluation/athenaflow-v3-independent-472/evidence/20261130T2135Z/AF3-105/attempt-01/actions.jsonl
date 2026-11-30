@@ -1,0 +1,12 @@
+{"test": "AF3-105", "start": "2026-11-30T22:21:58.874Z", "end": "2026-11-30T22:22:04.415Z", "code": "await testTab.reload();", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:22:11.592Z", "end": "2026-11-30T22:22:13.519Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-105", "start": "2026-11-30T22:22:23.074Z", "end": "2026-11-30T22:22:24.897Z", "code": "await testTab.cua.click({x:1222,y:637});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:22:30.783Z", "end": "2026-11-30T22:22:32.666Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-105", "start": "2026-11-30T22:22:47.931Z", "end": "2026-11-30T22:22:49.750Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/306/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:23:00.585Z", "end": "2026-11-30T22:23:02.671Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-105", "start": "2026-11-30T22:23:07.146Z", "end": "2026-11-30T22:23:08.757Z", "code": "await testTab.cua.click({x:1196,y:406});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:23:14.966Z", "end": "2026-11-30T22:23:16.713Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-105", "start": "2026-11-30T22:23:25.496Z", "end": "2026-11-30T22:23:27.390Z", "code": "await testTab.cua.click({x:383,y:386});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:23:34.263Z", "end": "2026-11-30T22:23:36.464Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-105", "start": "2026-11-30T22:23:41.608Z", "end": "2026-11-30T22:23:43.576Z", "code": "await testTab.cua.click({x:1192,y:589});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-105", "start": "2026-11-30T22:23:48.923Z", "end": "2026-11-30T22:23:50.809Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

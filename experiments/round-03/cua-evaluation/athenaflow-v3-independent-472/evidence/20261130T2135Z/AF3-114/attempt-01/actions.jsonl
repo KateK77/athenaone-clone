@@ -1,0 +1,4 @@
+{"test": "AF3-114", "start": "2026-11-30T22:54:22.850Z", "end": "2026-11-30T22:54:24.409Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/306/');"}
+{"test": "AF3-114", "start": "2026-11-30T22:54:29.641Z", "end": "2026-11-30T22:54:31.635Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}
+{"test": "AF3-114", "start": "2026-11-30T22:54:38.860Z", "end": "2026-11-30T22:54:45.534Z", "code": "await testTab.cua.click({x:989,y:744}); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-114", "start": "2026-11-30T22:54:50.755Z", "end": "2026-11-30T22:54:52.815Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

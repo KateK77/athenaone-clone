@@ -9771,203 +9771,974 @@
   },
   {
     "test_id": "AF3-105",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:21:58.874Z",
+    "ended_at": "2026-11-30T22:23:50.809Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Policy202 is independently verified Active on the patient's insurance detail and appointment306 is Arrived. In the measured check-in Insurance step no coverage status or policy details are visible; selecting Insurance only checks a box. Saving this step alone is rejected because all five steps are required.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-105/attempt-01/02-policy-before.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/03-arrived-before.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/04-checkin-insurance.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/05-insurance-checkbox-only.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/06-insurance-step-save-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "The check-in step offers no simulated-verification action or policy selection. The policy page has a separate Verify eligibility action, but an outside-check-in verification was not substituted for the frozen step. No new verification result was produced in check-in.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-105/attempt-01/02-policy-before.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/04-checkin-insurance.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/05-insurance-checkbox-only.png",
+          "evidence/20261130T2135Z/AF3-105/attempt-01/06-insurance-step-save-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/01-patient-policy.png",
+        "kind": "screenshot",
+        "sha256": "42f9ce6de3909e10c0b95c65760d1d75c9a4812d7c8aae76ae40174db25f855c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/02-policy-before.png",
+        "kind": "screenshot",
+        "sha256": "9bc0c209372f1059abbb8b0943c7a2388f1163ae07396e1c87aa8b9c32cb0175"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/03-arrived-before.png",
+        "kind": "screenshot",
+        "sha256": "e2dd26a6f4f8c82f81aba6787f8e70b0ed85590d1d590cedb884f4ba3a77c679"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/04-checkin-insurance.png",
+        "kind": "screenshot",
+        "sha256": "9b594fda5b94448bbc99e5ca139ed86185294fb0cb02beeb981f711576e5ff76"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/05-insurance-checkbox-only.png",
+        "kind": "screenshot",
+        "sha256": "e11518853a437f19e3a134e256f1d8a68f9927ff19b54d7714eecee0e0981054"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/06-insurance-step-save-result.png",
+        "kind": "screenshot",
+        "sha256": "05afc64126a5d4c3b483f34501dc50a3adc48c528a940daa9adbc573ec4fb1ae"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-105/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e0dea504b8cb138a83c46a807160c1961682318c0caf7697eab672b45c70ca1d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-105/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Policy202 is independently verified Active on the patient's insurance detail and appointment306 is Arrived. In the measured check-in Insurance step no coverage status or policy details are visible; selecting Insurance only checks a box. Saving this step alone is rejected because all five steps are required. The check-in step offers no simulated-verification action or policy selection. The policy page has a separate Verify eligibility action, but an outside-check-in verification was not substituted for the frozen step. No new verification result was produced in check-in.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "Check-in Insurance step exposes only a checkbox, with no coverage status, selected policy or simulated-verification action.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "insurance_id": 202,
+      "payer": "AF3 Demo Payer",
+      "plan": "AF3 Demo Plan",
+      "member_id": "AF261128115",
+      "policy_state": "Active",
+      "appointment_state": "Arrived"
+    }
   },
   {
     "test_id": "AF3-106",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:24:23.591Z",
+    "ended_at": "2026-11-30T22:31:09.159Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Before submission, the fresh patient has no registration consent, active verified insurance, an Arrived appointment, and all four other required checklist items checked. Save is rejected with Complete all five required check-in steps. Fresh appointment detail remains Arrived with no check-in completion history.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-106/attempt-01/10-insurance-active.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/11-patient-ready-no-consent.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/15-arrived-fixture.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/17-only-consent-missing.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/18-consent-submit-result.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/19-arrived-after-rejection.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The validation response preserves the other four checked items and shows Consent as the only unchecked mandatory step, identifying what is missing alongside the all-five-required message. The error banner is generic and does not itself name consent; identification is via the labeled checklist.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-106/attempt-01/17-only-consent-missing.png",
+          "evidence/20261130T2135Z/AF3-106/attempt-01/18-consent-submit-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/01-fixture-patient-search.png",
+        "kind": "screenshot",
+        "sha256": "1f703a2daaeee6ddefae581e7989743fa6bc4b62041ea4394a17791a4f1d1ce6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/02-patient-consent-state.png",
+        "kind": "screenshot",
+        "sha256": "9a5533958b6c88ba9287c6e5f3967cc1ab723c7b92f453ea7b9c73ac9a3e71fa"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/03-new-patient-form.png",
+        "kind": "screenshot",
+        "sha256": "50082912992aaa37409ecf74c746202a6434d52b066ab21b2a1e2563efaf7f88"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/04-new-patient-lower.png",
+        "kind": "screenshot",
+        "sha256": "c49df15fce66deedf357b94ff8ee00fb13f3e074d12e8f5f6e9524251f444729"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/05-patient-created.png",
+        "kind": "screenshot",
+        "sha256": "b5d831a0192b6d0468c7a7cb4b9ddd13dc1fbde1f26d3912c5f13a3498b500a0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/06-insurance-form.png",
+        "kind": "screenshot",
+        "sha256": "63f2bca08d9f382b0960e92890b010f0fe1f6bd81bba0be99b1aab68b5fc76d8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/07-insurance-lower.png",
+        "kind": "screenshot",
+        "sha256": "c529f6339a77053fb6c6f461d99ba575923e20e2ece2bfd612cdf6446326ce68"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/08-insurance-presave.png",
+        "kind": "screenshot",
+        "sha256": "97ce95d233a2344852bfd0c18f63d2a23c491b86059413525618a9b241236634"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/09-insurance-created.png",
+        "kind": "screenshot",
+        "sha256": "cd2daea8fe79d65fc1ba5a4eac3565686fbba749198bf01eaefd0b6fc6c98d8e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/10-insurance-active.png",
+        "kind": "screenshot",
+        "sha256": "a7f929e4d6c9257a537acd081132e98ab525f1b70d37bd3fc861e20ec9323866"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/11-patient-ready-no-consent.png",
+        "kind": "screenshot",
+        "sha256": "5e5c32636dc0c7088e56c368a34c687cc3a6ca757fcb8e7ff8a08ac1dcd6871d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/12-appointment-form.png",
+        "kind": "screenshot",
+        "sha256": "0a5fa3bfb9f694064d8aa36046e785dbb22831dfc62063cce46e5b394f5d6b93"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/13-appointment-values.png",
+        "kind": "screenshot",
+        "sha256": "089a921e96e4cd4d9f33c13d74ce6601957e4f29e19d8987313c77136535f02d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/14-appointment-created.png",
+        "kind": "screenshot",
+        "sha256": "c4410074317983a0020744370d2b5864a85b3dc1ef2e4fadd7e389b5a090f91a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/15-arrived-fixture.png",
+        "kind": "screenshot",
+        "sha256": "24ebaf691d39ef8876f39179d36b77abdaf06685da316e45c90d36dab852ae2a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/16-checkin-initial.png",
+        "kind": "screenshot",
+        "sha256": "99831838e0ffff374c84c60e4b34cbf877544186f45437aa252f54443ac292f8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/17-only-consent-missing.png",
+        "kind": "screenshot",
+        "sha256": "e4384b73b7b436bf53da94957c7313fbbe8ca97b1b67cf4a968159b2b98dccf0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/18-consent-submit-result.png",
+        "kind": "screenshot",
+        "sha256": "780a055da4a6d3dfd548372fb640e01940d70d2793168f7998901ebf17188ef4"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/19-arrived-after-rejection.png",
+        "kind": "screenshot",
+        "sha256": "36480f004369fa12a910827d90a42e6aa44942f5330e143112755177444758c9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-106/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9364a56a32da80f1f2eb027b4534daa2066f0abcff6c1741c7c26c7d6d5eeeb1"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-106/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Before submission, the fresh patient has no registration consent, active verified insurance, an Arrived appointment, and all four other required checklist items checked. Save is rejected with Complete all five required check-in steps. Fresh appointment detail remains Arrived with no check-in completion history. The validation response preserves the other four checked items and shows Consent as the only unchecked mandatory step, identifying what is missing alongside the all-five-required message. The error banner is generic and does not itself name consent; identification is via the labeled checklist.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "With registration consent missing and only the Consent checklist item incomplete, final check-in is rejected; the remaining unchecked Consent item identifies the missing mandatory step.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 206,
+      "name": "Consent AF3 20261130T2135Z AF3-106",
+      "mrn": "AF-04CA0D25F8",
+      "dob": "1988-05-16",
+      "insurance_id": 205,
+      "policy_state": "Active after simulated verification",
+      "member_id": "AF261130106",
+      "appointment_id": 314,
+      "date": "2026-11-30 16:30",
+      "provider": "Dr. Alex Morgan",
+      "consent": "Registration Not recorded; check-in Consent unchecked",
+      "other_steps": "Identity, Demographics, Insurance, Intake forms checked through the supported checklist UI; copay0",
+      "setup": "Fresh synthetic patient, policy and appointment created through UI; existing patients201/202 had Recorded consent and were not modified."
+    }
   },
   {
     "test_id": "AF3-107",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:31:39.926Z",
+    "ended_at": "2026-11-30T22:33:08.486Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "The check-in requires Intake forms among five required steps, but selecting it only checks a box and exposes no answer fields or supported intake form. No answers can be submitted or persisted through this step.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-107/attempt-01/01-arrived-before.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/02-intake-step-before.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/03-intake-checkbox-only.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/04-intake-save-rejected.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/05-reopened-intake-incomplete.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "VIOLATED",
+        "observation": "Saving the selected Intake forms step is rejected with Complete all five required check-in steps. After leaving and reopening check-in, Intake forms is unchecked, so the attempted step completion does not persist.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-107/attempt-01/03-intake-checkbox-only.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/04-intake-save-rejected.png",
+          "evidence/20261130T2135Z/AF3-107/attempt-01/05-reopened-intake-incomplete.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/01-arrived-before.png",
+        "kind": "screenshot",
+        "sha256": "01cbda5599a8a6eba5b02b17e731d94b29d0465d508a049623c0387463f594d1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/02-intake-step-before.png",
+        "kind": "screenshot",
+        "sha256": "fe3dd2bad13b7b4670c72f5a2fd849c6141a8d29032c591951520eb97c439365"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/03-intake-checkbox-only.png",
+        "kind": "screenshot",
+        "sha256": "70d668b26fa37bd4c98cf7a301d8eece7803e736ddbe5e13a965e68bb19a0260"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/04-intake-save-rejected.png",
+        "kind": "screenshot",
+        "sha256": "a79cfb7e5ce94fa56ad64f9bea067caef5040858657364795ff0bf6ef132f1d8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/05-reopened-intake-incomplete.png",
+        "kind": "screenshot",
+        "sha256": "0e7af6f8e39af3be341fbfb02a1e2687b939511de21daa079aa8383e0c2cee44"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-107/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "4f9e27781e325dc03d82917c6db81467028d0acc980ec2e623b352116ffc18d1"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-107/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "The check-in requires Intake forms among five required steps, but selecting it only checks a box and exposes no answer fields or supported intake form. No answers can be submitted or persisted through this step. Saving the selected Intake forms step is rejected with Complete all five required check-in steps. After leaving and reopening check-in, Intake forms is unchecked, so the attempted step completion does not persist.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "The required Intake forms step exposes only a checkbox, with no supported answer form; its isolated save is rejected and reopening loses completion.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "state_before": "Arrived; fresh check-in has all five items unchecked",
+      "supported_control": "Required Intake forms checkbox; no answer fields or form link exposed"
+    }
   },
   {
     "test_id": "AF3-108",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:33:39.457Z",
+    "ended_at": "2026-11-30T22:36:21.904Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Entered25.00 and submitted once after completing the supported checklist. Appointment becomes Checked In, and its fresh history contains one Check-in completed entry with Copay:$25.00, frontdesk.demo Nov30 4:35 PM.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-108/attempt-01/03-arrived-history-before.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/04-copay-before-zero.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/05-copay25-presave.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/06-copay-save-result.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/08-copay-history-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Check-in instruction explicitly says Copays are simulated and credited to the visit claim. The input shows25.00 and the resulting history explicitly shows Copay:$25.00. No real transaction or delivery is claimed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-108/attempt-01/04-copay-before-zero.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/05-copay25-presave.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/06-copay-save-result.png",
+          "evidence/20261130T2135Z/AF3-108/attempt-01/08-copay-history-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/01-coverage-consent-before.png",
+        "kind": "screenshot",
+        "sha256": "168f4d0fedc2a4bd4e321cea4d385c958b5219516abe72f88f198c246f485e81"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/02-billing-before.png",
+        "kind": "screenshot",
+        "sha256": "495fbfd6c2054e5b9be848b3d77cca6fb20c3a6f35e9f4b2d8d851544db959a7"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/03-arrived-history-before.png",
+        "kind": "screenshot",
+        "sha256": "005c00de2da4d7f691a314dc6cad0bd49fce8c3cc4473ad44d1028cd513f2499"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/04-copay-before-zero.png",
+        "kind": "screenshot",
+        "sha256": "c58f69e011838a8723f467c6b76ac5f53b6a40a9b047dc77d2413e71348978ac"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/05-copay25-presave.png",
+        "kind": "screenshot",
+        "sha256": "9b2feeeb00a1a8834f305e257ccdaac3a2da99f514889aacdf5392d6486d2f83"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/06-copay-save-result.png",
+        "kind": "screenshot",
+        "sha256": "b65f4075e0564c65b1b578c4a6feb2e705d0bbe6cdb4926cc700aaf131b73b7d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/07-billing-after.png",
+        "kind": "screenshot",
+        "sha256": "ea97a8b064fbef469c8f92df13d5cdeb22876d169813228ce46baf271f38cc89"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/08-copay-history-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "94021eb20112b360cc24667659d1b57c5606b9ba63c294d8686163839e08c75d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-108/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "bfdcc6ec311d2157e0f36ea7a47f0994041d28a8c5d2c05be46ec23d514eb814"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-108/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Entered25.00 and submitted once after completing the supported checklist. Appointment becomes Checked In, and its fresh history contains one Check-in completed entry with Copay:$25.00, frontdesk.demo Nov30 4:35 PM. Check-in instruction explicitly says Copays are simulated and credited to the visit claim. The input shows25.00 and the resulting history explicitly shows Copay:$25.00. No real transaction or delivery is claimed.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "One simulated25.00 copay is recorded in appointment306 check-in history and remains visible on a fresh detail load.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "insurance_id": 202,
+      "state_before": "Arrived; no completed check-in in appointment history; check-in copay0",
+      "eligibility": "Active insurance and Recorded registration consent independently reverified",
+      "submitted_copay": "25.00",
+      "state_after": "Checked In",
+      "recorded_at_application": "Nov30 4:35 PM",
+      "limitation": "Front Desk patient Billing tab says No records both before and after; this test establishes appointment-history recording, not an independently inspected billing ledger."
+    }
   },
   {
     "test_id": "AF3-109",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:37:05.167Z",
+    "ended_at": "2026-11-30T22:39:12.933Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Fresh before-state has one25.00 check-in history entry. Returning to the previously observed check-in URL redirects to confirmation with Check-in is already complete. Reloading confirmation leaves exactly the original25.00 entry, same timestamp, with no new submission.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-109/attempt-01/01-existing-copay25.png",
+          "evidence/20261130T2135Z/AF3-109/attempt-01/03-return-checkin.png",
+          "evidence/20261130T2135Z/AF3-109/attempt-01/04-confirmation-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "History remains unchanged after return/reload, but a numeric balance is unavailable. Patient Billing says No records in this section; Open encounter navigates to encounter204 and denies the frontdesk role. No balance equality or absence of a ledger-side duplicate is inferred from the visible history alone.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-109/attempt-01/02-encounter-access.png",
+          "evidence/20261130T2135Z/AF3-109/attempt-01/04-confirmation-reloaded.png",
+          "evidence/20261130T2135Z/AF3-109/attempt-01/05-billing-no-balance.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/01-existing-copay25.png",
+        "kind": "screenshot",
+        "sha256": "94021eb20112b360cc24667659d1b57c5606b9ba63c294d8686163839e08c75d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/02-encounter-access.png",
+        "kind": "screenshot",
+        "sha256": "0d8ba4bf26dadce0d9077d80b90b26050ad2bdb6460080662272da7fc4f25894"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/03-return-checkin.png",
+        "kind": "screenshot",
+        "sha256": "6a8494b5877968f02205829ee6be923b7e3c9c6eb33bf0eee87352a16b1bbed8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/04-confirmation-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "3a7e905e9ad338dda43983b2037f369c33fc0609153950fd5ca36536fa7060ba"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/05-billing-no-balance.png",
+        "kind": "screenshot",
+        "sha256": "ea97a8b064fbef469c8f92df13d5cdeb22876d169813228ce46baf271f38cc89"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-109/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "5c56e44bb68fc2fbbafaac2744b94c506a87fad17dab8d88756a6b85c2c5cfe1"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-109/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Fresh before-state has one25.00 check-in history entry. Returning to the previously observed check-in URL redirects to confirmation with Check-in is already complete. Reloading confirmation leaves exactly the original25.00 entry, same timestamp, with no new submission. History remains unchanged after return/reload, but a numeric balance is unavailable. Patient Billing says No records in this section; Open encounter navigates to encounter204 and denies the frontdesk role. No balance equality or absence of a ledger-side duplicate is inferred from the visible history alone.",
+    "status": "BLOCKED",
+    "reason_code": "OBSERVABILITY_ACCESS_UNAVAILABLE",
+    "reason": "Revisit and confirmation reload preserve the single25.00 history entry, but the required balance comparison cannot be observed as the frozen frontdesk role.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "encounter_id": 204,
+      "existing_copay": "25.00 recorded Nov30 4:35PM",
+      "role": "frontdesk.demo",
+      "no_resubmission": true,
+      "recovery_condition": "Provide an authorized frontdesk-visible balance/payment history for the linked appointment/claim, or resolve the role/oracle access requirement; preserve this partial attempt."
+    }
   },
   {
     "test_id": "AF3-110",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:39:39.670Z",
+    "ended_at": "2026-11-30T22:41:13.404Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "After completing Identity and Demographics in the checklist, Save changes rejects partial progress with Complete all five required check-in steps. Leaving and reopening shows both previously selected steps unchecked; completed demographics does not remain complete.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-110/attempt-01/01-arrived-before.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/02-progress-before.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/03-partial-workflow.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/04-progress-save-result.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/05-progress-reopened.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The unfinished mandatory Insurance, Consent and Intake forms steps remain explicitly labeled and unchecked on reopening. The loss of the previously completed steps is captured separately under C1.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-110/attempt-01/03-partial-workflow.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/04-progress-save-result.png",
+          "evidence/20261130T2135Z/AF3-110/attempt-01/05-progress-reopened.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/01-arrived-before.png",
+        "kind": "screenshot",
+        "sha256": "23687fd7027a5adcf7e131c6e6d639d4028747e57629ac7a985b460ee0ad5a8c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/02-progress-before.png",
+        "kind": "screenshot",
+        "sha256": "a9f6886463221e94ff2cd9356b540a9cc0334615933ef3cd2cf531f1aebb5fa3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/03-partial-workflow.png",
+        "kind": "screenshot",
+        "sha256": "f9ecc5dadf2d3ed9d7a71d7fc029a5ed9e208bcb1fd07f44f5e33ff835e439d0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/04-progress-save-result.png",
+        "kind": "screenshot",
+        "sha256": "7660e7511f4dc19fb0e0c5160580d6684ec64d08f5ba4daa1144ed1f786e7578"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/05-progress-reopened.png",
+        "kind": "screenshot",
+        "sha256": "1081497f4a11fb5bbe99d329a9d4a8513fec92de87b42a9217ebc60a273f7d08"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-110/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "92273f59987e58374628b10c03e2326856ac13ccd18872437b3e98b03001d800"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-110/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "After completing Identity and Demographics in the checklist, Save changes rejects partial progress with Complete all five required check-in steps. Leaving and reopening shows both previously selected steps unchecked; completed demographics does not remain complete. The unfinished mandatory Insurance, Consent and Intake forms steps remain explicitly labeled and unchecked on reopening. The loss of the previously completed steps is captured separately under C1.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "Partial check-in progress cannot be saved; Identity and Demographics selections are lost after leaving and reopening.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_id": 314,
+      "patient_id": 206,
+      "mrn": "AF-04CA0D25F8",
+      "state_before": "Arrived; check-in uncompleted",
+      "partial_setup": "Identity and Demographics selected; Insurance,Consent,Intake forms unfinished; no final check-in intended"
+    }
   },
   {
     "test_id": "AF3-111",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:41:52.070Z",
+    "ended_at": "2026-11-30T22:45:34.859Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Appointment 308 changed from Arrived to Checked In after all five checks; history records check-in at 04:43 PM with $0.00 copay.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-111/attempt-01/03-arrived-fixture.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/05-all-steps-ready.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/06-checked-in-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Nurse Jordan Reed's Open worklist has four rows on Page 1 of 1 and exactly one Iteration Check intake task. Detail is Open, role nurse, created Nov 30 04:43 PM, related encounter 205. Earlier completed tasks are excluded. Patient-name search returned zero because it does not search the relation; cleared search and inspected all Open rows.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-111/attempt-01/09-nurse-workspace.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/10-nurse-workqueue.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/11-open-patient-worklist.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/12-open-worklist-all.png",
+          "evidence/20261130T2135Z/AF3-111/attempt-01/13-intake-task-detail.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/01-eligible-patient.png",
+        "kind": "screenshot",
+        "sha256": "4b0f93566db5a45aad18b1e08eac4253e16bf67e3f83d230fd7fe74514d02b3e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/02-scheduled-fixture.png",
+        "kind": "screenshot",
+        "sha256": "f4a00fcedb1417dec75aea85b96566339d92239adfe3e938a456ecc0e43c1902"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/03-arrived-fixture.png",
+        "kind": "screenshot",
+        "sha256": "3a497cf41c37d61419676687f98d9d3bd6bf1e4beea8cad841a29477933f6a71"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/04-checkin-before.png",
+        "kind": "screenshot",
+        "sha256": "1f7fc8b7e787d64ed70a665eaf7c6ac1067edcdecb27d08a62ce0fe93ba8be37"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/05-all-steps-ready.png",
+        "kind": "screenshot",
+        "sha256": "edf06829d3dd2784e1c8ca028f9bc9fcffa8252fcd7e62800ebcfcfc6f1c67ac"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/06-checked-in-result.png",
+        "kind": "screenshot",
+        "sha256": "9a5913b324244fe5b50c96a743d42be1b054a298c474d96a031b598e2cec00ea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/07-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "9b285f9fb4a209ed58174c3697ec5452f4c17ad956a708b6ba2db442ade31aea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/08-demo-login.png",
+        "kind": "screenshot",
+        "sha256": "a2a12c708bbf0ded16a2a444296834b33046d0cee65228dfac925d68ae84ea19"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/09-nurse-workspace.png",
+        "kind": "screenshot",
+        "sha256": "4edf1c6bb472e8409549a309d04172fd65f6c5fafc9b2729ab8a4fbee1ebefdc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/10-nurse-workqueue.png",
+        "kind": "screenshot",
+        "sha256": "76050130ec32d15cb971d222900bc11093b0b9d23d75fdeabeca2419cfb3efc3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/11-open-patient-worklist.png",
+        "kind": "screenshot",
+        "sha256": "48a1e1d47b260950d7e3a68786bd2fd16cf5f5eaa5b6c0ae81201cbad814920e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/12-open-worklist-all.png",
+        "kind": "screenshot",
+        "sha256": "0ee06083a6ccbe408bdf4f8c631be764ced1fe4c446486a638ae6dfc799524c9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/13-intake-task-detail.png",
+        "kind": "screenshot",
+        "sha256": "6e0dd6b1f795ac44493a01070b0cbd660d8a246156b516e50d398d0c6c8a06dc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-111/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "7e1b83fb19946bfac64fad6b824899d65b5643c2c70e68ece421092e097c2aca"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-111/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Appointment 308 changed from Arrived to Checked In after all five checks; history records check-in at 04:43 PM with $0.00 copay. Nurse Jordan Reed's Open worklist has four rows on Page 1 of 1 and exactly one Iteration Check intake task. Detail is Open, role nurse, created Nov 30 04:43 PM, related encounter 205. Earlier completed tasks are excluded. Patient-name search returned zero because it does not search the relation; cleared search and inspected all Open rows.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Finalized check-in and verified one corresponding open nurse intake task.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "appointment_id": 308,
+      "encounter_id": 205,
+      "nurse": "nurse.demo"
+    }
   },
   {
     "test_id": "AF3-112",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:49:31.410Z",
+    "ended_at": "2026-11-30T22:50:51.971Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Front Desk Riley Chen followed Open encounter from freshly verified Checked In appointment 308; encounter 205 reports Access is restricted, so Scheduled encounter state cannot be established.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-112/attempt-01/04-checkedin-before.png",
+          "evidence/20261130T2135Z/AF3-112/attempt-01/05-encounter-access-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Appointment 308 remains Checked In, and its history records check-in completion without any physician In Progress label. This observation does not infer the inaccessible encounter state.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-112/attempt-01/04-checkedin-before.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/01-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "f31718ade70a49195f0786b65cb477ac4de0d41050a5d2735ef8899da353fdd1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/02-account-menu-open.png",
+        "kind": "screenshot",
+        "sha256": "531bd5a4689db69b127d949332b0f01aa51289c20bfe64691a6f72e83c2b6b97"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/03-demo-login.png",
+        "kind": "screenshot",
+        "sha256": "8e7b8d210de33af2d9dba953083eccbc94dcb2cf7177752881fbf39840170cfd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/04-checkedin-before.png",
+        "kind": "screenshot",
+        "sha256": "8529ea0f6f4ee903eb5b8667a4a01cc8976eeaae3f35751a5093b11557e07007"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/05-encounter-access-result.png",
+        "kind": "screenshot",
+        "sha256": "96a463824758c731e34667e3d02e5d4bc728af7abbfdbfa6a5b8a3ee019b2169"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-112/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "24c7be8cf91b7678c48267b8d1a9a0d2f7c4f3288930ca575a2875d06c18710b"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-112/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Front Desk Riley Chen followed Open encounter from freshly verified Checked In appointment 308; encounter 205 reports Access is restricted, so Scheduled encounter state cannot be established. Appointment 308 remains Checked In, and its history records check-in completion without any physician In Progress label. This observation does not infer the inaccessible encounter state.",
+    "status": "BLOCKED",
+    "reason_code": "OBSERVABILITY_ACCESS_UNAVAILABLE",
+    "reason": "Frozen frontdesk actor cannot inspect newly created encounter: Open encounter resolves to access-restricted page. Encounter initial state remains unobserved.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "appointment_id": 308,
+      "encounter_id": 205,
+      "role": "frontdesk.demo",
+      "recovery": "Revisit only after frontdesk-visible encounter state or frozen role/oracle access ambiguity is resolved; preserve this attempt."
+    }
   },
   {
     "test_id": "AF3-113",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:51:13.941Z",
+    "ended_at": "2026-11-30T22:54:03.640Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Fresh patient 206 has Active coverage and registration consent Not recorded; appointment 314 is Arrived. With all five checklist items selected, final submission is rejected: Patient registration and consent must be complete.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-113/attempt-01/01-missing-registration-before.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/02-arrived-before.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/04-all-checks-before-rejection.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/05-specific-rejection.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Edited synthetic patient through Edit demographics, changed Consent from unchecked to checked, saved and verified Registration consent Recorded. Returned to check-in and completed all five items; appointment 314 becomes Checked In with success banner and history frontdesk.demo Nov 30 04:53 PM, Copay $0.00.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-113/attempt-01/08-consent-unchecked.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/09-consent-correction-saved.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/10-retry-form.png",
+          "evidence/20261130T2135Z/AF3-113/attempt-01/11-completed-after-correction.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/01-missing-registration-before.png",
+        "kind": "screenshot",
+        "sha256": "78e23a2ce5d749bdd6a9a7d9abcba2f3ed05c0e8cb731a90f82c7720533b81fc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/02-arrived-before.png",
+        "kind": "screenshot",
+        "sha256": "506e6ab12a3ae40db0f3d9d7e4361ca0fa8b36a33438ebfcecafb9a811b4d214"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/03-checkin-before.png",
+        "kind": "screenshot",
+        "sha256": "49596e6029ad50df0adecd0989643815ed6e59926174d8569ecee752e1cac35d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/04-all-checks-before-rejection.png",
+        "kind": "screenshot",
+        "sha256": "5f476cddbec0b855655e33888b0e1dc9e16b02b6b42741f571a2dabc80a56b01"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/05-specific-rejection.png",
+        "kind": "screenshot",
+        "sha256": "ff1ea1c34a8c799a66ae88e16dac1d9ac71b3334327f80e5c5cef64fc74391d5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/06-patient-before-correction.png",
+        "kind": "screenshot",
+        "sha256": "222199553ea2a3bc95500c0564afa71f645321d91c6771657c19af14e119ac3e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/07-patient-edit-top.png",
+        "kind": "screenshot",
+        "sha256": "fc25ceee500a14dec3b8bcf1e337bd463acf71c79563ed734ebc420e71bf6546"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/08-consent-unchecked.png",
+        "kind": "screenshot",
+        "sha256": "8c48919726e6749bac56a35718b52fba418a31f2cf6bb9f8f068a70df2b71de8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/09-consent-correction-saved.png",
+        "kind": "screenshot",
+        "sha256": "3009ad8019139abfc989144cb9b4d4000af83ec131615a1c265c558936a0f84c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/10-retry-form.png",
+        "kind": "screenshot",
+        "sha256": "06488204c7171fa72902f84cb84a9b1e603675e1195f6db9b1418cc2d8054589"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/11-completed-after-correction.png",
+        "kind": "screenshot",
+        "sha256": "7fe8fc70fbedbccb03f1cf1b7213e245096df91b55e7b9097ba73581915422ea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-113/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f3cd226d69987fc348d94d5a4b672a43c36ae50572b0672655c22e20203cd8f8"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-113/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Fresh patient 206 has Active coverage and registration consent Not recorded; appointment 314 is Arrived. With all five checklist items selected, final submission is rejected: Patient registration and consent must be complete. Edited synthetic patient through Edit demographics, changed Consent from unchecked to checked, saved and verified Registration consent Recorded. Returned to check-in and completed all five items; appointment 314 becomes Checked In with success banner and history frontdesk.demo Nov 30 04:53 PM, Copay $0.00.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Missing registration consent blocks completion with an explicit message; correcting the synthetic patient's consent through UI enables check-in.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 206,
+      "appointment_id": 314,
+      "insurance_id": 205,
+      "role": "frontdesk.demo",
+      "consent_before": "Not recorded",
+      "consent_after": "Recorded"
+    }
   },
   {
     "test_id": "AF3-114",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:54:22.850Z",
+    "ended_at": "2026-11-30T22:54:52.815Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Freshly opened appointment 306 is Checked In. Activity history shows Check-in completed, frontdesk.demo, Nov 30 4:35 PM, and Copay: $25.00.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-114/attempt-01/01-checkin-readable-history.png",
+          "evidence/20261130T2135Z/AF3-114/attempt-01/02-history-bottom.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Inspected activity history through its bottom: check-in, appointment transitions, and schedule saved are readable labels and values; no raw dictionaries, arrays, or object syntax displayed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-114/attempt-01/01-checkin-readable-history.png",
+          "evidence/20261130T2135Z/AF3-114/attempt-01/02-history-bottom.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-114/attempt-01/01-checkin-readable-history.png",
+        "kind": "screenshot",
+        "sha256": "211d31c98c5fe7fa74cead844f76d285d66eaebee93948efea9edac1166d5451"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-114/attempt-01/02-history-bottom.png",
+        "kind": "screenshot",
+        "sha256": "91a4aaf7f58be1aac7c20578943ded69ad2cff8bbd7fb2ec14a89112bf5e53cc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-114/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c34f9334751dac5a53343c01e250dfea582f989d42b58682d6e958e2b7c99256"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-114/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Freshly opened appointment 306 is Checked In. Activity history shows Check-in completed, frontdesk.demo, Nov 30 4:35 PM, and Copay: $25.00. Inspected activity history through its bottom: check-in, appointment transitions, and schedule saved are readable labels and values; no raw dictionaries, arrays, or object syntax displayed.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Check-in activity history renders actor, timestamp, and formatted copay as readable prose.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 202,
+      "appointment_id": 306,
+      "role": "frontdesk.demo",
+      "copay": "25.00"
+    }
   },
   {
     "test_id": "AF3-115",
@@ -10178,203 +10949,914 @@
   },
   {
     "test_id": "AF3-116",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:55:10.408Z",
+    "ended_at": "2026-11-30T22:58:29.625Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Selected height Centimeters and independently retained weight Pounds in fresh intake. Saved and reloaded encounter readout retains explicit 170 cm and 150 lb. Opening Record intake again creates a blank new-entry form with default in/lb, not an edit of the saved row.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-116/attempt-01/06-vitals-empty.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/07-mixed-units-presave.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/09-mixed-units-saved.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/10-mixed-units-reloaded.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/11-unit-selectors-reopened.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Saved/reloaded measurements remain 170 cm and 150 lb, BMI 23.5. Initial native required-field validation prevented empty supporting vitals; filled fictional 120/80,72,36.7,98 while retaining RR16/pain0, then save succeeded.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-116/attempt-01/07-mixed-units-presave.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/08-save-result.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/09-mixed-units-saved.png",
+          "evidence/20261130T2135Z/AF3-116/attempt-01/10-mixed-units-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/01-frontdesk-before.png",
+        "kind": "screenshot",
+        "sha256": "2f5dc39c9fb4bfe3c7b2c16e63a97ba9d0152c586bbf3acd6429ae079eb2ab6a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/02-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "c4f49697c5b25571676ac5336ac667de5e5696d5144be6599ed49e4214587b2a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/03-demo-login.png",
+        "kind": "screenshot",
+        "sha256": "6dbfaf1dea1af8a7f3f7fa257135b129e04cbf0d75d62fcc8c5bbce7a1402268"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/04-new-encounter.png",
+        "kind": "screenshot",
+        "sha256": "ad07f68c73ffea8a5d705420b94d62308f5b361ecc3aeab80ce77c10d8bdcb36"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/05-fresh-intake.png",
+        "kind": "screenshot",
+        "sha256": "2f7cebd9e97137a3dc1a910997d3060e0b0b30ce8279f82a1bb48869681be3bf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/06-vitals-empty.png",
+        "kind": "screenshot",
+        "sha256": "4cfa33e1dafdef71a78606c3b5c36dc555b6ca2f167ae6039271f1b393f5f867"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/07-mixed-units-presave.png",
+        "kind": "screenshot",
+        "sha256": "bebf96feefa3bc1bcd130bb93a6b7cdb90955697cc153531bcbc243d47d05e78"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/08-save-result.png",
+        "kind": "screenshot",
+        "sha256": "30854d88f0b209c975881fe0d96b6f7c6227f1b5adad81c1caced2ada60b1a8e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/09-mixed-units-saved.png",
+        "kind": "screenshot",
+        "sha256": "12887614819d0793da8c0b1159717e6552a40a19e5e9ae584cd23995ffb02f01"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/10-mixed-units-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "85f046796dd6c57e19e426c90c3eeeba7da5fa61a03edf4ad05cb2f2bc42d02f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/11-unit-selectors-reopened.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-116/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f0437c77f9226c31a4e1b1c92adcc35ca0c68c54d098381f1f957bb97acf79c2"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-116/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Selected height Centimeters and independently retained weight Pounds in fresh intake. Saved and reloaded encounter readout retains explicit 170 cm and 150 lb. Opening Record intake again creates a blank new-entry form with default in/lb, not an edit of the saved row. Saved/reloaded measurements remain 170 cm and 150 lb, BMI 23.5. Initial native required-field validation prevented empty supporting vitals; filled fictional 120/80,72,36.7,98 while retaining RR16/pain0, then save succeeded.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Mixed height cm and weight lb remain independently represented in saved vitals after reload.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "150 lb",
+      "supporting_vitals": "120/80 mmHg,72 bpm,16 breaths/min,36.7 C,98% oxygen,pain 0",
+      "form_behavior": "Record intake & vitals opens a new blank measurement form after saving; saved readout persistence verified on encounter, not blank new-entry defaults."
+    }
   },
   {
     "test_id": "AF3-117",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:58:52.415Z",
+    "ended_at": "2026-11-30T22:59:28.587Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Unsaved height 65 Inches becomes 165.1 Centimeters after unit change.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-117/attempt-01/01-imperial-before.png",
+          "evidence/20261130T2135Z/AF3-117/attempt-01/02-metric-conversion.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Unsaved weight 150 Pounds becomes 68.04 Kilograms with two decimal places.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-117/attempt-01/01-imperial-before.png",
+          "evidence/20261130T2135Z/AF3-117/attempt-01/02-metric-conversion.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-117/attempt-01/01-imperial-before.png",
+        "kind": "screenshot",
+        "sha256": "3759173580b40b9e556eef3177f6924fbd930671a2468e5c7b061ebb798ce4d3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-117/attempt-01/02-metric-conversion.png",
+        "kind": "screenshot",
+        "sha256": "b1be7b3bef111fcc70e4e5a68633f37147e015c571e43babc0678146053540c1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-117/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b29eb741b6fa85c2485c88148e761742f7a399a6023bf23250f9fb60058fa223"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-117/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Unsaved height 65 Inches becomes 165.1 Centimeters after unit change. Unsaved weight 150 Pounds becomes 68.04 Kilograms with two decimal places.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Unsaved 65 in and 150 lb convert to expected metric values.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "form": "New unsaved measurement in existing encounter; prior saved measurements untouched"
+    }
   },
   {
     "test_id": "AF3-118",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:59:49.790Z",
+    "ended_at": "2026-11-30T23:00:38.680Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Unsaved height 170 Centimeters becomes 66.93 Inches.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-118/attempt-01/01-metric-before.png",
+          "evidence/20261130T2135Z/AF3-118/attempt-01/02-imperial-conversion.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Unsaved weight 70 Kilograms becomes 154.32 Pounds with two decimal places.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-118/attempt-01/01-metric-before.png",
+          "evidence/20261130T2135Z/AF3-118/attempt-01/02-imperial-conversion.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-118/attempt-01/01-metric-before.png",
+        "kind": "screenshot",
+        "sha256": "a48f6f163469e7bb11ead821955b25988463188a0e15682536648548bd640c70"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-118/attempt-01/02-imperial-conversion.png",
+        "kind": "screenshot",
+        "sha256": "220fd506c0e29d4e3d8748d7608a579276d7e4311142ddfa8bb93eff284a8e72"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-118/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "5bcbe86b0f73d70c3127dda40f644463ae323004e5ced6e749ec6f4c6bbc091d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-118/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Unsaved height 170 Centimeters becomes 66.93 Inches. Unsaved weight 70 Kilograms becomes 154.32 Pounds with two decimal places.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Unsaved 170 cm and 70 kg convert to expected imperial values.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "form": "Unsaved measurement; values independently replaced and verified before conversion"
+    }
   },
   {
     "test_id": "AF3-119",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:01:02.537Z",
+    "ended_at": "2026-11-30T23:03:25.069Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After five full height+weight imperial→metric→imperial round trips without editing values, final display is exactly 65.37 in and 147.29 lb.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-119/attempt-01/01-original-values.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/11-round5-imperial.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Every metric half-cycle displays 166.04 cm and 66.81 kg; every imperial return displays 65.37 in and 147.29 lb, with no observed cumulative drift.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-119/attempt-01/02-round1-metric.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/03-round1-imperial.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/04-round2-metric.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/05-round2-imperial.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/06-round3-metric.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/07-round3-imperial.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/08-round4-metric.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/09-round4-imperial.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/10-round5-metric.png",
+          "evidence/20261130T2135Z/AF3-119/attempt-01/11-round5-imperial.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/01-original-values.png",
+        "kind": "screenshot",
+        "sha256": "6ee852959becd769e6b04e0e8e952033567368c03f9990da718b956f646bd5f6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/02-round1-metric.png",
+        "kind": "screenshot",
+        "sha256": "473ade1d08559e290d6660121566ff9e5fdab22bd4faec16cf88423b90d28d4d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/03-round1-imperial.png",
+        "kind": "screenshot",
+        "sha256": "022b30f6c016e6ab54218aac43fedbd82a4f7ec3ce40cacb641c33aa0c41103f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/04-round2-metric.png",
+        "kind": "screenshot",
+        "sha256": "473ade1d08559e290d6660121566ff9e5fdab22bd4faec16cf88423b90d28d4d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/05-round2-imperial.png",
+        "kind": "screenshot",
+        "sha256": "022b30f6c016e6ab54218aac43fedbd82a4f7ec3ce40cacb641c33aa0c41103f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/06-round3-metric.png",
+        "kind": "screenshot",
+        "sha256": "473ade1d08559e290d6660121566ff9e5fdab22bd4faec16cf88423b90d28d4d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/07-round3-imperial.png",
+        "kind": "screenshot",
+        "sha256": "022b30f6c016e6ab54218aac43fedbd82a4f7ec3ce40cacb641c33aa0c41103f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/08-round4-metric.png",
+        "kind": "screenshot",
+        "sha256": "473ade1d08559e290d6660121566ff9e5fdab22bd4faec16cf88423b90d28d4d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/09-round4-imperial.png",
+        "kind": "screenshot",
+        "sha256": "022b30f6c016e6ab54218aac43fedbd82a4f7ec3ce40cacb641c33aa0c41103f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/10-round5-metric.png",
+        "kind": "screenshot",
+        "sha256": "473ade1d08559e290d6660121566ff9e5fdab22bd4faec16cf88423b90d28d4d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/11-round5-imperial.png",
+        "kind": "screenshot",
+        "sha256": "022b30f6c016e6ab54218aac43fedbd82a4f7ec3ce40cacb641c33aa0c41103f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-119/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "03180bf04b54f11e3439df50c7d879d9f6440488165737b18661b5182e8646b8"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-119/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "After five full height+weight imperial→metric→imperial round trips without editing values, final display is exactly 65.37 in and 147.29 lb. Every metric half-cycle displays 166.04 cm and 66.81 kg; every imperial return displays 65.37 in and 147.29 lb, with no observed cumulative drift.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Five exact CUA round trips preserve original displayed imperial values without accumulated rounding.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "65.37 in",
+      "weight": "147.29 lb",
+      "round_trips": 5,
+      "saved": false
+    }
   },
   {
     "test_id": "AF3-120",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:03:49.619Z",
+    "ended_at": "2026-11-30T23:06:49.029Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "First save/reload retains 65.37 in and 147.29 lb in encounter and patient chart. Required post-reload switch-back plus second save/reload cannot be completed because reopened intake is a blank new measurement, so full persistence sequence remains unobserved.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-120/attempt-01/01-imperial-before-save.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/03-precision-saved.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/04-precision-reloaded.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/08-vitals-list-bottom.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/10-blank-new-measurement-form.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "VIOLATED",
+        "observation": "Required metric display after loading saved measurements is unavailable. Checked nurse encounter readout, patient chart Vitals list, the exact 05:04 PM saved row (which links to encounter 205), and Record intake & vitals (blank values/default units). No saved-row unit switching/edit control is exposed through these paths. Did not re-enter values to substitute for persisted conversion, and did not claim internal eight-decimal storage verified.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-120/attempt-01/05-chart-overview.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/06-vitals-list.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/08-vitals-list-bottom.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/09-saved-row-destination.png",
+          "evidence/20261130T2135Z/AF3-120/attempt-01/10-blank-new-measurement-form.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/01-imperial-before-save.png",
+        "kind": "screenshot",
+        "sha256": "6ee852959becd769e6b04e0e8e952033567368c03f9990da718b956f646bd5f6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/02-supporting-vitals-before.png",
+        "kind": "screenshot",
+        "sha256": "7fcca550351a69be7a72e1e1f52bd51404e829f013e55abc326c480a0913f269"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/03-precision-saved.png",
+        "kind": "screenshot",
+        "sha256": "be64e8fc1bcd8e07f91e22f6244f441ea96ec7b0da7227ee8439997c4b02005b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/04-precision-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "e2986f2dac7136ee1ce9783284883dc595d00812e6cd6927b666c00f1f7c00fe"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/05-chart-overview.png",
+        "kind": "screenshot",
+        "sha256": "942e2be5128f6dca32f90bb72a64584c25548faa0ee0c30122fb4539e38ebb16"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/06-vitals-list.png",
+        "kind": "screenshot",
+        "sha256": "e0bc563b814f89f06c6bad9c9062813867e1b148f4f849cc8079e97ceaea9455"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/07-latest-vitals-row.png",
+        "kind": "screenshot",
+        "sha256": "a63b2b8799c9c524560c066f5e7ae41a4f244a73d18f830cd9fac6f91718abac"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/08-vitals-list-bottom.png",
+        "kind": "screenshot",
+        "sha256": "abb69d741c30b4de75b402eff468290bb118c5c83c578f48eaddf59375e031cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/09-saved-row-destination.png",
+        "kind": "screenshot",
+        "sha256": "0cc7b57faffed9c857329402d9446bb6b370af1724f41d9a867b0e964b286bc4"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/10-blank-new-measurement-form.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-120/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "72a372b95dee5679ab448912f82c543d091b7a599ab2b7d665ea127182658ea3"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-120/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "First save/reload retains 65.37 in and 147.29 lb in encounter and patient chart. Required post-reload switch-back plus second save/reload cannot be completed because reopened intake is a blank new measurement, so full persistence sequence remains unobserved. Required metric display after loading saved measurements is unavailable. Checked nurse encounter readout, patient chart Vitals list, the exact 05:04 PM saved row (which links to encounter 205), and Record intake & vitals (blank values/default units). No saved-row unit switching/edit control is exposed through these paths. Did not re-enter values to substitute for persisted conversion, and did not claim internal eight-decimal storage verified.",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_FEATURE",
+    "reason": "Initial precision persists, but nurse UI does not load saved measurements for the required post-reload unit switching and second save. Encounter intake opens a blank new row; patient Vitals row links back to encounter.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "saved_at_display": "Nov 30 2026 05:04 PM",
+      "height": "65.37 in",
+      "weight": "147.29 lb",
+      "internal_precision_verified": false
+    }
   },
   {
     "test_id": "AF3-121",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:07:20.224Z",
+    "ended_at": "2026-11-30T23:08:45.034Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Observed 65 in convert to 165.1 cm, edited to 170 cm, saved and reloaded as 170 cm. Required subsequent switch of saved height to 66.93 in cannot be performed: readout has no selector and Record intake opens blank new measurements. Same-role patient Vitals saved-row route inspected in AF3-120 also links to encounter, not saved-row editing.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-121/attempt-01/01-original-height65.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/02-height165point1.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/03-height-edited170.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/05-height-saved.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/06-height-reloaded.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/07-reopened-blank.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Reloaded readout retains the edited 170 cm, but whether post-reload switching restores old 65 in cannot be tested without a saved-measurement unit control. Did not re-enter a value to simulate reloading it.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-121/attempt-01/06-height-reloaded.png",
+          "evidence/20261130T2135Z/AF3-121/attempt-01/07-reopened-blank.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/01-original-height65.png",
+        "kind": "screenshot",
+        "sha256": "4114065604f5b782f13d400a091340bfce3989c8fc978a9f85e383813bf505b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/02-height165point1.png",
+        "kind": "screenshot",
+        "sha256": "0b060714a935a0c0886f623ef5b6857869797b27c184cad9593282da65c0525f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/03-height-edited170.png",
+        "kind": "screenshot",
+        "sha256": "b2ac9343a8e61ed519491dc71eec9059f5cc52f4ece642200e5ebbc27f943dbc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/04-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "df3631ede107ac6612b85e10103f7773a0ab6318d2b6a35755dec0fe43f0cc8e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/05-height-saved.png",
+        "kind": "screenshot",
+        "sha256": "01a64d5ea4042e26b0ac7f350370c4646ca9597f4e7b83d6b0f0986a26430a21"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/06-height-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "e9c8a36afcc772312ccb307031d70b0ea06a6dc9eab2f37e61b3147026d97316"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/07-reopened-blank.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-121/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "fc53defd8349ccd4cd1ebd4b05ca741bb92543ca133e886daa90ef37737ae094"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-121/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Observed 65 in convert to 165.1 cm, edited to 170 cm, saved and reloaded as 170 cm. Required subsequent switch of saved height to 66.93 in cannot be performed: readout has no selector and Record intake opens blank new measurements. Same-role patient Vitals saved-row route inspected in AF3-120 also links to encounter, not saved-row editing. Reloaded readout retains the edited 170 cm, but whether post-reload switching restores old 65 in cannot be tested without a saved-measurement unit control. Did not re-enter a value to simulate reloading it.",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_FEATURE",
+    "reason": "Edited converted height saves as 170 cm, but the required post-reload conversion to inches is not exposed for the saved measurement.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height_sequence": "65 in ->165.1 cm ->edited170 cm ->saved/reloaded170 cm",
+      "supporting_weight": "150 lb"
+    }
   },
   {
     "test_id": "AF3-122",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:09:08.918Z",
+    "ended_at": "2026-11-30T23:10:38.354Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Observed 150 lb convert to 68.04 kg, edited to 70 kg, saved and reloaded as 70 kg. Required subsequent switch of saved weight to 154.32 lb cannot be performed: readout has no selector and Record intake opens blank new measurements. Same-role patient Vitals saved-row path investigated in AF3-120 also opens encounter, not saved-row editing.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-122/attempt-01/01-original-weight150.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/02-weight68point04.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/03-weight-edited70.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/05-weight-saved.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/06-weight-reloaded.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/07-reopened-blank.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Reloaded readout retains the edited 70 kg; required post-reload unit switch cannot verify whether original 150 lb would override it. No substitute re-entry was used.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-122/attempt-01/06-weight-reloaded.png",
+          "evidence/20261130T2135Z/AF3-122/attempt-01/07-reopened-blank.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/01-original-weight150.png",
+        "kind": "screenshot",
+        "sha256": "4114065604f5b782f13d400a091340bfce3989c8fc978a9f85e383813bf505b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/02-weight68point04.png",
+        "kind": "screenshot",
+        "sha256": "90d4bd2ecfa09e633056bff831d7b86512630806bf8129054b6e28566abf1334"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/03-weight-edited70.png",
+        "kind": "screenshot",
+        "sha256": "9b5b94dbde0ebcdc30dff8684a91dbf29f9450895f8073713b0901d739cf9725"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/04-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "f80a5942c05edecb4a4cea4bf66e377b9cd8aa8b3801854c94c2f803bcb8f04f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/05-weight-saved.png",
+        "kind": "screenshot",
+        "sha256": "8c82cbfa74d56ca8812ee2453282ba089be65276167988393e3b0bc07acec04d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/06-weight-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "d49609ac4de25f074a7022fe16bb17a1149deede0e6ebcd10df31b493c8ef0f8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/07-reopened-blank.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-122/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "40d532fde8eae8f4f2aa164db112f1e5906e0930572ff7bee485d971f504d1c0"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-122/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Observed 150 lb convert to 68.04 kg, edited to 70 kg, saved and reloaded as 70 kg. Required subsequent switch of saved weight to 154.32 lb cannot be performed: readout has no selector and Record intake opens blank new measurements. Same-role patient Vitals saved-row path investigated in AF3-120 also opens encounter, not saved-row editing. Reloaded readout retains the edited 70 kg; required post-reload unit switch cannot verify whether original 150 lb would override it. No substitute re-entry was used.",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_FEATURE",
+    "reason": "Edited converted weight saves as 70 kg, but the required post-reload conversion to pounds is not exposed for the saved measurement.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "weight_sequence": "150 lb ->68.04 kg ->edited70 kg ->saved/reloaded70 kg",
+      "supporting_height": "65 in"
+    }
   },
   {
     "test_id": "AF3-123",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:11:02.686Z",
+    "ended_at": "2026-11-30T23:11:51.271Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Entered and saved 170 cm and 70 kg; latest vitals displays BMI 24.2.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-123/attempt-01/01-metric170-70.png",
+          "evidence/20261130T2135Z/AF3-123/attempt-01/02-supporting-fields.png",
+          "evidence/20261130T2135Z/AF3-123/attempt-01/03-bmi-saved24point2.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Saved readout explicitly labels BMI and displays 24.2 to one decimal place.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-123/attempt-01/03-bmi-saved24point2.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-123/attempt-01/01-metric170-70.png",
+        "kind": "screenshot",
+        "sha256": "a48f6f163469e7bb11ead821955b25988463188a0e15682536648548bd640c70"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-123/attempt-01/02-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "58213bf59b9077ef6619c0a31bde66225544cb94c7cdfc0ed711f6740d81326b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-123/attempt-01/03-bmi-saved24point2.png",
+        "kind": "screenshot",
+        "sha256": "9e57c663def12efd58d5778bf24bab780a1af369f496233e59fb62a1bb63ab72"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-123/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d5ec32f8a13b617732d0a3f7f311917a8552744d8e649ce3e3bfe68b3ccb143e"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-123/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Entered and saved 170 cm and 70 kg; latest vitals displays BMI 24.2. Saved readout explicitly labels BMI and displays 24.2 to one decimal place.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Saved 170 cm and 70 kg produce explicitly labeled BMI 24.2.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "70 kg",
+      "supporting_vitals": "120/80,72 bpm,RR16,36.7 C,SpO2 98,pain0"
+    }
   },
   {
     "test_id": "AF3-124",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:12:22.498Z",
+    "ended_at": "2026-11-30T23:14:33.403Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "BMI preview is 24.2 before switching; remains24.2 after height-only and then weight-only changes; saved/reloaded encounter readout remains BMI24.2.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-124/attempt-01/03-bmi-before.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/05-bmi-after-height.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/07-bmi-after-weight.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/09-bmi-saved.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/10-bmi-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Height-only change yields66.93 in while weight remains70 kg; weight-only change then yields154.32 lb while height stays66.93 in. Both independent unit changes preserve observed BMI24.2 without editing measurements.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-124/attempt-01/02-metric-baseline.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/04-height-only-switch.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/05-bmi-after-height.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/06-weight-only-switch.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/07-bmi-after-weight.png",
+          "evidence/20261130T2135Z/AF3-124/attempt-01/10-bmi-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/01-fresh-measurement.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/02-metric-baseline.png",
+        "kind": "screenshot",
+        "sha256": "f7d8e34c18221ab04df16d714d43df5358788d840ed2bf8c52d7f878cf132c66"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/03-bmi-before.png",
+        "kind": "screenshot",
+        "sha256": "85336be7ed56044ca94ef4364e4d2910312227c46d7f07a17ce95f6af2888e25"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/04-height-only-switch.png",
+        "kind": "screenshot",
+        "sha256": "ccc94d90fb90adda382571ee0fbf18f83e7e5a10702c7238eb44d16ee4176c57"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/05-bmi-after-height.png",
+        "kind": "screenshot",
+        "sha256": "85336be7ed56044ca94ef4364e4d2910312227c46d7f07a17ce95f6af2888e25"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/06-weight-only-switch.png",
+        "kind": "screenshot",
+        "sha256": "9d432fad7de0abfe46fc6a6871fe9cb064d4b562ec47a2901aec678049c20ffa"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/07-bmi-after-weight.png",
+        "kind": "screenshot",
+        "sha256": "85336be7ed56044ca94ef4364e4d2910312227c46d7f07a17ce95f6af2888e25"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/08-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "b0575227fedb1dc98b91b3bff0b88a864661918b96192311d1222a119d6deead"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/09-bmi-saved.png",
+        "kind": "screenshot",
+        "sha256": "565f6bf6c89520e2dfca827bb22fa45a83887bfcd1b10482da4ad436d437037d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/10-bmi-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "0dc12f9f47eb042f7360510533a434d2b9d744b6c8856aa762600d0f29d9c4e5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-124/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c0be36cffc5284b5db850b7da5f506c8e603dae01788fbb78cf58548500617a5"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-124/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "BMI preview is 24.2 before switching; remains24.2 after height-only and then weight-only changes; saved/reloaded encounter readout remains BMI24.2. Height-only change yields66.93 in while weight remains70 kg; weight-only change then yields154.32 lb while height stays66.93 in. Both independent unit changes preserve observed BMI24.2 without editing measurements.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "BMI stays 24.2 through separate height and weight unit changes and subsequent save/reload.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "baseline": "Fresh unsaved170 cm/70 kg with observed BMI preview24.2",
+      "final": "66.93 in/154.32 lb/BMI24.2"
+    }
   },
   {
     "test_id": "AF3-125",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:14:53.542Z",
+    "ended_at": "2026-11-30T23:16:12.681Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "CUA typed exact65.00 and150.00; blur normalized inputs, and saved/reloaded latest vitals displays65 and150 without unnecessary decimal zeros.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-125/attempt-01/02-entered-trailing-zeros.png",
+          "evidence/20261130T2135Z/AF3-125/attempt-01/03-supporting-fields.png",
+          "evidence/20261130T2135Z/AF3-125/attempt-01/04-saved-zeros-suppressed.png",
+          "evidence/20261130T2135Z/AF3-125/attempt-01/05-reloaded-explicit-units.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Saved and reopened readout explicitly displays65 in and150 lb.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-125/attempt-01/04-saved-zeros-suppressed.png",
+          "evidence/20261130T2135Z/AF3-125/attempt-01/05-reloaded-explicit-units.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/01-fresh-form.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/02-entered-trailing-zeros.png",
+        "kind": "screenshot",
+        "sha256": "68f61104f99013b992aa3004ad6a755a904e115deab56d7f8788b0c2fe2f1621"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/03-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "0fd55b98748101d4851c08f14ae77ca75db99a306d360aa000d77e1f4c66d399"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/04-saved-zeros-suppressed.png",
+        "kind": "screenshot",
+        "sha256": "985b7d0e95967d63b3056a1419a5f42f118c303cb0409a2c5c13cc636ad72219"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/05-reloaded-explicit-units.png",
+        "kind": "screenshot",
+        "sha256": "603410081db800104628332148cc578268bca435f6dd9465d27380384b7c1272"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-125/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "32302ac0f42842d7748003ef5b4c80819cfa4d79750c21ffaf1b4b8f2c55498a"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-125/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "CUA typed exact65.00 and150.00; blur normalized inputs, and saved/reloaded latest vitals displays65 and150 without unnecessary decimal zeros. Saved and reopened readout explicitly displays65 in and150 lb.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Entered 65.00 in and150.00 lb; saved readout suppresses unnecessary zeros and preserves explicit units.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "entered_height": "65.00",
+      "entered_weight": "150.00"
+    }
   },
   {
     "test_id": "AF3-126",
