@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-30T07:21:35.880Z",
+  "source_type": "USER_SUPPLIED_SCREENSHOT",
+  "screenshot": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/recovery-20261130/native-confirm-user.png",
+  "visible_message": "Confirm sign prescription for this record?",
+  "visible_buttons": [
+    "OK",
+    "Cancel"
+  ],
+  "related_test": "AF3-069",
+  "score_effect": "NONE: remains interrupted NOT_RUN",
+  "note": "Screenshot confirms native dialog remains open after prior automated acceptance timed out. Does not prove signing completed. User asked to cancel to restore browser response.",
+  "results_commit": "22ddb729591f5ecd2de6b9363f606de5da76c4bd"
+}

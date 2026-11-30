@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261130T0415Z",
-  "last_remote_commit": "890df69ba0b5c56e6201b823a84375daf446ea3c",
+  "last_remote_commit": "22ddb729591f5ecd2de6b9363f606de5da76c4bd",
   "last_uploaded_batch": "batch-004",
   "status": "INTERRUPTED_BROWSER_CONNECTION",
   "resume_instruction": "Resume earliest pending test; do not rerun PASS/FAIL.",
@@ -492,6 +492,13 @@
     "outcome": "UNKNOWN"
   },
   "completed_batch": "batch-004",
-  "upload_status": "RECOVERY_NOTE_UPLOADED_LEDGER_PENDING",
-  "active_batch": "batch-005"
+  "upload_status": "RECOVERED_TEXT_RESULTS_UPLOADED_VERIFIED",
+  "active_batch": "batch-005",
+  "pending_native_confirmation": {
+    "type": "confirm",
+    "message": "Confirm sign prescription for this record?",
+    "source": "user-supplied screenshot 20261130-072041",
+    "automated_accept": "TIMED_OUT",
+    "requested_recovery": "User dismiss via Cancel; then inspect medication302 status; no new outcome."
+  }
 }

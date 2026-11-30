@@ -97,5 +97,12 @@
     "status": "UPLOADED_VERIFIED",
     "commit": "890df69ba0b5c56e6201b823a84375daf446ea3c",
     "evidence_export_gap": "Earlier local commit36807da was not pushed. GitHub blobs were being uploaded when runtime restarted; no tree/commit/ref update completed. Local files and blob mapping are unavailable. Original screenshots remain visible in conversation but their exported file bytes have not been recovered. Do not claim full evidence upload."
+  },
+  {
+    "kind": "batch-005-recovered-ledger",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "22ddb729591f5ecd2de6b9363f606de5da76c4bd",
+    "verification": "Exact remote ref via git ls-remote",
+    "evidence_gap": "Original064-069 screenshot exports lost; recovered authored observations preserved. New user screenshot confirms dialog blocker only."
   }
 ]
