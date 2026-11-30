@@ -7199,5 +7199,328 @@
     "prior_attempts": [],
     "outcome_conclusive": true,
     "action_log_type": "authored timestamped tool invocation summary; native export unavailable"
+  },
+  {
+    "test_id": "AF3-064",
+    "status": "FAIL",
+    "attempt_number": 1,
+    "reason_code": "MISSING_VISIT_CONTEXT",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Patient201 Iteration Check has encounters201/202. Chart Encounters tab displays ID/name/status but no visit dates or per-encounter providers. Both links opened the selected encounters. Global workqueue showed Nov18 and Nov25 dates.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Required dates and visit providers absent from chart history list.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Older201 and newer202 links open correct encounter detail.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": "2026-11-30T04:03:42.851Z",
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_ids": [
+        201,
+        202
+      ],
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": "APPLICATION",
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": true,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
+  },
+  {
+    "test_id": "AF3-065",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "RESUMED_PERSISTENCE_OBSERVED",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Existing AF3-065-MED and AF3-065-SURG markers in patient202 survived separate category reloads. Earlier add/save actions unavailable; no duplicate created.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Medical and Surgical retain their correct markers after reload.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Both chart tabs remained patient202 Avery / AF-2AFE27F93C.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": "2026-11-30T04:05:51.305850+00:00",
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": true,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
+  },
+  {
+    "test_id": "AF3-066",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "RESUMED_CRITERIA_OBSERVED",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Existing AF3-066-FAMILY retained; Social baseline empty. Created history404 AF3-066-SOCIAL via UI. Separate reloads retained both categories without overwrite.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Both correct category markers persisted.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Social save did not overwrite Family.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": null,
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "history_id": 404,
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": true,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
+  },
+  {
+    "test_id": "AF3-067",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Created allergy41 Penicillin / Rash - AF3-067 synthetic / Mild for patient202. Reload retained data; encounter203 displayed the same new allergy.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Substance and reaction persisted after detail reload.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Encounter203 allergy display reflected the new entry.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": null,
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "allergy_id": 41,
+      "encounter_id": 203,
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": true,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
+  },
+  {
+    "test_id": "AF3-068",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Changed allergy41 severity Mild to Moderate. Reopened/reloaded list retained edit. Jamie Elm/Cedar/Alder comparison rows remained Penicillin / Reported rash / Moderate.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Edited severity retained in detail and refreshed list.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Three unrelated visible rows unchanged.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": null,
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "allergy_id": 41,
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": true,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
+  },
+  {
+    "test_id": "AF3-069",
+    "status": "NOT_RUN",
+    "attempt_number": 1,
+    "reason_code": "INTERRUPTED",
+    "reason": "Benchmark authored; no application test executed.",
+    "observed_result": "Patient201 existing discontinued DemoMed observed. Created draft medication302 AF3-069 DemoMed active synthetic. Sign prescription click timed out; getJsDialog reported confirm; accept timed out; screenshot and reconnect tab inventory timed out. No final status observed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Active/discontinued chart comparison not completed.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Final comparison interrupted.",
+        "evidence_paths": [
+          "reports/recovery-20261130-environment-restart.json"
+        ]
+      }
+    ],
+    "run_id": "20261130T0415Z",
+    "started_at": null,
+    "ended_at": null,
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "last_verified_status": "Draft",
+      "url": "http://127.0.0.1:18310/records/medications/302/",
+      "role": "physician"
+    },
+    "evidence": [
+      {
+        "path": "reports/recovery-20261130-environment-restart.json",
+        "kind": "authored_action_log",
+        "sha256": "b76118240fefd88fe6df0189e94adb50312a90584efca0c6d9694ce5b635e8ef"
+      }
+    ],
+    "action_log_path": "reports/recovery-20261130-environment-restart.json",
+    "failure_attribution": "ENVIRONMENT",
+    "prior_attempts": [],
+    "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+    "action_log_type": "Recovered authored observation summary from same conversation, not native trace",
+    "outcome_conclusive": false,
+    "evidence_gaps": [
+      "Original screenshots were observed in conversation but exported files and hashes were lost before the upload commit completed. This is a recovered text-only result record. Exact start/end timestamps unexposed here are null."
+    ]
   }
 ]

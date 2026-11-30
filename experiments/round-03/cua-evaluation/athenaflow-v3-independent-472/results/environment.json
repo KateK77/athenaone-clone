@@ -114,6 +114,22 @@
       "commit_verification": "UNVERIFIED",
       "application_modified": false,
       "paid_api_calls": 0
+    },
+    {
+      "run_id": "20261130T0415Z",
+      "recovered_at": "2026-11-30T07:19:23.684077+00:00",
+      "browser": "Chrome extension",
+      "tool": "mcp__codex_apps__browser_js screenshot/CUA/native confirm",
+      "viewport": "1440x900 requested;1440x900/1425x891 screenshots",
+      "model": "UNKNOWN_UNEXPOSED",
+      "reasoning_effort": "UNKNOWN_UNEXPOSED",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "outcomes": "4 PASS,1 FAIL,1 interrupted NOT_RUN",
+      "evidence_export_gap": "Earlier local commit36807da was not pushed. GitHub blobs were being uploaded when runtime restarted; no tree/commit/ref update completed. Local files and blob mapping are unavailable. Original screenshots remain visible in conversation but their exported file bytes have not been recovered. Do not claim full evidence upload.",
+      "run_label_note": "Segment label is not actual start time; first retained action timestamp04:03:42.851Z.",
+      "application_modified": false,
+      "paid_api_calls": 0
     }
   ]
 }

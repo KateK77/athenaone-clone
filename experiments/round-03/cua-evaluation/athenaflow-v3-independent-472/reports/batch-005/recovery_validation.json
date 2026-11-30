@@ -1,0 +1,9 @@
+{
+  "frozen_suite_validation": "PASS: unchanged472 cases and original file hashes",
+  "recovered_results_validation": "INCOMPLETE_METADATA",
+  "errors": [
+    "Exact ended_at timestamps unavailable for064-068",
+    "Exact started_at timestamps unavailable for066-068"
+  ],
+  "policy": "Unknown timestamps remain null. Do not invent timestamps to satisfy validator. CUA outcome observations are preserved separately from metadata completeness."
+}

@@ -85,5 +85,17 @@
       "FAIL": 0,
       "BLOCKED": 2
     }
+  },
+  {
+    "kind": "batch-004-receipt",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "544110251e209cf800ca688c7ab07b0d04b4bcdb",
+    "verification": "Fresh clone on resumption"
+  },
+  {
+    "kind": "batch-005-recovered-note",
+    "status": "UPLOADED_VERIFIED",
+    "commit": "890df69ba0b5c56e6201b823a84375daf446ea3c",
+    "evidence_export_gap": "Earlier local commit36807da was not pushed. GitHub blobs were being uploaded when runtime restarted; no tree/commit/ref update completed. Local files and blob mapping are unavailable. Original screenshots remain visible in conversation but their exported file bytes have not been recovered. Do not claim full evidence upload."
   }
 ]

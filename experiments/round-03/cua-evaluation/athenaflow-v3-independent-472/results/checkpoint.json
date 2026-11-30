@@ -64,6 +64,11 @@
     "AF3-061",
     "AF3-062",
     "AF3-063",
+    "AF3-064",
+    "AF3-065",
+    "AF3-066",
+    "AF3-067",
+    "AF3-068",
     "AF3-078",
     "AF3-115",
     "AF3-146",
@@ -72,13 +77,8 @@
     "AF3-351",
     "AF3-376"
   ],
-  "next_test_id": "AF3-064",
+  "next_test_id": "AF3-069",
   "pending_ids": [
-    "AF3-064",
-    "AF3-065",
-    "AF3-066",
-    "AF3-067",
-    "AF3-068",
     "AF3-069",
     "AF3-070",
     "AF3-071",
@@ -477,15 +477,21 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261129T022006Z",
-  "last_remote_commit": "866098506fbd4bff30c01e8840ffef90f5d919dd",
-  "last_uploaded_batch": "batch-003",
-  "status": "IN_PROGRESS",
+  "run_id": "20261130T0415Z",
+  "last_remote_commit": "890df69ba0b5c56e6201b823a84375daf446ea3c",
+  "last_uploaded_batch": "batch-004",
+  "status": "INTERRUPTED_BROWSER_CONNECTION",
   "resume_instruction": "Resume earliest pending test; do not rerun PASS/FAIL.",
-  "last_observed_state": "Physician Alex Morgan opened patient 202 Summary. Full legal name Avery AF3 20261128 AF3-039, MRN AF-2AFE27F93C, DOB Apr 12 1988, Female and primary provider Dr. Alex Morgan match the patient directory row and previously saved demographics.; The entire visible Summary contains this patient's updated contact/address/language/emergency-contact markers, baseline vitals 120/80, 72 bpm, 36.8 C, BMI 23.3, 65 in/140 lb and original AF3 Demo Payer/member AF261128115. Problems, medications and allergies show no records; no other patient's identity or markers appeared. This is a visible-summary comparison, not a backend isolation proof.",
-  "browser_recovery": "No modal visible. Current page patient202 Summary, physician.demo; next AF3-064.",
-  "updated_at": "2026-11-29T06:05:53.971899+00:00",
-  "pending_write": null,
+  "last_observed_state": "Patient201 existing discontinued DemoMed observed. Created draft medication302 AF3-069 DemoMed active synthetic. Sign prescription click timed out; getJsDialog reported confirm; accept timed out; screenshot and reconnect tab inventory timed out. No final status observed.",
+  "browser_recovery": "Do not repeat concluded064-068. Inspect native confirmation and medication302 status before any repeat signing or creation. Reconnect local Chrome; latest attempt on Nov30 tab inventory still times out. Preserve prior nine BLOCKED outcomes; frozen tests unchanged.",
+  "updated_at": "2026-11-30T07:19:23.684077+00:00",
+  "pending_write": {
+    "test_id": "AF3-069",
+    "record": "medication302",
+    "action": "Sign prescription",
+    "outcome": "UNKNOWN"
+  },
   "completed_batch": "batch-004",
-  "upload_status": "UPLOAD_PENDING"
+  "upload_status": "RECOVERY_NOTE_UPLOADED_LEDGER_PENDING",
+  "active_batch": "batch-005"
 }

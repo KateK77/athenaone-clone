@@ -439,5 +439,40 @@
       "insurance_id": 202,
       "clinical_after": "evidence/20261129T022006Z/AF3-045/attempt-01/20-clinical-chart-after.jpg"
     }
+  },
+  "AF3-064": {
+    "patient_id": 201,
+    "encounter_ids": [
+      201,
+      202
+    ],
+    "role": "physician"
+  },
+  "AF3-065": {
+    "patient_id": 202,
+    "role": "physician"
+  },
+  "AF3-066": {
+    "patient_id": 202,
+    "history_id": 404,
+    "role": "physician"
+  },
+  "AF3-067": {
+    "patient_id": 202,
+    "allergy_id": 41,
+    "encounter_id": 203,
+    "role": "physician"
+  },
+  "AF3-068": {
+    "patient_id": 202,
+    "allergy_id": 41,
+    "role": "physician"
+  },
+  "AF3-069": {
+    "patient_id": 201,
+    "medication_id": 302,
+    "last_verified_status": "Draft",
+    "url": "http://127.0.0.1:18310/records/medications/302/",
+    "role": "physician"
   }
 }
