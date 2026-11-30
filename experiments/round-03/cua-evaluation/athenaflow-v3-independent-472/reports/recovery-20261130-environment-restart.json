@@ -1,0 +1,156 @@
+{
+  "suite_id": "AthenaFlow-V3-Independent-CUA-472",
+  "recovery_recorded_at": "2026-11-30T07:18:33.993Z",
+  "source": "Actual screenshot-driven CUA observations preserved in this same conversation before execution environment restart",
+  "prior_remote_commit": "544110251e209cf800ca688c7ab07b0d04b4bcdb",
+  "upload_gap": "Earlier local commit36807da was not pushed. GitHub blobs were being uploaded when runtime restarted; no tree/commit/ref update completed. Local files and blob mapping are unavailable. Original screenshots remain visible in conversation but their exported file bytes have not been recovered. Do not claim full evidence upload.",
+  "current_counts": {
+    "PASS": 65,
+    "FAIL": 1,
+    "BLOCKED": 9,
+    "NOT_RUN": 397
+  },
+  "next_test_id": "AF3-069",
+  "results": [
+    {
+      "test_id": "AF3-064",
+      "status": "FAIL",
+      "reason_code": "MISSING_VISIT_CONTEXT",
+      "observed_result": "Patient201 Iteration Check has encounters201/202. Chart Encounters tab displays ID/name/status but no visit dates or per-encounter providers. Both links opened the selected encounters. Global workqueue showed Nov18 and Nov25 dates.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Required dates and visit providers absent from chart history list."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Older201 and newer202 links open correct encounter detail."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 201,
+        "encounter_ids": [
+          201,
+          202
+        ]
+      },
+      "started_at": "2026-11-30T04:03:42.851Z"
+    },
+    {
+      "test_id": "AF3-065",
+      "status": "PASS",
+      "reason_code": "RESUMED_PERSISTENCE_OBSERVED",
+      "observed_result": "Existing AF3-065-MED and AF3-065-SURG markers in patient202 survived separate category reloads. Earlier add/save actions unavailable; no duplicate created.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Medical and Surgical retain their correct markers after reload."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Both chart tabs remained patient202 Avery / AF-2AFE27F93C."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 202
+      },
+      "started_at": "2026-11-30T04:05:51.305850+00:00"
+    },
+    {
+      "test_id": "AF3-066",
+      "status": "PASS",
+      "reason_code": "RESUMED_CRITERIA_OBSERVED",
+      "observed_result": "Existing AF3-066-FAMILY retained; Social baseline empty. Created history404 AF3-066-SOCIAL via UI. Separate reloads retained both categories without overwrite.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Both correct category markers persisted."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Social save did not overwrite Family."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 202,
+        "history_id": 404
+      }
+    },
+    {
+      "test_id": "AF3-067",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "observed_result": "Created allergy41 Penicillin / Rash - AF3-067 synthetic / Mild for patient202. Reload retained data; encounter203 displayed the same new allergy.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Substance and reaction persisted after detail reload."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Encounter203 allergy display reflected the new entry."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 202,
+        "allergy_id": 41,
+        "encounter_id": 203
+      }
+    },
+    {
+      "test_id": "AF3-068",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "observed_result": "Changed allergy41 severity Mild to Moderate. Reopened/reloaded list retained edit. Jamie Elm/Cedar/Alder comparison rows remained Penicillin / Reported rash / Moderate.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Edited severity retained in detail and refreshed list."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Three unrelated visible rows unchanged."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 202,
+        "allergy_id": 41
+      }
+    },
+    {
+      "test_id": "AF3-069",
+      "status": "NOT_RUN",
+      "reason_code": "INTERRUPTED",
+      "observed_result": "Patient201 existing discontinued DemoMed observed. Created draft medication302 AF3-069 DemoMed active synthetic. Sign prescription click timed out; getJsDialog reported confirm; accept timed out; screenshot and reconnect tab inventory timed out. No final status observed.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Active/discontinued chart comparison not completed."
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Final comparison interrupted."
+        }
+      ],
+      "fixture_bindings": {
+        "patient_id": 201,
+        "medication_id": 302,
+        "last_verified_status": "Draft",
+        "url": "http://127.0.0.1:18310/records/medications/302/"
+      }
+    }
+  ],
+  "resume_instruction": "Do not repeat concluded064-068. Inspect native confirmation and medication302 status before any repeat signing or creation. Reconnect local Chrome; latest attempt on Nov30 tab inventory still times out. Preserve prior nine BLOCKED outcomes; frozen tests unchanged."
+}
