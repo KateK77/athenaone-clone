@@ -1,0 +1,6 @@
+{"test": "AF3-094", "start": "2026-11-30T21:42:01.048Z", "end": "2026-11-30T21:42:02.894Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/251/');"}
+{"test": "AF3-094", "start": "2026-11-30T21:42:07.871Z", "end": "2026-11-30T21:42:09.604Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-094", "start": "2026-11-30T21:42:14.110Z", "end": "2026-11-30T21:42:15.793Z", "code": "await testTab.cua.click({x:1216,y:525});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-094", "start": "2026-11-30T21:42:20.661Z", "end": "2026-11-30T21:42:22.581Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-094", "start": "2026-11-30T21:42:26.626Z", "end": "2026-11-30T21:42:28.813Z", "code": "await testTab.reload();"}
+{"test": "AF3-094", "start": "2026-11-30T21:42:35.746Z", "end": "2026-11-30T21:42:37.480Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}

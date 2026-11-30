@@ -1,0 +1,11 @@
+{"test": "AF3-093", "start": "2026-11-30T21:40:22.879Z", "end": "2026-11-30T21:40:24.948Z", "code": "await testTab.reload();"}
+{"test": "AF3-093", "start": "2026-11-30T21:40:30.824Z", "end": "2026-11-30T21:40:33.525Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-093", "start": "2026-11-30T21:40:37.699Z", "end": "2026-11-30T21:40:39.536Z", "code": "await testTab.cua.click({x:1197,y:347});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-093", "start": "2026-11-30T21:40:45.825Z", "end": "2026-11-30T21:40:47.820Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-093", "start": "2026-11-30T21:40:52.572Z", "end": "2026-11-30T21:40:58.611Z", "code": "await testTab.cua.click({x:85,y:325});"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:03.526Z", "end": "2026-11-30T21:41:07.226Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:11.652Z", "end": "2026-11-30T21:41:13.938Z", "code": "await testTab.cua.click({x:1147,y:360});"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:20.054Z", "end": "2026-11-30T21:41:21.652Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:26.410Z", "end": "2026-11-30T21:41:30.379Z", "code": "await testTab.cua.click({x:412,y:277}); await testTab.cua.type({text:'AF3_20261130T0830Z_AF3-077'}); await testTab.cua.click({x:1269,y:276});"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:33.672Z", "end": "2026-11-30T21:41:35.285Z", "code": "await testTab.reload();"}
+{"test": "AF3-093", "start": "2026-11-30T21:41:40.923Z", "end": "2026-11-30T21:41:42.474Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}

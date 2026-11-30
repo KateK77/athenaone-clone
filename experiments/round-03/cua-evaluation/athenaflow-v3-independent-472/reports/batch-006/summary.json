@@ -1,18 +1,20 @@
 {
-  "status": "PARTIAL_BROWSER_INTERRUPTION",
+  "status": "BATCH_ATTEMPTS_COMPLETE_WITH_BLOCKED",
   "planned_count": 20,
-  "attempted_count": 7,
+  "attempted_count": 20,
   "counts": {
-    "PASS": 6,
-    "BLOCKED": 1,
-    "NOT_RUN": 13
+    "PASS": 12,
+    "BLOCKED": 4,
+    "FAIL": 4
   },
-  "resume_blocked_test_id": "AF3-091",
-  "next_not_run_test_id": "AF3-092",
+  "next_not_run_test_id": "AF3-105",
   "all_counts": {
-    "PASS": 82,
-    "BLOCKED": 12,
-    "FAIL": 3,
-    "NOT_RUN": 375
-  }
+    "PASS": 88,
+    "BLOCKED": 15,
+    "FAIL": 7,
+    "NOT_RUN": 362
+  },
+  "recorded_at": "2026-11-30T22:17:51.081807+00:00",
+  "application_commit": "UNVERIFIED",
+  "upload_status": "UPLOAD_PENDING"
 }

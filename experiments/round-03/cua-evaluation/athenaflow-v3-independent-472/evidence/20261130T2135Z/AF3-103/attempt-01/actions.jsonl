@@ -1,0 +1,9 @@
+{"test": "AF3-103", "start": "2026-11-30T22:12:15.490Z", "end": "2026-11-30T22:12:17.089Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/306/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-103", "start": "2026-11-30T22:12:23.952Z", "end": "2026-11-30T22:12:26.025Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-103", "start": "2026-11-30T22:12:32.994Z", "end": "2026-11-30T22:12:34.548Z", "code": "await testTab.cua.click({x:1194,y:404});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-103", "start": "2026-11-30T22:12:42.806Z", "end": "2026-11-30T22:12:44.681Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-103", "start": "2026-11-30T22:12:49.492Z", "end": "2026-11-30T22:12:51.756Z", "code": "await testTab.cua.click({x:326,y:319});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-103", "start": "2026-11-30T22:12:57.672Z", "end": "2026-11-30T22:12:59.617Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-103", "start": "2026-11-30T22:13:04.134Z", "end": "2026-11-30T22:13:10.242Z", "code": "await testTab.cua.click({x:1191,y:588});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-103", "start": "2026-11-30T22:13:15.314Z", "end": "2026-11-30T22:13:17.197Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-103", "start": "2026-11-30T22:13:28.244Z", "end": "2026-11-30T22:13:29.191Z", "code": "await testTab.markHandoff();", "result": {"content": [], "structuredContent": null, "isError": false}}

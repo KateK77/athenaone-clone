@@ -1,0 +1,11 @@
+{
+  "run_id": "20261130T2135Z",
+  "recovered_from_commit": "f4bbd9fe4e2f2cb8c3db2eaffa04b896aa38b4f4",
+  "observed_dialog": null,
+  "appointment310_current_state": "Scheduled, Dec3 15:00 Maya/Avery; fresh authenticated navigation verified",
+  "login": "Expired session recovered using public Front Desk demo role",
+  "alternate_path": "Edit Schedule inspected to bottom: patient/provider/dept/type/start/duration/reason, no lifecycle status control; exited Cancel without changes",
+  "AF3-091": "Original BLOCKED attempt retained; dialog dismissal restored browser but does not establish automatic native-confirm handling fixed. Recovery evidence saved separately; no repeat cancellation submitted.",
+  "evidence_dir": "evidence/20261130T2135Z/AF3-091/attempt-02",
+  "next_test_id": "AF3-092"
+}

@@ -8562,263 +8562,1212 @@
   },
   {
     "test_id": "AF3-092",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:39:08.677Z",
+    "ended_at": "2026-11-30T21:39:49.817Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Appointment306 became Confirmed and retained Confirmed after reload with same patient/provider/time.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-092/attempt-01/01-scheduled-before.png",
+          "evidence/20261130T2135Z/AF3-092/attempt-01/02-confirm-result.png",
+          "evidence/20261130T2135Z/AF3-092/attempt-01/03-confirmed-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Activity history records Appointment transition, frontdesk.demo Nov30 3:39PM, Status Scheduled → Confirmed, alongside original save entry.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-092/attempt-01/02-confirm-result.png",
+          "evidence/20261130T2135Z/AF3-092/attempt-01/03-confirmed-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-092/attempt-01/01-scheduled-before.png",
+        "kind": "screenshot",
+        "sha256": "a8b43f5d794560ab03247e167a2522f889f006f6ea487b8c6a49f0d3d03b79fc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-092/attempt-01/02-confirm-result.png",
+        "kind": "screenshot",
+        "sha256": "c049440f1c6a53b1af962188dd346d4c62cbd33d602b4dff158e487e167a528b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-092/attempt-01/03-confirmed-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "89fe48827b23e2153a06dad7ef9edfa67b1c15ada93bf9f1f690c461b9bac3e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-092/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a50855b31800ca4e62c5f7d006bcdd0b08cd46a491b2b537808d029742b1f755"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-092/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Appointment306 became Confirmed and retained Confirmed after reload with same patient/provider/time. Activity history records Appointment transition, frontdesk.demo Nov30 3:39PM, Status Scheduled → Confirmed, alongside original save entry.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Confirmed a verified Scheduled appointment through visible front-desk action and reloaded details.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-11-30T16:00:00-06:00",
+      "prior_status": "Scheduled",
+      "reuse": "Independently reopened and verified; prior AF3-077 marker retained."
+    }
   },
   {
     "test_id": "AF3-093",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:40:22.879Z",
+    "ended_at": "2026-11-30T21:41:42.474Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Confirmed appointment306 changed to Arrived; detail history records Confirmed → Arrived at3:40PM by frontdesk.demo; Complete check-in entry became available.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-093/attempt-01/01-confirmed-before.png",
+          "evidence/20261130T2135Z/AF3-093/attempt-01/02-arrival-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Front Desk calendar shows Arrived at16:00; list filtered by original unique appointment marker and reloaded contains exactly one matching Arrived appointment.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-093/attempt-01/03-frontdesk-calendar.png",
+          "evidence/20261130T2135Z/AF3-093/attempt-01/04-frontdesk-list.png",
+          "evidence/20261130T2135Z/AF3-093/attempt-01/05-arrived-list-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/01-confirmed-before.png",
+        "kind": "screenshot",
+        "sha256": "89fe48827b23e2153a06dad7ef9edfa67b1c15ada93bf9f1f690c461b9bac3e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/02-arrival-result.png",
+        "kind": "screenshot",
+        "sha256": "a4a0c3aece5dd3d1134cd511d8c012dbb199f98cf0c32b1c419fd492e1350ee3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/03-frontdesk-calendar.png",
+        "kind": "screenshot",
+        "sha256": "f8937273abad1e87e649ed9794f8c3bba7240e341a51375e39e54f2a7fe2e043"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/04-frontdesk-list.png",
+        "kind": "screenshot",
+        "sha256": "00567b33fce29fa2338b8b724d2dc4bc8a55738dfe426792b46b250eee1bea4b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/05-arrived-list-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "23692f468c2fa35c6c4355f2dfbbcc304eef2b982ad16db564c428e10296e9ad"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-093/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "178ccd1db8289b84ec10ce90b87d29ac813574a4e2aab952ae20c1896a394cf6"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-093/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Confirmed appointment306 changed to Arrived; detail history records Confirmed → Arrived at3:40PM by frontdesk.demo; Complete check-in entry became available. Front Desk calendar shows Arrived at16:00; list filtered by original unique appointment marker and reloaded contains exactly one matching Arrived appointment.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Marked independently verified Confirmed appointment Arrived and reloaded front-desk appointment list.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-11-30T16:00:00-06:00",
+      "prior_status": "Confirmed",
+      "reuse": "Fresh reload independently verified Confirmed prerequisite before Arrived action."
+    }
   },
   {
     "test_id": "AF3-094",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:42:01.048Z",
+    "ended_at": "2026-11-30T21:42:37.480Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Past Nov16 08:00 Scheduled appointment251 changed to No Show, which persisted after reload. No confirmation was requested by the observed workflow.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-094/attempt-01/01-past-scheduled-before.png",
+          "evidence/20261130T2135Z/AF3-094/attempt-01/02-no-show-result.png",
+          "evidence/20261130T2135Z/AF3-094/attempt-01/03-no-show-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "History records Appointment transition, frontdesk.demo Nov30 3:42PM, Status Scheduled → No Show.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-094/attempt-01/02-no-show-result.png",
+          "evidence/20261130T2135Z/AF3-094/attempt-01/03-no-show-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-094/attempt-01/01-past-scheduled-before.png",
+        "kind": "screenshot",
+        "sha256": "e670a177c8825f1845f2813fb106e9510e0dc6bcb8c685f455d52ce5d21d941f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-094/attempt-01/02-no-show-result.png",
+        "kind": "screenshot",
+        "sha256": "2f194535fd3128f821c4bd4a5ecca43d92e6be32df1610ec60027e14ce91dc6b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-094/attempt-01/03-no-show-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "d16a0a49106c610df5eda8ff3ba46a634b27f6580bd894496b8d1a1c0e100d66"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-094/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d2e27621eaae616352f5c2d77019726a5b7ce3287089c05f8c63ea3146e8e184"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-094/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Past Nov16 08:00 Scheduled appointment251 changed to No Show, which persisted after reload. No confirmation was requested by the observed workflow. History records Appointment transition, frontdesk.demo Nov30 3:42PM, Status Scheduled → No Show.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Past Scheduled appointment changed to No Show via offered front-desk action and persisted after reload.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 251,
+      "patient": "Jamie Alder",
+      "patient_id": 101,
+      "provider": "Dr. Alex Morgan",
+      "start": "2026-11-16T08:00:00-06:00",
+      "app_observed_date": "2026-11-30",
+      "prior_status": "Scheduled",
+      "documented_policy": "docs/workflows.md line40: cancellation/no-show branches apply to specified early states; actual UI offers No Show for this past Scheduled record."
+    }
   },
   {
     "test_id": "AF3-095",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:42:59.272Z",
+    "ended_at": "2026-11-30T21:48:07.837Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "No valid Cancelled fixture bound; thus unavailable/denied Roomed or Complete transition from Cancelled could not be evaluated.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-095/attempt-01/08-c-status-applied.png",
+          "evidence/20261130T2135Z/AF3-095/attempt-01/10-keyboard-filter.png",
+          "evidence/20261130T2135Z/AF3-095/attempt-01/11-next-existing-status.png",
+          "evidence/20261130T2135Z/AF3-095/attempt-01/12-status-four.png",
+          "evidence/20261130T2135Z/AF3-095/attempt-01/13-cancelled-search.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No Cancelled appointment was mutated or observed becoming active; cannot infer protection from missing fixture or empty search result.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-095/attempt-01/13-cancelled-search.png",
+          "evidence/20261130T2135Z/AF3-095/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/01-list-before-filter.png",
+        "kind": "screenshot",
+        "sha256": "0706567469fc5d74f40ee313c842886a510ab45ad381601e5ebc3eaa6ef8874e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/02-status-options.png",
+        "kind": "screenshot",
+        "sha256": "30679002e35006cfe47f1e1de2f919fe0d5813dbe91205fbc16022021a4120ef"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/03-selected-filter.png",
+        "kind": "screenshot",
+        "sha256": "e9bf46f1d70edbd9831734310412fe5d15e55a7805396a8c97c64433926fc8eb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/04-cancelled-selected.png",
+        "kind": "screenshot",
+        "sha256": "f6e5840928e10a37272020343c06b92a3c07172d041af362736950701e7024cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/05-cancelled-filter-verified.png",
+        "kind": "screenshot",
+        "sha256": "750c315c943614f765101f0471446535ba15d6d2cd5d0a7be7706907e7396a31"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/06-status-option-three.png",
+        "kind": "screenshot",
+        "sha256": "750c315c943614f765101f0471446535ba15d6d2cd5d0a7be7706907e7396a31"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/07-filter-applied.png",
+        "kind": "screenshot",
+        "sha256": "fcbfea3674c3b56bc9252a90371d7089083639068bb1d2f80885ecba2faa62bb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/08-c-status-applied.png",
+        "kind": "screenshot",
+        "sha256": "960b826871e0e9a90842f18ca6b4944ff7a2e143cf2cf7c23a0a65474f793021"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/09-next-c-status.png",
+        "kind": "screenshot",
+        "sha256": "c6c7902b8282c5ecada3ea2fc17ff960d0b33528b8e67a4a9e922f7948877707"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/10-keyboard-filter.png",
+        "kind": "screenshot",
+        "sha256": "fcbfea3674c3b56bc9252a90371d7089083639068bb1d2f80885ecba2faa62bb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/11-next-existing-status.png",
+        "kind": "screenshot",
+        "sha256": "5e8d1c70ccd23e073264dccfb9aefbdb6a7b4b849aef2484743531956978feb4"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/12-status-four.png",
+        "kind": "screenshot",
+        "sha256": "5e8d1c70ccd23e073264dccfb9aefbdb6a7b4b849aef2484743531956978feb4"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/13-cancelled-search.png",
+        "kind": "screenshot",
+        "sha256": "99ffc70775fb57472c828a029afbe12ddee6fc28172fbeefd62f50e737ca2e8c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-095/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9e8fcffc9c28c5ecff5aa909bcad92e61c77cc598431c6b558693921256dfb85"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-095/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "No valid Cancelled fixture bound; thus unavailable/denied Roomed or Complete transition from Cancelled could not be evaluated. No Cancelled appointment was mutated or observed becoming active; cannot infer protection from missing fixture or empty search result.",
+    "status": "BLOCKED",
+    "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+    "reason": "Could not bind a verified Cancelled appointment through available front-desk UI; creation remains affected by AF3-091 native-confirm blocker. Invalid transition criteria were not exercised.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "required": "Cancelled appointment",
+      "bound_appointment": null,
+      "setup_observations": "Status control traversals selected Checked Out, In Progress and Scheduled, but no Cancelled fixture was exposed; All statuses/providers/departments search Cancelled returned0. Search field coverage is not verified, so this is not proof of global absence. Independently verified appointment310 remains Scheduled after prior interruption.",
+      "upstream_reference": "AF3-091 native cancellation confirmation handling timed out; recovery report verifies Scheduled state and no alternate lifecycle edit field.",
+      "limitations": "Some native select attempts did not change selection; all actual calls retained. No guessed status-action URL, no hidden-state request, no actual invalid transition attempted."
+    }
   },
   {
     "test_id": "AF3-096",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:48:42.521Z",
+    "ended_at": "2026-11-30T21:49:27.312Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "No Completed precondition fixture located; did not attempt Checked Out on a Scheduled/In Progress or already Checked Out record.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
+          "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Earlier clinical completion history could not be checked through a checkout transition without a Completed fixture.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
+          "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
+        "kind": "screenshot",
+        "sha256": "b8a8df129a0f1d78093512ce84b71001960ceb201e23c75f539d17006fbcf15e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png",
+        "kind": "screenshot",
+        "sha256": "4fc2ef8e19338f2b58fcfd2b5854fea61627c7b8901ea7e108335d078076a8bc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "57276229ff1222293b40d60e3432eeca189aae499ea92c78b5248793d1b72592"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-096/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "No Completed precondition fixture located; did not attempt Checked Out on a Scheduled/In Progress or already Checked Out record. Earlier clinical completion history could not be checked through a checkout transition without a Completed fixture.",
+    "status": "BLOCKED",
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "No Completed appointment with required checkout history/details was bound in current front-desk scope; Completed search returned0 while In Progress positive control returned matching appointments.",
+    "failure_attribution": "DATA",
+    "fixture_bindings": {
+      "required": "Completed appointment with required checkout details",
+      "bound_appointment": null,
+      "scope": "Front Desk schedule list, All statuses/providers/departments",
+      "observations": "Completed text search returned zero; In Progress text search returned actual In Progress appointments, supporting that status text participates in search.",
+      "recovery": "Provide or create a valid Completed appointment through full supported clinical workflow; preserve completion history, then resume this blocked case. Existing Checked Out appointments cannot substitute.",
+      "limitations": "Read-only fixture search, not checkout execution. No app-source inference and no database-wide absence claim."
+    }
   },
   {
     "test_id": "AF3-097",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:49:59.409Z",
+    "ended_at": "2026-11-30T21:56:07.296Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Admin created type17 with Duration25 and verified saved type/list. As Front Desk selected that type on new schedule; Duration remained untouched default30. Appointment311 saved and reloaded with the same type and Duration30, not expected25.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-097/attempt-01/09-correct-duration.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/10-type-saved.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/11-type-list-after.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/12-frontdesk-new-form.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/13-type-selected-default.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/16-booking-presave-default30.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/17-booked-duration30.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/18-reloaded-duration30.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "All eight unrelated appointment types retained their original defaults, including Laboratory15, New Patient45, AnnualPhysical45 and other types30, comparing full type lists before/after.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-097/attempt-01/04-type-duration-baseline.png",
+          "evidence/20261130T2135Z/AF3-097/attempt-01/11-type-list-after.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/01-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "0f8f65cb745feee5ba8d95b86a35fab6246410b6ca1a36f8375bb2333f2a95da"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/02-admin-session.png",
+        "kind": "screenshot",
+        "sha256": "add246561d60d91aca41c1555ef5824309881b98f36fe9c85bbb031679c68b67"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/03-admin-settings.png",
+        "kind": "screenshot",
+        "sha256": "04425dd3bfa8cd34a5047214eb5b62db923ac7927b3ec652dee0e4c2abd8e451"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/04-type-duration-baseline.png",
+        "kind": "screenshot",
+        "sha256": "0c163c4c9d9ed6604654b7f5e2e991f51ab931858b230621c6fd2dc97566a6df"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/05-new-type-form.png",
+        "kind": "screenshot",
+        "sha256": "38650ff10ac0f49cb99ee1eee9203b51ddb9a5538710f64af7d8425431bababb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/06-type-presave.png",
+        "kind": "screenshot",
+        "sha256": "49840ada6d6f4b35d7cc98307523d4e40cc565da05f8354fe3b58ec2f7127f21"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/07-type-corrected-presave.png",
+        "kind": "screenshot",
+        "sha256": "0935d195f1106f83456287b8f72af2c9f103da3e6a9dd110a4d1d4cb9f210f46"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/08-duration-blurred.png",
+        "kind": "screenshot",
+        "sha256": "883faed61de618c3ea1ed7f4a70da8a6fe59b14ad3673887899257ced4f4aaf0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/09-correct-duration.png",
+        "kind": "screenshot",
+        "sha256": "72bd9a99c90c07bc063bb5756ef571e720504f836db2dc3efb67bcd8d1b5ce22"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/10-type-saved.png",
+        "kind": "screenshot",
+        "sha256": "d24943b0efeaa2ea02fa52499b564e4337928a5d37f81297bd20d871ba0e65e7"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/11-type-list-after.png",
+        "kind": "screenshot",
+        "sha256": "bb2be6748095b236e0fa0411e75c322c9fc8564f611f3fbb456fe1d1049dddba"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/12-frontdesk-new-form.png",
+        "kind": "screenshot",
+        "sha256": "d98cf539e3036c3ca7a040f56c97ea3a00024089ba52209973fe91f311154074"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/13-type-selected-default.png",
+        "kind": "screenshot",
+        "sha256": "5f529893e57eee77d131ae856e4a3cf6717e4b29f42411643eb8dd605ea1b3e1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/14-booking-fields.png",
+        "kind": "screenshot",
+        "sha256": "e9564df75c3293bd0983ba2291406b2d234d8a6f0f80092f2fba9db539a9922a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/15-patient-match.png",
+        "kind": "screenshot",
+        "sha256": "286a9b781511af043f3e6418479e359d61bda9bb1d3e9b7c54abba162f1af42f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/16-booking-presave-default30.png",
+        "kind": "screenshot",
+        "sha256": "6213bdd7fb980e65d80eed151daf226abdb3188eae0afb1da7b111d28e63a43f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/17-booked-duration30.png",
+        "kind": "screenshot",
+        "sha256": "dfd581a33daf13668ae95c59e60cf8060fd782e824120a049ce5ca277cb8de08"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/18-reloaded-duration30.png",
+        "kind": "screenshot",
+        "sha256": "413183237c4cfd05f03b61f91955b724a8d9065d6eed879d6bd3599fa4f71753"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-097/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "026851f444135b287a887482fc61eab686e0915c16a899d12c0ba0ff1bd950f2"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-097/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Admin created type17 with Duration25 and verified saved type/list. As Front Desk selected that type on new schedule; Duration remained untouched default30. Appointment311 saved and reloaded with the same type and Duration30, not expected25. All eight unrelated appointment types retained their original defaults, including Laboratory15, New Patient45, AnnualPhysical45 and other types30, comparing full type lists before/after.",
+    "status": "FAIL",
+    "reason_code": "ACCEPTANCE_CRITERION_VIOLATED",
+    "reason": "Admin-configured 25-minute appointment type did not change front-desk default30; saved appointment also retained30.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_type_id": 17,
+      "appointment_type": "AF3_20261130T2135Z_AF3-097",
+      "configured_minutes": 25,
+      "appointment_id": 311,
+      "patient_id": 201,
+      "patient": "Iteration Check",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "start": "2026-12-04T09:00:00-06:00",
+      "saved_duration": 30,
+      "namespace": "AF3_20261130T2135Z_AF3-097",
+      "setup_note": "During initial admin form entry Ctrl+A/double-click did not clear existing30; screenshots show appended values. Corrected using backspaces and verified exact25 BEFORE single save. No incorrect type duration was submitted.",
+      "unrelated_before_after": {
+        "Established Patient Visit": 30,
+        "Urgent Visit": 30,
+        "Procedure Visit": 30,
+        "Laboratory Visit": 15,
+        "Telehealth": 30,
+        "New Patient Visit": 45,
+        "Annual Physical": 45,
+        "Follow-up": 30
+      }
+    }
   },
   {
     "test_id": "AF3-098",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T21:56:30.999Z",
+    "ended_at": "2026-11-30T21:58:47.201Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Saved and reloaded waitlist 11 retains Iteration Check, Dr. Maya Sterling, dates December 7–9 2026 and the unique synthetic reason.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-098/attempt-01/04-waitlist-presave.png",
+          "evidence/20261130T2135Z/AF3-098/attempt-01/05-waitlist-saved.png",
+          "evidence/20261130T2135Z/AF3-098/attempt-01/06-waitlist-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The waitlist list shows the new Waiting entry with the saved provider, dates and reason; six records are listed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-098/attempt-01/07-waitlist-listed.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/01-waitlist-before.png",
+        "kind": "screenshot",
+        "sha256": "4e71996cf5078b269a94b2eb9ee1d3c35dd06c035e0d3fc894f177a7f0a54f78"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/02-waitlist-form.png",
+        "kind": "screenshot",
+        "sha256": "e5a796182e45dfcffec489c16fa63590bf466afda7647cf8859d6e016d38837b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/03-waitlist-values.png",
+        "kind": "screenshot",
+        "sha256": "6da5915b604e080bca0aba55fbadaef3146247da35e6e8a6e886501b8c11abe5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/04-waitlist-presave.png",
+        "kind": "screenshot",
+        "sha256": "99905b47b3326ddc85853714dd78838b9e159148db9f5c8b099e49ec1a4ee52d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/05-waitlist-saved.png",
+        "kind": "screenshot",
+        "sha256": "63ba9564da1631c2a52566a30256cccda002d5790a92d9772028abdea5d19b91"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/06-waitlist-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "1717a40caf3787c51d180bcd3cb5d4b81d6859563f85caa133a772e9404fc095"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/07-waitlist-listed.png",
+        "kind": "screenshot",
+        "sha256": "ea96d643c7394b97fd91d2e98e4ab41e25ac886884b6f03bd35f09cd37cf2e6b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-098/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "2cb2a9a6793f77c3f123157011419ee00b9e9eb3279d3fd562c4ba62d3962c4b"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-098/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Saved and reloaded waitlist 11 retains Iteration Check, Dr. Maya Sterling, dates December 7–9 2026 and the unique synthetic reason. The waitlist list shows the new Waiting entry with the saved provider, dates and reason; six records are listed.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Waitlist preferences persist after reload and the new entry appears in the list.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "waitlist_id": 11,
+      "patient_id": 201,
+      "provider": "Dr. Maya Sterling",
+      "earliest": "2026-12-07",
+      "latest": "2026-12-09",
+      "reason": "AF3_20261130T2135Z_AF3-098 synthetic waitlist preference"
+    }
   },
   {
     "test_id": "AF3-099",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:02:51.896Z",
+    "ended_at": "2026-11-30T22:04:55.807Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Waiting entry exposes only Find & book slot. Activating it immediately creates appointment 312 and marks the entry Booked without opening available matches or offering a matching slot before commitment. A correct automatically booked slot does not establish the frozen offered-slot criterion.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-099/attempt-01/03-waitlist-detail.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/05-matching-day-availability.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/06-before-match-action.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/07-match-action-result.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/08-generated-appointment.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "The generated slot is Dr. Maya Sterling on December 7 at 08:00 within the requested December 7–9 interval. The available Alex Morgan same-day slot is not presented as matching this provider preference. No matches preview is provided.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-099/attempt-01/05-matching-day-availability.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/07-match-action-result.png",
+          "evidence/20261130T2135Z/AF3-099/attempt-01/08-generated-appointment.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/01-waitlist-preferences.png",
+        "kind": "screenshot",
+        "sha256": "8bb5c535279292c1693815a80a980fa7b0753576d9b80176b8eb60ccc084565c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/02-waitlist-detail.png",
+        "kind": "screenshot",
+        "sha256": "8bb5c535279292c1693815a80a980fa7b0753576d9b80176b8eb60ccc084565c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/03-waitlist-detail.png",
+        "kind": "screenshot",
+        "sha256": "6735035bae665d68c021268f13f4ef142db38f95181517e06a12d488b7695958"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/04-calendar-before.png",
+        "kind": "screenshot",
+        "sha256": "1d613bd558e4139a619152cef898db68e04657c4b155421acc64c8c659541db4"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/05-matching-day-availability.png",
+        "kind": "screenshot",
+        "sha256": "dba9a5123026853353142d7b8abedd3af0eafd7a68b52a4bd41c0367bc88a777"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/06-before-match-action.png",
+        "kind": "screenshot",
+        "sha256": "7cca8f5a792f6f887d8e27d04f4d425cc2fd8266d2a3ca79f2dadecbd170028a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/07-match-action-result.png",
+        "kind": "screenshot",
+        "sha256": "9577d9d325c1e2284e949993169c982e5654c57435b8c64ba6f3151b461b163d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/08-generated-appointment.png",
+        "kind": "screenshot",
+        "sha256": "0cf18da77f228f8322d890638bdfab79cbdc15f33a4b7fa547bfd469f9e32053"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-099/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "8f588d951e3147e64676a52521b48b5c85e2459ff2a6871a81230616350447b3"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-099/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Waiting entry exposes only Find & book slot. Activating it immediately creates appointment 312 and marks the entry Booked without opening available matches or offering a matching slot before commitment. A correct automatically booked slot does not establish the frozen offered-slot criterion. The generated slot is Dr. Maya Sterling on December 7 at 08:00 within the requested December 7–9 interval. The available Alex Morgan same-day slot is not presented as matching this provider preference. No matches preview is provided.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "The available matching action immediately books a slot; no available-slot match is offered for review before booking.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "waitlist_id": 11,
+      "patient_id": 201,
+      "provider": "Dr. Maya Sterling",
+      "date_range": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "matching_slot": "2026-12-07 08:00 Dr. Maya Sterling",
+      "outside_preference_slot": "2026-12-07 08:00 Dr. Alex Morgan (wrong provider)",
+      "generated_appointment_id": 312,
+      "fixture_reuse": "Waitlist 11 independently verified Waiting with no appointment. December 7 all-provider calendar had zero appointments; provider work hours were previously UI-verified in AF3-087."
+    }
   },
   {
     "test_id": "AF3-100",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:05:15.946Z",
+    "ended_at": "2026-11-30T22:09:32.458Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Before activation the UI states notification is recorded as a simulated task. The action creates task 229 titled Simulated waitlist booking notification, category Notification, with no real-delivery claim.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-100/attempt-01/08-notification-before.png",
+          "evidence/20261130T2135Z/AF3-100/attempt-01/09-notification-result.png",
+          "evidence/20261130T2135Z/AF3-100/attempt-01/13-current-notification-task.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "After trigger and reload, waitlist 12 records Find & book slot with appointment 313 at 4:07 PM. The corresponding notification record 229 persists with status Open, related URL /records/schedule/313/ and creation time 4:07 PM. Notification status is in the separate task; waitlist history itself records booking only, and neither surface implies real delivery.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-100/attempt-01/10-reloaded-history.png",
+          "evidence/20261130T2135Z/AF3-100/attempt-01/11-notification-task-list.png",
+          "evidence/20261130T2135Z/AF3-100/attempt-01/13-current-notification-task.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/01-waitlist-before.png",
+        "kind": "screenshot",
+        "sha256": "fe453c356a72e9cfef90e27c354e43a80d90cd65af3d402066363b4e91d3bf9b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/02-new-form.png",
+        "kind": "screenshot",
+        "sha256": "221f202c37c7ac3d4320a3f455222aee0ff2bb3f6507740cb40a6bf3eaa20bbb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/03-form-values.png",
+        "kind": "screenshot",
+        "sha256": "be1285454bba8755cc631e571381932fb15e72beadf1bf4e16663f41f15698f3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/04-presave.png",
+        "kind": "screenshot",
+        "sha256": "fcd9a70d999f433948a48a89832dc74a9d54d7b003374017afd9dc155ef69549"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/05-waiting-created.png",
+        "kind": "screenshot",
+        "sha256": "eb5a04b914842eb8c5a4cf94afba0ede1ffdcb2f59e6094b75a41e28182ca5bf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/06-calendar-before.png",
+        "kind": "screenshot",
+        "sha256": "04845a19e2b68c7c65da6ea933dc449e844ae1dc3d84eef6f539406ddcbdc616"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/07-open-slot-before.png",
+        "kind": "screenshot",
+        "sha256": "15d18afc693b8848ac2625033a5b1537c4c389deb6fa390439bf375c5c4ee23e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/08-notification-before.png",
+        "kind": "screenshot",
+        "sha256": "035fb9ceb151a0a304a09a21dc191c4e186f0412d4fd9eed83cc737e226d7cbe"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/09-notification-result.png",
+        "kind": "screenshot",
+        "sha256": "5d4cca0529f73c93bb0feacd3ccf312d5aaecb7bafd5e89334a8461eeb86eefb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/10-reloaded-history.png",
+        "kind": "screenshot",
+        "sha256": "01ea169ee1f7f388388dbb6b5d08d89bf9acaa8170e20ad8a078bb15db38327a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/11-notification-task-list.png",
+        "kind": "screenshot",
+        "sha256": "c84e391a2f38d8faec9c5f567671cedfbb3dc5086941ccb11a5619fd61360dba"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/12-notification-task-detail.png",
+        "kind": "screenshot",
+        "sha256": "92e3396fa2288a83c6f9f78dd2976d93d6d21f77954933bfcc8fae2ced53df40"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/13-current-notification-task.png",
+        "kind": "screenshot",
+        "sha256": "9a4cbaa771e0aeba3d3000900d4dc2225ddf1cce5afdade3327945f5e70161ea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-100/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "8a5af4516424125f01429d52a9e84fae612ba6e39e1178e3285cf87cb9c1fe2d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-100/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Before activation the UI states notification is recorded as a simulated task. The action creates task 229 titled Simulated waitlist booking notification, category Notification, with no real-delivery claim. After trigger and reload, waitlist 12 records Find & book slot with appointment 313 at 4:07 PM. The corresponding notification record 229 persists with status Open, related URL /records/schedule/313/ and creation time 4:07 PM. Notification status is in the separate task; waitlist history itself records booking only, and neither surface implies real delivery.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "The combined waitlist action creates an explicitly simulated notification task with Open status and the matching appointment reference.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "waitlist_id": 12,
+      "patient_id": 201,
+      "provider": "Dr. Alex Morgan",
+      "date_range": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "appointment_id": 313,
+      "notification_task_id": 229,
+      "trigger": "Find & book slot combines booking and simulated notification; no separate notification button is present."
+    }
   },
   {
     "test_id": "AF3-101",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:09:59.468Z",
+    "ended_at": "2026-11-30T22:10:44.770Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required Notified entry with free matching slot is unavailable. Existing combined-action bookings do not substitute for the frozen precondition; measured booking step was not executed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-101/attempt-01/01-all-waitlist-states.png",
+          "evidence/20261130T2135Z/AF3-101/attempt-01/02-waiting-actions.png",
+          "evidence/20261130T2135Z/AF3-101/attempt-01/03-edit-no-status-field.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No compliant fixture was bound, so post-booking resolution was not assessed in this test. Read-only Edit inspection was cancelled without saving.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-101/attempt-01/01-all-waitlist-states.png",
+          "evidence/20261130T2135Z/AF3-101/attempt-01/02-waiting-actions.png",
+          "evidence/20261130T2135Z/AF3-101/attempt-01/03-edit-no-status-field.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-101/attempt-01/01-all-waitlist-states.png",
+        "kind": "screenshot",
+        "sha256": "2973635bce11eac3c3bb192c33dc47f95bd842fa37a8bdb8bea4cd50c9a40b83"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-101/attempt-01/02-waiting-actions.png",
+        "kind": "screenshot",
+        "sha256": "271a842bf20ec3328978e69fd4eb75296e18814fb7e7ec263c1fda8a84fbaf54"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-101/attempt-01/03-edit-no-status-field.png",
+        "kind": "screenshot",
+        "sha256": "5213254773e7266658684857794d2c0b2ceafeb510bc85b7590a8ab1b0a777bb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-101/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e3b0d75837c28b946c116161e65e924caa9fddbbf0a0c4941744e99bb0211e4e"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-101/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Required Notified entry with free matching slot is unavailable. Existing combined-action bookings do not substitute for the frozen precondition; measured booking step was not executed. No compliant fixture was bound, so post-booking resolution was not assessed in this test. Read-only Edit inspection was cancelled without saving.",
+    "status": "BLOCKED",
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "No Notified yet-unbooked waitlist entry can be bound. All seven entries are Waiting or Booked; the available action combines notification with immediate booking and edit has no status field.",
+    "failure_attribution": "DATA",
+    "fixture_bindings": {
+      "inspected_waitlist_id": 10,
+      "existing_records": "7 total: 5 Waiting, 2 Booked; no Notified record",
+      "required_fixture": null,
+      "recovery_condition": "Provide a UI-verifiable Notified unbooked entry with a free matching slot, or an authorized UI path that creates it; preserve this blocked attempt."
+    }
   },
   {
     "test_id": "AF3-102",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:11:03.297Z",
+    "ended_at": "2026-11-30T22:11:58.330Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Explicit Apply is visible and clickable. After changing date to December 7, activating Apply navigates to /schedule/?date=2026-12-07&view=day&provider=&department=. Date change also auto-submits with JavaScript enabled.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-102/attempt-01/01-before-date-change.png",
+          "evidence/20261130T2135Z/AF3-102/attempt-01/02-date-selected.png",
+          "evidence/20261130T2135Z/AF3-102/attempt-01/03-apply-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Rendered heading is Monday December 7 2026, control is 12/07/2026, and two appointments appear under Alex Morgan and Maya Sterling, consistent with All providers and All departments. JavaScript-disabled behavior is separately UNVERIFIED as allowed by this criterion.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-102/attempt-01/03-apply-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-102/attempt-01/01-before-date-change.png",
+        "kind": "screenshot",
+        "sha256": "e65aa7bcacc9a6f311fa30f7b80876cb9b935df024a5524406bc3f40c678ac08"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-102/attempt-01/02-date-selected.png",
+        "kind": "screenshot",
+        "sha256": "ced100b7c0307e8ff1000f441cabef6c6439ab4a8d09093fbb2ff19476ecaea6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-102/attempt-01/03-apply-result.png",
+        "kind": "screenshot",
+        "sha256": "4e198a180bb12b784556892146f80ab6eee6ce858e363b4fd4ee4b7dd7b604d2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-102/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f750a6f81198e042b1b5d5c61eddaa2f2d1a4f68e4207bc2c461f0edbba011e2"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-102/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Explicit Apply is visible and clickable. After changing date to December 7, activating Apply navigates to /schedule/?date=2026-12-07&view=day&provider=&department=. Date change also auto-submits with JavaScript enabled. Rendered heading is Monday December 7 2026, control is 12/07/2026, and two appointments appear under Alex Morgan and Maya Sterling, consistent with All providers and All departments. JavaScript-disabled behavior is separately UNVERIFIED as allowed by this criterion.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "The explicit Apply control submits selected date and filters; resulting heading and calendar agree.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "role": "frontdesk",
+      "initial_date": "2026-11-30",
+      "selected_date": "2026-12-07",
+      "filters": "Day/provider view; All providers; All departments",
+      "javascript_disabled_behavior": "UNVERIFIED. No JavaScript disabling or script injection was performed."
+    }
   },
   {
     "test_id": "AF3-103",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:12:15.490Z",
+    "ended_at": "2026-11-30T22:13:29.191Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Verified appointment 306 is Arrived for Avery AF3 20261128 AF3-039. Starting check-in displays that name and five checkboxes, but neither MRN nor DOB is shown anywhere in the fully visible check-in page, including after selecting Identity.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-103/attempt-01/01-arrived-appointment.png",
+          "evidence/20261130T2135Z/AF3-103/attempt-01/02-identity-step-before.png",
+          "evidence/20261130T2135Z/AF3-103/attempt-01/03-identity-confirmed.png",
+          "evidence/20261130T2135Z/AF3-103/attempt-01/04-identity-save-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Selecting Identity is visibly reflected by its checked box and remains checked in the validation response. Saving only this step is rejected with Complete all five required check-in steps. This criterion is satisfied for visible step feedback only; persisted partial progress is not claimed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-103/attempt-01/03-identity-confirmed.png",
+          "evidence/20261130T2135Z/AF3-103/attempt-01/04-identity-save-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-103/attempt-01/01-arrived-appointment.png",
+        "kind": "screenshot",
+        "sha256": "b50f5640b53d0b25ab675bb9601bf601ac3b7581945a991af30cd2dd32488dcb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-103/attempt-01/02-identity-step-before.png",
+        "kind": "screenshot",
+        "sha256": "1cf32cb505fb54dbf0301527ccedc72a5c55283b56669cb08e68c60757ccfabc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-103/attempt-01/03-identity-confirmed.png",
+        "kind": "screenshot",
+        "sha256": "72e4a14dc433c82fae6c7b6005c71002f875d6fc9f6840966912ded04e124f31"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-103/attempt-01/04-identity-save-result.png",
+        "kind": "screenshot",
+        "sha256": "9a8e677a8d55bf91274f36a3ab371423297833815dd25387326bbb930a384449"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-103/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "02b44735156926b44f620fe52adab9030e0f8d772cdd8b9e320d93bbecd18cbc"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-103/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Verified appointment 306 is Arrived for Avery AF3 20261128 AF3-039. Starting check-in displays that name and five checkboxes, but neither MRN nor DOB is shown anywhere in the fully visible check-in page, including after selecting Identity. Selecting Identity is visibly reflected by its checked box and remains checked in the validation response. Saving only this step is rejected with Complete all five required check-in steps. This criterion is satisfied for visible step feedback only; persisted partial progress is not claimed.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "Check-in identity surface shows the patient's name but omits MRN and DOB required for identification.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "name": "Avery AF3 20261128 AF3-039",
+      "mrn": "AF-2AFE27F93C",
+      "dob": "1988-04-12",
+      "state_before": "Arrived",
+      "state_after": "Arrived; partial identity submission rejected"
+    }
   },
   {
     "test_id": "AF3-104",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T22:13:50.646Z",
+    "ended_at": "2026-11-30T22:16:19.913Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Although the patient's phone is editable in demographics, the check-in form has only checkboxes and Copay, with no phone field or demographics edit link. Clicking Demographics only checks its box. The requested during-check-in correction cannot be entered; opening patient demographics afterwards shows the unchanged phone 202-555-0145.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-104/attempt-01/01-arrived-before.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/04-patient-chart.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/05-editable-phone.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/06-checkin-demographics-before.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/07-demographics-selected.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/09-demographics-after.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "VIOLATED",
+        "observation": "Saving the Demographics step alone is rejected with Complete all five required check-in steps. The box is checked in the response, but successful demographic step completion is not saved or shown.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-104/attempt-01/07-demographics-selected.png",
+          "evidence/20261130T2135Z/AF3-104/attempt-01/08-step-save-rejected.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/01-arrived-before.png",
+        "kind": "screenshot",
+        "sha256": "464e6effcba5221a1220ceb2182986e86dd1c0b2f4f3d0ea67bb478bc02205c8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/02-patient-search.png",
+        "kind": "screenshot",
+        "sha256": "cc7a3aa91088ed6ce4a725099af02b628a62f4bcce886238152112eacda6dd62"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/03-patient-result.png",
+        "kind": "screenshot",
+        "sha256": "525a608bcd619fe0713863d64359f07fe4a40b89883368fe082ee1e9d78e8f6c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/04-patient-chart.png",
+        "kind": "screenshot",
+        "sha256": "6d20151c6b5a7932ee14cd14f2835dd25d02ebc84489188bbe27e9ab590cad44"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/05-editable-phone.png",
+        "kind": "screenshot",
+        "sha256": "4ea00ed798722f8a5596773cdd4e56784a074c78f7e8c22c347149167e476200"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/06-checkin-demographics-before.png",
+        "kind": "screenshot",
+        "sha256": "9f87c6f2eeff77f24ee038f5c6081631fb1e9f67f89acde7d5278bb3e7f8b8e1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/07-demographics-selected.png",
+        "kind": "screenshot",
+        "sha256": "7f37222b3ce8b80459081cf1378fcfe30a6b49b6b3f4bb192e27fdb7e24a9269"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/08-step-save-rejected.png",
+        "kind": "screenshot",
+        "sha256": "73ce33382ec86ce40c499a870f32d886a4481e8e597cdb172d6923a8cc875e2d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/09-demographics-after.png",
+        "kind": "screenshot",
+        "sha256": "42f9ce6de3909e10c0b95c65760d1d75c9a4812d7c8aae76ae40174db25f855c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-104/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b21fd0c660f0a44a6d7ef959ecdd7257565c98223538f0e2f2e9314a136188ba"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-104/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Although the patient's phone is editable in demographics, the check-in form has only checkboxes and Copay, with no phone field or demographics edit link. Clicking Demographics only checks its box. The requested during-check-in correction cannot be entered; opening patient demographics afterwards shows the unchanged phone 202-555-0145. Saving the Demographics step alone is rejected with Complete all five required check-in steps. The box is checked in the response, but successful demographic step completion is not saved or shown.",
+    "status": "FAIL",
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "Check-in provides only a Demographics checkbox, with no phone editor or demographics navigation; a phone correction cannot be made during this step.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "mrn": "AF-2AFE27F93C",
+      "state_before": "Arrived",
+      "phone_before": "202-555-0145",
+      "intended_phone": "202-555-0104",
+      "phone_after": "202-555-0145",
+      "fixture_verification": "Patient demographics edit exposes the enabled phone field. It was inspected but not changed outside check-in."
+    }
   },
   {
     "test_id": "AF3-105",

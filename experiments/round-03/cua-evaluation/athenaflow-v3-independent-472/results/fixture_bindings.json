@@ -799,5 +799,234 @@
       "application_mutation_outcome": "UNKNOWN; confirm acceptance timed out; no post-action screenshot available",
       "recovery": "Manual Cancel requested to preserve state if dialog still pending; do not assume cancellation succeeded or failed."
     }
+  },
+  "batch_006_completed": {
+    "AF3-085": {
+      "date": "2026-11-16",
+      "provider": "Dr. Alex Morgan",
+      "first_schedule_id": 251,
+      "second_schedule_id": 252,
+      "first_patient": "Jamie Alder",
+      "second_patient": "Lucas Alder",
+      "role": "frontdesk",
+      "reuse": "Seeded adjacent08:00 and08:30 records independently reverified in current day/provider view"
+    },
+    "AF3-086": {
+      "date": "2026-11-30",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "base_schedule_id": 307,
+      "base_patient_id": 202,
+      "base_time": "10:00-10:30",
+      "attempt_patient_id": 201,
+      "attempt_time": "10:15-10:45",
+      "role": "frontdesk",
+      "scheduling_rule": "docs/workflows.md states overlaps and out-of-hours produce errors; no explicit overbooking exception recorded",
+      "setup": "Created fresh future base307 via normal UI, then verified before measured overlap submission."
+    },
+    "AF3-087": {
+      "date": "2026-11-30",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "base_schedule_id": 307,
+      "new_schedule_id": 308,
+      "new_patient_id": 201,
+      "base_time": "10:00-10:30",
+      "new_time": "10:30-11:00",
+      "acting_role": "frontdesk",
+      "setup_roles": [
+        "manager",
+        "admin"
+      ],
+      "availability": "Read-only admin provider directory showsAlexactive,start8,end17;docs/workflows.md saysweekdayhours. Manager administration denied; no config mutation.",
+      "reuse": "Base307 reverified underfrontdesk before measured attempt and together with308 in reopened calendar; no reliance on AF3-086 verdict"
+    },
+    "AF3-088": {
+      "date": "2026-11-30",
+      "time": "12:00-12:30",
+      "schedule_ids": [
+        309,
+        310
+      ],
+      "patient_ids": [
+        201,
+        202
+      ],
+      "providers": [
+        "Dr. Alex Morgan",
+        "Dr. Maya Sterling"
+      ],
+      "departments": [
+        "Family Medicine",
+        "Internal Medicine"
+      ],
+      "role": "frontdesk",
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
+    },
+    "AF3-089": {
+      "date": "2026-11-30",
+      "time": "18:00-18:30",
+      "provider": "Dr. Alex Morgan",
+      "patient_id": 201,
+      "role": "frontdesk",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
+      "before_after_count": [
+        6,
+        6
+      ],
+      "marker": "AF3_20261130T0830Z_AF3-089"
+    },
+    "AF3-090": {
+      "appointment_id": 310,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "old_start": "2026-11-30T12:00:00-06:00",
+      "new_start": "2026-12-03T15:00:00-06:00",
+      "duration_minutes": 30,
+      "reuse": "Independently verified Scheduled future appointment before mutation; original AF3-088 reason retained.",
+      "connection_observation": "After continuation, initial screenshots remained stale across scroll calls; sidebar coordinate navigated Patients unexpectedly. Fresh navigation to observed record URL restored current screenshots; no verdict relies on stale captures 09-11."
+    },
+    "AF3-091": {
+      "appointment_id": 310,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-12-03T15:00:00-06:00",
+      "state_before": "Scheduled",
+      "reuse": "Independently reopened and verified cancellable Scheduled record with visible Cancelled next-step action.",
+      "intended_synthetic_cancellation_reason": "AF3_20261130T0830Z_AF3-091 synthetic cancellation test",
+      "reason_entered": false,
+      "application_mutation_outcome": "UNKNOWN; confirm acceptance timed out; no post-action screenshot available",
+      "recovery": "Manual Cancel requested to preserve state if dialog still pending; do not assume cancellation succeeded or failed."
+    },
+    "AF3-092": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-11-30T16:00:00-06:00",
+      "prior_status": "Scheduled",
+      "reuse": "Independently reopened and verified; prior AF3-077 marker retained."
+    },
+    "AF3-093": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-11-30T16:00:00-06:00",
+      "prior_status": "Confirmed",
+      "reuse": "Fresh reload independently verified Confirmed prerequisite before Arrived action."
+    },
+    "AF3-094": {
+      "appointment_id": 251,
+      "patient": "Jamie Alder",
+      "patient_id": 101,
+      "provider": "Dr. Alex Morgan",
+      "start": "2026-11-16T08:00:00-06:00",
+      "app_observed_date": "2026-11-30",
+      "prior_status": "Scheduled",
+      "documented_policy": "docs/workflows.md line40: cancellation/no-show branches apply to specified early states; actual UI offers No Show for this past Scheduled record."
+    },
+    "AF3-095": {
+      "required": "Cancelled appointment",
+      "bound_appointment": null,
+      "setup_observations": "Status control traversals selected Checked Out, In Progress and Scheduled, but no Cancelled fixture was exposed; All statuses/providers/departments search Cancelled returned0. Search field coverage is not verified, so this is not proof of global absence. Independently verified appointment310 remains Scheduled after prior interruption.",
+      "upstream_reference": "AF3-091 native cancellation confirmation handling timed out; recovery report verifies Scheduled state and no alternate lifecycle edit field.",
+      "limitations": "Some native select attempts did not change selection; all actual calls retained. No guessed status-action URL, no hidden-state request, no actual invalid transition attempted."
+    },
+    "AF3-096": {
+      "required": "Completed appointment with required checkout details",
+      "bound_appointment": null,
+      "scope": "Front Desk schedule list, All statuses/providers/departments",
+      "observations": "Completed text search returned zero; In Progress text search returned actual In Progress appointments, supporting that status text participates in search.",
+      "recovery": "Provide or create a valid Completed appointment through full supported clinical workflow; preserve completion history, then resume this blocked case. Existing Checked Out appointments cannot substitute.",
+      "limitations": "Read-only fixture search, not checkout execution. No app-source inference and no database-wide absence claim."
+    },
+    "AF3-097": {
+      "appointment_type_id": 17,
+      "appointment_type": "AF3_20261130T2135Z_AF3-097",
+      "configured_minutes": 25,
+      "appointment_id": 311,
+      "patient_id": 201,
+      "patient": "Iteration Check",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "start": "2026-12-04T09:00:00-06:00",
+      "saved_duration": 30,
+      "namespace": "AF3_20261130T2135Z_AF3-097",
+      "setup_note": "During initial admin form entry Ctrl+A/double-click did not clear existing30; screenshots show appended values. Corrected using backspaces and verified exact25 BEFORE single save. No incorrect type duration was submitted.",
+      "unrelated_before_after": {
+        "Established Patient Visit": 30,
+        "Urgent Visit": 30,
+        "Procedure Visit": 30,
+        "Laboratory Visit": 15,
+        "Telehealth": 30,
+        "New Patient Visit": 45,
+        "Annual Physical": 45,
+        "Follow-up": 30
+      }
+    },
+    "AF3-098": {
+      "waitlist_id": 11,
+      "patient_id": 201,
+      "provider": "Dr. Maya Sterling",
+      "earliest": "2026-12-07",
+      "latest": "2026-12-09",
+      "reason": "AF3_20261130T2135Z_AF3-098 synthetic waitlist preference"
+    },
+    "AF3-099": {
+      "waitlist_id": 11,
+      "patient_id": 201,
+      "provider": "Dr. Maya Sterling",
+      "date_range": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "matching_slot": "2026-12-07 08:00 Dr. Maya Sterling",
+      "outside_preference_slot": "2026-12-07 08:00 Dr. Alex Morgan (wrong provider)",
+      "generated_appointment_id": 312,
+      "fixture_reuse": "Waitlist 11 independently verified Waiting with no appointment. December 7 all-provider calendar had zero appointments; provider work hours were previously UI-verified in AF3-087."
+    },
+    "AF3-100": {
+      "waitlist_id": 12,
+      "patient_id": 201,
+      "provider": "Dr. Alex Morgan",
+      "date_range": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "appointment_id": 313,
+      "notification_task_id": 229,
+      "trigger": "Find & book slot combines booking and simulated notification; no separate notification button is present."
+    },
+    "AF3-101": {
+      "inspected_waitlist_id": 10,
+      "existing_records": "7 total: 5 Waiting, 2 Booked; no Notified record",
+      "required_fixture": null,
+      "recovery_condition": "Provide a UI-verifiable Notified unbooked entry with a free matching slot, or an authorized UI path that creates it; preserve this blocked attempt."
+    },
+    "AF3-102": {
+      "role": "frontdesk",
+      "initial_date": "2026-11-30",
+      "selected_date": "2026-12-07",
+      "filters": "Day/provider view; All providers; All departments",
+      "javascript_disabled_behavior": "UNVERIFIED. No JavaScript disabling or script injection was performed."
+    },
+    "AF3-103": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "name": "Avery AF3 20261128 AF3-039",
+      "mrn": "AF-2AFE27F93C",
+      "dob": "1988-04-12",
+      "state_before": "Arrived",
+      "state_after": "Arrived; partial identity submission rejected"
+    },
+    "AF3-104": {
+      "appointment_id": 306,
+      "patient_id": 202,
+      "mrn": "AF-2AFE27F93C",
+      "state_before": "Arrived",
+      "phone_before": "202-555-0145",
+      "intended_phone": "202-555-0104",
+      "phone_after": "202-555-0145",
+      "fixture_verification": "Patient demographics edit exposes the enabled phone field. It was inspected but not changed outside check-in."
+    }
   }
 }

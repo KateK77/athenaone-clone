@@ -107,7 +107,7 @@
   },
   {
     "batch": "batch-005",
-    "segment": "AF3-069\u2013075 continuation checkpoint",
+    "segment": "AF3-069–075 continuation checkpoint",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "bc33c1c119cb99442403d74f9cc78d318dd8c0b3",
     "verified_by": "git ls-remote origin evaluation/athenaflow-v3-independent-cua-472",
@@ -122,5 +122,14 @@
     "verified_by": "Exact83 Git blob hashes and git ls-remote",
     "file_count": 83,
     "new_original_screenshots": 61
+  },
+  {
+    "batch": "batch-006",
+    "segment": "Partial085–091 interruption checkpoint",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "f4bbd9fe4e2f2cb8c3db2eaffa04b896aa38b4f4",
+    "verified_by": "Fresh clone HEAD and git ls-remote exact match on2026-11-30",
+    "file_count": 100,
+    "new_original_screenshots": 78
   }
 ]

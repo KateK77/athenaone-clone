@@ -1,0 +1,13 @@
+{"test": "AF3-091", "start": "2026-11-30T21:35:44.938Z", "end": "2026-11-30T21:35:50.741Z", "code": "const testTab = await browser.user.claimTab(tabs.find(t=>t.id==='432238247')); let dialog = await testTab.getJsDialog(); await nodeRepl.write({dialog:dialog?.type??null});", "result": {"content": [{"type": "text", "text": "{\"dialog\":null}"}], "structuredContent": null, "isError": false}}
+{"test": "AF3-091", "start": "2026-11-30T21:35:56.204Z", "end": "2026-11-30T21:35:58.180Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:36:55.296Z", "end": "2026-11-30T21:36:57.120Z", "code": "await testTab.cua.click({x:1299,y:134});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-091", "start": "2026-11-30T21:37:03.986Z", "end": "2026-11-30T21:37:06.786Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:11.984Z", "end": "2026-11-30T21:37:14.158Z", "code": "await testTab.cua.click({x:1266,y:590}); await testTab.cua.click({x:1084,y:433});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-091", "start": "2026-11-30T21:37:20.281Z", "end": "2026-11-30T21:37:21.834Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:25.693Z", "end": "2026-11-30T21:37:27.189Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/310/');"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:32.601Z", "end": "2026-11-30T21:37:34.318Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:38.283Z", "end": "2026-11-30T21:37:41.509Z", "code": "await testTab.cua.click({x:1301,y:134});"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:46.900Z", "end": "2026-11-30T21:37:48.616Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:37:53.090Z", "end": "2026-11-30T21:37:55.249Z", "code": "await testTab.cua.click({x:1294,y:769}); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-091", "start": "2026-11-30T21:38:03.276Z", "end": "2026-11-30T21:38:04.873Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T21:38:29.762Z", "end": "2026-11-30T21:38:31.672Z", "code": "await testTab.cua.click({x:1060,y:742});"}

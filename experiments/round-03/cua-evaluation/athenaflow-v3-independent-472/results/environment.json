@@ -130,6 +130,18 @@
       "run_label_note": "Segment label is not actual start time; first retained action timestamp04:03:42.851Z.",
       "application_modified": false,
       "paid_api_calls": 0
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-11-30T22:17:51.081807+00:00",
+      "browser": "Chrome (extension metadata verified)",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "current_role": "frontdesk.demo",
+      "viewport": "Original screenshot sizes 1425x891 or1440x900 depending scrollbars; no new viewport change",
+      "scope": "AF3-091 recovery inspection; AF3-092–104 executed",
+      "authentication": "Public demo Front Desk reauthenticated; admin.demo used for AF3-097 configured test type",
+      "native_confirm": "No dialog at recovery; appointment310 remains Scheduled. Original091 BLOCKED preserved; no claim that automated accept works."
     }
   ]
 }
