@@ -1,5 +1,5 @@
 # AthenaFlow V3 independent CUA evaluation
 
-472 frozen cases. Current: 68 PASS, 3 FAIL, 11 BLOCKED, 390 NOT_RUN. Evaluated pass rate: 68/71 (95.77%). Execution coverage: 71/472 (15.04%). Suite success fraction: 68/472 (14.41%).
+472 frozen cases. Current:76 PASS,3 FAIL,11 BLOCKED,382 NOT_RUN. Evaluated pass rate76/79 (96.20%). Execution coverage79/472 (16.74%). Suite success76/472 (16.10%).
 
-Incomplete. Next AF3-076. Batch005 in progress. Actual Chrome screenshot-driven computer use. Historical AF3-064–068 screenshot export loss remains explicitly disclosed; recovered outcomes are not evidence-complete.
+Incomplete. Batch005 recorded complete; nextAF3-085. Actual Chrome screenshot CUA. Historical064–068 screenshot export loss disclosed; recovered outcomes are not evidence-complete.

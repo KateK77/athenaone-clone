@@ -1,0 +1,23 @@
+{"test": "AF3-076", "start": "2026-11-30T08:58:16.602Z", "end": "2026-11-30T08:58:22.855Z", "code": "await testTab.cua.keypress({keys:[\"Control\",\"Home\"]});"}
+{"test": "AF3-076", "start": "2026-11-30T08:58:29.847Z", "end": "2026-11-30T08:58:32.319Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T08:58:37.405Z", "end": "2026-11-30T08:58:39.968Z", "code": "await testTab.cua.click({x:1311,y:43});"}
+{"test": "AF3-076", "start": "2026-11-30T08:58:48.420Z", "end": "2026-11-30T08:58:50.383Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T08:58:58.134Z", "end": "2026-11-30T08:58:59.335Z", "code": "await testTab.cua.click({x:1258,y:155});"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:07.344Z", "end": "2026-11-30T08:59:08.699Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:15.108Z", "end": "2026-11-30T08:59:16.647Z", "code": "await testTab.cua.click({x:1049,y:431});"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:26.594Z", "end": "2026-11-30T08:59:28.244Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.goto(\"http://127.0.0.1:18310/encounters/202/\");"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:37.993Z", "end": "2026-11-30T08:59:39.695Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:45.350Z", "end": "2026-11-30T08:59:46.581Z", "code": "await testTab.cua.click({x:1174,y:625});"}
+{"test": "AF3-076", "start": "2026-11-30T08:59:52.528Z", "end": "2026-11-30T08:59:54.178Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:02.556Z", "end": "2026-11-30T09:00:05.850Z", "code": "await testTab.cua.click({x:1012,y:349}); await testTab.cua.keypress({keys:[\"ArrowDown\"]}); await testTab.cua.keypress({keys:[\"Enter\"]}); await testTab.cua.click({x:1019,y:793}); await testTab.cua.type({text:\"AF3_20261130T0830Z_AF3-076 synthetic encounter diagnosis association test. No real patient information.\"});"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:15.277Z", "end": "2026-11-30T09:00:16.772Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:24.279Z", "end": "2026-11-30T09:00:26.176Z", "code": "await testTab.cua.keypress({keys:[\"Tab\"]}); await testTab.cua.keypress({keys:[\"Tab\"]});"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:35.981Z", "end": "2026-11-30T09:00:37.454Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:47.224Z", "end": "2026-11-30T09:00:48.795Z", "code": "await testTab.cua.keypress({keys:[\"Enter\"]});"}
+{"test": "AF3-076", "start": "2026-11-30T09:00:58.874Z", "end": "2026-11-30T09:01:00.864Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:12.294Z", "end": "2026-11-30T09:01:13.595Z", "code": "await testTab.goto(\"http://127.0.0.1:18310/encounters/202/\");"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:20.207Z", "end": "2026-11-30T09:01:22.293Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:29.798Z", "end": "2026-11-30T09:01:30.955Z", "code": "await testTab.cua.click({x:1103,y:134});"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:37.875Z", "end": "2026-11-30T09:01:39.713Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:49.204Z", "end": "2026-11-30T09:01:50.475Z", "code": "await testTab.cua.click({x:481,y:373});"}
+{"test": "AF3-076", "start": "2026-11-30T09:01:58.412Z", "end": "2026-11-30T09:02:00.394Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}

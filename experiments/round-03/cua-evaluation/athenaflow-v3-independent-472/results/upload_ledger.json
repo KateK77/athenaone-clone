@@ -104,5 +104,14 @@
     "commit": "22ddb729591f5ecd2de6b9363f606de5da76c4bd",
     "verification": "Exact remote ref via git ls-remote",
     "evidence_gap": "Original064-069 screenshot exports lost; recovered authored observations preserved. New user screenshot confirms dialog blocker only."
+  },
+  {
+    "batch": "batch-005",
+    "segment": "AF3-069\u2013075 continuation checkpoint",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "bc33c1c119cb99442403d74f9cc78d318dd8c0b3",
+    "verified_by": "git ls-remote origin evaluation/athenaflow-v3-independent-cua-472",
+    "file_count": 96,
+    "original_screenshots": 78
   }
 ]

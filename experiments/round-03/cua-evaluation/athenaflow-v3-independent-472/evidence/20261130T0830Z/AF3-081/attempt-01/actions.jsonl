@@ -1,0 +1,8 @@
+{"test": "AF3-081", "start": "2026-11-30T09:11:40.830Z", "end": "2026-11-30T09:11:43.322Z", "code": "await testTab.cua.click({x:746,y:361}); await testTab.cua.keypress({keys:['ArrowDown']}); await testTab.cua.keypress({keys:['ArrowDown']}); await testTab.cua.keypress({keys:['Enter']});"}
+{"test": "AF3-081", "start": "2026-11-30T09:11:48.819Z", "end": "2026-11-30T09:11:50.264Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-081", "start": "2026-11-30T09:11:57.377Z", "end": "2026-11-30T09:11:59.386Z", "code": "await testTab.cua.click({x:753,y:362}); await testTab.cua.keypress({keys:['ArrowDown']}); await testTab.cua.keypress({keys:['Enter']});"}
+{"test": "AF3-081", "start": "2026-11-30T09:12:04.719Z", "end": "2026-11-30T09:12:06.237Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-081", "start": "2026-11-30T09:12:14.893Z", "end": "2026-11-30T09:12:16.404Z", "code": "await testTab.cua.click({x:677,y:281});"}
+{"test": "AF3-081", "start": "2026-11-30T09:12:22.647Z", "end": "2026-11-30T09:12:24.916Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-081", "start": "2026-11-30T09:12:28.956Z", "end": "2026-11-30T09:12:30.415Z", "code": "await testTab.cua.click({x:325,y:281});"}
+{"test": "AF3-081", "start": "2026-11-30T09:12:38.616Z", "end": "2026-11-30T09:12:40.008Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

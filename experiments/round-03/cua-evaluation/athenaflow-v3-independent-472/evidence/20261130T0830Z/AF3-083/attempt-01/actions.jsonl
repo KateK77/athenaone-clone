@@ -1,0 +1,6 @@
+{"test": "AF3-083", "start": "2026-11-30T09:17:49.007Z", "end": "2026-11-30T09:17:50.335Z", "code": "await testTab.cua.keypress({keys:['Control','Home']});"}
+{"test": "AF3-083", "start": "2026-11-30T09:17:56.507Z", "end": "2026-11-30T09:17:57.987Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-083", "start": "2026-11-30T09:18:02.660Z", "end": "2026-11-30T09:18:03.988Z", "code": "await testTab.cua.click({x:661,y:279});"}
+{"test": "AF3-083", "start": "2026-11-30T09:18:09.402Z", "end": "2026-11-30T09:18:10.734Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-083", "start": "2026-11-30T09:18:15.790Z", "end": "2026-11-30T09:18:17.856Z", "code": "await testTab.cua.click({x:560,y:360}); await testTab.cua.keypress({keys:['Home']}); await testTab.cua.keypress({keys:['Enter']});"}
+{"test": "AF3-083", "start": "2026-11-30T09:18:23.820Z", "end": "2026-11-30T09:18:25.211Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}

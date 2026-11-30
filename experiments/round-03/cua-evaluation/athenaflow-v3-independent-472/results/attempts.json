@@ -8332,5 +8332,788 @@
       "known_balance": 0,
       "other_patient_checked": 201
     }
+  },
+  {
+    "test_id": "AF3-076",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T08:58:16.602Z",
+    "ended_at": "2026-11-30T09:02:00.394Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Open encounter202 initially had no visit diagnoses. Saved synthetic E11.9 diagnosis202; detail and reopened encounter202 show intended patient201 and encounter.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-076/attempt-01/05-encounter-before.png",
+          "evidence/20261130T0830Z/AF3-076/attempt-01/09-diagnosis-saved.png",
+          "evidence/20261130T0830Z/AF3-076/attempt-01/10-encounter-reopened.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Patient201 longitudinal Problems shows original I10 and a single new E11.9; saved detail and encounter agree on patient201. No unintended duplicate or different-patient association observed in these UI views.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-076/attempt-01/09-diagnosis-saved.png",
+          "evidence/20261130T0830Z/AF3-076/attempt-01/10-encounter-reopened.png",
+          "evidence/20261130T0830Z/AF3-076/attempt-01/12-chart-diagnoses.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/01-current-billing-session.png",
+        "kind": "screenshot",
+        "sha256": "6cd29307e46a2f15de74c8d5cc912f8eba1b127f171eac85fa8d8dfef212e528"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/02-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "fe23b4d727179b67a5e1a30bac8c892e8c35868ac9bd7f13f7bbff8e6d39700e"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/03-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/04-physician-authenticated.png",
+        "kind": "screenshot",
+        "sha256": "9618c5eb83fc1fb4829182ab96bdd3100ee6d55da55020b0874b7ec72ca5e04e"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/05-encounter-before.png",
+        "kind": "screenshot",
+        "sha256": "b8f0682a01fd8c125777d1994529ef4648551f9edd554f9c3370ac77feed9b22"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/06-diagnosis-form.png",
+        "kind": "screenshot",
+        "sha256": "f0eec9a517b854c243d6745ac527fc6812f13b2fcc0683ed312c199e8b633174"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/07-diagnosis-filled.png",
+        "kind": "screenshot",
+        "sha256": "d5082359388cffb018d21128048b3c6e608327c6617d0ad50f4099034c052db0"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/08-diagnosis-save-focused.png",
+        "kind": "screenshot",
+        "sha256": "9550b544ffcfae230ca3451f2be02dabcc9b4c26ca1719fa3ed97c1964c4a5d4"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/09-diagnosis-saved.png",
+        "kind": "screenshot",
+        "sha256": "724b8a7bb4f6b8927cfa6412e8849c209492b34a8495902d6d5fa4570f02e517"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/10-encounter-reopened.png",
+        "kind": "screenshot",
+        "sha256": "3aa1e4c9cded0f3a50ebeb35bc33f522e833469103973c34fead378760ad6329"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/11-chart-reopened.png",
+        "kind": "screenshot",
+        "sha256": "888b5ad48dd106b7cac5eb911dc0f098c109ba108a7efa79375b2d3fc7b80ffe"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/12-chart-diagnoses.png",
+        "kind": "screenshot",
+        "sha256": "df83f7ca172c9bb8a0a5a295a7fa08a840a15af3d1cc3475c1b399a8b53e1053"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-076/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "18b85f5053f490f9c780a2fbd260ad197699c713b039414e85797b85ad0dadf8"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-076/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Open encounter202 initially had no visit diagnoses. Saved synthetic E11.9 diagnosis202; detail and reopened encounter202 show intended patient201 and encounter. Patient201 longitudinal Problems shows original I10 and a single new E11.9; saved detail and encounter agree on patient201. No unintended duplicate or different-patient association observed in these UI views.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "New encounter diagnosis persists in intended encounter and patient chart without visible duplicate.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "mrn": "AF-5E6F7677B8",
+      "encounter_id": 202,
+      "problem_id": 202,
+      "diagnosis": "E11.9",
+      "role": "physician",
+      "scope": "Visible UI association and duplication; no database inspection"
+    }
+  },
+  {
+    "test_id": "AF3-077",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:02:13.395Z",
+    "ended_at": "2026-11-30T09:09:50.183Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Selected configured Follow-up option. Form displayed30 without editing duration. Saved schedule306 duration30 and reloaded calendar shows30min.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-077/attempt-01/07-patient-provider-selected.png",
+          "evidence/20261130T0830Z/AF3-077/attempt-01/10-presave-form.png",
+          "evidence/20261130T0830Z/AF3-077/attempt-01/11-saved-record.png",
+          "evidence/20261130T0830Z/AF3-077/attempt-01/14-calendar-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reloaded calendar card shows Avery AF3 20261128 AF3-039,4:00PM,Follow-up,unique AF3-077 reason,30min,Scheduled under Dr.MayaSterling; saved detail also confirms InternalMedicine.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-077/attempt-01/11-saved-record.png",
+          "evidence/20261130T0830Z/AF3-077/attempt-01/14-calendar-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/01-role-menu.png",
+        "kind": "screenshot",
+        "sha256": "88f103b60ce687d63865d4e7770397078602a51a6e6c704cd5437326dd11a075"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/02-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/03-frontdesk-selected.png",
+        "kind": "screenshot",
+        "sha256": "512f9b958c5058cca2e002758d38bb0d2b1257866448ab4969115b2d879a5a65"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/04-frontdesk-dashboard.png",
+        "kind": "screenshot",
+        "sha256": "9c0e63bf870c9c84de0269a42c4a013698918aae43d6f821ab5759d590b5d169"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/05-schedule-before.png",
+        "kind": "screenshot",
+        "sha256": "637f00a56ca2f370cea5bd974babb1eecc018af8c54ab1538fa1753f77aed5e0"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/06-appointment-form.png",
+        "kind": "screenshot",
+        "sha256": "ac1f49b4a890915cd06757c1e48d6658906eca31c274b2e05530932bab2de8cf"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/07-patient-provider-selected.png",
+        "kind": "screenshot",
+        "sha256": "dc6cfd11bb25e1e575d8418978d79ba4e4b1abc9e67a5f418246312491f34cbc"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/08-date-type-duration.png",
+        "kind": "screenshot",
+        "sha256": "2d2078cabb39932da2bf2d0868ebff42bc183a1f3e4776799cc524b7665776cd"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/09-date-keyboard-verified.png",
+        "kind": "screenshot",
+        "sha256": "c6f0cbbaadf22dad16fdd9a4b8fa79bb18170aa6e4f05dbd7e92f16595834aab"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/10-presave-form.png",
+        "kind": "screenshot",
+        "sha256": "28f2a1a3a94903e1c4cc59ee24cc56b87ab2d73334038c78eb5fff8fcd8fd4bd"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/11-saved-record.png",
+        "kind": "screenshot",
+        "sha256": "b27c7d9fed809ac88cbf035c9c36efeb87deadb8c73e72c3cf4f7501632e4078"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/12-schedule-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "00567b33fce29fa2338b8b724d2dc4bc8a55738dfe426792b46b250eee1bea4b"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/13-calendar-card.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/14-calendar-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-077/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "893165640fd67e5d41538e6835c989ecea5f251c8daccf3ee7b2f1eab308cc60"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-077/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Selected configured Follow-up option. Form displayed30 without editing duration. Saved schedule306 duration30 and reloaded calendar shows30min. Reloaded calendar card shows Avery AF3 20261128 AF3-039,4:00PM,Follow-up,unique AF3-077 reason,30min,Scheduled under Dr.MayaSterling; saved detail also confirms InternalMedicine.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Untouched displayed default duration30 persisted and reloaded calendar card matches submitted fields.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 202,
+      "mrn": "AF-2AFE27F93C",
+      "schedule_id": 306,
+      "provider": "Dr. Maya Sterling",
+      "department": "Internal Medicine",
+      "type": "Follow-up",
+      "start_local": "2026-11-30T16:00:00",
+      "duration_minutes": 30,
+      "role": "frontdesk",
+      "free_slot": "Day schedule before creation showed no Maya appointments; future relative to app03:08",
+      "configuration_observation": "30 shown as prefilled form default; no backend configuration inspected"
+    }
+  },
+  {
+    "test_id": "AF3-079",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:10:38.210Z",
+    "ended_at": "2026-11-30T09:10:57.202Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Baseline shows Alex/Jamie14:00 and Maya/Avery16:00. Selecting Alex without Apply leaves only Jamie14:00; appointment count changes2to1.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-079/attempt-01/01-two-providers-baseline.png",
+          "evidence/20261130T0830Z/AF3-079/attempt-01/02-provider-auto-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Selected provider Dr.AlexMorgan agrees with single rendered Dr.AlexMorgan group and Jamie appointment.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-079/attempt-01/02-provider-auto-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-079/attempt-01/01-two-providers-baseline.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-079/attempt-01/02-provider-auto-result.png",
+        "kind": "screenshot",
+        "sha256": "680d1a875e7fd948fc175b802f655ff82712b374e5da577e987b360ccda867e5"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-079/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "fb88fe728204bf4b63369325748845494e22d449a0455de4a27890b0a96eedaf"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-079/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Baseline shows Alex/Jamie14:00 and Maya/Avery16:00. Selecting Alex without Apply leaves only Jamie14:00; appointment count changes2to1. Selected provider Dr.AlexMorgan agrees with single rendered Dr.AlexMorgan group and Jamie appointment.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Provider selection automatically filters calendar without Apply.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "providers": [
+        "Dr. Alex Morgan",
+        "Dr. Maya Sterling"
+      ],
+      "role": "frontdesk",
+      "reuse": "Existing two-provider fixture reverified by baseline screenshot before independent attempt"
+    }
+  },
+  {
+    "test_id": "AF3-080",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:11:05.728Z",
+    "ended_at": "2026-11-30T09:11:32.632Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Baseline contains Jamie303 and Avery306. Selecting InternalMedicine without Apply leaves only Maya/Avery306; FamilyMedicine Jamie removed; count2to1.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-080/attempt-01/01-two-departments-baseline.png",
+          "evidence/20261130T0830Z/AF3-080/attempt-01/02-department-auto-result.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Heading remains MondayNovember30,2026, date11/30/2026, active InternalMedicine filter matches remaining Maya appointment and count1.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-080/attempt-01/02-department-auto-result.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-080/attempt-01/01-two-departments-baseline.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-080/attempt-01/02-department-auto-result.png",
+        "kind": "screenshot",
+        "sha256": "d368e664a1dd6d543be779d0336b4211065b88f206efc553edd85c33d83b9b96"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-080/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "1bad0cdc0188e0ac0bd3e700b94dfa84237f8b8efa97723d3dbc29d9bef60446"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-080/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Baseline contains Jamie303 and Avery306. Selecting InternalMedicine without Apply leaves only Maya/Avery306; FamilyMedicine Jamie removed; count2to1. Heading remains MondayNovember30,2026, date11/30/2026, active InternalMedicine filter matches remaining Maya appointment and count1.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Department selection automatically filters calendar without Apply.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "departments": [
+        "Family Medicine",
+        "Internal Medicine"
+      ],
+      "role": "frontdesk",
+      "reuse": "Schedule303 FamilyMedicine detail verified in AF3-074;306 InternalMedicine detail verified AF3-077; independent baseline reconfirms both visible"
+    }
+  },
+  {
+    "test_id": "AF3-081",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:11:40.830Z",
+    "ended_at": "2026-11-30T09:12:40.008Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Both Dr.MayaSterling and InternalMedicine stay selected after forward toDec1 and back toNov30.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-081/attempt-01/02-maya-internal-baseline.png",
+          "evidence/20261130T0830Z/AF3-081/attempt-01/03-next-day.png",
+          "evidence/20261130T0830Z/AF3-081/attempt-01/04-returned-day.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Nov30 has one Avery30616:00;Dec1 displays zero appointments and Maya noappointments; returningNov30 restores same single correct filtered card.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-081/attempt-01/02-maya-internal-baseline.png",
+          "evidence/20261130T0830Z/AF3-081/attempt-01/03-next-day.png",
+          "evidence/20261130T0830Z/AF3-081/attempt-01/04-returned-day.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-081/attempt-01/01-active-filters.png",
+        "kind": "screenshot",
+        "sha256": "10260d1a80664736f3c8e6b6fb82e9e418ca815034833d2601aaff72c16eeab6"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-081/attempt-01/02-maya-internal-baseline.png",
+        "kind": "screenshot",
+        "sha256": "ba7bdc57aa189742649c62ffc98b9ca6b8b512c5151cf4848386a8054902dedc"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-081/attempt-01/03-next-day.png",
+        "kind": "screenshot",
+        "sha256": "a9a050c95b7aeac92f1e5545fd2a5c9e2af25b5808155785d06314869546ed98"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-081/attempt-01/04-returned-day.png",
+        "kind": "screenshot",
+        "sha256": "ba7bdc57aa189742649c62ffc98b9ca6b8b512c5151cf4848386a8054902dedc"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-081/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "8655fc8a5c28250f7a8b1129c49e1c9e124c8f9ae509fa314f8b66b703569144"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-081/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Both Dr.MayaSterling and InternalMedicine stay selected after forward toDec1 and back toNov30. Nov30 has one Avery30616:00;Dec1 displays zero appointments and Maya noappointments; returningNov30 restores same single correct filtered card.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Date arrows retain provider and department filters and update visible rows.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "next_date": "2026-12-01",
+      "provider": "Dr. Maya Sterling",
+      "department": "Internal Medicine",
+      "schedule_id": 306,
+      "role": "frontdesk",
+      "reuse": "Baseline independently reverified Maya/InternalMedicine one appointment before measured date navigation"
+    }
+  },
+  {
+    "test_id": "AF3-082",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:13:05.586Z",
+    "ended_at": "2026-11-30T09:17:41.355Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Week headingNov9–15 agrees with MonNov09 throughSunNov15 groups. Next-week arrow changes headingNov16–22 and rendered MonNov16 throughSunNov22;51 appointments spanMon/Tue/Wed.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-082/attempt-01/07-week-heading-top.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/09-week-lower.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/10-week-end.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/12-next-week-top.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/19-next-week-end.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "First week eight Monday cards all09:00. Next-week Monday cards progress08:00 to14:00, Tuesday08:00 to10:30, Wednesday08:00,08:30,14:00. Remaining days explicitly empty; no descending time found across inspected complete lists.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-082/attempt-01/07-week-heading-top.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/08-week-middle.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/09-week-lower.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/12-next-week-top.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/13-next-week-middle1.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/14-next-week-middle2.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/15-next-week-middle3.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/16-next-week-middle4.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/17-next-week-middle5.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/18-next-week-middle6.png",
+          "evidence/20261130T0830Z/AF3-082/attempt-01/19-next-week-end.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/01-reset-provider.png",
+        "kind": "screenshot",
+        "sha256": "d368e664a1dd6d543be779d0336b4211065b88f206efc553edd85c33d83b9b96"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/02-all-filters.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/03-known-week-day.png",
+        "kind": "screenshot",
+        "sha256": "880446d8ce4d92396c47f6cf77369a3a9a04d631e1e3dacb3eaf807496ccbb07"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/04-date-picker.png",
+        "kind": "screenshot",
+        "sha256": "ee6431e57f3791379f721b64e3548ac48129e32e55c8293bb3c985c10cae4d42"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/05-date-picker-state.png",
+        "kind": "screenshot",
+        "sha256": "ee6431e57f3791379f721b64e3548ac48129e32e55c8293bb3c985c10cae4d42"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/06-november9-baseline.png",
+        "kind": "screenshot",
+        "sha256": "640e89e67911fd7cfce692c5a50fd01ecbee79cd91039a3db23aa934db261393"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/07-week-heading-top.png",
+        "kind": "screenshot",
+        "sha256": "e0f5820f065420cdd50a26f1a97ca7859bea5feb799b8ed15e1c6c7d1b7eaef7"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/08-week-middle.png",
+        "kind": "screenshot",
+        "sha256": "ebe3a9663a8ccc3da7ddaba9b60b48b3769c7cd73aa8cce2b8c6300de3c39364"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/09-week-lower.png",
+        "kind": "screenshot",
+        "sha256": "60a5fc33efe1b41e6cd86b567110009c3027f0e9732c03340ef6b8864131e5af"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/10-week-end.png",
+        "kind": "screenshot",
+        "sha256": "1220b95793017add5ae4a430cb993261346449e35f7745cf5307b0984df10510"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/11-week-navigation.png",
+        "kind": "screenshot",
+        "sha256": "e0f5820f065420cdd50a26f1a97ca7859bea5feb799b8ed15e1c6c7d1b7eaef7"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/12-next-week-top.png",
+        "kind": "screenshot",
+        "sha256": "5752a53e8bd479216e4f06fe3f4ae51666612d7bf740cc18a21aee457130c057"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/13-next-week-middle1.png",
+        "kind": "screenshot",
+        "sha256": "ac9203c52c3b4c0511f1ce6627ec06ac794b1c371adf1b5a4aa0e3815f775322"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/14-next-week-middle2.png",
+        "kind": "screenshot",
+        "sha256": "bbf9e94e2375ba392cbe4412bcf416decce2a9b132f3a4fb2ab53079759b4626"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/15-next-week-middle3.png",
+        "kind": "screenshot",
+        "sha256": "78e45965eaaf28b90193c029b1b0daaf5b394f9ac74e417104dc56b94dd516ec"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/16-next-week-middle4.png",
+        "kind": "screenshot",
+        "sha256": "eb25cb603f5adcf375a80c78f5d3ae5c11b94e557969076097a4432d364ee3e2"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/17-next-week-middle5.png",
+        "kind": "screenshot",
+        "sha256": "9a247bf8dfd604c649c6fae5311dbd00519db8a35b8f3172b18948d8c07e2af8"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/18-next-week-middle6.png",
+        "kind": "screenshot",
+        "sha256": "fcb1dda4f5b3f5b0c665762133a81e2f664207315950deb56f69dde5223a705f"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/19-next-week-end.png",
+        "kind": "screenshot",
+        "sha256": "107c66982ce9cc24d8c0a6c0b36c7956f0534a90b8f7be0a95c368384436e097"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-082/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "108238d1d758506f1995b4ae59f01965f733f5de1ff098a72c84b14f6ac85189"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-082/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Week headingNov9–15 agrees with MonNov09 throughSunNov15 groups. Next-week arrow changes headingNov16–22 and rendered MonNov16 throughSunNov22;51 appointments spanMon/Tue/Wed. First week eight Monday cards all09:00. Next-week Monday cards progress08:00 to14:00, Tuesday08:00 to10:30, Wednesday08:00,08:30,14:00. Remaining days explicitly empty; no descending time found across inspected complete lists.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Week headings match all rendered day groups; chronological ordering verified across two weeks.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "weeks": [
+        "2026-11-09/2026-11-15",
+        "2026-11-16/2026-11-22"
+      ],
+      "appointment_counts": [
+        8,
+        51
+      ],
+      "role": "frontdesk",
+      "scope": "All rendered cards checked by overlapping viewport screenshots; first week8 Monday09:00, second week51 acrossMonTueWed"
+    }
+  },
+  {
+    "test_id": "AF3-083",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:17:49.007Z",
+    "ended_at": "2026-11-30T09:18:25.211Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Day/provider view prominently displays Alex/Jamie14:00 and Maya/Avery16:00 cards above empty groups.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-083/attempt-01/03-populated-and-empty-groups.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Six empty groups collapse into a compact bar explicitly labeled No appointments ·6groups; not labeled available.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-083/attempt-01/03-populated-and-empty-groups.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-083/attempt-01/01-initial-week.png",
+        "kind": "screenshot",
+        "sha256": "5752a53e8bd479216e4f06fe3f4ae51666612d7bf740cc18a21aee457130c057"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-083/attempt-01/02-today-week.png",
+        "kind": "screenshot",
+        "sha256": "aeaa3230dee0202835400d079eb40f6da987b783d0759fefefb2f646750bacc7"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-083/attempt-01/03-populated-and-empty-groups.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-083/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "54b7c51bdd2338a69218b92313f4acafaa0a0a036a60ed98a45527a30b80bd5e"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-083/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Day/provider view prominently displays Alex/Jamie14:00 and Maya/Avery16:00 cards above empty groups. Six empty groups collapse into a compact bar explicitly labeled No appointments ·6groups; not labeled available.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Populated provider groups are prominent and empty groups compactly labeled.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "populated_groups": 2,
+      "empty_groups": 6,
+      "role": "frontdesk",
+      "reuse": "Mixed-group fixture independently reverified on reopened day view"
+    }
+  },
+  {
+    "test_id": "AF3-084",
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:18:37.031Z",
+    "ended_at": "2026-11-30T09:19:43.864Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "At requested390x844, clicked Jamie card and opened schedule303 with correctpatient,provider,department,type,date,duration,reason,status. Edit button and Confirmed/Arrived/Cancelled/NoShow buttons reachable with vertical page navigation; no status action invoked.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-084/attempt-01/03-narrow-cards.png",
+          "evidence/20261130T0830Z/AF3-084/attempt-01/04-narrow-detail.png",
+          "evidence/20261130T0830Z/AF3-084/attempt-01/05-narrow-actions.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Populated Alex and Maya cards stack vertically within narrow content; six empty groups remain compact below cards. No mostly-empty horizontal canvas obscures appointments.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-084/attempt-01/02-narrow-top.png",
+          "evidence/20261130T0830Z/AF3-084/attempt-01/03-narrow-cards.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/01-baseline-mixed-groups.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/02-narrow-top.png",
+        "kind": "screenshot",
+        "sha256": "f24ce855075f17cdf2d70241dbd7f1a740eabab10127b5631136bcfd898b36cb"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/03-narrow-cards.png",
+        "kind": "screenshot",
+        "sha256": "02aff2069c839096dfb8c513e907147ef84c76d16ffa5360e32892690aaf81ee"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/04-narrow-detail.png",
+        "kind": "screenshot",
+        "sha256": "c8b96ed284344568b2e6af39a958e0daa4ff93b2b098b8e8a7fc84c7d9c92a7d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/05-narrow-actions.png",
+        "kind": "screenshot",
+        "sha256": "a6ef534a2981bbbb8354c8e681cac008ef38a7087d03a88b65dc9bbf2b9c88a3"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-084/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "4ea7c58527d598e23f60c91cbd10e11e0e27df970c02031f263d7aec159a1504"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-084/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "At requested390x844, clicked Jamie card and opened schedule303 with correctpatient,provider,department,type,date,duration,reason,status. Edit button and Confirmed/Arrived/Cancelled/NoShow buttons reachable with vertical page navigation; no status action invoked. Populated Alex and Maya cards stack vertically within narrow content; six empty groups remain compact below cards. No mostly-empty horizontal canvas obscures appointments.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Narrow viewport stacks populated cards and makes detail/actions reachable by vertical navigation.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "schedule_id_opened": 303,
+      "role": "frontdesk",
+      "requested_viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "viewport_note": "Browser viewport.set requested390x844; emitted screenshot raster375x812 (browser scaling/capture discrepancy). No DOM size inspection used.",
+      "reuse": "Baseline independently verifies2populated/6empty groups before viewport change"
+    }
   }
 ]

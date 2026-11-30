@@ -535,5 +535,170 @@
     ],
     "known_balance": 0,
     "other_patient_checked": 201
+  },
+  "batch_005_resume": {
+    "AF3-069": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "role": "physician",
+      "status": "Draft",
+      "mrn": "AF-5E6F7677B8"
+    },
+    "AF3-070": {
+      "patient_id": 201,
+      "mrn": "AF-5E6F7677B8",
+      "encounters": [
+        201,
+        202
+      ],
+      "role": "physician",
+      "new_measurements": [
+        "170 cm/70 kg; Nov30 02:35 application time",
+        "65 in/150 lb; Nov30 02:37 application time"
+      ],
+      "setup": "Added two new vital sets through supported clinical intake UI. Original intake text and earlier measurements retained. First save required missing BP/HR/temp/oxygen; filled before successful save."
+    },
+    "AF3-071": {
+      "patient_id": 201,
+      "mrn": "AF-5E6F7677B8",
+      "order_id": 201,
+      "result_id": 201,
+      "encounter_id": 201,
+      "role": "physician"
+    },
+    "AF3-072": {
+      "patient_id": 201,
+      "document_history_id": 405,
+      "title": "AF3_20261130T0830Z_AF3-072 synthetic document",
+      "role": "physician"
+    },
+    "AF3-073": {
+      "checked_patient_id": 201,
+      "role": "physician",
+      "search": "Immunization",
+      "limitation": "Search scope and one patient's empty chart do not establish absence across all patients."
+    },
+    "AF3-074": {
+      "patient_id": 101,
+      "mrn": "AF-100001",
+      "role": "physician",
+      "appointment_ids": [
+        151,
+        251,
+        303
+      ],
+      "dates": [
+        "2026-11-09 09:00",
+        "2026-11-16 08:00",
+        "2026-11-30 14:00"
+      ],
+      "future_relative_to": "2026-11-30 early morning America/Chicago"
+    },
+    "AF3-075": {
+      "patient_id": 101,
+      "mrn": "AF-100001",
+      "claim_id": 81,
+      "roles": [
+        "physician",
+        "billing"
+      ],
+      "known_balance": 0,
+      "other_patient_checked": 201
+    },
+    "AF3-076": {
+      "patient_id": 201,
+      "mrn": "AF-5E6F7677B8",
+      "encounter_id": 202,
+      "problem_id": 202,
+      "diagnosis": "E11.9",
+      "role": "physician",
+      "scope": "Visible UI association and duplication; no database inspection"
+    },
+    "AF3-077": {
+      "patient_id": 202,
+      "mrn": "AF-2AFE27F93C",
+      "schedule_id": 306,
+      "provider": "Dr. Maya Sterling",
+      "department": "Internal Medicine",
+      "type": "Follow-up",
+      "start_local": "2026-11-30T16:00:00",
+      "duration_minutes": 30,
+      "role": "frontdesk",
+      "free_slot": "Day schedule before creation showed no Maya appointments; future relative to app03:08",
+      "configuration_observation": "30 shown as prefilled form default; no backend configuration inspected"
+    },
+    "AF3-079": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "providers": [
+        "Dr. Alex Morgan",
+        "Dr. Maya Sterling"
+      ],
+      "role": "frontdesk",
+      "reuse": "Existing two-provider fixture reverified by baseline screenshot before independent attempt"
+    },
+    "AF3-080": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "departments": [
+        "Family Medicine",
+        "Internal Medicine"
+      ],
+      "role": "frontdesk",
+      "reuse": "Schedule303 FamilyMedicine detail verified in AF3-074;306 InternalMedicine detail verified AF3-077; independent baseline reconfirms both visible"
+    },
+    "AF3-081": {
+      "date": "2026-11-30",
+      "next_date": "2026-12-01",
+      "provider": "Dr. Maya Sterling",
+      "department": "Internal Medicine",
+      "schedule_id": 306,
+      "role": "frontdesk",
+      "reuse": "Baseline independently reverified Maya/InternalMedicine one appointment before measured date navigation"
+    },
+    "AF3-082": {
+      "weeks": [
+        "2026-11-09/2026-11-15",
+        "2026-11-16/2026-11-22"
+      ],
+      "appointment_counts": [
+        8,
+        51
+      ],
+      "role": "frontdesk",
+      "scope": "All rendered cards checked by overlapping viewport screenshots; first week8 Monday09:00, second week51 acrossMonTueWed"
+    },
+    "AF3-083": {
+      "date": "2026-11-30",
+      "schedule_ids": [
+        303,
+        306
+      ],
+      "populated_groups": 2,
+      "empty_groups": 6,
+      "role": "frontdesk",
+      "reuse": "Mixed-group fixture independently reverified on reopened day view"
+    },
+    "AF3-084": {
+      "date": "2026-11-30",
+      "schedule_id_opened": 303,
+      "role": "frontdesk",
+      "requested_viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "viewport_note": "Browser viewport.set requested390x844; emitted screenshot raster375x812 (browser scaling/capture discrepancy). No DOM size inspection used.",
+      "reuse": "Baseline independently verifies2populated/6empty groups before viewport change"
+    }
   }
 }
