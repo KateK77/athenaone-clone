@@ -1,0 +1,18 @@
+{
+  "status": "PARTIAL_BROWSER_INTERRUPTION",
+  "planned_count": 20,
+  "attempted_count": 7,
+  "counts": {
+    "PASS": 6,
+    "BLOCKED": 1,
+    "NOT_RUN": 13
+  },
+  "resume_blocked_test_id": "AF3-091",
+  "next_not_run_test_id": "AF3-092",
+  "all_counts": {
+    "PASS": 82,
+    "BLOCKED": 12,
+    "FAIL": 3,
+    "NOT_RUN": 375
+  }
+}

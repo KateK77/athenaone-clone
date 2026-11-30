@@ -1,0 +1,7 @@
+{"test": "AF3-091", "start": "2026-11-30T09:52:29.545Z", "end": "2026-11-30T09:52:30.856Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/310/');"}
+{"test": "AF3-091", "start": "2026-11-30T09:52:36.177Z", "end": "2026-11-30T09:52:38.703Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-091", "start": "2026-11-30T09:52:42.366Z", "end": "2026-11-30T09:52:46.853Z", "code": "await testTab.cua.click({x:1191,y:462});"}
+{"test": "AF3-091", "start": "2026-11-30T09:52:50.909Z", "end": "2026-11-30T09:52:52.846Z", "code": "await nodeRepl.write(await testTab.getJsDialog());"}
+{"test": "AF3-091", "start": "2026-11-30T09:52:57.981Z", "end": "2026-11-30T09:53:00.836Z", "code": "let cancelDialog = await testTab.getJsDialog(); await nodeRepl.write(cancelDialog ? {type:cancelDialog.type} : {dialog:false});"}
+{"test": "AF3-091", "start": "2026-11-30T09:53:05.522Z", "end": "2026-11-30T09:54:07.011Z", "code": "await cancelDialog.accept();"}
+{"test": "AF3-091", "start": "2026-11-30T09:54:24.909Z", "end": "2026-11-30T09:56:24.984Z", "code": "let remainingDialog = await testTab.getJsDialog(); await nodeRepl.write(remainingDialog ? {type:remainingDialog.type} : {dialog:false}); await testTab.markHandoff();"}

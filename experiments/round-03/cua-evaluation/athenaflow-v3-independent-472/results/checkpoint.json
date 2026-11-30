@@ -85,15 +85,6 @@
     "AF3-082",
     "AF3-083",
     "AF3-084",
-    "AF3-115",
-    "AF3-146",
-    "AF3-261",
-    "AF3-314",
-    "AF3-351",
-    "AF3-376"
-  ],
-  "next_test_id": "AF3-085",
-  "pending_ids": [
     "AF3-085",
     "AF3-086",
     "AF3-087",
@@ -101,6 +92,15 @@
     "AF3-089",
     "AF3-090",
     "AF3-091",
+    "AF3-115",
+    "AF3-146",
+    "AF3-261",
+    "AF3-314",
+    "AF3-351",
+    "AF3-376"
+  ],
+  "next_test_id": "AF3-092",
+  "pending_ids": [
     "AF3-092",
     "AF3-093",
     "AF3-094",
@@ -478,25 +478,39 @@
     "AF3-447"
   ],
   "run_id": "20261130T0830Z",
-  "last_remote_commit": "bc33c1c119cb99442403d74f9cc78d318dd8c0b3",
-  "last_uploaded_batch": "batch-004",
-  "status": "IN_PROGRESS",
-  "resume_instruction": "Resume earliest pending test; do not rerun PASS/FAIL.",
-  "last_observed_state": "Frontdesk Riley Chen; schedule303 detail; restored requested1440x900; no pending mutation",
-  "browser_recovery": "Chrome connected; native confirm absent. Session reauthenticated. Drug302 confirmed Draft; AF3-069 now BLOCKED pending eligible active fixture. Current role billing.demo; next AF3-076 physician required.",
-  "updated_at": "2026-11-30T09:20:43.764598+00:00",
+  "last_remote_commit": "9fc8399b93dc73fe13b9274a73eb902d50516366",
+  "last_uploaded_batch": "batch-005",
+  "status": "PAUSED_BROWSER_BLOCKED",
+  "resume_instruction": "Do not rerun PASS/FAIL. After browser blocker is removed, inspect appointment310; resume blocked091 with preserved original attempt when feasible, then earliest NOT_RUN092. Batch006 still targets085\u2013104.",
+  "last_observed_state": "Frontdesk Riley Chen on appointment310; last verified Scheduled Dec3 15:00 Maya/Avery. Cancelled action raised native confirm; accept and recovery timed out. Post-mutation state UNKNOWN.",
+  "browser_recovery": "Manual Cancel requested; reconnect and inspect actual record310 before any further mutation. Browser takeover request also timed out; successful automatic transfer not confirmed.",
+  "updated_at": "2026-11-30T09:59:57.783991+00:00",
   "pending_write": null,
-  "completed_batch": "batch-004",
+  "completed_batch": "batch-005",
   "upload_status": "UPLOAD_PENDING",
-  "active_batch": "batch-005",
+  "active_batch": "batch-006",
   "pending_native_confirmation": {
     "type": "confirm",
-    "message": "Confirm sign prescription for this record?",
-    "source": "user-supplied screenshot 20261130-072041",
+    "test_id": "AF3-091",
+    "appointment_id": 310,
+    "message": null,
+    "message_verification": "Dialog type confirm observed; native message not captured.",
     "automated_accept": "TIMED_OUT",
-    "requested_recovery": "User dismiss via Cancel; then inspect medication302 status; no new outcome."
+    "requested_recovery": "Manual Cancel if still pending; report what was clicked. Preserve attempt and verify actual status.",
+    "mutation_outcome": "UNKNOWN"
   },
   "current_batch": "batch-006",
   "last_completed_batch": "batch-005",
-  "last_verified_commit": "bc33c1c119cb99442403d74f9cc78d318dd8c0b3"
+  "last_verified_commit": "9fc8399b93dc73fe13b9274a73eb902d50516366",
+  "historical_browser_interruptions": [
+    {
+      "type": "confirm",
+      "message": "Confirm sign prescription for this record?",
+      "source": "user-supplied screenshot 20261130-072041",
+      "automated_accept": "TIMED_OUT",
+      "requested_recovery": "User dismiss via Cancel; then inspect medication302 status; no new outcome.",
+      "resolved": "Earlier recovery verified medication302 Draft; no native confirm present before resumed069. Preserved historical metadata."
+    }
+  ],
+  "resume_blocked_test_id": "AF3-091"
 }

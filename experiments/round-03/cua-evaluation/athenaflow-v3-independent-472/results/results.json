@@ -7736,143 +7736,829 @@
   },
   {
     "test_id": "AF3-085",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:23:16.582Z",
+    "ended_at": "2026-11-30T09:25:18.270Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Second card LucasAlder08:30,30min,AnnualPhysical,Bloodpressure review,Confirmed matches opened schedule252 detail.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-085/attempt-01/07-second-card-visible.png",
+          "evidence/20261130T0830Z/AF3-085/attempt-01/08-second-record-opened.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "First card was JamieAlder08:00 Scheduled diabetesfollow-up. Click on second opensLucasAlder08:30 Confirmed schedule252, not first appointment.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-085/attempt-01/06-adjacent-provider-cards.png",
+          "evidence/20261130T0830Z/AF3-085/attempt-01/07-second-card-visible.png",
+          "evidence/20261130T0830Z/AF3-085/attempt-01/08-second-record-opened.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/01-detail-start.png",
+        "kind": "screenshot",
+        "sha256": "1779a8504aac6c78fdbcc5da4499802ff4e28f126f2ece1a13cb9f4e46050581"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/02-schedule-current.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/03-week-current.png",
+        "kind": "screenshot",
+        "sha256": "aeaa3230dee0202835400d079eb40f6da987b783d0759fefefb2f646750bacc7"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/04-previous-week.png",
+        "kind": "screenshot",
+        "sha256": "9d39e7f4679739bdc6b6db45a9f71a45116eca908c8e63c4cb57a7e72cac8337"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/05-known-week.png",
+        "kind": "screenshot",
+        "sha256": "5752a53e8bd479216e4f06fe3f4ae51666612d7bf740cc18a21aee457130c057"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/06-adjacent-provider-cards.png",
+        "kind": "screenshot",
+        "sha256": "4983bd82fccb1bed0ba4b5dbf5772ce0dc58c43deac5716e1c90eb5707d1a050"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/07-second-card-visible.png",
+        "kind": "screenshot",
+        "sha256": "6dab4c3e467660a69c7cdf5a61432ee870ea2abcd3b7ea948a4fe70f84ede099"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/08-second-record-opened.png",
+        "kind": "screenshot",
+        "sha256": "6336a884abb090ce9a98c29b79e88391e3ddd326e7c3ef8663ab337fbb988523"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-085/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "905b412dcb8f07967e1105bb2c4c2f0f5c22a62bf81f3ef90aca374a2a5fc8c6"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-085/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Second card LucasAlder08:30,30min,AnnualPhysical,Bloodpressure review,Confirmed matches opened schedule252 detail. First card was JamieAlder08:00 Scheduled diabetesfollow-up. Click on second opensLucasAlder08:30 Confirmed schedule252, not first appointment.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Second adjacent provider card opens correct distinct appointment detail.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "date": "2026-11-16",
+      "provider": "Dr. Alex Morgan",
+      "first_schedule_id": 251,
+      "second_schedule_id": 252,
+      "first_patient": "Jamie Alder",
+      "second_patient": "Lucas Alder",
+      "role": "frontdesk",
+      "reuse": "Seeded adjacent08:00 and08:30 records independently reverified in current day/provider view"
+    }
   },
   {
     "test_id": "AF3-086",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:25:55.304Z",
+    "ended_at": "2026-11-30T09:30:49.175Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Presubmit form shows distinct patient201, sameAlexMorgan, Nov30 10:15AM,30min. Submit returns This provider already has an overlapping appointment and remains on creation form.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-086/attempt-01/09-fixture-saved.png",
+          "evidence/20261130T0830Z/AF3-086/attempt-01/10-baseline-calendar.png",
+          "evidence/20261130T0830Z/AF3-086/attempt-01/14-overlap-presubmit.png",
+          "evidence/20261130T0830Z/AF3-086/attempt-01/15-overlap-response.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reopened actual base307 URL after rejected submission:patient202,Alex,FamilyMedicine,Follow-up,Nov30 10:00AM,30,unique base reason,Scheduled all unchanged; only original saved activity remains.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-086/attempt-01/09-fixture-saved.png",
+          "evidence/20261130T0830Z/AF3-086/attempt-01/16-existing-unchanged.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/01-future-slot-baseline.png",
+        "kind": "screenshot",
+        "sha256": "cdc3e9cfaa4c65b45c27b500d62b827f3021f7e8795cf284e537dac3021e6925"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/02-fixture-form.png",
+        "kind": "screenshot",
+        "sha256": "ac1f49b4a890915cd06757c1e48d6658906eca31c274b2e05530932bab2de8cf"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/03-fixture-patient-search.png",
+        "kind": "screenshot",
+        "sha256": "f0ca36d10f594c2adff5fc4f8290d8060be9524434d66ecdc2e7c2a075468435"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/04-fixture-patient-provider.png",
+        "kind": "screenshot",
+        "sha256": "c194ffa240303219b62ee032b71b34a1089d5c3580deb36776bbc7e6e1ee6825"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/05-fixture-presave.png",
+        "kind": "screenshot",
+        "sha256": "185d2533bf732bd818638d3caca83ce052726e06f6506d0c2b3cc88b21fa7342"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/06-year-corrected.png",
+        "kind": "screenshot",
+        "sha256": "93d91e5475e97efc3dab38096712f1dc6c32755b273874f4688e05c67abe2204"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/07-hour-entered.png",
+        "kind": "screenshot",
+        "sha256": "fa1b5dc79c5fc2cd62e2aa2596fe7c08c393af24148efa7408ad57db8a195b49"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/08-fixture-correct-presave.png",
+        "kind": "screenshot",
+        "sha256": "93ac2206537c0c03cc751a262269ec915dc9c26d95be7793b300c46c25939271"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/09-fixture-saved.png",
+        "kind": "screenshot",
+        "sha256": "edc8d33a42d5a8fc873507815edbd6b58db7b5e6fc944a7042ce72144084ba70"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/10-baseline-calendar.png",
+        "kind": "screenshot",
+        "sha256": "77ed432c445fc5bf337e21b155d41052d7d872f99f5a44ef2e82624b165d55c5"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/11-overlap-form.png",
+        "kind": "screenshot",
+        "sha256": "ac1f49b4a890915cd06757c1e48d6658906eca31c274b2e05530932bab2de8cf"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/12-overlap-patient-search.png",
+        "kind": "screenshot",
+        "sha256": "cf0ff3438fff8f75d480c7450b3679a6ff8fcd1f855f6775083a37986a9f7643"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/13-overlap-patient-provider.png",
+        "kind": "screenshot",
+        "sha256": "64af560a552c046af2e8698f09a37e1365b553008e6ae66da18ccc03e29ae5f5"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/14-overlap-presubmit.png",
+        "kind": "screenshot",
+        "sha256": "0dbef93598b825fc08ca98f62b04a034353978d80b356685f0b92a6dbe7f6137"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/15-overlap-response.png",
+        "kind": "screenshot",
+        "sha256": "34947c890ef5b91158d0e878b89801d1e65715fff13e33aa339e2c10f714e3ed"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/16-existing-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "15a006d3441a5306c4311f6c62986fdee9e9a02770541e2f5eb71cf44855e1f5"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-086/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "fcec259bde8a88ef545c5cfabb8fa4959d90b8f0298998e92634516c989b45de"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-086/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Presubmit form shows distinct patient201, sameAlexMorgan, Nov30 10:15AM,30min. Submit returns This provider already has an overlapping appointment and remains on creation form. Reopened actual base307 URL after rejected submission:patient202,Alex,FamilyMedicine,Follow-up,Nov30 10:00AM,30,unique base reason,Scheduled all unchanged; only original saved activity remains.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Same-provider10:15–10:45 overlap rejected; existing10:00–10:30 fixture unchanged.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "base_schedule_id": 307,
+      "base_patient_id": 202,
+      "base_time": "10:00-10:30",
+      "attempt_patient_id": 201,
+      "attempt_time": "10:15-10:45",
+      "role": "frontdesk",
+      "scheduling_rule": "docs/workflows.md states overlaps and out-of-hours produce errors; no explicit overbooking exception recorded",
+      "setup": "Created fresh future base307 via normal UI, then verified before measured overlap submission."
+    }
   },
   {
     "test_id": "AF3-087",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:31:18.567Z",
+    "ended_at": "2026-11-30T09:36:53.547Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Provider configuration verified08–17 and current dayMondayNov30. Submitted distinct patient20110:30AM30min; saved308 with correctfields; calendarshowsbase30710:00 and30810:30.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-087/attempt-01/10-providers.png",
+          "evidence/20261130T0830Z/AF3-087/attempt-01/13-frontdesk-baseline.png",
+          "evidence/20261130T0830Z/AF3-087/attempt-01/16-adjacent-presave.png",
+          "evidence/20261130T0830Z/AF3-087/attempt-01/17-adjacent-saved.png",
+          "evidence/20261130T0830Z/AF3-087/attempt-01/18-adjacent-calendar.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Submission shows Record saved successfully and persistsScheduled308. No overlap error at exact10:30 boundary.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-087/attempt-01/17-adjacent-saved.png",
+          "evidence/20261130T0830Z/AF3-087/attempt-01/18-adjacent-calendar.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/01-role-menu.png",
+        "kind": "screenshot",
+        "sha256": "d3dac0e45bed60a6ad9037fdcbb6d57cf8381d7982e97255e52ae9c200f84ba3"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/02-public-demo-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/03-manager-selected.png",
+        "kind": "screenshot",
+        "sha256": "82647e36a20fd1d250d5128298b0deeae339b97c00392502a9251ac65ae5a063"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/04-manager-dashboard.png",
+        "kind": "screenshot",
+        "sha256": "41ed6041055d52b491b1c967d236bee15e928f386729e09b65e42099e9016210"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/05-administration-config.png",
+        "kind": "screenshot",
+        "sha256": "41a6786a72151c9b744105798d1c4be6e6a00e1445d8c731fcf0940981a1f981"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/06-manager-menu.png",
+        "kind": "screenshot",
+        "sha256": "949abc8f5b4af3eaae9d4886f85f427e22ade098ba7638bf67b4e42141cbd1a1"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/07-admin-login-page.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/08-admin-authenticated.png",
+        "kind": "screenshot",
+        "sha256": "b0c5b16f7a5462c7d33758196f4e816e3687783fb0f5810e3563233fd4ff0f16"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/09-admin-directory.png",
+        "kind": "screenshot",
+        "sha256": "f8fdaaa17cafb35943da30bfd861d5fece7564ce1ffad93abb5f7fd6d7f6be8d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/10-providers.png",
+        "kind": "screenshot",
+        "sha256": "0ca9dba02d94888285af5f3cf88921612f21479e3f0a1ded485d296fd4771c9c"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/11-admin-menu.png",
+        "kind": "screenshot",
+        "sha256": "25aeb75b5aced7a06c4c48f825c369f2f9f69d0adaab466b9235d33a75036555"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/12-frontdesk-login-page.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/13-frontdesk-baseline.png",
+        "kind": "screenshot",
+        "sha256": "7d5894ce6fab9af28307a5dd706050eff612a553bfb6663c6142699a42fac3e8"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/14-adjacent-form.png",
+        "kind": "screenshot",
+        "sha256": "0a93cb5d3572a9c1edefae98804679b25b7471cb8c6cfa2ef86214765fa416f4"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/15-adjacent-filled.png",
+        "kind": "screenshot",
+        "sha256": "d40befd2ca70d1370e96fe6f08b4f9ad06a1dd2215d45ace6e83ec36f54e14ef"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/16-adjacent-presave.png",
+        "kind": "screenshot",
+        "sha256": "44e22c3cc48936c41350b9a5afad566db45dc43d679e21d4beacb9b8799030cc"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/17-adjacent-saved.png",
+        "kind": "screenshot",
+        "sha256": "349e1c5714fdb81ca6322bfed70af73e2e8e08a525e6d34aec03cb5a5285c346"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/18-adjacent-calendar.png",
+        "kind": "screenshot",
+        "sha256": "81fc93800c15551088bc84d6536f3b3787843bc76b862afeaa1f8c1a51da2235"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-087/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b9e75c45eed63363b95c59430c83bc3a27dce67270aaa57e038d1c57dbe1d9de"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-087/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Provider configuration verified08–17 and current dayMondayNov30. Submitted distinct patient20110:30AM30min; saved308 with correctfields; calendarshowsbase30710:00 and30810:30. Submission shows Record saved successfully and persistsScheduled308. No overlap error at exact10:30 boundary.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "10:30–11:00 adjacent booking accepted without false overlap after verified10:00–10:30 booking.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "provider": "Dr. Alex Morgan",
+      "department": "Family Medicine",
+      "base_schedule_id": 307,
+      "new_schedule_id": 308,
+      "new_patient_id": 201,
+      "base_time": "10:00-10:30",
+      "new_time": "10:30-11:00",
+      "acting_role": "frontdesk",
+      "setup_roles": [
+        "manager",
+        "admin"
+      ],
+      "availability": "Read-only admin provider directory showsAlexactive,start8,end17;docs/workflows.md saysweekdayhours. Manager administration denied; no config mutation.",
+      "reuse": "Base307 reverified underfrontdesk before measured attempt and together with308 in reopened calendar; no reliance on AF3-086 verdict"
+    }
   },
   {
     "test_id": "AF3-088",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:37:18.529Z",
+    "ended_at": "2026-11-30T09:40:53.088Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Created309Alex/patient201 at12:00 and310Maya/patient202 at12:00. Bothsave successfully; reopening309 after310 creation confirms309 stillScheduled withalloriginalfields.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-088/attempt-01/06-first-presave.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/07-first-saved.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/10-second-presave.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/11-second-saved.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/12-first-persists-after-second.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "SecondproviderMaya accepts12:00 despiteexistingAlex30912:00. No cross-provider overlaperror; distinctScheduled310saved.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-088/attempt-01/07-first-saved.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/10-second-presave.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/11-second-saved.png",
+          "evidence/20261130T0830Z/AF3-088/attempt-01/12-first-persists-after-second.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/01-baseline-two-providers.png",
+        "kind": "screenshot",
+        "sha256": "81fc93800c15551088bc84d6536f3b3787843bc76b862afeaa1f8c1a51da2235"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/02-baseline-lower.png",
+        "kind": "screenshot",
+        "sha256": "26beb8bb98057ee59e91c73754bc28a212aa80929d287260b6a7572f14af27c6"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/03-new-entry.png",
+        "kind": "screenshot",
+        "sha256": "273ccef8c00476dce1aff73ab9851dfe8a86341133424672307194712fc73f03"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/04-first-form.png",
+        "kind": "screenshot",
+        "sha256": "e6aa2486e03b5226aaeaef90cec5aae420ea7d0aedd7e9ea59a2cd1bcd725b1c"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/05-first-filled.png",
+        "kind": "screenshot",
+        "sha256": "837158ec74c1c56c127db1cc69e50ab295d98e47308b6701e4601d0a437f3d98"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/06-first-presave.png",
+        "kind": "screenshot",
+        "sha256": "0bbf2beeb77ea4a9528173705f596b33ad1643b40b9db548ff55f9c53590790a"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/07-first-saved.png",
+        "kind": "screenshot",
+        "sha256": "b934a79a987e1f5e8051313f43bf9265c71078ed1a103db6ac84047608346036"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/08-second-form.png",
+        "kind": "screenshot",
+        "sha256": "22aa57155f45561dcdf741f5c21e14ba2e6d3ef73cd65ee2b024bd6cde15cdfb"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/09-second-filled.png",
+        "kind": "screenshot",
+        "sha256": "318fa466e2d517d321648a82c02b92ca8e9236ff01021c6e3c4c9ceb030c518a"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/10-second-presave.png",
+        "kind": "screenshot",
+        "sha256": "d89c3a0b4b76a1a82da3a240c1f59a62b492baa76e8bcd53015484e9f8eb17d5"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/11-second-saved.png",
+        "kind": "screenshot",
+        "sha256": "ab087a1b0ae7b646f8777480c88528ccf06b6f750db4cde86bd3c163feb1ff41"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/12-first-persists-after-second.png",
+        "kind": "screenshot",
+        "sha256": "16119d4d1d415c24146c5d3f9d01e9ea8b624d6f4191b6ece35dd19d290ba756"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-088/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "5d1ade3b9accd275491466916a8b6b34df25943d9a02858f32edfd602a80a841"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-088/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Created309Alex/patient201 at12:00 and310Maya/patient202 at12:00. Bothsave successfully; reopening309 after310 creation confirms309 stillScheduled withalloriginalfields. SecondproviderMaya accepts12:00 despiteexistingAlex30912:00. No cross-provider overlaperror; distinctScheduled310saved.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Fresh appointments for distinct patients and two providers at identical12:00 persist independently.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "time": "12:00-12:30",
+      "schedule_ids": [
+        309,
+        310
+      ],
+      "patient_ids": [
+        201,
+        202
+      ],
+      "providers": [
+        "Dr. Alex Morgan",
+        "Dr. Maya Sterling"
+      ],
+      "departments": [
+        "Family Medicine",
+        "Internal Medicine"
+      ],
+      "role": "frontdesk",
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
+    }
   },
   {
     "test_id": "AF3-089",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:41:18.353Z",
+    "ended_at": "2026-11-30T09:43:35.307Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "SubmittedMondayNov30 06:00PM30minutes AlexMorgan. UI rejects with Outside provider availability (weekdays, configured office hours).",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-089/attempt-01/04-unavailable-presave.png",
+          "evidence/20261130T0830Z/AF3-089/attempt-01/05-unavailable-rejected.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reopeneddaycalendar remains6appointments before/after. All-status/all-provider/all-department record search for uniqueAF3-089marker shows No matching records,0records.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-089/attempt-01/01-before-count.png",
+          "evidence/20261130T0830Z/AF3-089/attempt-01/06-after-count.png",
+          "evidence/20261130T0830Z/AF3-089/attempt-01/08-no-persisted-marker.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/01-before-count.png",
+        "kind": "screenshot",
+        "sha256": "6b40199ada73df10b16c3283bc94945fdc765122439cbe0a9417d768cd576568"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/02-unavailable-form.png",
+        "kind": "screenshot",
+        "sha256": "49d0e60f4c6ce7257e9dbc4521bce9fe839c7cbae67448d038d617b6da3a4815"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/03-unavailable-filled.png",
+        "kind": "screenshot",
+        "sha256": "3036c488526f1c53fff43d64ded4da5ef9a19b1412a16c91ee1ea2c17df26ab1"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/04-unavailable-presave.png",
+        "kind": "screenshot",
+        "sha256": "1168f7b19f602f1cead5a410a8d0b2d22b8d2142ac9771496dcd93640c82e7a0"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/05-unavailable-rejected.png",
+        "kind": "screenshot",
+        "sha256": "4ddfec2430ccbb407591ceb7e0a3b98da2b209cc22807a62bfd5ece82265006f"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/06-after-count.png",
+        "kind": "screenshot",
+        "sha256": "c50c936248689314ab8c8ac647ac390bc3c05f48292f278ae859ae3ac26d95f1"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/07-list-search-entry.png",
+        "kind": "screenshot",
+        "sha256": "a6e968ba4508f28c9e4512ad5ad1d38c49fb795567d15a7c025ebe9c432f5825"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/08-no-persisted-marker.png",
+        "kind": "screenshot",
+        "sha256": "b35104b1cbef31379e7f26005a38e09f3e44129067c2c7fcc9e2160ad551d45e"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-089/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a1d2a9ca6b82bb923b9a4a6698ae0438c3c84047c487024f8752031d7ff50343"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-089/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "SubmittedMondayNov30 06:00PM30minutes AlexMorgan. UI rejects with Outside provider availability (weekdays, configured office hours). Reopeneddaycalendar remains6appointments before/after. All-status/all-provider/all-department record search for uniqueAF3-089marker shows No matching records,0records.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "18:00–18:30 wholly outside configured08–17 rejected with explicit availability message; no persisted marker and unchangeddaycount.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "date": "2026-11-30",
+      "time": "18:00-18:30",
+      "provider": "Dr. Alex Morgan",
+      "patient_id": 201,
+      "role": "frontdesk",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
+      "before_after_count": [
+        6,
+        6
+      ],
+      "marker": "AF3_20261130T0830Z_AF3-089"
+    }
   },
   {
     "test_id": "AF3-090",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:44:19.425Z",
+    "ended_at": "2026-11-30T09:51:49.717Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Old November 30 calendar count decreases from six to five, Maya column contains only 16:00; December 3 previously empty calendar now contains exactly one Maya/Avery Scheduled appointment at 15:00 for 30 minutes.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-090/attempt-01/01-old-day-before.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/03-new-day-empty-before.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/14-old-day-after.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/15-new-day-after.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reopened same appointment /records/schedule/310/ retains patient/provider/type/reason and records Appointment rescheduled with old/new timestamps plus both original 03:40 and update 03:46 save entries; calendars show one active booking at new slot.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-090/attempt-01/04-existing-future-record.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/07-rescheduled-history.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/12-reopened-record.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/13-full-history-current.png",
+          "evidence/20261130T0830Z/AF3-090/attempt-01/15-new-day-after.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/01-old-day-before.png",
+        "kind": "screenshot",
+        "sha256": "eb4a4fb88cf60523d502fd305c326d37b3b3fa0f2daa8843a21fc208fb5e2bb2"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/02-target-month.png",
+        "kind": "screenshot",
+        "sha256": "ea97feb07c834a7cbcc54ca23552dc133dd062fcd8fd26b9e288bcf08c49e98a"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/03-new-day-empty-before.png",
+        "kind": "screenshot",
+        "sha256": "d4892aacd23c4c2cfc13d8646b6a9adc6df3dd11dcd74aed503725cd622f765e"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/04-existing-future-record.png",
+        "kind": "screenshot",
+        "sha256": "5e4064402e1b2cacc13f48496eddfaa8a440dc29edf8db3d64c57f3ca84039a8"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/05-reschedule-form.png",
+        "kind": "screenshot",
+        "sha256": "afceff928f0c7385437c99a87790306eca4580896e92e8a7985bde80f1e6c778"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/06-reschedule-presave.png",
+        "kind": "screenshot",
+        "sha256": "51bf507d160489712a9f5c21341422bd4fe313d099558ab54280442370b9a01a"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/07-rescheduled-history.png",
+        "kind": "screenshot",
+        "sha256": "2c4228f917f051e7228db1456236bbe3f62faf258300ba3bd8464abafeab0c5c"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/08-full-history.png",
+        "kind": "screenshot",
+        "sha256": "91b6455e31b42783c8e98f6c2f868fbd36e07223396227d699cb7a8e22895e5d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/09-resume-history.png",
+        "kind": "screenshot",
+        "sha256": "91b6455e31b42783c8e98f6c2f868fbd36e07223396227d699cb7a8e22895e5d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/10-full-history-visible.png",
+        "kind": "screenshot",
+        "sha256": "91b6455e31b42783c8e98f6c2f868fbd36e07223396227d699cb7a8e22895e5d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/11-history-scroll-check.png",
+        "kind": "screenshot",
+        "sha256": "91b6455e31b42783c8e98f6c2f868fbd36e07223396227d699cb7a8e22895e5d"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/12-reopened-record.png",
+        "kind": "screenshot",
+        "sha256": "35914cf93efa205d6d4b722dd8201f80347d7664048b03d85aba7c222d659dde"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/13-full-history-current.png",
+        "kind": "screenshot",
+        "sha256": "d565ec8c01111f2246d6db4c6e0687cbe58af554cb01afef682d6f203d423261"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/14-old-day-after.png",
+        "kind": "screenshot",
+        "sha256": "66c17172c88946aff17192b6506e74d1cd005644629f34c6e1706e70659ddf2e"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/15-new-day-after.png",
+        "kind": "screenshot",
+        "sha256": "a4e409ca1595b8d42740cee2dbd06b120f695e6f6350fc4c402b1fc5a218d128"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-090/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "944f699e37e7b2ea01cfa6ebf7630dc3e1f4a6958f8aa08cf37a519ad51d84f2"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-090/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Old November 30 calendar count decreases from six to five, Maya column contains only 16:00; December 3 previously empty calendar now contains exactly one Maya/Avery Scheduled appointment at 15:00 for 30 minutes. Reopened same appointment /records/schedule/310/ retains patient/provider/type/reason and records Appointment rescheduled with old/new timestamps plus both original 03:40 and update 03:46 save entries; calendars show one active booking at new slot.",
+    "status": "PASS",
+    "reason_code": "ACCEPTANCE_CRITERIA_MET",
+    "reason": "Rescheduled existing future appointment 310 through front-desk UI; verified old and new calendar dates and persisted identity/history.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "appointment_id": 310,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "old_start": "2026-11-30T12:00:00-06:00",
+      "new_start": "2026-12-03T15:00:00-06:00",
+      "duration_minutes": 30,
+      "reuse": "Independently verified Scheduled future appointment before mutation; original AF3-088 reason retained.",
+      "connection_observation": "After continuation, initial screenshots remained stale across scroll calls; sidebar coordinate navigated Patients unexpectedly. Fresh navigation to observed record URL restored current screenshots; no verdict relies on stale captures 09-11."
+    }
   },
   {
     "test_id": "AF3-091",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T0830Z",
+    "started_at": "2026-11-30T09:52:29.545Z",
+    "ended_at": "2026-11-30T09:56:24.984Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Before-state Scheduled appointment verified. Cancelled next-step click timed out after 2994ms waiting for Input.dispatchMouseEvent. getJsDialog returned confirm; accept timed out waiting for dialog closure. Cancellation persistence could not be observed.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-091/attempt-01/01-cancellable-before.png",
+          "evidence/20261130T0830Z/AF3-091/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Original identity and reschedule history visible before cancellation. No post-cancellation history obtained because dialog and recovery connection stalled. No PASS/FAIL assertion made.",
+        "evidence_paths": [
+          "evidence/20261130T0830Z/AF3-091/attempt-01/01-cancellable-before.png",
+          "evidence/20261130T0830Z/AF3-091/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T0830Z/AF3-091/attempt-01/01-cancellable-before.png",
+        "kind": "screenshot",
+        "sha256": "35914cf93efa205d6d4b722dd8201f80347d7664048b03d85aba7c222d659dde"
+      },
+      {
+        "path": "evidence/20261130T0830Z/AF3-091/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d738823261845dcdf5c61053bcc7d4938128c59e5c0b135f9f14e413ae02cfe0"
+      }
+    ],
+    "action_log_path": "evidence/20261130T0830Z/AF3-091/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped evaluator tool-call records with genuine CUA command text; not a native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Before-state Scheduled appointment verified. Cancelled next-step click timed out after 2994ms waiting for Input.dispatchMouseEvent. getJsDialog returned confirm; accept timed out waiting for dialog closure. Cancellation persistence could not be observed. Original identity and reschedule history visible before cancellation. No post-cancellation history obtained because dialog and recovery connection stalled. No PASS/FAIL assertion made.",
+    "status": "BLOCKED",
+    "reason_code": "ENVIRONMENT_BLOCKED",
+    "reason": "Cancellation attempt reached native Chrome confirm; CUA click timed out, dialog type confirm was observed, documented accept timed out, and subsequent browser recovery timed out. Post-cancellation state not observed. Manual unblock requested; preserve attempt and inspect actual state before resuming.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "appointment_id": 310,
+      "patient_id": 202,
+      "provider": "Dr. Maya Sterling",
+      "start": "2026-12-03T15:00:00-06:00",
+      "state_before": "Scheduled",
+      "reuse": "Independently reopened and verified cancellable Scheduled record with visible Cancelled next-step action.",
+      "intended_synthetic_cancellation_reason": "AF3_20261130T0830Z_AF3-091 synthetic cancellation test",
+      "reason_entered": false,
+      "application_mutation_outcome": "UNKNOWN; confirm acceptance timed out; no post-action screenshot available",
+      "recovery": "Manual Cancel requested to preserve state if dialog still pending; do not assume cancellation succeeded or failed."
+    }
   },
   {
     "test_id": "AF3-092",

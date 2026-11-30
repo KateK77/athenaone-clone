@@ -1,0 +1,42 @@
+{
+  "recorded_at": "2026-11-30T09:59:58.005802+00:00",
+  "test_id": "AF3-091",
+  "observations": [
+    {
+      "operation": "CUA click Cancelled",
+      "result": "Error: Timed out after 2994ms waiting for CDP command Input.dispatchMouseEvent."
+    },
+    {
+      "operation": "Write whole getJsDialog object",
+      "result": "DataCloneError: Failed to execute postMessage on MessagePort: object could not be cloned."
+    },
+    {
+      "operation": "Read dialog type",
+      "result": {
+        "type": "confirm"
+      }
+    },
+    {
+      "operation": "cancelDialog.accept()",
+      "result": "Error: Timed out waiting for JavaScript dialog to close."
+    },
+    {
+      "operation": "Read remaining dialog then markHandoff",
+      "result": "MCP request timed out; markHandoff completion not confirmed."
+    },
+    {
+      "operation": "Recovery bootstrap",
+      "result": "Chrome metadata returned; prior bindings lost."
+    },
+    {
+      "operation": "nameSession then openTabs",
+      "result": "Did not return; outer wait terminated."
+    },
+    {
+      "operation": "Takeover request after recovery",
+      "result": "MCP request timed out; automatic handoff could not be confirmed. User was asked to manually dismiss current dialog via Cancel."
+    }
+  ],
+  "screenshot_limit": "Only before-state available for091. No native-dialog screenshot and no after-state screenshot obtained.",
+  "evidence_policy": "Authored factual tool-response summary, not a native browser event export. Timestamps for measured invocations in actions.jsonl."
+}
