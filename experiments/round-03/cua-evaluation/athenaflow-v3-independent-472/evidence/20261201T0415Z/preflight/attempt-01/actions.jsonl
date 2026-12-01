@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-01T04:05:34.157Z", "phase": "preflight", "code": "await (await browser.capabilities.get(\"viewport\")).set({width:1440,height:900}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:05:49.257Z", "phase": "preflight", "code": "await tab.cua.click({x:887,y:661}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:05:58.783Z", "phase": "preflight", "code": "await tab.cua.click({x:1051,y:434}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:06:11.020Z", "phase": "preflight", "code": "await tab.cua.click({x:86,y:628}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:06:18.673Z", "phase": "preflight", "code": "await tab.cua.click({x:943,y:42}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:06:29.342Z", "phase": "preflight", "code": "await tab.cua.keypress({keys:[\"END\"]}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:06:53.877Z", "phase": "preflight", "code": "await tab.cua.click({x:82,y:389}); await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:07:09.776Z", "phase": "preflight-recovery", "code": "await nodeRepl.write(await tab.screenshot({}));", "result": []}
+{"timestamp": "2026-12-01T04:07:18.908Z", "phase": "preflight", "code": "await tab.cua.click({x:87,y:388}); await nodeRepl.write(await tab.screenshot({}));", "result": []}

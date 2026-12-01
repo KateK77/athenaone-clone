@@ -107,7 +107,7 @@
   },
   {
     "batch": "batch-005",
-    "segment": "AF3-069\u2013075 continuation checkpoint",
+    "segment": "AF3-069–075 continuation checkpoint",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "bc33c1c119cb99442403d74f9cc78d318dd8c0b3",
     "verified_by": "git ls-remote origin evaluation/athenaflow-v3-independent-cua-472",
@@ -125,7 +125,7 @@
   },
   {
     "batch": "batch-006",
-    "segment": "Partial085\u2013091 interruption checkpoint",
+    "segment": "Partial085–091 interruption checkpoint",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "f4bbd9fe4e2f2cb8c3db2eaffa04b896aa38b4f4",
     "verified_by": "Fresh clone HEAD and git ls-remote exact match on2026-11-30",
@@ -134,7 +134,7 @@
   },
   {
     "batch": "batch-006",
-    "segment": "Completed20 frozen cases085\u2013104 including092\u2013104 continuation",
+    "segment": "Completed20 frozen cases085–104 including092–104 continuation",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "a3c47c849d4dc17733410df7eef82d8d62543565",
     "verified_by": "130 exact Git blob hashes and git ls-remote exact branch head",
@@ -160,7 +160,7 @@
   },
   {
     "batch": "batch-009",
-    "segment": "Partial147\u2013151 native-confirm interruption checkpoint;152\u2013166 NOT_RUN",
+    "segment": "Partial147–151 native-confirm interruption checkpoint;152–166 NOT_RUN",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
     "verified_at": "2026-12-01T00:41:27.421675+00:00",
@@ -170,7 +170,7 @@
   },
   {
     "batch": "batch-009",
-    "segment": "151 cancellation recovery;152\u2013154 continuation checkpoint",
+    "segment": "151 cancellation recovery;152–154 continuation checkpoint",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "47080d381735379854c3f274d1772abda364f9d7",
     "verified_at": "2026-12-01T00:53:05.241154+00:00",
@@ -180,12 +180,19 @@
   },
   {
     "batch": "batch-009",
-    "segment": "Complete147\u2013166; continuation155\u2013166 and154recovery",
+    "segment": "Complete147–166; continuation155–166 and154recovery",
     "status": "UPLOADED_VERIFIED",
     "commit_sha": "e47e92188e6425387edf1ee9a963ffc0ecf0e674",
     "verified_at": "2026-12-01T01:31:12.318867+00:00",
     "verified_by": "107 exact Git blob hashes; git ls-remote exactbranchhead; fetched remote commit",
     "file_count": 107,
     "new_original_screenshots": 76
+  },
+  {
+    "batch": "batch-010",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "15b11125fc3e032fc40f6dce195420e7aa2c975f",
+    "verified_at": "2026-12-01T04:50:59.131932+00:00",
+    "verified_by": "GitHub branch ref and full remote tree; original UPLOAD_PENDING was pre-commit state; batch010 files present."
   }
 ]

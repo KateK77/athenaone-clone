@@ -1,9 +1,7 @@
 # AthenaFlow V3 independent CUA evaluation
 
-472 frozen cases: 139 PASS, 19 FAIL, 32 BLOCKED, 282 NOT_RUN. Evaluated pass rate 139/158 (87.97%); execution coverage 158/472 (33.47%); suite success 139/472 (29.45%).
+472 frozen cases:150 PASS,21 FAIL,39 BLOCKED,262 NOT_RUN. Incomplete. Batch011187–206:11PASS,2FAIL,7BLOCKED. Next207.
 
-Incomplete. Batch010167–186:15PASS,2FAIL,3BLOCKED. AF180FAILattributionAGENT;178APPLICATION. Next187;batch011187–206. No completedPASS/FAILrerun. BLOCKEDonlyafterverifiedprerequisitechange.
+Actual Chrome screenshot CUA. ServedSHA unverified; application/frozen cases unchanged. Historical196–198 execution evidence unavailable; no duplicate writes.201/202 observed PASS have original screenshot export gaps after runtime reset; see report. Native-confirm recovery unverified.
 
-Chrome screenshotCUAonly; sourceunchanged; servedSHAunverified. Historical064–068gapsdisclosed. PreflightBLOCKEDisnotcompletedexecution. OriginalpackageREADMEisfrozeninitialmetadata; thisindexandresultsarecurrentstatus.
-
-[Results](results/results.json) · [Attempts](results/attempts.json) · [Batch010](reports/batch-010/README.md) · [Checkpoint](results/checkpoint.json) · [Uploadledger](results/upload_ledger.json)
+[Results](results/results.json) · [Attempts](results/attempts.json) · [Batch011](reports/batch-011/README.md) · [Checkpoint](results/checkpoint.json) · [Upload ledger](results/upload_ledger.json)

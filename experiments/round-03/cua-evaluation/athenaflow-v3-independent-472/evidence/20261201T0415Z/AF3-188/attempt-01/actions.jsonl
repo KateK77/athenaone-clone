@@ -1,0 +1,13 @@
+{"timestamp": "2026-12-01T04:10:46.019Z", "test_id": "AF3-188", "code": "await tab.cua.keypress({keys:[\"Control\",\"l\"]}); await tab.cua.type({text:\"http://127.0.0.1:18310/records/medications/new/?patient=181\"}); await tab.cua.keypress({keys:[\"Enter\"]});", "provenance": "Observed form URL from AF3-178/179 fixture bindings; same patient181 freshly verified in187."}
+{"timestamp": "2026-12-01T04:10:51.944Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:11:08.135Z", "test_id": "AF3-188", "code": "await tab.cua.click({x:87,y:628});", "note": "Control+l address-bar navigation had no observed effect; using visible navigation."}
+{"timestamp": "2026-12-01T04:11:14.477Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:11:27.360Z", "test_id": "AF3-188", "code": "await tab.cua.click({x:467,y:276}); await tab.cua.type({text:\"Jamie\"}); await tab.cua.click({x:979,y:277});"}
+{"timestamp": "2026-12-01T04:11:34.790Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:11:40.051Z", "test_id": "AF3-188", "code": "await tab.cua.click({x:1328,y:526});"}
+{"timestamp": "2026-12-01T04:11:47.750Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({})); await nodeRepl.write(await tab.url());"}
+{"timestamp": "2026-12-01T04:11:59.558Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:12:08.903Z", "test_id": "AF3-188", "code": "await tab.cua.click({x:337,y:526});", "note": "Open-arrow click produced no navigation; current screenshot verified before retargeting record link."}
+{"timestamp": "2026-12-01T04:12:15.374Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({})); await nodeRepl.write(await tab.url());"}
+{"timestamp": "2026-12-01T04:12:26.042Z", "test_id": "AF3-188", "code": "await tab.cua.click({x:991,y:724}); await tab.cua.keypress({keys:[\"End\"]});"}
+{"timestamp": "2026-12-01T04:12:32.572Z", "test_id": "AF3-188", "code": "await nodeRepl.write(await tab.screenshot({}));"}

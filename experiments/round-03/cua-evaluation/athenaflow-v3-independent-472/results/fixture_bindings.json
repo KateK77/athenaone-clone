@@ -1787,5 +1787,203 @@
       "draft_created": false,
       "recovery_required": "UI-verifiable curated medication identity and ability to create matching curated draft; preserve originalpreflightthennewattempt."
     }
+  },
+  "batch_011_completed": {
+    "AF3-187": {
+      "patient_id": 181,
+      "mrn": "AF-100081",
+      "medication_id": 303,
+      "name": "Amoxicillin",
+      "strength": "AF3-187 synthetic test",
+      "provider": "Dr. Alex Morgan",
+      "status": "Draft",
+      "signed_at": null,
+      "save_count": 1,
+      "sign_count": 0,
+      "trigger_binding": "Read-only core/services.py at evaluation head used solely for deterministic fixture mapping; actual warning observed through screenshots."
+    },
+    "AF3-188": {
+      "patient_id": 181,
+      "medication_id": 271,
+      "acting_user": "physician.demo",
+      "writes": 0,
+      "existing_active_medication": true,
+      "limitation": "Reviewed existing active medication rather than creating new draft; frozen188 requires choose/review and does not require creation. Chart allergy evidence reused by reference."
+    },
+    "AF3-189": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "medication_id": 302,
+      "initial_reviewed": true,
+      "retained_reviewed": true,
+      "submit_attempts": 2,
+      "successful_saves": 1,
+      "first_submit": "Native required systolic validation rejected; then supplied synthetic baseline vitals.",
+      "side_effects": "New synthetic vital entry120/80 HR72 RR16 T36.8 O2 98 height65in weight150lb pain0 saved because intake form required vitals. Existing history retained.",
+      "limitation": "Re-recorded completion already true; did not test false-to-true transition since frozen precondition does not require unchecked state."
+    },
+    "AF3-190": {
+      "medication_id": 296,
+      "patient": "Evelyn Elm",
+      "name": "Lisinopril10mg",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "confirmation": "No native confirmation appeared in this action; does not establish prescription sign confirmation recovery."
+    },
+    "AF3-191": {
+      "medication_id": 303,
+      "patient_id": 181,
+      "patient": "Jamie Elm",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "reuse": "AF3-187 draft, state and patient freshly verified. Date input corrected before sole Save."
+    },
+    "AF3-192": {
+      "medication_id": 303,
+      "patient_id": 181,
+      "patient_A": "Jamie Elm",
+      "patient_B": "Jamie Cedar",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "sign_clicks": 0,
+      "current_dialog": null,
+      "prior_incidents": [
+        "AF3-069",
+        "AF3-151",
+        "AF3-154",
+        "AF3-182"
+      ],
+      "recovery_required": "Verify native confirmation handling before retry; inspect medication303 status/history first."
+    },
+    "AF3-193": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "diagnosis": "I10",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "catalog_note": "CBC entered in available Test field; UI has no separate catalog chooser."
+    },
+    "AF3-194": {
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "save_count": 0,
+      "recovery_required": "Provide UI-verifiable supported imaging catalog fixture; no app/frozen-case changes."
+    },
+    "AF3-195": {
+      "encounter_id": 206,
+      "patient_id": 206,
+      "acting_user": "physician.demo",
+      "save_count": 0,
+      "limitation": "No arbitrary string packed into Test to substitute missing destination/reason workflow."
+    },
+    "AF3-196": {
+      "order_id": 203,
+      "created_display": "Nov30 2026 09:08PM",
+      "status": "Draft",
+      "category": "Procedure",
+      "encounter_id": 206,
+      "diagnosis": "E11.9",
+      "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    },
+    "AF3-197": {
+      "order_id": 204,
+      "created_display": "Nov30 2026 09:10PM",
+      "status": "Draft",
+      "category": "Medication",
+      "encounter_id": 206,
+      "diagnosis": "E11.9",
+      "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    },
+    "AF3-198": {
+      "order_id": 202,
+      "updated_display": "Nov30 2026 09:12PM",
+      "status": "Draft",
+      "priority": "Urgent",
+      "finding": "Remote AF175 baseline Routine; later UI update exists with no remote AF198 attempt. Does not prove AF198 execution but avoids potential replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    },
+    "AF3-199": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "sign_clicks": 1,
+      "confirmation": "No native dialog; does not establish prescription confirmation recovery."
+    },
+    "AF3-200": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "task_id": 236,
+      "acting_user": "physician.demo",
+      "verification_user": "nurse.demo",
+      "sign_clicks": 1,
+      "task_count_before": 0,
+      "task_count_after": 1,
+      "reuse": "Existing signed-never-before draft202 freshly verified; priority/history gap preserved, not reedited."
+    },
+    "AF3-201": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "evidence_gap": "Original PNG exports and exact action timestamps after v3 checkpoint lost in orchestrator reset. Actual screenshots/tool calls were observed in this conversation; recovery is read-only; no mutation replay. See evidence-gap-201-202.json."
+    },
+    "AF3-202": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "evidence_gap": "Original PNG exports and exact action timestamps after v3 checkpoint lost in orchestrator reset. Actual screenshots/tool calls were observed in this conversation; recovery is read-only; no mutation replay. See evidence-gap-201-202.json.",
+      "result_id": 202,
+      "completion_method": "Enter lab result; one Save; result Entered not Published or Released."
+    },
+    "AF3-203": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "cancel_clicks": 0,
+      "recovery_required": "Verify native-confirm handling; inspect chosen record state before resume. Order205 may subsequently be used for independent204."
+    },
+    "AF3-204": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "preparation_processing_clicks": 1,
+      "measured_failed_clicks": 1,
+      "simulation": "All external transactions simulated; supported UI Failed transition, no external service invoked."
+    },
+    "AF3-205": {
+      "order_id": 203,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "UI-exposed or actually observed direct completion page for invalid state; no source/app changes."
+    },
+    "AF3-206": {
+      "encounter_id": 206,
+      "patient_id": 206,
+      "acting_user": "physician.demo",
+      "save_attempts": 1,
+      "successful_writes": 0,
+      "marker": "AF3_20261201T0415Z_AF3-206 synthetic CBC"
+    }
   }
 }

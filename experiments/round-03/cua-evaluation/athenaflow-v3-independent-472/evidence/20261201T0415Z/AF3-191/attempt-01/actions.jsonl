@@ -1,0 +1,17 @@
+{"timestamp": "2026-12-01T04:22:40.119Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:1056,y:280});", "response_text": []}
+{"timestamp": "2026-12-01T04:22:46.815Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:25:01.021Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:25:06.528Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:337,y:416});", "response_text": []}
+{"timestamp": "2026-12-01T04:25:11.760Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:25:16.532Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:1321,y:136});", "response_text": []}
+{"timestamp": "2026-12-01T04:25:21.091Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:25:36.246Z", "test_id": "AF3-191", "code": "await tab.cua.keypress({keys:['Control','End']});", "response_text": []}
+{"timestamp": "2026-12-01T04:25:41.301Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:25:53.840Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:330,y:538}); await tab.cua.keypress({keys:['1']}); await tab.cua.keypress({keys:['2']}); await tab.cua.keypress({keys:['ArrowRight']}); await tab.cua.keypress({keys:['0']}); await tab.cua.keypress({keys:['7']}); await tab.cua.keypress({keys:['ArrowRight']}); await tab.cua.keypress({keys:['2']}); await tab.cua.keypress({keys:['0']}); await tab.cua.keypress({keys:['2']}); await tab.cua.keypress({keys:['6']}); await tab.cua.keypress({keys:['Tab']});", "response_text": []}
+{"timestamp": "2026-12-01T04:25:58.234Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:26:07.766Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:362,y:538}); await tab.cua.keypress({keys:['0']}); await tab.cua.keypress({keys:['7']}); await tab.cua.click({x:403,y:538}); await tab.cua.keypress({keys:['2']}); await tab.cua.keypress({keys:['0']}); await tab.cua.keypress({keys:['2']}); await tab.cua.keypress({keys:['6']}); await tab.cua.keypress({keys:['Tab']});", "response_text": []}
+{"timestamp": "2026-12-01T04:26:12.627Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:26:16.973Z", "test_id": "AF3-191", "code": "await tab.cua.click({x:1174,y:741});", "response_text": []}
+{"timestamp": "2026-12-01T04:26:21.594Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({})); await nodeRepl.write(await tab.url());", "response_text": [{"type": "text", "text": "http://127.0.0.1:18310/records/medications/303/"}]}
+{"timestamp": "2026-12-01T04:26:28.326Z", "test_id": "AF3-191", "code": "await tab.reload();", "response_text": []}
+{"timestamp": "2026-12-01T04:26:34.026Z", "test_id": "AF3-191", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}

@@ -1,0 +1,24 @@
+{"timestamp": "2026-12-01T04:19:00.442Z", "test_id": "AF3-190", "phase": "preflight", "code": "await tab.cua.click({x:1305,y:50});"}
+{"timestamp": "2026-12-01T04:19:10.675Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:19:18.486Z", "test_id": "AF3-190", "phase": "setup", "code": "await tab.cua.click({x:1247,y:156});"}
+{"timestamp": "2026-12-01T04:19:26.509Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:19:31.985Z", "test_id": "AF3-190", "phase": "setup", "code": "await tab.cua.click({x:1074,y:434});"}
+{"timestamp": "2026-12-01T04:19:37.821Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:19:46.006Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:91,y:628});"}
+{"timestamp": "2026-12-01T04:19:52.555Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:20:05.091Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:349,y:651});"}
+{"timestamp": "2026-12-01T04:20:12.209Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({})); await nodeRepl.write(await tab.url());"}
+{"timestamp": "2026-12-01T04:20:18.881Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:1193,y:348});", "write": "Discontinue once on medication296"}
+{"timestamp": "2026-12-01T04:20:30.822Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:20:38.643Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:1308,y:134});"}
+{"timestamp": "2026-12-01T04:20:47.403Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:20:54.713Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:451,y:278}); await tab.cua.type({text:\"Evelyn\"}); await tab.cua.click({x:715,y:276});"}
+{"timestamp": "2026-12-01T04:21:01.888Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:21:12.197Z", "test_id": "AF3-190", "code": "await tab.cua.keypress({keys:[\"a\"]}); await tab.cua.keypress({keys:[\"Enter\"]});"}
+{"timestamp": "2026-12-01T04:21:21.824Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:21:28.589Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:976,y:277});"}
+{"timestamp": "2026-12-01T04:21:35.666Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:21:51.398Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:724,y:279}); await tab.cua.keypress({keys:[\"d\"]}); await tab.cua.keypress({keys:[\"Enter\"]});"}
+{"timestamp": "2026-12-01T04:21:59.492Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}
+{"timestamp": "2026-12-01T04:22:05.483Z", "test_id": "AF3-190", "code": "await tab.cua.click({x:991,y:280});"}
+{"timestamp": "2026-12-01T04:22:17.781Z", "test_id": "AF3-190", "code": "await nodeRepl.write(await tab.screenshot({}));"}

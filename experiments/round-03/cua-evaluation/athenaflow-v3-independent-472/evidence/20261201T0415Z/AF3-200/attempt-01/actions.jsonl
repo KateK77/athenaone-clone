@@ -1,0 +1,40 @@
+{"timestamp": "2026-12-01T04:34:11.242Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:116,y:488});", "response_text": []}
+{"timestamp": "2026-12-01T04:34:16.179Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:34:25.997Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1306,y:51});", "response_text": []}
+{"timestamp": "2026-12-01T04:34:30.715Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:34:36.607Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1259,y:155});", "response_text": []}
+{"timestamp": "2026-12-01T04:34:43.324Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:34:48.476Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1077,y:663});", "response_text": []}
+{"timestamp": "2026-12-01T04:34:53.391Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:34:58.379Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1076,y:434});", "response_text": []}
+{"timestamp": "2026-12-01T04:35:05.432Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:35:12.651Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:105,y:468});", "response_text": []}
+{"timestamp": "2026-12-01T04:35:21.085Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:35:29.625Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:457,y:278}); await tab.cua.type({text:'AF3-175'}); await tab.cua.click({x:961,y:275});", "response_text": []}
+{"timestamp": "2026-12-01T04:35:36.561Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:35:43.191Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1332,y:51});", "response_text": []}
+{"timestamp": "2026-12-01T04:35:48.034Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:35:53.930Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1283,y:155});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:03.602Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:36:09.486Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1070,y:435});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:17.272Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:36:22.367Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:84,y:532});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:26.944Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:36:32.020Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:458,y:630});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:37.154Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:36:42.748Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1195,y:387});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:47.734Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:36:53.464Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1305,y:51});", "response_text": []}
+{"timestamp": "2026-12-01T04:36:58.685Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:37:03.375Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1254,y:155});", "response_text": []}
+{"timestamp": "2026-12-01T04:37:09.314Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:37:14.924Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1080,y:663});", "response_text": []}
+{"timestamp": "2026-12-01T04:37:20.488Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:37:25.714Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:1073,y:434});", "response_text": []}
+{"timestamp": "2026-12-01T04:37:31.919Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:37:37.595Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:105,y:468});", "response_text": []}
+{"timestamp": "2026-12-01T04:37:43.056Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:37:50.708Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:459,y:278}); await tab.cua.type({text:'AF3-175'}); await tab.cua.click({x:957,y:279});", "response_text": []}
+{"timestamp": "2026-12-01T04:37:56.227Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({}));", "response_text": []}
+{"timestamp": "2026-12-01T04:38:03.791Z", "test_id": "AF3-200", "code": "await tab.cua.click({x:451,y:407});", "response_text": []}
+{"timestamp": "2026-12-01T04:38:08.563Z", "test_id": "AF3-200", "code": "await nodeRepl.write(await tab.screenshot({})); await nodeRepl.write(await tab.url());", "response_text": [{"type": "text", "text": "http://127.0.0.1:18310/records/tasks/236/"}]}

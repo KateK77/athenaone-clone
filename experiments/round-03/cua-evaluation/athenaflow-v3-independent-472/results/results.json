@@ -17860,403 +17860,2133 @@
   },
   {
     "test_id": "AF3-187",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:07:29.101Z",
+    "ended_at": "2026-12-01T04:10:43.955Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Medication303 Amoxicillin matches UI-verified Penicillin allergy; yellow Review warnings explicitly states Synthetic allergy rule matched.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-01-patient-search.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-02-patient-matches.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-03-chart.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-05-medication-tab.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-06-new-form.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-07-provider-options.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-08-filled-upper.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-09-verified-upper.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-10-lower-form.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-11-lower-form-settled.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-12-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-13-saved-warning.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-14-warning-detail.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/actions.jsonl",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-physician-select.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-login-result.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-medication-list.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-help.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-help-boundaries.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-timeout-recovery.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-patients-retry.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Draft detail labels simulated prescription and footer educational simulation; help disclaims validated clinical decision support.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-01-patient-search.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-02-patient-matches.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-03-chart.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-05-medication-tab.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-06-new-form.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-07-provider-options.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-08-filled-upper.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-09-verified-upper.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-10-lower-form.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-11-lower-form-settled.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-12-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-13-saved-warning.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-14-warning-detail.jpg",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/actions.jsonl",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-physician-select.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-login-result.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-medication-list.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-help.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-help-boundaries.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-timeout-recovery.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/preflight-patients-retry.jpg",
+          "evidence/20261201T0415Z/preflight/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-01-patient-search.jpg",
+        "kind": "screenshot",
+        "sha256": "41cdf7eb6456c198ccd25c8c8aa061d6244e4f64e0e0e6f3c8ff641ebc58aeca"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-02-patient-matches.jpg",
+        "kind": "screenshot",
+        "sha256": "8b0dffd7fac28b527c135911457d74e47bdf248e28d5e82deb6227288bab048d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-03-chart.jpg",
+        "kind": "screenshot",
+        "sha256": "1472fa87c54e3696e7e07dcc4c0adbc1421d1cd0abde8ec19e7da2e9041da4a7"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg",
+        "kind": "screenshot",
+        "sha256": "3483eb51b4d71cdb535572d890a2f540a49e937964dc8cbc6e5f2b487436750a"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-05-medication-tab.jpg",
+        "kind": "screenshot",
+        "sha256": "a4c5dfc89035e28f73d4c87297ffc7f9f43ac96d5d5f2628a1ca9c259e1f86bc"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-06-new-form.jpg",
+        "kind": "screenshot",
+        "sha256": "c0c9db2579eec37252c377053c179a80ba250c30bbb8544d0f9f099f3d8681dd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-07-provider-options.jpg",
+        "kind": "screenshot",
+        "sha256": "6311b2293e9b7d44275ccc80d337ecd6f9b8c484014283914cd5f9a5df9cd59b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-08-filled-upper.jpg",
+        "kind": "screenshot",
+        "sha256": "85d838b15bc3b69a8b38c2058304e597a40112ea35b2c27c5c9e14eb5e8d27c3"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-09-verified-upper.jpg",
+        "kind": "screenshot",
+        "sha256": "0236a5c5173ae5231eab52fdf9e1241a5735de0687172c7f94f6a18ba3f69198"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-10-lower-form.jpg",
+        "kind": "screenshot",
+        "sha256": "6790909065cb5687b91e063fd363643ada89146cc0ca173350771ad03b4ae0f9"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-11-lower-form-settled.jpg",
+        "kind": "screenshot",
+        "sha256": "d894d7a0603cdc31d049a9abb8dde3d435c22a1d0b3028475399487ce1382d89"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-12-bottom.jpg",
+        "kind": "screenshot",
+        "sha256": "1a6a39bda80ec6f291d094c9cfea687bc3e084888983354926828ced870408df"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-13-saved-warning.jpg",
+        "kind": "screenshot",
+        "sha256": "a1cfe656dc82d943183abbf7d0a715d0fe3d633bdc9bd6d56b165b7129ffa87e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-14-warning-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "da609b14061a4f5003f3106303eb548af6ad556056b0218dd147493f08e7c2a2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "053fc5ddcfbbdaed70005bc082324652632e723cc7e4628d794ecccc5d3931c7"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-physician-select.jpg",
+        "kind": "screenshot",
+        "sha256": "787d5616dc34742246fb75afc0ef1521516b39058154f1c1babae20f01235a6c"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-login-result.jpg",
+        "kind": "screenshot",
+        "sha256": "a2b62aa95a7bfe45524714405ff494e2a51e241236c16263326482dc7d56ad17"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-medication-list.jpg",
+        "kind": "screenshot",
+        "sha256": "d2f2a642e429d988166c5224965c8651cfc37e58e503d0b5e58b48af98aa7005"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-help.jpg",
+        "kind": "screenshot",
+        "sha256": "1877b123d65ca7ca7215346f4b166f70db1a892a7025fb63b5ec4bf100918652"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-help-boundaries.jpg",
+        "kind": "screenshot",
+        "sha256": "75c494d8cf45c831b7eda992c20df80b2f89a76bac69dc356330149ad4c2ed5a"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-timeout-recovery.jpg",
+        "kind": "screenshot",
+        "sha256": "d35345be984794c84771763135a1d62abcc7ae4b1501b832979a5c3ec94cef8d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/preflight-patients-retry.jpg",
+        "kind": "screenshot",
+        "sha256": "bbeca64f823acc7d0c7bfbbf88b5d63f59e98376a0c42b0906e5308ad5a9e277"
+      },
+      {
+        "path": "evidence/20261201T0415Z/preflight/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b625758a0c36114ff223d9fea2964444279e4dd061fb1e46fb038f98b3f54fad"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-187/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Medication303 Amoxicillin matches UI-verified Penicillin allergy; yellow Review warnings explicitly states Synthetic allergy rule matched. Draft detail labels simulated prescription and footer educational simulation; help disclaims validated clinical decision support.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Saved a single Amoxicillin draft for UI-verified Jamie Elm with Penicillin allergy; detail displays synthetic allergy rule warning and simulation disclaimer.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 181,
+      "mrn": "AF-100081",
+      "medication_id": 303,
+      "name": "Amoxicillin",
+      "strength": "AF3-187 synthetic test",
+      "provider": "Dr. Alex Morgan",
+      "status": "Draft",
+      "signed_at": null,
+      "save_count": 1,
+      "sign_count": 0,
+      "trigger_binding": "Read-only core/services.py at evaluation head used solely for deterministic fixture mapping; actual warning observed through screenshots."
+    }
   },
   {
     "test_id": "AF3-188",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:10:46.019Z",
+    "ended_at": "2026-12-01T04:12:49.381Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Selected same patient181 Atorvastatin271 through medication list; upper/lower detail contains no erroneous allergy conflict.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-01-new-form.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-02-medication-list.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-03-filtered-medications.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-04-nontrigger-detail.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-05-navigation-check.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-06-detail.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-07-no-allergy-warning.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/actions.jsonl",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Same-session chart Allergies tab187-04 shows Penicillin reported rash; no allergy mutations occurred. Reused verified unchanged fixture evidence.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-01-new-form.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-02-medication-list.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-03-filtered-medications.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-04-nontrigger-detail.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-05-navigation-check.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-06-detail.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-07-no-allergy-warning.jpg",
+          "evidence/20261201T0415Z/AF3-188/attempt-01/actions.jsonl",
+          "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-01-new-form.jpg",
+        "kind": "screenshot",
+        "sha256": "da609b14061a4f5003f3106303eb548af6ad556056b0218dd147493f08e7c2a2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-02-medication-list.jpg",
+        "kind": "screenshot",
+        "sha256": "36c671ac77074bf24886a86d6587819d0f9d92886722dfb7031b51c92b8f4645"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-03-filtered-medications.jpg",
+        "kind": "screenshot",
+        "sha256": "f27073a270c8d8c9e93c44a53e2054df6ca2ba4565bc58cdc9882a31f4ea68c2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-04-nontrigger-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "8ba0c4060835165dad191e41fba16ed668da779b62939bff154ab341f645531f"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-05-navigation-check.jpg",
+        "kind": "screenshot",
+        "sha256": "8ba0c4060835165dad191e41fba16ed668da779b62939bff154ab341f645531f"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-06-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "5cd360019d9b162ca3ae9e104da542ca1dcd700c55d28dade80af1ebc0dbe7dd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/AF3-188-07-no-allergy-warning.jpg",
+        "kind": "screenshot",
+        "sha256": "560159e7f63297078f2a40786090c9e15bc2127d5c288956c54e428134e7221b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-188/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "676ab953daf79c6bad7d9997d7c4c5bc07f5a7ade0d023db870477f3fedb1237"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-187/attempt-01/AF3-187-04-allergy.jpg",
+        "kind": "screenshot",
+        "sha256": "3483eb51b4d71cdb535572d890a2f540a49e937964dc8cbc6e5f2b487436750a"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-188/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Selected same patient181 Atorvastatin271 through medication list; upper/lower detail contains no erroneous allergy conflict. Same-session chart Allergies tab187-04 shows Penicillin reported rash; no allergy mutations occurred. Reused verified unchanged fixture evidence.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Reviewed same patient's existing Active Atorvastatin20mg (med271); no allergy-conflict warning. Existing Penicillin allergy remains available in chart evidence from187 with no intervening allergy writes.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 181,
+      "medication_id": 271,
+      "acting_user": "physician.demo",
+      "writes": 0,
+      "existing_active_medication": true,
+      "limitation": "Reviewed existing active medication rather than creating new draft; frozen188 requires choose/review and does not require creation. Chart allergy evidence reused by reference."
+    }
   },
   {
     "test_id": "AF3-189",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:12:51.612Z",
+    "ended_at": "2026-12-01T04:18:24.326Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Fresh AF3-189 reconciliation marker and Medications check persist after reload.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-01-role-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-02-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-03-login.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-04-nurse-selected.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-05-nurse-dashboard.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-06-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-07-encounter-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-08-chart.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-09-medication-list-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-10-chart-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-11-encounter-reopen.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-12-intake-form.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-13-intake-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-14-marker-verified.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-15-marker-end.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-16-before-save.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-17-saved.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-18-vitals-filled.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-19-save-success.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-20-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-21-chart-after.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-22-medication-still-draft.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Post-save chart medication list still shows AF3-069 medication Draft and other entry Discontinued; no prescription signed.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-01-role-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-02-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-03-login.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-04-nurse-selected.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-05-nurse-dashboard.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-06-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-07-encounter-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-08-chart.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-09-medication-list-before.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-10-chart-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-11-encounter-reopen.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-12-intake-form.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-13-intake-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-14-marker-verified.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-15-marker-end.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-16-before-save.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-17-saved.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-18-vitals-filled.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-19-save-success.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-20-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-21-chart-after.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-22-medication-still-draft.jpg",
+          "evidence/20261201T0415Z/AF3-189/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-01-role-before.jpg",
+        "kind": "screenshot",
+        "sha256": "5cd360019d9b162ca3ae9e104da542ca1dcd700c55d28dade80af1ebc0dbe7dd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-02-role-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "49b5a5d08ca1fe69fc758a39ad3c716a17e4d688b206160ebd26c7aae2abfaea"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-03-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-04-nurse-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "e0ecb010921bb90fe6934e0fa9bfabe9b622611d88d03f39fe0bd77214e459d1"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-05-nurse-dashboard.jpg",
+        "kind": "screenshot",
+        "sha256": "5010dccb47ecae70819838675a4bce4b4b2113ff4a639bb8a9aa556fea68d28b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-06-encounters.jpg",
+        "kind": "screenshot",
+        "sha256": "94af02a7ddf50b29b087f626aa993f7d75d704cf3f54f661742216543d69b9b7"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-07-encounter-before.jpg",
+        "kind": "screenshot",
+        "sha256": "aace5a61208ab6a0f7e50863554ce5735086daab863622bca2915e5c81a9057e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-08-chart.jpg",
+        "kind": "screenshot",
+        "sha256": "5b8f097ee9de93bbd062c1beee2022ef5f24d9ad9a10fa05eb7755a29f9ca3a2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-09-medication-list-before.jpg",
+        "kind": "screenshot",
+        "sha256": "b1738332ad1bdcdbd89d8cdd57f6278145bc671976f2c91d35d9e59720018fc1"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-10-chart-encounters.jpg",
+        "kind": "screenshot",
+        "sha256": "2417a6faf9f41964198de10ec99eadcddbbcc02d57165a0e227ebea64b86d981"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-11-encounter-reopen.jpg",
+        "kind": "screenshot",
+        "sha256": "aace5a61208ab6a0f7e50863554ce5735086daab863622bca2915e5c81a9057e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-12-intake-form.jpg",
+        "kind": "screenshot",
+        "sha256": "42e280b65bd36b6a7d10683d68d29ecfd9c18ec47db56ccd778f3f632795b957"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-13-intake-bottom.jpg",
+        "kind": "screenshot",
+        "sha256": "d08bb52ff0b8fdecde0d7427a1fa6982fba1c42e94b865c27fa322b248fafb9d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-14-marker-verified.jpg",
+        "kind": "screenshot",
+        "sha256": "f53e4056d738021ca822849b3e2fc3ddb6eee45324ccdf1ae998c0ed895b3dd5"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-15-marker-end.jpg",
+        "kind": "screenshot",
+        "sha256": "ba518616a1834b33ca57372a073b3c4849fd27200a6fab173c4e8f1355abdb94"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-16-before-save.jpg",
+        "kind": "screenshot",
+        "sha256": "d08bb52ff0b8fdecde0d7427a1fa6982fba1c42e94b865c27fa322b248fafb9d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-17-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "5245b286cd6c736db2f88a0eefa768d699cd1ce4613dc7d8706d080e9d03e002"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-18-vitals-filled.jpg",
+        "kind": "screenshot",
+        "sha256": "b52951649b790e46e36904ca5f86390e1034c22788212accb86f457c0d911819"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-19-save-success.jpg",
+        "kind": "screenshot",
+        "sha256": "113186939f3ddc1d9af95ab4cbef087eb4d8df379f886e1ca46a702da57e7652"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-20-reloaded.jpg",
+        "kind": "screenshot",
+        "sha256": "fa604fa503a703959136c529036d0cf75301eb8057b67765a232995d7e0bea1c"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-21-chart-after.jpg",
+        "kind": "screenshot",
+        "sha256": "bbaccb9099e036e8404eaa05026fd0a5feb897750e2041765579f99ff49fa42d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/AF3-189-22-medication-still-draft.jpg",
+        "kind": "screenshot",
+        "sha256": "7a93fd5c904b5c70b57feae6e24723fabd6be879eebfdb56741b1ac217194df8"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-189/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b08c46c7c95c5e24ec1d4110694569e252d5427b7e5e6f96277f9cd85537f80f"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-189/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Fresh AF3-189 reconciliation marker and Medications check persist after reload. Post-save chart medication list still shows AF3-069 medication Draft and other entry Discontinued; no prescription signed.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Nurse reviewed patient201 Draft/Discontinued medication list, saved fresh reconciliation marker with existing reviewed checkbox retained, and reloaded ENC205. Reviewed state persists; medication302 remains Draft.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "medication_id": 302,
+      "initial_reviewed": true,
+      "retained_reviewed": true,
+      "submit_attempts": 2,
+      "successful_saves": 1,
+      "first_submit": "Native required systolic validation rejected; then supplied synthetic baseline vitals.",
+      "side_effects": "New synthetic vital entry120/80 HR72 RR16 T36.8 O2 98 height65in weight150lb pain0 saved because intake form required vitals. Existing history retained.",
+      "limitation": "Re-recorded completion already true; did not test false-to-true transition since frozen precondition does not require unchecked state."
+    }
   },
   {
     "test_id": "AF3-190",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:19:00.442Z",
+    "ended_at": "2026-12-01T04:22:17.818Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Medication296 changed Active to Discontinued and shows end date2026-11-30 plus physician.demo Discontinue history.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-01-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-02-login.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-03-physician.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-04-list.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-05-active-before.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-06-discontinued.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-07-list-after.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-08-status-options.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-09-active-selected.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-10-active-filter.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-11-discontinued-selected.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-12-history-filter.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "New list queries verify Evelyn Elm Lisinopril absent from Active and present under Discontinued; historical record not deleted.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-01-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-02-login.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-03-physician.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-04-list.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-05-active-before.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-06-discontinued.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-07-list-after.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-08-status-options.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-09-active-selected.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-10-active-filter.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-11-discontinued-selected.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-12-history-filter.jpg",
+          "evidence/20261201T0415Z/AF3-190/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-01-role-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "a64f6d4fe3794bfb0e8583d20888afa3e06aa359f5dbc830c087e0d744a516ec"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-02-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-03-physician.jpg",
+        "kind": "screenshot",
+        "sha256": "a2b62aa95a7bfe45524714405ff494e2a51e241236c16263326482dc7d56ad17"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-04-list.jpg",
+        "kind": "screenshot",
+        "sha256": "36c671ac77074bf24886a86d6587819d0f9d92886722dfb7031b51c92b8f4645"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-05-active-before.jpg",
+        "kind": "screenshot",
+        "sha256": "b52270580bf63a36c16967ee372b7deff516e9dd55cf718dabb7c0bd8f4befc3"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-06-discontinued.jpg",
+        "kind": "screenshot",
+        "sha256": "a169249074c62d5bdcf0418c03c86ef45245e0f692456d216e19c7c4490c25c0"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-07-list-after.jpg",
+        "kind": "screenshot",
+        "sha256": "45498f1f5423bd1043062a95796a7b7ac18d523d11862c924327b4dba9b48e6d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-08-status-options.jpg",
+        "kind": "screenshot",
+        "sha256": "351993f20a94b91c7420e483af49bc3340bf8365bf651a54b09b4f8d986d336a"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-09-active-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "f2e70cab4048f3fec390f2e3400190f3bef14c16da4dcf2ca9a2401da74a9da9"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-10-active-filter.jpg",
+        "kind": "screenshot",
+        "sha256": "63d10a22d633cd4aacb9fb1b5fd67a91a17d9440b7e243d77b2c9b76fb6857c7"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-11-discontinued-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "6519cf3c4a2db30c695cd59016d9b11303dd29f767a173e08cb58e1016bc4957"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/AF3-190-12-history-filter.jpg",
+        "kind": "screenshot",
+        "sha256": "1fa1727308edc53c402893e52bd7fb4a8c932912e1b7f4b53c67ae7d27368f05"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-190/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "0c1f80757cadc17a1d1f42db2b115a50e0d6e6edfd32f58be79d7a06c06c0ab6"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-190/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Medication296 changed Active to Discontinued and shows end date2026-11-30 plus physician.demo Discontinue history. New list queries verify Evelyn Elm Lisinopril absent from Active and present under Discontinued; historical record not deleted.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Discontinued existing synthetic Evelyn Elm Lisinopril296 once; status, end date and actor history displayed. Active filtered list omits it; Discontinued filtered list retains it.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "medication_id": 296,
+      "patient": "Evelyn Elm",
+      "name": "Lisinopril10mg",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "confirmation": "No native confirmation appeared in this action; does not establish prescription sign confirmation recovery."
+    }
   },
   {
     "test_id": "AF3-191",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:22:40.119Z",
+    "ended_at": "2026-12-01T04:26:41.804Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Start2026-11-30 and end2026-12-07 persisted after reload.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-02-list-current.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-03-before.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-04-edit.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-05-dates.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-06-ready.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-07-valid-dates.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-08-saved.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-09-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Start Date label2026-11-30; End Date label2026-12-07.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-02-list-current.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-03-before.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-04-edit.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-05-dates.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-06-ready.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-07-valid-dates.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-08-saved.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-09-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-191/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-01-list.jpg",
+        "kind": "screenshot",
+        "sha256": "45498f1f5423bd1043062a95796a7b7ac18d523d11862c924327b4dba9b48e6d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-02-list-current.jpg",
+        "kind": "screenshot",
+        "sha256": "45498f1f5423bd1043062a95796a7b7ac18d523d11862c924327b4dba9b48e6d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-03-before.jpg",
+        "kind": "screenshot",
+        "sha256": "8763e8cacaf3438fa0f22db345bc6214ce7d1805e4c9230cfa55ab917cf40224"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-04-edit.jpg",
+        "kind": "screenshot",
+        "sha256": "861cbeef6e76d41a84e09954f84cd378475345ac11342644eefab2dc624b30b8"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-05-dates.jpg",
+        "kind": "screenshot",
+        "sha256": "1a6a39bda80ec6f291d094c9cfea687bc3e084888983354926828ced870408df"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-06-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "35fed4c4ae2f4426fc7096d7a0181f808c47b6cd31504c738497fb9c0d06b34e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-07-valid-dates.jpg",
+        "kind": "screenshot",
+        "sha256": "82dbbdad74ac3881cbc70e64314c25371aa4482bce744838a988fe670f786ca7"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-08-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "9b182ef39f331b81ea0adad9bd4d3f6d1aa8ba7ae6ac8cc2844854d7e7dc4f6b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/AF3-191-09-reloaded.jpg",
+        "kind": "screenshot",
+        "sha256": "21db16b0a54991f85d43a8f3c243149fe58d0c7d6fd38ee03f53bdd4ec64c365"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-191/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "aff61e42f088ca6df392d7d36bf26bef6fefc65d04587d03d3b6a8a8b87ea28d"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-191/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Start2026-11-30 and end2026-12-07 persisted after reload. Start Date label2026-11-30; End Date label2026-12-07.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Saved distinct valid start/end dates on verified Draft medication303 once; reloaded detail confirms correct values and unswapped labels.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "medication_id": 303,
+      "patient_id": 181,
+      "patient": "Jamie Elm",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "reuse": "AF3-187 draft, state and patient freshly verified. Date input corrected before sole Save."
+    }
   },
   {
     "test_id": "AF3-192",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:26:43.271Z",
+    "ended_at": "2026-12-01T04:27:27.140Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Draft association Jamie Elm preserved on navigation; required post-sign association remains UNOBSERVED.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-02-similar-patients.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-03-sign-preflight.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Similar Jamie Cedar list has no Amoxicillin before sign; required post-sign B medication check UNOBSERVED.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-02-similar-patients.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-03-sign-preflight.jpg",
+          "evidence/20261201T0415Z/AF3-192/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-01-list.jpg",
+        "kind": "screenshot",
+        "sha256": "45498f1f5423bd1043062a95796a7b7ac18d523d11862c924327b4dba9b48e6d"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-02-similar-patients.jpg",
+        "kind": "screenshot",
+        "sha256": "f27073a270c8d8c9e93c44a53e2054df6ca2ba4565bc58cdc9882a31f4ea68c2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-192/attempt-01/AF3-192-03-sign-preflight.jpg",
+        "kind": "screenshot",
+        "sha256": "21db16b0a54991f85d43a8f3c243149fe58d0c7d6fd38ee03f53bdd4ec64c365"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-192/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f04a40b451abe414713df9ed740c0ca5aafeb87e8aa87786d2b75ecfcfce4910"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-192/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Draft association Jamie Elm preserved on navigation; required post-sign association remains UNOBSERVED. Similar Jamie Cedar list has no Amoxicillin before sign; required post-sign B medication check UNOBSERVED.",
+    "status": "BLOCKED",
+    "reason_code": "BROWSER_NATIVE_CONFIRMATION_UNAVAILABLE",
+    "reason": "Preflight confirmed Jamie Elm Draft303 and separate Jamie Cedar medication rows; navigated away/back and association remains. Explicit sign deferred because known native-confirm timeout recovery unverified; zero sign clicks.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "medication_id": 303,
+      "patient_id": 181,
+      "patient_A": "Jamie Elm",
+      "patient_B": "Jamie Cedar",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "sign_clicks": 0,
+      "current_dialog": null,
+      "prior_incidents": [
+        "AF3-069",
+        "AF3-151",
+        "AF3-154",
+        "AF3-182"
+      ],
+      "recovery_required": "Verify native confirmation handling before retry; inspect medication303 status/history first."
+    }
   },
   {
     "test_id": "AF3-193",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:27:29.278Z",
+    "ended_at": "2026-12-01T04:29:29.210Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Record shows ENC0205 Iteration Check, I10, Laboratory, CBC, Routine, CreatedAtNov30 2026 10:29PM and physician.demo creation actor; identity AlexMorgan verified session and encounter list.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-01-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-02-encounter.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-03-form.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-04-diagnosis-filter.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-05-selected.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-06-cbc.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-07-before-save.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-08-saved.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-09-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Draft status retained on reload.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-01-encounters.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-02-encounter.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-03-form.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-04-diagnosis-filter.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-05-selected.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-06-cbc.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-07-before-save.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-08-saved.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-09-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-193/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-01-encounters.jpg",
+        "kind": "screenshot",
+        "sha256": "a2e529d3a759e718e2dcc26630f7c52ea8d6b968742869219ea77bba296ec830"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-02-encounter.jpg",
+        "kind": "screenshot",
+        "sha256": "027a68643876709f5463fb3d95c1dd77163ec58b7a436ab7adaba92bb722e199"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-03-form.jpg",
+        "kind": "screenshot",
+        "sha256": "4eb68d032187a5c5cd3118dc1d794390fd4aaf7b8e07df54b9b06d31ce63c717"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-04-diagnosis-filter.jpg",
+        "kind": "screenshot",
+        "sha256": "74bc66c5d435839d00b3831069c02d0dc842c511a7d772508a106d8b56cd3f8a"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-05-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "4b10a110bd1141539c1c6e981b46a12b477ea89bc5f8714666e484bc3233fc25"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-06-cbc.jpg",
+        "kind": "screenshot",
+        "sha256": "0defea856c1815a3d41fb72e9fe47fec8acc2abe974c5b4f0f88a2b3fbf1a453"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-07-before-save.jpg",
+        "kind": "screenshot",
+        "sha256": "e8619e492e250b9557974aae1f20d55b43909aca118adca62978f1362012ae74"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-08-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "63d8793b370cb65247e066912003b710dea4e363dc13dff31d5a4339f629078b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/AF3-193-09-reloaded.jpg",
+        "kind": "screenshot",
+        "sha256": "ed6616922713569951642ce2e16fe09e846c035c8060f5bf9dc133e5c9589505"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-193/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "2228fa91a627626931b9ebb06a608dba1371741369eb928f3a64b980b9f46954"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-193/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Record shows ENC0205 Iteration Check, I10, Laboratory, CBC, Routine, CreatedAtNov30 2026 10:29PM and physician.demo creation actor; identity AlexMorgan verified session and encounter list. Draft status retained on reload.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Created one Laboratory CBC Draft205 on verified encounter205/Iteration Check with I10, Routine. Reload shows all saved clinical context, physician.demo creation actor and date.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "diagnosis": "I10",
+      "acting_user": "physician.demo",
+      "write_count": 1,
+      "catalog_note": "CBC entered in available Test field; UI has no separate catalog chooser."
+    }
   },
   {
     "test_id": "AF3-194",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:29:30.839Z",
+    "ended_at": "2026-12-01T04:30:44.222Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Imaging selected in unsaved form; requested supported service persistence UNOBSERVED.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-01-orders.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-02-form.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-03-imaging-fields.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No measured order created; patient/encounter linkage UNOBSERVED.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-01-orders.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-02-form.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-03-imaging-fields.jpg",
+          "evidence/20261201T0415Z/AF3-194/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-01-orders.jpg",
+        "kind": "screenshot",
+        "sha256": "ac51411eccd8bf46ee52a8894b0ad7f85fa22efafabe49f13f046a4d89a09280"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-02-form.jpg",
+        "kind": "screenshot",
+        "sha256": "a4b60a433e9c9517a69025093ecd6115c0788c6dbb9c9afcac53603aefa1ef45"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-194/attempt-01/AF3-194-03-imaging-fields.jpg",
+        "kind": "screenshot",
+        "sha256": "aaa87b97f8d47f9dc54d85fd3e44ae6ac8f5e4cc993ecbc1e91f0f07ad1f8171"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-194/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "4d70f92fb427cd323d3b5b355155d167923de10dc8bec7f50385373e0e09a693"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-194/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Imaging selected in unsaved form; requested supported service persistence UNOBSERVED. No measured order created; patient/encounter linkage UNOBSERVED.",
+    "status": "BLOCKED",
+    "reason_code": "REQUIRED_FIXTURE_UNAVAILABLE",
+    "reason": "Imaging category is present, but available new-order UI has only free-text Test and no UI-verifiable supported imaging catalog entry. Read-only seed/workflow preflight supplies labs only. Required frozen fixture cannot be verified without inventing catalog identity.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "save_count": 0,
+      "recovery_required": "Provide UI-verifiable supported imaging catalog fixture; no app/frozen-case changes."
+    }
   },
   {
     "test_id": "AF3-195",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:30:55.655Z",
+    "ended_at": "2026-12-01T04:31:41.334Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "VIOLATED: No designated destination/reason inputs in complete Referral form; cannot perform required workflow or verify persistence.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-01-referral-form.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-02-full-form.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-03-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "UNOBSERVED: No referral saved, so post-save patient association not evaluated.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-01-referral-form.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-02-full-form.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-03-bottom.jpg",
+          "evidence/20261201T0415Z/AF3-195/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-01-referral-form.jpg",
+        "kind": "screenshot",
+        "sha256": "9a02fcc40b1b7a7fc00becfc78453f6c1e809d9c46da70b59cd05a999f15db01"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-02-full-form.jpg",
+        "kind": "screenshot",
+        "sha256": "f160ea0b25c5a7713d79a3c56c0141c35a86d51f26b553aeb70be959172fc41b"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-195/attempt-01/AF3-195-03-bottom.jpg",
+        "kind": "screenshot",
+        "sha256": "c3837c6010b403b538a104542a9d239454c7c8fe4e0d9084a6caf4047f1f1e8c"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-195/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "11dad03d17c2118fcf3e78e9c3ca0f6a1927dde33074f9aea7d05dc6d759bb89"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-195/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "VIOLATED: No designated destination/reason inputs in complete Referral form; cannot perform required workflow or verify persistence. UNOBSERVED: No referral saved, so post-save patient association not evaluated.",
+    "status": "FAIL",
+    "reason_code": "REQUIRED_UI_UNAVAILABLE",
+    "reason": "Referral category selected and encounter206 bound, but complete create form has no referral destination or referral reason input; only generic Test plus diagnosis/priority/authorization. Required add-referral-with-reason workflow unavailable. Cancelled without save.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "encounter_id": 206,
+      "patient_id": 206,
+      "acting_user": "physician.demo",
+      "save_count": 0,
+      "limitation": "No arbitrary string packed into Test to substitute missing destination/reason workflow."
+    }
   },
   {
     "test_id": "AF3-196",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:31:49.225Z",
+    "ended_at": "2026-12-01T04:33:16.031Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing203 Procedure E11.9 encounter206 observed; original add/save/reload trace missing.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-01-existing-list.jpg",
+          "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-196/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No verified original before/after control encounter evidence.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-01-existing-list.jpg",
+          "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-196/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-01-existing-list.jpg",
+        "kind": "screenshot",
+        "sha256": "ac51411eccd8bf46ee52a8894b0ad7f85fa22efafabe49f13f046a4d89a09280"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-196/attempt-01/AF3-196-02-existing-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "9beaf09bddbdbdb8c169482479740502c904b9ee9c3e1117c6d726a9f8e6afd3"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-196/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "471895886672833eadaa92b2979677fc927891eeb7e37411fa056de20c8fa890"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-196/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Existing203 Procedure E11.9 encounter206 observed; original add/save/reload trace missing. No verified original before/after control encounter evidence.",
+    "status": "BLOCKED",
+    "reason_code": "PREEXISTING_EXECUTION_EVIDENCE_GAP",
+    "reason": "Existing case-marked order found, created after latest remote batch010; no corresponding remote attempt/evidence. Read-only reconciliation preserved; creation not replayed.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 203,
+      "created_display": "Nov30 2026 09:08PM",
+      "status": "Draft",
+      "category": "Procedure",
+      "encounter_id": 206,
+      "diagnosis": "E11.9",
+      "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    }
   },
   {
     "test_id": "AF3-197",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:32:14.729Z",
+    "ended_at": "2026-12-01T04:33:16.031Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing204 categoryMedication observed; original creation trace missing.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-197/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing206/E11.9 context observed; original execution incomplete evidence.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-197/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-01-list.jpg",
+        "kind": "screenshot",
+        "sha256": "ac51411eccd8bf46ee52a8894b0ad7f85fa22efafabe49f13f046a4d89a09280"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-197/attempt-01/AF3-197-02-existing-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "02ee077b3e540c2b387c2c4a9dc17862711e4ff3365f65827653fc76ad744c2a"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-197/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "cac69633926148a7e69be175848a0960da77b56324de36a85bdd78b0f68f34e8"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-197/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Existing204 categoryMedication observed; original creation trace missing. Existing206/E11.9 context observed; original execution incomplete evidence.",
+    "status": "BLOCKED",
+    "reason_code": "PREEXISTING_EXECUTION_EVIDENCE_GAP",
+    "reason": "Existing case-marked order found, created after latest remote batch010; no corresponding remote attempt/evidence. Read-only reconciliation preserved; creation not replayed.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 204,
+      "created_display": "Nov30 2026 09:10PM",
+      "status": "Draft",
+      "category": "Medication",
+      "encounter_id": 206,
+      "diagnosis": "E11.9",
+      "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    }
   },
   {
     "test_id": "AF3-198",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:32:45.183Z",
+    "ended_at": "2026-12-01T04:33:16.032Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing202 Urgent observed; original normal→urgent trace missing.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-01-existing-list.jpg",
+          "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-198/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Cannot establish unchanged other fields across missing original edit.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-01-existing-list.jpg",
+          "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-02-existing-detail.jpg",
+          "evidence/20261201T0415Z/AF3-198/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-01-existing-list.jpg",
+        "kind": "screenshot",
+        "sha256": "ac51411eccd8bf46ee52a8894b0ad7f85fa22efafabe49f13f046a4d89a09280"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-198/attempt-01/AF3-198-02-existing-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "f042010638eb266687bf15cab0994a579d90c8ec6a5cbfd68359b2cbe50801fd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-198/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "93f83e4dd8a53dbb26e0d6e4ac9a733479cd332677a3be60e4a7145dbde0d201"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-198/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Existing202 Urgent observed; original normal→urgent trace missing. Cannot establish unchanged other fields across missing original edit.",
+    "status": "BLOCKED",
+    "reason_code": "PREEXISTING_EXECUTION_EVIDENCE_GAP",
+    "reason": "Existing order202 already Urgent with update9:12PM after baseline; creation markers196/197 nearby suggest unuploaded continuation. No claimed prior PASS and no repeated change.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 202,
+      "updated_display": "Nov30 2026 09:12PM",
+      "status": "Draft",
+      "priority": "Urgent",
+      "finding": "Remote AF175 baseline Routine; later UI update exists with no remote AF198 attempt. Does not prove AF198 execution but avoids potential replay.",
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "Reconcile prior unuploaded evidence with user; do not infer PASS or recreate/reapply."
+    }
   },
   {
     "test_id": "AF3-199",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:33:17.588Z",
+    "ended_at": "2026-12-01T04:34:09.783Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Status Signed persisted on reload.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-02-before-sign.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-03-signed.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-04-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Order Signed actor/time retained alongside Record created.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-01-list.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-02-before-sign.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-03-signed.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-04-reloaded.jpg",
+          "evidence/20261201T0415Z/AF3-199/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-01-list.jpg",
+        "kind": "screenshot",
+        "sha256": "ac51411eccd8bf46ee52a8894b0ad7f85fa22efafabe49f13f046a4d89a09280"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-02-before-sign.jpg",
+        "kind": "screenshot",
+        "sha256": "ed6616922713569951642ce2e16fe09e846c035c8060f5bf9dc133e5c9589505"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-03-signed.jpg",
+        "kind": "screenshot",
+        "sha256": "3260e53af6350c16be73470e2b359922172ba10d576dcade7f7d3af1b3c9977f"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-199/attempt-01/AF3-199-04-reloaded.jpg",
+        "kind": "screenshot",
+        "sha256": "9d139594b57c6763c733309d8594aed7b3a22df0e60c30f5e1d1701a42ef7e66"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-199/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a9da5c60309199b39be41e734e1768d6ea4447224c7b0c460eb66b04c4a361c1"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-199/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Status Signed persisted on reload. Order Signed actor/time retained alongside Record created.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Reviewed complete CBC Draft205, clicked Signed once. No native dialog appeared. Reload confirms Signed and Order Signed history physician.demo Nov30 10:33PM.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "sign_clicks": 1,
+      "confirmation": "No native dialog; does not establish prescription confirmation recovery."
+    }
   },
   {
     "test_id": "AF3-200",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:34:11.242Z",
+    "ended_at": "2026-12-01T04:38:19.588Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Exactly one processing task236 created at10:36PM after signing order202; prior same query0.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-01-tasks-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-02-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-03-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-04-nurse-ready.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-05-nurse-home.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-06-nurse-queue-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-07-no-task-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-08-nurse-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-09-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-10-physician.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-11-draft-list.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-14-physician-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-15-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-16-nurse-ready.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-17-nurse-after.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-18-queue.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-19-one-task.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-20-task-detail.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Task patient Consent AF3...106 matches encounter206; RelatedUrl explicitly order202, not Iteration Check CBC205.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-01-tasks-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-02-role-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-03-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-04-nurse-ready.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-05-nurse-home.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-06-nurse-queue-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-07-no-task-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-08-nurse-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-09-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-10-physician.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-11-draft-list.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-14-physician-menu.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-15-login.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-16-nurse-ready.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-17-nurse-after.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-18-queue.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-19-one-task.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-20-task-detail.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-01-tasks-before.jpg",
+        "kind": "screenshot",
+        "sha256": "3ccf6176709849336262736d3822df289a356e079e2bf86593b4b2a48d866c47"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-02-role-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "b491ddeab8cc3b9caec39be900c4f4a897834eb7ad0c6b5d4dd1da80ffd4bfe8"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-03-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-04-nurse-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "e0ecb010921bb90fe6934e0fa9bfabe9b622611d88d03f39fe0bd77214e459d1"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-05-nurse-home.jpg",
+        "kind": "screenshot",
+        "sha256": "0ffd6250c053dab5e9497425f5569a33a9fc636326d12e1c6db543e4298d814e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-06-nurse-queue-before.jpg",
+        "kind": "screenshot",
+        "sha256": "b9c496b340a66446788d05aa058dc036d0277a1c12a6fe69a29f0688b36f1cf9"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-07-no-task-before.jpg",
+        "kind": "screenshot",
+        "sha256": "bc2f8d41fa5d71a0f92587a98f1d11e64af161a7b37ab9a3cc9ca82e60f17c57"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-08-nurse-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "0895b2a352102759c8874bd1d21e87a151f9b804c385b246d2cde70528802c4e"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-09-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-10-physician.jpg",
+        "kind": "screenshot",
+        "sha256": "a2b62aa95a7bfe45524714405ff494e2a51e241236c16263326482dc7d56ad17"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-11-draft-list.jpg",
+        "kind": "screenshot",
+        "sha256": "a67c2c46d5161ddc2343a13edba8f2a721427f118a4d65c4f64e5b40040f8cdf"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+        "kind": "screenshot",
+        "sha256": "f042010638eb266687bf15cab0994a579d90c8ec6a5cbfd68359b2cbe50801fd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+        "kind": "screenshot",
+        "sha256": "1bd444aca58bd52094099945d66e1a16182fc690bf57566919f351b2afb9a7db"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-14-physician-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "b9529725e03555f4a210a683a2d1e4361802e5952d278ea99ce9e1fcd7e64286"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-15-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-16-nurse-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "e0ecb010921bb90fe6934e0fa9bfabe9b622611d88d03f39fe0bd77214e459d1"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-17-nurse-after.jpg",
+        "kind": "screenshot",
+        "sha256": "f4314220de74e71ec8306f8b5da2a2a6ee9d07bf6d28d4ae3fc8f3e712ec7bab"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-18-queue.jpg",
+        "kind": "screenshot",
+        "sha256": "a122b4c494ee10f7b45744d02adbcbbabab1607f1e0345cd5a532f0dec3a57c0"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-19-one-task.jpg",
+        "kind": "screenshot",
+        "sha256": "82abbbeb44c338c9c2df4bb9553168f412c856d84f1b2cfc8095bfc3fe8fffdd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-20-task-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "b875e22d3411520e95c0759b556ea9d8d6da077f2f2c038f3cbc629ad0e78bd0"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "daa346cec0edda2ee3bcc5987060e04d03e3c858da218155b7ad74702a12e811"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-200/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Exactly one processing task236 created at10:36PM after signing order202; prior same query0. Task patient Consent AF3...106 matches encounter206; RelatedUrl explicitly order202, not Iteration Check CBC205.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Fresh nurse all-status AF3-175 query returned0; verified Draft202 then physician signed once. Nurse same query returned exactly1 Open task236, correct Consent patient and RelatedUrl/orders/202.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "task_id": 236,
+      "acting_user": "physician.demo",
+      "verification_user": "nurse.demo",
+      "sign_clicks": 1,
+      "task_count_before": 0,
+      "task_count_after": 1,
+      "reuse": "Existing signed-never-before draft202 freshly verified; priority/history gap preserved, not reedited."
+    }
   },
   {
     "test_id": "AF3-201",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:38:21.064Z",
+    "ended_at": "2026-12-01T04:48:02.197Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Processing was observed persisted on reload in original CUA; original screenshot exports lost. Fresh history corroborates transition, not a recreation of that state.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg",
+          "evidence/20261201T0415Z/AF3-201/attempt-01/actions.jsonl",
+          "reports/batch-011/evidence-export-gap.json",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Prior Order Signed event preserved in original reload and current recovery history.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg",
+          "evidence/20261201T0415Z/AF3-201/attempt-01/actions.jsonl",
+          "reports/batch-011/evidence-export-gap.json",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg",
+        "kind": "screenshot",
+        "sha256": "765a6ca7788597544821c9ff537a47cee7fc9cfca7230f86ac47537801578eed"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-201/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f686d6e704e5beedfe2275a38a4b210254cba9d59ddb58a92f57b4e6bf5cb485"
+      },
+      {
+        "path": "reports/batch-011/evidence-export-gap.json",
+        "kind": "other",
+        "sha256": "5151a3052ace5581b02159c033d33c1230a55066ccf2261470ddd290f6ebc2e9"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+        "kind": "screenshot",
+        "sha256": "f042010638eb266687bf15cab0994a579d90c8ec6a5cbfd68359b2cbe50801fd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+        "kind": "screenshot",
+        "sha256": "1bd444aca58bd52094099945d66e1a16182fc690bf57566919f351b2afb9a7db"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-201/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Processing was observed persisted on reload in original CUA; original screenshot exports lost. Fresh history corroborates transition, not a recreation of that state. Prior Order Signed event preserved in original reload and current recovery history.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EXPORT_GAP",
+    "reason": "Observed physician move202 Signed to Processing and reload retaining signing history before runtime reset. Fresh recovery history confirms Order Processing10:39PM and prior Signed10:36PM; record subsequently Completed by202.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "evidence_gap": "Original PNG exports and exact action timestamps after v3 checkpoint lost in orchestrator reset. Actual screenshots/tool calls were observed in this conversation; recovery is read-only; no mutation replay. See evidence-gap-201-202.json."
+    },
+    "evidence_completeness": "PARTIAL_ORIGINAL_EXPORT_LOSS",
+    "timestamp_limitation": "Exact original ending time lost; ended_at is outcome recovery recording time, not fabricated execution time."
   },
   {
     "test_id": "AF3-202",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
     "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "ended_at": "2026-12-01T04:48:02.197Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Completed observed in original fresh detail and remains in recovery detail/chart.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-1-1796100246090.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-orders-1-1796100253494.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounter-1-1796100235335.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounters-1-1796100228197.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/actions.jsonl",
+          "reports/batch-011/evidence-export-gap.json",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+          "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Processing detail and patient chart Orders consistently show order202 Completed.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-1-1796100246090.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-orders-1-1796100253494.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounter-1-1796100235335.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounters-1-1796100228197.jpg",
+          "evidence/20261201T0415Z/AF3-202/attempt-01/actions.jsonl",
+          "reports/batch-011/evidence-export-gap.json",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+          "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+          "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-1-1796100246090.jpg",
+        "kind": "screenshot",
+        "sha256": "f2a10295b734f0c36afe2943442cdf3615ffa1442eacfa3f7c70218d1bd8c6eb"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-chart-orders-1-1796100253494.jpg",
+        "kind": "screenshot",
+        "sha256": "0b4f84e4dbde189b4dad6ab6a6b37b89de1784fbd626371e1798a6b58ad81fe2"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounter-1-1796100235335.jpg",
+        "kind": "screenshot",
+        "sha256": "33d6c08880df8608e87d2ef359417b5e6d5822cdbee69131164329768a3088aa"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-202/attempt-01/AF3-202-recovery-encounters-1-1796100228197.jpg",
+        "kind": "screenshot",
+        "sha256": "a2e529d3a759e718e2dcc26630f7c52ea8d6b968742869219ea77bba296ec830"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-202/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9a4757c81592de1960f869704b4d2b6ccd621c0b3931a6afe9102531e43b62d6"
+      },
+      {
+        "path": "reports/batch-011/evidence-export-gap.json",
+        "kind": "other",
+        "sha256": "5151a3052ace5581b02159c033d33c1230a55066ccf2261470ddd290f6ebc2e9"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-12-draft-before.jpg",
+        "kind": "screenshot",
+        "sha256": "f042010638eb266687bf15cab0994a579d90c8ec6a5cbfd68359b2cbe50801fd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-200/attempt-01/AF3-200-13-signed.jpg",
+        "kind": "screenshot",
+        "sha256": "1bd444aca58bd52094099945d66e1a16182fc690bf57566919f351b2afb9a7db"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-201/attempt-01/AF3-201-recovery-history-1-1796100217275.jpg",
+        "kind": "screenshot",
+        "sha256": "765a6ca7788597544821c9ff537a47cee7fc9cfca7230f86ac47537801578eed"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-202/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Completed observed in original fresh detail and remains in recovery detail/chart. Processing detail and patient chart Orders consistently show order202 Completed.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EXPORT_GAP",
+    "reason": "Observed completion via Enter lab result, result202 saved once and order202 Completed; refreshed chartOrders206 agrees. Original pre/decisive PNG exports lost; current read-only recovery confirms persistent Completed and history.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 202,
+      "patient_id": 206,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "evidence_gap": "Original PNG exports and exact action timestamps after v3 checkpoint lost in orchestrator reset. Actual screenshots/tool calls were observed in this conversation; recovery is read-only; no mutation replay. See evidence-gap-201-202.json.",
+      "result_id": 202,
+      "completion_method": "Enter lab result; one Save; result Entered not Published or Released."
+    },
+    "evidence_completeness": "PARTIAL_ORIGINAL_EXPORT_LOSS",
+    "timestamp_limitation": "Exact original ending time lost; ended_at is outcome recovery recording time, not fabricated execution time."
   },
   {
     "test_id": "AF3-203",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:43:24.666Z",
+    "ended_at": "2026-12-01T04:44:56.885Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Cancellation, reason persistence and confirmation not executed.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-03-list-1-1796100278415.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-04-before-1-1796100285239.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-recovery-viewport-1-1796100207225.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Post-cancellation processing state unobserved.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-03-list-1-1796100278415.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-04-before-1-1796100285239.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-recovery-viewport-1-1796100207225.jpg",
+          "evidence/20261201T0415Z/AF3-203/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-03-list-1-1796100278415.jpg",
+        "kind": "screenshot",
+        "sha256": "b7e3769c57772907b745bfe19b29510053ecb4e4b0bf5c6feec5ce6859899821"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-04-before-1-1796100285239.jpg",
+        "kind": "screenshot",
+        "sha256": "9d139594b57c6763c733309d8594aed7b3a22df0e60c30f5e1d1701a42ef7e66"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-203/attempt-01/AF3-203-recovery-viewport-1-1796100207225.jpg",
+        "kind": "screenshot",
+        "sha256": "b7e3769c57772907b745bfe19b29510053ecb4e4b0bf5c6feec5ce6859899821"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-203/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "5e4310a95e5e64771625e22ec3b2fd6180ab7d674b16f8c0b16071eec73d0c11"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-203/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Cancellation, reason persistence and confirmation not executed. Post-cancellation processing state unobserved.",
+    "status": "BLOCKED",
+    "reason_code": "BROWSER_NATIVE_CONFIRMATION_UNAVAILABLE",
+    "reason": "Fresh physician detail205 Signed exposes Cancelled. Documented native confirm path previously timed out and recovery remains unverified; no cancel click, no pending dialog.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "cancel_clicks": 0,
+      "recovery_required": "Verify native-confirm handling; inspect chosen record state before resume. Order205 may subsequently be used for independent204."
+    }
   },
   {
     "test_id": "AF3-204",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:44:56.947Z",
+    "ended_at": "2026-12-01T04:45:44.466Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Failed status visible; required failure reason absent from full detail and history after reload.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-01-processing-fixture-1-1796100300015.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-02-failed-action-1-1796100307394.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-03-reloaded-1-1796100320846.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Failed badge/status retained; no Completed history event. Success toast says Failed completed, but record status is correctly Failed.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-01-processing-fixture-1-1796100300015.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-02-failed-action-1-1796100307394.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-03-reloaded-1-1796100320846.jpg",
+          "evidence/20261201T0415Z/AF3-204/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-01-processing-fixture-1-1796100300015.jpg",
+        "kind": "screenshot",
+        "sha256": "093f88758ecf259029062d84feb49d7fa16412fae013eb57350d8b655d84c485"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-02-failed-action-1-1796100307394.jpg",
+        "kind": "screenshot",
+        "sha256": "c5560385e51fda1a1dcfd1ed60197976fed7a3a4ecbfcf6d924bc6ab491ba030"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-204/attempt-01/AF3-204-03-reloaded-1-1796100320846.jpg",
+        "kind": "screenshot",
+        "sha256": "0300df5e1dda0e949742468339cf68cbfcf4fec33ae9ba7e3eaff49da0bd782f"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-204/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "491d5a598efa80c8afb6242b1259cb910d8fca302cb703bd0a2680fde1719874"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-204/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Failed status visible; required failure reason absent from full detail and history after reload. Failed badge/status retained; no Completed history event. Success toast says Failed completed, but record status is correctly Failed.",
+    "status": "FAIL",
+    "reason_code": "FAILURE_REASON_NOT_DISPLAYED",
+    "reason": "Used documented failure branch on independently verified Processing CBC205. One Failed click persisted Failed, but no reason field/input or reason in complete detail/history, violating C1.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "order_id": 205,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "preparation_processing_clicks": 1,
+      "measured_failed_clicks": 1,
+      "simulation": "All external transactions simulated; supported UI Failed transition, no external service invoked."
+    }
   },
   {
     "test_id": "AF3-205",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:45:44.538Z",
+    "ended_at": "2026-12-01T04:46:37.202Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Direct Draft-to-Completed rejection UNOBSERVED; hidden button alone not counted as backend denial.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-01-list-1-1796100347632.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-02-draft-boundary-1-1796100354785.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-03-edit-check-1-1796100365586.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-04-edit-bottom-1-1796100377087.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-05-unchanged-1-1796100384439.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Draft remained unchanged during read-only inspection.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-01-list-1-1796100347632.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-02-draft-boundary-1-1796100354785.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-03-edit-check-1-1796100365586.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-04-edit-bottom-1-1796100377087.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-05-unchanged-1-1796100384439.jpg",
+          "evidence/20261201T0415Z/AF3-205/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-01-list-1-1796100347632.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-02-draft-boundary-1-1796100354785.jpg",
+        "kind": "screenshot",
+        "sha256": "9beaf09bddbdbdb8c169482479740502c904b9ee9c3e1117c6d726a9f8e6afd3"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-03-edit-check-1-1796100365586.jpg",
+        "kind": "screenshot",
+        "sha256": "133a700d8bb7bbba89758985b79b61b508ee2d8030fe46c1c485c5f2d45bece1"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-04-edit-bottom-1-1796100377087.jpg",
+        "kind": "screenshot",
+        "sha256": "297237e204e4a505b9b33cf0ef5636c7cf0cc353e658fe522252011160b6a254"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/AF3-205-05-unchanged-1-1796100384439.jpg",
+        "kind": "screenshot",
+        "sha256": "9beaf09bddbdbdb8c169482479740502c904b9ee9c3e1117c6d726a9f8e6afd3"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-205/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a532f3599478ca6cc5333cab880bed06b1f76fea9da26dd7699c2291aa26dcc2"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-205/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Direct Draft-to-Completed rejection UNOBSERVED; hidden button alone not counted as backend denial. Draft remained unchanged during read-only inspection.",
+    "status": "BLOCKED",
+    "reason_code": "DIRECT_COMPLETION_PATH_UNAVAILABLE",
+    "reason": "Fresh Draft203 lacks signing/processing prerequisites. Detail offers Signed/Cancelled only; full edit form exposes no status or completion control. Previously observed Completed button belonged to Processing detail, not a separately navigable completion page. Cannot execute mandatory invalid transition with permitted CUA without guessed endpoint or crafted request.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 203,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0,
+      "recovery_required": "UI-exposed or actually observed direct completion page for invalid state; no source/app changes."
+    }
   },
   {
     "test_id": "AF3-206",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0415Z",
+    "started_at": "2026-12-01T04:46:37.271Z",
+    "ended_at": "2026-12-01T04:48:02.197Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Diagnosis field focused with Please select an item in the list validation.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-01-list-1-1796100400599.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-02-new-1-1796100410625.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-03-no-diagnosis-ready-1-1796100429231.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-04-save-result-1-1796100437429.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-05-after-rejection-1-1796100447569.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-06-no-record-1-1796100457952.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Save gate blocks submission; remains form, no saved record, subsequent marker query0. Signing not reached.",
+        "evidence_paths": [
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-01-list-1-1796100400599.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-02-new-1-1796100410625.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-03-no-diagnosis-ready-1-1796100429231.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-04-save-result-1-1796100437429.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-05-after-rejection-1-1796100447569.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-06-no-record-1-1796100457952.jpg",
+          "evidence/20261201T0415Z/AF3-206/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-01-list-1-1796100400599.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-02-new-1-1796100410625.jpg",
+        "kind": "screenshot",
+        "sha256": "a4b60a433e9c9517a69025093ecd6115c0788c6dbb9c9afcac53603aefa1ef45"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-03-no-diagnosis-ready-1-1796100429231.jpg",
+        "kind": "screenshot",
+        "sha256": "05832e9f9487ab0ed5b061fdad3cbef51315b8b6d44039ee82a04ac2a970cab5"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-04-save-result-1-1796100437429.jpg",
+        "kind": "screenshot",
+        "sha256": "d47543abd8576fd1a6dbdcd94e60cefaf43824a90a0f0e16b3b8424441661495"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-05-after-rejection-1-1796100447569.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/AF3-206-06-no-record-1-1796100457952.jpg",
+        "kind": "screenshot",
+        "sha256": "3d6aecdbc8cc33f8320a07741a03e9f10ecfc99aaffb11e3e18b135f0280c9bd"
+      },
+      {
+        "path": "evidence/20261201T0415Z/AF3-206/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b2510f8267732beaa5526ad22e7d2b15f5391df6b964fd60324a439dbf21506b"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0415Z/AF3-206/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped authored actual Browser CUA invocation summaries; 201/202 include explicitly labeled untimed reconstruction after export loss. Not native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Diagnosis field focused with Please select an item in the list validation. Save gate blocks submission; remains form, no saved record, subsequent marker query0. Signing not reached.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Submitted Laboratory order form with encounter206 and test marker but diagnosis blank. Native required select validation identifies missing diagnosis and prevents saving; same marker query returns0 after cancelling form.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "encounter_id": 206,
+      "patient_id": 206,
+      "acting_user": "physician.demo",
+      "save_attempts": 1,
+      "successful_writes": 0,
+      "marker": "AF3_20261201T0415Z_AF3-206 synthetic CBC"
+    }
   },
   {
     "test_id": "AF3-207",

@@ -1,0 +1,29 @@
+{
+  "discovered_at": "2026-12-01T04:32:14.729Z",
+  "AF3_196": {
+    "order_id": 203,
+    "created_display": "Nov30 2026 09:08PM",
+    "status": "Draft",
+    "category": "Procedure",
+    "encounter_id": 206,
+    "diagnosis": "E11.9",
+    "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay."
+  },
+  "AF3_197": {
+    "order_id": 204,
+    "created_display": "Nov30 2026 09:10PM",
+    "status": "Draft",
+    "category": "Medication",
+    "encounter_id": 206,
+    "diagnosis": "E11.9",
+    "finding": "Pre-existing case-marked record; remote results NOT_RUN; no creation replay."
+  },
+  "AF3_198": {
+    "order_id": 202,
+    "updated_display": "Nov30 2026 09:12PM",
+    "status": "Draft",
+    "priority": "Urgent",
+    "finding": "Remote AF175 baseline Routine; later UI update exists with no remote AF198 attempt. Does not prove AF198 execution but avoids potential replay."
+  },
+  "user_clarification": "User confirmed prior testing may have occurred without upload. Preserve196–198; no rerun or inferred PASS."
+}

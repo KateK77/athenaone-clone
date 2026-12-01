@@ -1,0 +1,23 @@
+{
+  "gap": "Functions orchestration runtime replaced during AF3-203 navigation; in-memory screenshot exports/action timestamps after persisted v3 checkpoint lost.",
+  "last_durable_action": "2026-12-01T04:38:21.064Z AF3-201 open related record",
+  "known_observed_operations": [
+    {
+      "test_id": "AF3-201",
+      "observation": "Physician signed202 already; clicked Processing once, status Processing and prior Signed history observed then reloaded. Order Processing displayed Nov30 10:39PM.",
+      "source": "Actual tool calls/screenshots visible in conversation; reconstructed written observation, not native log; original PNG exports lost."
+    },
+    {
+      "test_id": "AF3-202",
+      "observation": "Physician opened Enter lab result for202, filled value AF3-202 synthetic result, unit demo units, reference Simulation only, Normal, comment AF3-202 completion workflow test; fictional data only. Saved once produced result202 Entered; order202 Completed. Fresh global list, detail/history and reloaded chartOrders206 displayed Completed.",
+      "source": "Actual tool calls/screenshots visible in conversation; written reconstruction, not native log; original PNG exports lost."
+    }
+  ],
+  "user_clarification": "之前可能测试了但是没有上传; existing196–198 remain evidence-gap blocked.",
+  "policy": "No mutation replay. Recovery screenshots are current read-only observations, never substitutes represented as original pre-action PNGs. Exact original timestamps not reconstructed from rounded app display.",
+  "observed_pass_before_reset": [
+    "AF3-201",
+    "AF3-202"
+  ],
+  "recovery_started_at": "2026-12-01T04:44:35.391Z"
+}
