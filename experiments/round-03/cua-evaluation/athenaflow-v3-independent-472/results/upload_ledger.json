@@ -177,5 +177,15 @@
     "verified_by": "46 exact Git blob hashes; git ls-remote exact branch head",
     "file_count": 46,
     "new_original_screenshots": 24
+  },
+  {
+    "batch": "batch-009",
+    "segment": "Complete147\u2013166; continuation155\u2013166 and154recovery",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "e47e92188e6425387edf1ee9a963ffc0ecf0e674",
+    "verified_at": "2026-12-01T01:31:12.318867+00:00",
+    "verified_by": "107 exact Git blob hashes; git ls-remote exactbranchhead; fetched remote commit",
+    "file_count": 107,
+    "new_original_screenshots": 76
   }
 ]

@@ -1,0 +1,11 @@
+{"test": "AF3-168", "start": "2026-12-01T01:35:38.664Z", "end": "2026-12-01T01:35:40.360Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','Home']});"}
+{"test": "AF3-168", "start": "2026-12-01T01:35:46.966Z", "end": "2026-12-01T01:35:48.639Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:993,y:194});"}
+{"test": "AF3-168", "start": "2026-12-01T01:35:55.597Z", "end": "2026-12-01T01:35:58.225Z", "code": "await testTab.cua.keypress({keys:['Control','End']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-168", "start": "2026-12-01T01:36:05.608Z", "end": "2026-12-01T01:36:07.982Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-168", "start": "2026-12-01T01:36:13.353Z", "end": "2026-12-01T01:36:17.155Z", "code": "await testTab.cua.click({x:519,y:194}); await testTab.cua.keypress({keys:['a']}); await testTab.cua.keypress({keys:['Enter']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-168", "start": "2026-12-01T01:36:23.576Z", "end": "2026-12-01T01:36:25.280Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:1129,y:375});"}
+{"test": "AF3-168", "start": "2026-12-01T01:36:30.920Z", "end": "2026-12-01T01:36:36.925Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload(); await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-168", "start": "2026-12-01T01:36:42.989Z", "end": "2026-12-01T01:36:45.206Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.goto('http://127.0.0.1:18310/patients/202/');"}
+{"test": "AF3-168", "start": "2026-12-01T01:36:58.481Z", "end": "2026-12-01T01:37:00.019Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-168", "start": "2026-12-01T01:37:04.623Z", "end": "2026-12-01T01:37:06.810Z", "code": "await testTab.cua.click({x:483,y:372}); await testTab.cua.keypress({keys:['PageDown']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-168", "start": "2026-12-01T01:37:13.994Z", "end": "2026-12-01T01:37:15.479Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

@@ -1,0 +1,3 @@
+{"test": "AF3-186", "phase": "preflight", "start": "2026-12-01T02:29:08.469Z", "end": "2026-12-01T02:29:09.876Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/medications/271/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-186", "phase": "preflight", "start": "2026-12-01T02:29:16.133Z", "end": "2026-12-01T02:29:18.058Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['PageDown']});", "result": []}
+{"test": "AF3-186", "phase": "preflight", "start": "2026-12-01T02:29:25.456Z", "end": "2026-12-01T02:29:27.329Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();", "result": []}

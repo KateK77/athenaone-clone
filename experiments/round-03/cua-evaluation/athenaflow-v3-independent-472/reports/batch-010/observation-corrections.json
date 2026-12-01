@@ -1,0 +1,12 @@
+[
+  {
+    "test_id": "AF3-169",
+    "attempt_number": 1,
+    "timestamp": "2026-12-01T01:53:50.820284+00:00",
+    "field": "fixture_bindings.ui_caveat",
+    "previous_statement": "Add diagnosis from205 defaulted toENC201. BeforeSave explicitly selected205; intermediate dropdown traversal also showed197and202 but was never submitted until205verified.",
+    "correction": "Initial encounter default was not established: PageDown was sent while the encounter select had focus and may have changed selection. Before Save, ENC205 was explicitly verified. Resulting problem204 and old/new encounter association checks remain valid.",
+    "status_changed": false,
+    "basis": "AF3-173 fixture-preparation keyboard behavior and AF3-169 authored action log; no test rerun."
+  }
+]

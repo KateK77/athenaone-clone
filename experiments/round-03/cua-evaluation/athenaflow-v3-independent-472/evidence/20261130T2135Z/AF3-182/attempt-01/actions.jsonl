@@ -1,0 +1,2 @@
+{"test": "AF3-182", "phase": "preflight", "start": "2026-12-01T02:21:28.684Z", "end": "2026-12-01T02:21:30.430Z", "code": "await testTab.cua.keypress({keys:['Control','Home']}); await nodeRepl.write(await testTab.getJsDialog());", "result": {"content": [{"type": "text", "text": "undefined"}], "structuredContent": null, "isError": false}}
+{"test": "AF3-182", "phase": "preflight", "start": "2026-12-01T02:21:37.230Z", "end": "2026-12-01T02:21:38.829Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();", "result": []}

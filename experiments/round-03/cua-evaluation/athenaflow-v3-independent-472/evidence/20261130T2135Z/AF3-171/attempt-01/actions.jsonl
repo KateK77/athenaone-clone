@@ -1,0 +1,7 @@
+{"test": "AF3-171", "start": "2026-12-01T01:43:53.913Z", "end": "2026-12-01T01:43:55.913Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','Home']});"}
+{"test": "AF3-171", "start": "2026-12-01T01:44:03.332Z", "end": "2026-12-01T01:44:05.206Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:1162,y:134});"}
+{"test": "AF3-171", "start": "2026-12-01T01:44:10.238Z", "end": "2026-12-01T01:44:11.876Z", "code": "await testTab.cua.keypress({keys:['Control','End']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-171", "start": "2026-12-01T01:44:17.924Z", "end": "2026-12-01T01:44:19.840Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:779,y:52});"}
+{"test": "AF3-171", "start": "2026-12-01T01:44:34.422Z", "end": "2026-12-01T01:44:36.075Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:1130,y:375});"}
+{"test": "AF3-171", "start": "2026-12-01T01:44:44.415Z", "end": "2026-12-01T01:44:46.430Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload(); await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-171", "start": "2026-12-01T01:44:55.689Z", "end": "2026-12-01T01:44:57.454Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

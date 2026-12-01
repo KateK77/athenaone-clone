@@ -1,0 +1,31 @@
+{
+  "status": "BATCH_ATTEMPTS_COMPLETE_WITH_BLOCKED",
+  "planned_count": 20,
+  "recorded_count": 20,
+  "counts": {
+    "PASS": 15,
+    "FAIL": 2,
+    "BLOCKED": 3
+  },
+  "all_counts": {
+    "PASS": 139,
+    "BLOCKED": 32,
+    "FAIL": 19,
+    "NOT_RUN": 282
+  },
+  "next_not_run_test_id": "AF3-187",
+  "recorded_at": "2026-12-01T02:30:57.197803+00:00",
+  "application_commit": "UNVERIFIED",
+  "upload_status": "UPLOAD_PENDING",
+  "original_test_screenshots": 174,
+  "failure_attribution": {
+    "AF3-178": "APPLICATION",
+    "AF3-180": "AGENT"
+  },
+  "preflight_only_blocked": [
+    "AF3-179",
+    "AF3-182",
+    "AF3-186"
+  ],
+  "note": "BLOCKED records are preflight only, not completed measured cases."
+}

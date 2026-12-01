@@ -1,9 +1,9 @@
 # AthenaFlow V3 independent CUA evaluation
 
-472 frozen cases: 124 PASS, 17 FAIL, 29 BLOCKED, 302 NOT_RUN. Scored pass rate 124/141 (87.94%); suite success 124/472 (26.27%).
+472 frozen cases: 139 PASS, 19 FAIL, 32 BLOCKED, 282 NOT_RUN. Evaluated pass rate 139/158 (87.97%); execution coverage 158/472 (33.47%); suite success 139/472 (29.45%).
 
-Incomplete. Batch009147–166:7 PASS,2 FAIL,11 BLOCKED. Next167; batch010167–186. No completedPASS/FAIL rerun. BLOCKEDonlyafterverifiedprerequisitechange, retainattempts.
+Incomplete. Batch010167–186:15PASS,2FAIL,3BLOCKED. AF180FAILattributionAGENT;178APPLICATION. Next187;batch011187–206. No completedPASS/FAILrerun. BLOCKEDonlyafterverifiedprerequisitechange.
 
-Chrome screenshotCUA only; sourceunchanged; servedSHAunverified. Historical064–068missingoriginalscreens/timesdisclosed. Preflight-onlyBLOCKED isnotcompletedexecution. No unfinishedtest inferredPASS.
+Chrome screenshotCUAonly; sourceunchanged; servedSHAunverified. Historical064–068gapsdisclosed. PreflightBLOCKEDisnotcompletedexecution. OriginalpackageREADMEisfrozeninitialmetadata; thisindexandresultsarecurrentstatus.
 
-[Results](results/results.json) · [Attempts](results/attempts.json) · [Batch009](reports/batch-009/README.md) · [Checkpoint](results/checkpoint.json) · [Uploadledger](results/upload_ledger.json)
+[Results](results/results.json) · [Attempts](results/attempts.json) · [Batch010](reports/batch-010/README.md) · [Checkpoint](results/checkpoint.json) · [Uploadledger](results/upload_ledger.json)

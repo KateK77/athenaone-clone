@@ -199,6 +199,19 @@
       "viewport": "Original screenshots vary; continuation155–166 mostly1265x523/579. No viewport override.",
       "source_changes": false,
       "native_confirm": "151accept timeout;154Signnativeconfirm blocked;155/158preflight deferred;157uncheckedvalidation observed, acknowledgedretry deferred.160Signaddendum completed without observednativeconfirm; does not prove saved-note confirmation fixed."
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-12-01T02:30:57.197803+00:00",
+      "browser": "Chrome extension, browserID0 verified",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "current_role": "nurse.demo",
+      "scope": "AF3-167–186",
+      "viewport": "Original screenshots vary, mostly1265x523; some1265x579,1279x529. Nooverride.",
+      "source_changes": false,
+      "native_confirm": "Known confirmation timeouts not verified fixed;182preflightdeferred.",
+      "operator_error": "180 attempted replace30with60 but numericControl+a didnotselect, typed60appended=>3060andsaved. ConclusiveFAIL/AGENT preserved; restored30viaUIwithouttestretry."
     }
   ]
 }

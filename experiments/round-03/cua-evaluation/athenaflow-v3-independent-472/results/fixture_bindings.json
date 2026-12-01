@@ -1570,5 +1570,222 @@
       "unrelated": "problem201 I10/ENC201/PrimaryYes/Active/establishedhypertensionnote; historylastupdateNov18 2:12AM unchanged",
       "save_count": 1
     }
+  },
+  "batch_010_completed": {
+    "AF3-167": {
+      "patient_id": 202,
+      "problem_id": 203,
+      "acting_user": "physician.demo",
+      "before": "Active E11.9 longitudinal problem; AF165 note; no encounter; primaryNo.",
+      "after": "Resolved; original record203, note and creation Nov30 7:21PM retained, update7:32PM.",
+      "search_caveat": "Text query Avery AF3 returned no matches under both Active and Resolved. Cleared text before decisive Resolved-list verification; empty text-search results are not treated as evidence of removal.",
+      "save_count": 1
+    },
+    "AF3-168": {
+      "patient_id": 202,
+      "problem_id": 203,
+      "acting_user": "physician.demo",
+      "before": "Resolved with created7:21PM and updated7:32PM events; originalAF165note.",
+      "after": "Active; new update7:36PM plus prior7:32PM update and7:21PM creation retained; same note and identity; one chart problem.",
+      "save_count": 1
+    },
+    "AF3-169": {
+      "patient_id": 201,
+      "newer_encounter_id": 205,
+      "older_encounter_id": 202,
+      "problem_id": 204,
+      "acting_user": "physician.demo",
+      "before": "ENC205 no diagnosis, v2; ENC202 E11.9 only, v3; samepatientMRNAF-5E6F7677B8.",
+      "after": "Problem204I10Active primaryNo associatesENC205; olderENC202stillE11.9 only.",
+      "ui_caveat": "Initial encounter default was not established: PageDown was sent while the encounter select had focus and may have changed selection. Before Save, ENC205 was explicitly verified. Resulting problem204 and old/new encounter association checks remain valid.",
+      "save_count": 1
+    },
+    "AF3-170": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "problem_id": 204,
+      "acting_user": "physician.demo",
+      "before": "PrimaryNo",
+      "after": "PrimaryYes; allotherfieldsunchanged",
+      "save_count": 1
+    },
+    "AF3-171": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "problem_id": 204,
+      "acting_user": "physician.demo",
+      "before": "PrimaryYes",
+      "after": "PrimaryNo; otherfields unchanged",
+      "alternative_primary": "Not required by observed valid save; no replacement or extra diagnosis created.",
+      "save_count": 1
+    },
+    "AF3-172": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "problem_id": 205,
+      "acting_user": "physician.demo",
+      "before": "Newdiagnosisform codeblank, Primarychecked; noexistingencounterdiagnoses.",
+      "after": "E11.9 Active primaryYes, correctpatient/encounter, AF172note.",
+      "invalid_submit_count": 1,
+      "successful_save_count": 1
+    },
+    "AF3-173": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "primary_problem": 205,
+      "preparation_secondary_problems": [
+        206,
+        207
+      ],
+      "measured_secondary_problems": [
+        208,
+        209
+      ],
+      "acting_user": "physician.demo",
+      "before": "ENC206 primary E11.9 problem205 plus I10 problem206 and J06.9 problem207; screenshot17 verifies frozen precondition.",
+      "after": "Reopened ENC206 displays E11.9 Primary, I10, J06.9, R53.83 and a second separately added I10.",
+      "test_data_note": "Measured additions are R53.83 and a distinct I10 record with separate AF173 marker. Codes need not be distinct under frozen173; repeated I10 was deliberate, not a retransmission. Pressing m selected no entry; corrected before any save.",
+      "save_count_preparation": 2,
+      "save_count_measured": 2
+    },
+    "AF3-174": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "problem_id": 210,
+      "acting_user": "physician.demo",
+      "catalog_search_method": "Focused Code native select and pressed r, selected R53.83; no separate code search text field was shown.",
+      "save_count": 1
+    },
+    "AF3-175": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "order_id": 202,
+      "acting_user": "physician.demo",
+      "first_diagnosis": "E11.9 primary",
+      "second_diagnosis": "I10 secondary; selected card explicitly showed samepatient andENC206",
+      "fixture_scope": "Verified first and second diagnosis; encounter additionally contains three other diagnosis entries, all disclosed in screenshots. No diagnoses modified in175.",
+      "save_count": 1
+    },
+    "AF3-176": {
+      "patient_a": 206,
+      "encounter_a": 206,
+      "patient_b": 202,
+      "encounter_b": 203,
+      "b_problem": 210,
+      "acting_user": "physician.demo",
+      "observed_b_form": "/records/orders/new/?encounter=203",
+      "existing_a_order": 202,
+      "save_attempts": 1,
+      "records_created": 0,
+      "ui_caveat": "Changing Encounter from B203 to A206 retained B diagnosis visually until submission; server rejected it with Select a valid choice. That choice is not one of the available choices. This stale display is noted, while frozen boundary acceptance criterion holds.",
+      "a_baseline_evidence": "AF3-175 screenshots01/02 and AF3-17331/32 verify five existing A diagnoses; fresh17612/13 matches."
+    },
+    "AF3-177": {
+      "patient_id": 181,
+      "medication_id": 271,
+      "acting_user": "physician.demo",
+      "medication": "Atorvastatin20mg",
+      "state": "Active",
+      "fields": "Dose1tablet,Oral,Once daily,start2026-08-18,end—,providerDrAlexMorgan,quantity30,DemoCommunityPharmacy,SignedAug18 2026 07:42PM",
+      "precondition_note": "Active ongoing medication with populated required regimen/provider and start date; EndDate field visibly— because no enddate recorded; no data modified."
+    },
+    "AF3-178": {
+      "patient_id": 181,
+      "acting_user": "physician.demo",
+      "known_medication": "Atorvastatin20mg shown Active on chart",
+      "observed_form": "/records/medications/new/?patient=181",
+      "save_count": 0,
+      "cancelled": true,
+      "limitation": "No underlying catalog contents inferred; UI-only failure for missing required searchable catalog/strength selection."
+    },
+    "AF3-179": {
+      "patient_id": 181,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "upstream_evidence": "AF3-178 required catalog UI missing; current179 screenshot confirms plain Name/Strength fields.",
+      "recovery_required": "Obtain UI-verifiable curated medication fixture/catalog entry without modifying frozen case or application.",
+      "save_count": 0
+    },
+    "AF3-180": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "physician.demo",
+      "verified_reuse": "Existing synthetic AF069 medication302, Draft, quantity30, same user; reuse does not rerun AF069.",
+      "initial_quantity": 30,
+      "intended_quantity": 60,
+      "observed_saved_quantity": 3060,
+      "recovery_quantity": 30,
+      "original_medication": "AF3-069 DemoMed active synthetic",
+      "original_route": "Oral",
+      "measured_save_count": 1,
+      "recovery_save_count": 1,
+      "recovery": "Removed trailing60 with End/Backspace/Backspace, visually verified30, savedonce and reloaded; Draft30confirmed. Historical update events retained.",
+      "no_retry": true
+    },
+    "AF3-181": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "physician.demo",
+      "review_surface": "Medication detail before independent Sign prescription action; no separate modal Review label claimed.",
+      "verified_reuse": "After180 recovery, fresh181 reload verifies complete required regimen, provider and simulated pharmacy, quantity30. Optional enddateblank.",
+      "baseline_evidence": "AF3-180 attempt01 screenshot11 restored saved fields",
+      "writes": 0
+    },
+    "AF3-182": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "prior_incidents": [
+        "AF3-069 medication302 native prescription confirm",
+        "AF3-151 confirm acceptance timeout",
+        "AF3-154 sign-note native confirm interruption"
+      ],
+      "current_dialog": null,
+      "sign_clicks": 0,
+      "recovery_required": "Verify native confirmation handling restored before resuming explicit sign; inspect302Draft30first to avoidduplicate."
+    },
+    "AF3-183": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "physician.demo",
+      "missing_field": "Dose",
+      "submit_attempts": 1,
+      "successful_writes": 0,
+      "session_recovery": "After cancelling unsaved form, read-only detail navigation reached login unexpectedly. Public physician demo login recovered; exact302 reopened, no save/sign replay. Causeunknown.",
+      "required_field_evidence": "Native Please fill out this field tooltip on emptyDose establishes form-declaredrequired.",
+      "verified_reuse": "Fresh edit showed original regimen andquantity30."
+    },
+    "AF3-184": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "physician.demo",
+      "tested_quantity": -1,
+      "baseline_quantity": 30,
+      "submit_count": 1,
+      "successful_writes": 0,
+      "limitation": "Frozen fixture permits zero OR negative; this attempt selected negative-1. Tooltip min0 observed; zero and signing-path behavior not separately tested or claimed."
+    },
+    "AF3-185": {
+      "patient_id": 201,
+      "medication_id": 302,
+      "acting_user": "nurse.demo",
+      "physician_baseline": "physician.demo detail302 Sign prescription available, Draft",
+      "observed_detail_url": "/records/medications/302/",
+      "observed_edit_url": "/records/medications/302/edit/",
+      "limitations": "No separate signing URL is exposed in rendered physician page; signing was a button/native confirmation workflow. No guessed URL or craftedPOST used. Direct GET denial verified for actual editURL only, not proof of all signaturePOSTpaths.",
+      "writes": 0
+    },
+    "AF3-186": {
+      "patient_id": 181,
+      "medication_id": 271,
+      "acting_user": "nurse.demo",
+      "medication_m": "Atorvastatin20mgActive",
+      "preflight_only": true,
+      "upstream": "AF3-178 physician catalog search/selection required UI missing; AF3-179 catalog fixture unavailable.",
+      "catalog_identity": "UNVERIFIED; active medication text does not establish curated catalog entry",
+      "draft_created": false,
+      "recovery_required": "UI-verifiable curated medication identity and ability to create matching curated draft; preserve originalpreflightthennewattempt."
+    }
   }
 }

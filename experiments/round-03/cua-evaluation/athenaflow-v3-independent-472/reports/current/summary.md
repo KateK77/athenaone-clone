@@ -4,10 +4,10 @@ Result policy: current_snapshot. Application execution is not performed by this 
 
 | Group | Total | PASS | FAIL | BLOCKED | NOT_RUN | Evaluated pass rate | Execution coverage | Suite success fraction |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Overall | 472 | 124 | 17 | 29 | 302 | 87.94% | 29.87% | 26.27% |
-| Easy | 26 | 19 | 0 | 0 | 7 | 100.00% | 73.08% | 73.08% |
-| Medium | 296 | 85 | 13 | 9 | 189 | 86.73% | 33.11% | 28.72% |
-| Hard | 127 | 20 | 4 | 20 | 83 | 83.33% | 18.90% | 15.75% |
+| Overall | 472 | 139 | 19 | 32 | 282 | 87.97% | 33.47% | 29.45% |
+| Easy | 26 | 20 | 0 | 0 | 6 | 100.00% | 76.92% | 76.92% |
+| Medium | 296 | 94 | 15 | 12 | 175 | 86.24% | 36.82% | 31.76% |
+| Hard | 127 | 25 | 4 | 20 | 78 | 86.21% | 22.83% | 19.69% |
 | Expert | 23 | 0 | 0 | 0 | 23 | N/A | 0.00% | 0.00% |
 | Authentication and role boundaries | 18 | 17 | 0 | 1 | 0 | 100.00% | 94.44% | 94.44% |
 | Global navigation and accessibility | 20 | 19 | 0 | 1 | 0 | 100.00% | 95.00% | 95.00% |
@@ -17,8 +17,8 @@ Result policy: current_snapshot. Application execution is not performed by this 
 | Front desk check-in | 12 | 5 | 5 | 2 | 0 | 50.00% | 83.33% | 41.67% |
 | Vitals units and clinical intake | 26 | 21 | 5 | 0 | 0 | 80.77% | 100.00% | 80.77% |
 | Encounters notes and signatures | 24 | 10 | 2 | 12 | 0 | 83.33% | 50.00% | 41.67% |
-| Problems and diagnoses | 12 | 2 | 0 | 0 | 10 | 100.00% | 16.67% | 16.67% |
-| Medication management | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
+| Problems and diagnoses | 12 | 12 | 0 | 0 | 0 | 100.00% | 100.00% | 100.00% |
+| Medication management | 16 | 5 | 2 | 3 | 6 | 71.43% | 43.75% | 31.25% |
 | Medical orders | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
 | Laboratory processing and result release | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
 | Insurance coverage and eligibility | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
@@ -37,7 +37,7 @@ Result policy: current_snapshot. Application execution is not performed by this 
 | Audit trails and readable activity | 10 | 0 | 0 | 0 | 10 | N/A | 0.00% | 0.00% |
 | Integrated multi-role workflows | 14 | 0 | 0 | 0 | 14 | N/A | 0.00% | 0.00% |
 
-First-final-outcome summary: {"total": 472, "PASS": 124, "FAIL": 17, "BLOCKED": 29, "NOT_RUN": 302, "evaluated": 141, "evaluated_pass_rate": 0.8794326241134752, "execution_coverage": 0.298728813559322, "suite_success_fraction": 0.2627118644067797}
+First-final-outcome summary: {"total": 472, "PASS": 139, "FAIL": 19, "BLOCKED": 32, "NOT_RUN": 282, "evaluated": 158, "evaluated_pass_rate": 0.879746835443038, "execution_coverage": 0.3347457627118644, "suite_success_fraction": 0.2944915254237288}
 
 N/A means no evaluated cases, not zero performance. BLOCKED and NOT_RUN are excluded from evaluated pass rate but remain in fixed suite coverage and success denominators.
 
