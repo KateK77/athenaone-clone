@@ -2234,5 +2234,161 @@
       "acting_user": "frontdesk.demo",
       "save_count": 1
     }
+  },
+  "batch_013_completed": {
+    "AF3-227": {
+      "policy_id": 206,
+      "patient_id": 204,
+      "acting_user": "frontdesk.demo",
+      "save_count": 1
+    },
+    "AF3-228": {
+      "patient_id": 204,
+      "policy_id": 208,
+      "acting_user": "frontdesk.demo",
+      "invalid_submit": 1,
+      "successful_save": 1
+    },
+    "AF3-229": {
+      "patient_id": 204,
+      "marker": "AF3229-20261201",
+      "acting_user": "frontdesk.demo",
+      "submit_count": 1,
+      "created_policy": null
+    },
+    "AF3-230": {
+      "policy_id": 208,
+      "patient_id": 204,
+      "member": "AF261201230",
+      "acting_user": "frontdesk.demo",
+      "verification_count": 1,
+      "scenario_source": "docs/workflows.md at403920e3ece54c31063bbd94c4a53021d0320588"
+    },
+    "AF3-231": {
+      "policy_id": 208,
+      "patient_id": 204,
+      "acting_user": "frontdesk.demo",
+      "expiration": "2026-11-30",
+      "app_date": "2026-12-01",
+      "verification_count": 1
+    },
+    "AF3-232": {
+      "acting_user": "frontdesk.demo",
+      "scenario_source": "docs/workflows.md at403920e3ece54c31063bbd94c4a53021d0320588",
+      "related_evidence": "AF3-228-07-empty-member-submit"
+    },
+    "AF3-233": {
+      "inspected_policy": 207,
+      "acting_user": "frontdesk.demo",
+      "verification_count": 0,
+      "mutations": 0,
+      "docs": [
+        "docs/workflows.md",
+        "docs/features.md"
+      ]
+    },
+    "AF3-234": {
+      "policy_id": 207,
+      "patient_id": 204,
+      "acting_user": "frontdesk.demo",
+      "member": "ERRAF3261201234",
+      "verification_count": 1
+    },
+    "AF3-235": {
+      "policy_id": 207,
+      "patient_id": 204,
+      "acting_user": "frontdesk.demo",
+      "verification_count": 1,
+      "previous_member": "ERRAF3261201234",
+      "member": "AF261201235"
+    },
+    "AF3-236": {
+      "policy_id": 208,
+      "patient_id": 204,
+      "acting_user": "frontdesk.demo",
+      "expiration": "2026-11-30",
+      "evaluation_date": "2026-12-01",
+      "mutations": 0
+    },
+    "AF3-237": {
+      "acting_user": "frontdesk.demo",
+      "mutations": 0,
+      "related_evidence": "AF3-228-07-empty-member-submit"
+    },
+    "AF3-238": {
+      "patient_id": 205,
+      "policy_id": 203,
+      "appointment_id": 316,
+      "appointment_date": "2026-12-03T15:30:00-06:00",
+      "acting_user": "frontdesk.demo",
+      "appointment_save_count": 1,
+      "verification_count": 1
+    },
+    "AF3-239": {
+      "acting_user": "billing.demo",
+      "inspected_claim": 100,
+      "insurance_evidence": "AF3-233-02,03",
+      "mutations": 0
+    },
+    "AF3-240": {
+      "patient_A": 204,
+      "patient_B": 101,
+      "policy_id": 206,
+      "acting_user": "patient.demo",
+      "staff_user": "billing.demo",
+      "mutations": 0
+    },
+    "AF3-241": {
+      "acting_user": "coder.demo",
+      "excluded_encounter": 101,
+      "excluded_existing_charge": "99213 125.00 approved",
+      "native_confirmation_recovery": "UNVERIFIED",
+      "mutations": 0
+    },
+    "AF3-242": {
+      "encounter_id": 207,
+      "patient_id": 101,
+      "acting_user": "coder.demo",
+      "submit_count": 1,
+      "created_charge": null
+    },
+    "AF3-243": {
+      "encounter_id": 120,
+      "charge_id": 162,
+      "claim_id": 100,
+      "denial_id": 40,
+      "acting_user": "billing.demo",
+      "procedure": "99213",
+      "diagnosis": "J06.9",
+      "units": 1,
+      "amount": "125.00",
+      "approved": false,
+      "preparation": "Saved synthetic appeal on denial40, Correct claim100 Denied→Draft/Pay. No external transmission. Existing99214 charge retained."
+    },
+    "AF3-244": {
+      "encounter_id": 120,
+      "charge_id": 162,
+      "acting_user": "billing.demo",
+      "units": 3,
+      "amount": "75.00",
+      "approved": false,
+      "amount_basis_evidence": "Workspace $75.00 × 3; form/detail label Amount."
+    },
+    "AF3-245": {
+      "encounter_id": 120,
+      "charge_id": 162,
+      "acting_user": "billing.demo",
+      "diagnosis": "J06.9",
+      "selection_method": "Native select keyboard type-ahead J",
+      "reuse": "Fresh before-state independently verified."
+    },
+    "AF3-246": {
+      "charge_id": 162,
+      "encounter_id": 120,
+      "acting_user": "billing.demo",
+      "procedure": "99213",
+      "reuse": "Fresh independent before-state; existingprocedure deliberately reselected.",
+      "catalog_disclosure_url": "http://127.0.0.1:18310/help/"
+    }
   }
 }

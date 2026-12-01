@@ -1,40 +1,40 @@
 {
   "suite_id": "AthenaFlow-V3-Independent-CUA-472",
-  "batch": "batch-012",
+  "batch": "batch-013",
   "ids": [
-    "AF3-207",
-    "AF3-208",
-    "AF3-209",
-    "AF3-210",
-    "AF3-211",
-    "AF3-212",
-    "AF3-213",
-    "AF3-214",
-    "AF3-215",
-    "AF3-216",
-    "AF3-217",
-    "AF3-218",
-    "AF3-219",
-    "AF3-220",
-    "AF3-221",
-    "AF3-222",
-    "AF3-223",
-    "AF3-224",
-    "AF3-225",
-    "AF3-226"
+    "AF3-227",
+    "AF3-228",
+    "AF3-229",
+    "AF3-230",
+    "AF3-231",
+    "AF3-232",
+    "AF3-233",
+    "AF3-234",
+    "AF3-235",
+    "AF3-236",
+    "AF3-237",
+    "AF3-238",
+    "AF3-239",
+    "AF3-240",
+    "AF3-241",
+    "AF3-242",
+    "AF3-243",
+    "AF3-244",
+    "AF3-245",
+    "AF3-246"
   ],
   "counts": {
-    "PASS": 164,
-    "BLOCKED": 42,
-    "FAIL": 24,
-    "NOT_RUN": 242
+    "PASS": 175,
+    "BLOCKED": 46,
+    "FAIL": 29,
+    "NOT_RUN": 222
   },
   "batch_counts": {
-    "BLOCKED": 3,
-    "PASS": 14,
-    "FAIL": 3
+    "PASS": 11,
+    "FAIL": 5,
+    "BLOCKED": 4
   },
-  "next_test_id": "AF3-227",
+  "next_test_id": "AF3-247",
   "stats": {
     "module": {
       "AI assistance and unsigned documentation": {
@@ -55,7 +55,10 @@
         "BLOCKED": 1
       },
       "Charge capture and coding": {
-        "NOT_RUN": 16
+        "BLOCKED": 1,
+        "PASS": 4,
+        "FAIL": 1,
+        "NOT_RUN": 10
       },
       "Claim validation and payer lifecycle": {
         "NOT_RUN": 25,
@@ -82,8 +85,9 @@
         "BLOCKED": 1
       },
       "Insurance coverage and eligibility": {
-        "PASS": 2,
-        "NOT_RUN": 14
+        "PASS": 9,
+        "FAIL": 4,
+        "BLOCKED": 3
       },
       "Integrated multi-role workflows": {
         "NOT_RUN": 14
@@ -151,21 +155,21 @@
         "NOT_RUN": 23
       },
       "Hard": {
-        "PASS": 30,
+        "PASS": 32,
         "BLOCKED": 24,
         "FAIL": 5,
-        "NOT_RUN": 68
+        "NOT_RUN": 66
       },
       "Medium": {
-        "PASS": 114,
-        "BLOCKED": 18,
-        "FAIL": 19,
-        "NOT_RUN": 145
+        "PASS": 123,
+        "BLOCKED": 22,
+        "FAIL": 24,
+        "NOT_RUN": 127
       }
     }
   },
-  "evidence_original_jpeg_count": 284,
-  "interruption": "AF3-220 preparatory form fill only; measured screenshots intact",
+  "evidence_original_jpeg_count": 156,
+  "interruption": "No missing original captures; truncated display responses preserved immediately on disk",
   "historical_original_export_gaps": [
     "AF3-201",
     "AF3-202"

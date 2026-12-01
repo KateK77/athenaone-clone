@@ -244,6 +244,21 @@
       "execution_timestamps": "UTC",
       "interruption_report": "reports/batch-012/interruption-220.json",
       "preflight_doc": "README.md at c9c27fa136bcb2334ae6ac0032b369aa138433ec read solely for documented demo patient account fixtures; no application source used to judge results."
+    },
+    {
+      "run_id": "20261201T0611Z",
+      "recorded_at": "2026-12-01T06:39:22.542886+00:00",
+      "browser": "Chrome extension ID0",
+      "tool": "mcp__codex_apps__browser_js screenshot-driven tab.cua only",
+      "viewport": "Frozen1440x900 requested; screenshots preserve actual viewport dimensions. Reset at batch handoff.",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "model": "UNKNOWN_UNEXPOSED",
+      "reasoning_effort": "UNKNOWN_UNEXPOSED",
+      "native_confirm": "UNVERIFIED; no confirm-triggering action intentionally attempted",
+      "application_timezone": "America/Chicago",
+      "execution_timestamps": "UTC",
+      "preflight_doc": "README.md,docs/workflows.md,docs/features.md at403920e3ece54c31063bbd94c4a53021d0320588 read for documented fixtures and workflow boundaries only; no app source used for measurement."
     }
   ]
 }
