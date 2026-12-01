@@ -206,5 +206,16 @@
     "original_screenshots": 141,
     "format": "JPEG original bytes",
     "next_test_id": "AF3-207"
+  },
+  {
+    "batch": "batch-012",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "17ac6d7d0435f81130b95b6fb49ba89a242df6bc",
+    "tree_sha": "48ee800c8927159a9b53f316544c9580b5ad8e63",
+    "verified_at": "2026-12-01T06:09:43.193Z",
+    "verified_by": "GitHub exact branch ref and all321 remote tree blob hashes and sizes match original files",
+    "file_count": 321,
+    "original_screenshots": 284,
+    "next_test_id": "AF3-227"
   }
 ]

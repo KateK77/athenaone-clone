@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-12-01T06:09:43.193Z",
+  "branch": "evaluation/athenaflow-v3-independent-cua-472",
+  "commit": "17ac6d7d0435f81130b95b6fb49ba89a242df6bc",
+  "tree": "48ee800c8927159a9b53f316544c9580b5ad8e63",
+  "files": 321,
+  "original_jpegs": 284,
+  "all_blob_sha_and_sizes_match": true,
+  "head_matches": true,
+  "truncated": false
+}
