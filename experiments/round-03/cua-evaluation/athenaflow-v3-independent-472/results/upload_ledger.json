@@ -194,5 +194,17 @@
     "commit_sha": "15b11125fc3e032fc40f6dce195420e7aa2c975f",
     "verified_at": "2026-12-01T04:50:59.131932+00:00",
     "verified_by": "GitHub branch ref and full remote tree; original UPLOAD_PENDING was pre-commit state; batch010 files present."
+  },
+  {
+    "batch": "batch-011",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "7ab95a99237c9085e25744125641a249b6226986",
+    "tree_sha": "44c4f1446eaf5fc84baa9fad758d8a03ee766998",
+    "verified_at": "2026-12-01T04:56:58.390Z",
+    "verified_by": "GitHub exact branch ref and all180 remote tree blob hashes/sizes match locally hashed original files",
+    "file_count": 180,
+    "original_screenshots": 141,
+    "format": "JPEG original bytes",
+    "next_test_id": "AF3-207"
   }
 ]
