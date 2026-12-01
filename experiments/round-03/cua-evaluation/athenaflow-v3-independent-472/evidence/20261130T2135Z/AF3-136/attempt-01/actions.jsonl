@@ -1,0 +1,8 @@
+{"test": "AF3-136", "start": "2026-11-30T23:44:55.826Z", "end": "2026-11-30T23:44:57.320Z", "code": "await testTab.goto('http://127.0.0.1:18310/patients/201/?tab=Vitals');"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:02.463Z", "end": "2026-11-30T23:45:04.110Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:09.094Z", "end": "2026-11-30T23:45:10.450Z", "code": "await testTab.cua.click({x:1005,y:774});"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:15.802Z", "end": "2026-11-30T23:45:17.388Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:22.840Z", "end": "2026-11-30T23:45:24.242Z", "code": "await testTab.cua.click({x:1282,y:134});"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:28.009Z", "end": "2026-11-30T23:45:29.324Z", "code": "await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:35.546Z", "end": "2026-11-30T23:45:37.404Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.goto('http://127.0.0.1:18310/patients/201/?tab=Vitals');"}
+{"test": "AF3-136", "start": "2026-11-30T23:45:43.208Z", "end": "2026-11-30T23:45:45.093Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

@@ -1,0 +1,25 @@
+{
+  "frozen": {
+    "exit_code": 0,
+    "result": {
+      "valid": true,
+      "frozen_cases": 472,
+      "file_hashes_checked": 15,
+      "results_checked": false,
+      "application_tests_executed_by_this_script": 0
+    }
+  },
+  "results": {
+    "exit_code": 1,
+    "result": {
+      "valid": false,
+      "errors": [
+        "Attempt/time missing AF3-064",
+        "Attempt/time missing AF3-065",
+        "Attempt/time missing AF3-066",
+        "Attempt/time missing AF3-067",
+        "Attempt/time missing AF3-068"
+      ]
+    }
+  }
+}

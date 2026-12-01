@@ -3,48 +3,48 @@
   "result_policy": "current_snapshot",
   "overall": {
     "total": 472,
-    "PASS": 100,
-    "FAIL": 13,
-    "BLOCKED": 17,
-    "NOT_RUN": 342,
-    "evaluated": 113,
-    "evaluated_pass_rate": 0.8849557522123894,
-    "execution_coverage": 0.23940677966101695,
-    "suite_success_fraction": 0.211864406779661
+    "PASS": 117,
+    "FAIL": 15,
+    "BLOCKED": 18,
+    "NOT_RUN": 322,
+    "evaluated": 132,
+    "evaluated_pass_rate": 0.8863636363636364,
+    "execution_coverage": 0.2796610169491525,
+    "suite_success_fraction": 0.2478813559322034
   },
   "by_difficulty": {
     "Easy": {
       "total": 26,
-      "PASS": 17,
+      "PASS": 19,
       "FAIL": 0,
       "BLOCKED": 0,
-      "NOT_RUN": 9,
-      "evaluated": 17,
+      "NOT_RUN": 7,
+      "evaluated": 19,
       "evaluated_pass_rate": 1.0,
-      "execution_coverage": 0.6538461538461539,
-      "suite_success_fraction": 0.6538461538461539
+      "execution_coverage": 0.7307692307692307,
+      "suite_success_fraction": 0.7307692307692307
     },
     "Medium": {
       "total": 296,
-      "PASS": 70,
-      "FAIL": 9,
+      "PASS": 80,
+      "FAIL": 11,
       "BLOCKED": 6,
-      "NOT_RUN": 211,
-      "evaluated": 79,
-      "evaluated_pass_rate": 0.8860759493670886,
-      "execution_coverage": 0.2668918918918919,
-      "suite_success_fraction": 0.23648648648648649
+      "NOT_RUN": 199,
+      "evaluated": 91,
+      "evaluated_pass_rate": 0.8791208791208791,
+      "execution_coverage": 0.30743243243243246,
+      "suite_success_fraction": 0.2702702702702703
     },
     "Hard": {
       "total": 127,
-      "PASS": 13,
+      "PASS": 18,
       "FAIL": 4,
-      "BLOCKED": 11,
-      "NOT_RUN": 99,
-      "evaluated": 17,
-      "evaluated_pass_rate": 0.7647058823529411,
-      "execution_coverage": 0.13385826771653545,
-      "suite_success_fraction": 0.10236220472440945
+      "BLOCKED": 12,
+      "NOT_RUN": 93,
+      "evaluated": 22,
+      "evaluated_pass_rate": 0.8181818181818182,
+      "execution_coverage": 0.1732283464566929,
+      "suite_success_fraction": 0.14173228346456693
     },
     "Expert": {
       "total": 23,
@@ -127,25 +127,25 @@
     },
     "Vitals units and clinical intake": {
       "total": 26,
-      "PASS": 8,
-      "FAIL": 3,
+      "PASS": 21,
+      "FAIL": 5,
       "BLOCKED": 0,
-      "NOT_RUN": 15,
-      "evaluated": 11,
-      "evaluated_pass_rate": 0.7272727272727273,
-      "execution_coverage": 0.4230769230769231,
-      "suite_success_fraction": 0.3076923076923077
+      "NOT_RUN": 0,
+      "evaluated": 26,
+      "evaluated_pass_rate": 0.8076923076923077,
+      "execution_coverage": 1.0,
+      "suite_success_fraction": 0.8076923076923077
     },
     "Encounters notes and signatures": {
       "total": 24,
-      "PASS": 1,
+      "PASS": 5,
       "FAIL": 0,
-      "BLOCKED": 0,
-      "NOT_RUN": 23,
-      "evaluated": 1,
+      "BLOCKED": 1,
+      "NOT_RUN": 18,
+      "evaluated": 5,
       "evaluated_pass_rate": 1.0,
-      "execution_coverage": 0.041666666666666664,
-      "suite_success_fraction": 0.041666666666666664
+      "execution_coverage": 0.20833333333333334,
+      "suite_success_fraction": 0.20833333333333334
     },
     "Problems and diagnoses": {
       "total": 12,
@@ -359,29 +359,29 @@
   },
   "by_environment_segment": {
     "Chrome-extension-local-user-browser": {
-      "total": 130,
-      "PASS": 100,
-      "FAIL": 13,
-      "BLOCKED": 17,
+      "total": 150,
+      "PASS": 117,
+      "FAIL": 15,
+      "BLOCKED": 18,
       "NOT_RUN": 0,
-      "evaluated": 113,
-      "evaluated_pass_rate": 0.8849557522123894,
-      "execution_coverage": 0.8692307692307693,
-      "suite_success_fraction": 0.7692307692307693
+      "evaluated": 132,
+      "evaluated_pass_rate": 0.8863636363636364,
+      "execution_coverage": 0.88,
+      "suite_success_fraction": 0.78
     },
     "UNBOUND": {
-      "total": 342,
+      "total": 322,
       "PASS": 0,
       "FAIL": 0,
       "BLOCKED": 0,
-      "NOT_RUN": 342,
+      "NOT_RUN": 322,
       "evaluated": 0,
       "evaluated_pass_rate": null,
       "execution_coverage": 0.0,
       "suite_success_fraction": 0.0
     }
   },
-  "attempts_recorded": 136,
+  "attempts_recorded": 156,
   "interrupted_attempts": 5,
   "limitations": [
     "Statistics reflect supplied ledgers, not independent verification of screenshots or execution.",
@@ -389,14 +389,14 @@
   ],
   "first_final_outcome": {
     "total": 472,
-    "PASS": 100,
-    "FAIL": 13,
-    "BLOCKED": 17,
-    "NOT_RUN": 342,
-    "evaluated": 113,
-    "evaluated_pass_rate": 0.8849557522123894,
-    "execution_coverage": 0.23940677966101695,
-    "suite_success_fraction": 0.211864406779661
+    "PASS": 117,
+    "FAIL": 15,
+    "BLOCKED": 18,
+    "NOT_RUN": 322,
+    "evaluated": 132,
+    "evaluated_pass_rate": 0.8863636363636364,
+    "execution_coverage": 0.2796610169491525,
+    "suite_success_fraction": 0.2478813559322034
   },
   "retry_disclosure": "First final outcome comes only from append-only attempts; interrupted NOT_RUN attempts are counted separately."
 }

@@ -1,0 +1,7 @@
+{"test": "AF3-143", "start": "2026-12-01T00:03:19.651Z", "end": "2026-12-01T00:03:22.279Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:904,y:230});"}
+{"test": "AF3-143", "start": "2026-12-01T00:03:35.271Z", "end": "2026-12-01T00:03:38.413Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-143", "start": "2026-12-01T00:03:53.304Z", "end": "2026-12-01T00:03:55.071Z", "code": "await testTab.cua.click({x:1195,y:347});"}
+{"test": "AF3-143", "start": "2026-12-01T00:04:19.365Z", "end": "2026-12-01T00:04:21.538Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload();"}
+{"test": "AF3-143", "start": "2026-12-01T00:04:35.732Z", "end": "2026-12-01T00:04:38.251Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.click({x:1196,y:405});"}
+{"test": "AF3-143", "start": "2026-12-01T00:04:52.169Z", "end": "2026-12-01T00:04:58.452Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload();"}
+{"test": "AF3-143", "start": "2026-12-01T00:05:12.333Z", "end": "2026-12-01T00:05:14.276Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

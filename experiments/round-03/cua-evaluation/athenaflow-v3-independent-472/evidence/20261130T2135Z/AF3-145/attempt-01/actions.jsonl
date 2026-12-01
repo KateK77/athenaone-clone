@@ -1,0 +1,2 @@
+{"test": "AF3-145", "start": "2026-12-01T00:10:03.795Z", "end": "2026-12-01T00:10:09.485Z", "code": "await testTab.goto('http://127.0.0.1:18310/records/schedule/306/');"}
+{"test": "AF3-145", "start": "2026-12-01T00:10:15.621Z", "end": "2026-12-01T00:10:17.523Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

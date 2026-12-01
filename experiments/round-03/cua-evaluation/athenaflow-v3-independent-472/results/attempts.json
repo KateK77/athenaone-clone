@@ -13032,5 +13032,1859 @@
       "entered_height": "65.00",
       "entered_weight": "150.00"
     }
+  },
+  {
+    "test_id": "AF3-126",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:22:21.930Z",
+    "ended_at": "2026-11-30T23:23:54.722Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Typed65.375 in and147.295 lb. After blur, form displays65.38 and147.29; saved and reloaded encounter retains those two-decimal readouts.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-126/attempt-01/03-normalized-display.png",
+          "evidence/20261130T2135Z/AF3-126/attempt-01/04-supporting-fields.png",
+          "evidence/20261130T2135Z/AF3-126/attempt-01/05-precision-saved.png",
+          "evidence/20261130T2135Z/AF3-126/attempt-01/06-precision-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No precision rejection occurred; inputs were accepted with display normalization and persisted. Conditional rejection requirement was not triggered. Exact internal rounding mode and storage precision are not inferred from displayed values.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-126/attempt-01/03-normalized-display.png",
+          "evidence/20261130T2135Z/AF3-126/attempt-01/05-precision-saved.png",
+          "evidence/20261130T2135Z/AF3-126/attempt-01/06-precision-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/01-role-and-encounter.png",
+        "kind": "screenshot",
+        "sha256": "603410081db800104628332148cc578268bca435f6dd9465d27380384b7c1272"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/02-fresh-intake.png",
+        "kind": "screenshot",
+        "sha256": "1b287037420b39032c7fd407fc4289637133c55cac69b4f6e68c1d0497cb21dd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/03-normalized-display.png",
+        "kind": "screenshot",
+        "sha256": "5ab3ca533e4589d44e3219053b5beb9cd940abc992beae68bb8aeddbdb9e6d93"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/04-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "15da35cc61927978aef44cce9d2d6526a5169613a01e3c897840721eed0b146a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/05-precision-saved.png",
+        "kind": "screenshot",
+        "sha256": "a144649fae5de6aaf3819cb1f1ab448583c529264068880c500de33f64b22395"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/06-precision-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "8f9d6a72a02e5fd6e7b3785ffaefa9d092b7e699cd366ad7ebda1dfc5904fa87"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-126/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e45565742b5e59583210162fe4a62c1060f5f0c5782d5bd8ae11ed794c48da9d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-126/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Typed65.375 in and147.295 lb. After blur, form displays65.38 and147.29; saved and reloaded encounter retains those two-decimal readouts. No precision rejection occurred; inputs were accepted with display normalization and persisted. Conditional rejection requirement was not triggered. Exact internal rounding mode and storage precision are not inferred from displayed values.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Three-decimal inputs normalize to at most two displayed decimals and persist after save/reload without rejection.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "input_height": "65.375 in",
+      "input_weight": "147.295 lb",
+      "displayed_height": "65.38 in",
+      "displayed_weight": "147.29 lb",
+      "internal_rounding_mode": "NOT_INFERRED"
+    }
+  },
+  {
+    "test_id": "AF3-127",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:24:16.146Z",
+    "ended_at": "2026-11-30T23:25:24.270Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Submitted with only Systolic empty. Browser highlights Systolic with Please fill out this field; height170 Centimeters and weight154.32 Pounds remain unchanged on error form.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-127/attempt-01/02-one-invalid-before.png",
+          "evidence/20261130T2135Z/AF3-127/attempt-01/03-error-preserves-units.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Corrected Systolic to120 without altering height/weight, then saved successfully. Encounter shows170 cm,154.32 lb and BMI24.2 with supporting vitals intact.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-127/attempt-01/03-error-preserves-units.png",
+          "evidence/20261130T2135Z/AF3-127/attempt-01/04-corrected-saved.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-127/attempt-01/01-fresh-fields.png",
+        "kind": "screenshot",
+        "sha256": "747372e4edc3ff517f3334aab80e8893a897e884d8a1c888e03189e6252f13fe"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-127/attempt-01/02-one-invalid-before.png",
+        "kind": "screenshot",
+        "sha256": "f8b1e413ca668eaf5df66036dc21b2722cb14fcf7d71a32128c962e4359eab4f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-127/attempt-01/03-error-preserves-units.png",
+        "kind": "screenshot",
+        "sha256": "7ae4d3a616734065cb9645c7de57b565b6f80f685b1fa13145e1d58371933026"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-127/attempt-01/04-corrected-saved.png",
+        "kind": "screenshot",
+        "sha256": "cb9bf385ecce12cca397c2d1fb547e05fca41e5f0c159ce8e1c56863c5f37960"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-127/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9a77f8075c629326a25aef83475a2f415082aeac62270473bd407d8d303ac095"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-127/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Submitted with only Systolic empty. Browser highlights Systolic with Please fill out this field; height170 Centimeters and weight154.32 Pounds remain unchanged on error form. Corrected Systolic to120 without altering height/weight, then saved successfully. Encounter shows170 cm,154.32 lb and BMI24.2 with supporting vitals intact.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Single required-field error preserves cm/lb units and valid measurements; correction saves those measurements.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "154.32 lb",
+      "invalid_field": "Systolic left empty; all other required vitals valid",
+      "error_surface": "Native Chrome required-field validation"
+    }
+  },
+  {
+    "test_id": "AF3-128",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:25:41.647Z",
+    "ended_at": "2026-11-30T23:27:15.088Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After submitting65.37 in/147.29 lb with empty Systolic, visible required-field error appears. Changing units on that retained form displays166.04 cm/66.81 kg, consistent with the original entered measurements.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-128/attempt-01/02-imperial-before-error.png",
+          "evidence/20261130T2135Z/AF3-128/attempt-01/03-required-error.png",
+          "evidence/20261130T2135Z/AF3-128/attempt-01/04-metric-after-error.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Corrected only Systolic to120, saved and reloaded. Encounter retains166.04 cm/66.81 kg and BMI24.2; no observed replacement by stale values. This checks user-visible behavior, not hidden metadata.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-128/attempt-01/04-metric-after-error.png",
+          "evidence/20261130T2135Z/AF3-128/attempt-01/05-corrected-saved.png",
+          "evidence/20261130T2135Z/AF3-128/attempt-01/06-conversion-reloaded.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/01-fresh-fields.png",
+        "kind": "screenshot",
+        "sha256": "747372e4edc3ff517f3334aab80e8893a897e884d8a1c888e03189e6252f13fe"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/02-imperial-before-error.png",
+        "kind": "screenshot",
+        "sha256": "18eabc109b35bbb43f216c22f3e2b8315d48238c4c49148776639673a8f92a6f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/03-required-error.png",
+        "kind": "screenshot",
+        "sha256": "819a708eb12d0ee9851d2d98b14f70ed3aef22faca5e76414686169733a7f8b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/04-metric-after-error.png",
+        "kind": "screenshot",
+        "sha256": "18d99d0d47547a34deca0a63ad9c75716c79f74c9ca795ace87d048e0af8a71e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/05-corrected-saved.png",
+        "kind": "screenshot",
+        "sha256": "8489fbb48c3fff1d5737f5193cf2365960221a169af909de39f190da36b17bb1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/06-conversion-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "be454438f3fb51a0f80eb81dce4d26fe97ef0736a119e1582dbc373622353688"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-128/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "1f0a83d61a6221480ebb7b957b437cd66ab19924c1f393225db4b139d175ef28"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-128/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "After submitting65.37 in/147.29 lb with empty Systolic, visible required-field error appears. Changing units on that retained form displays166.04 cm/66.81 kg, consistent with the original entered measurements. Corrected only Systolic to120, saved and reloaded. Encounter retains166.04 cm/66.81 kg and BMI24.2; no observed replacement by stale values. This checks user-visible behavior, not hidden metadata.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Required-field error preserves original measurements; subsequent metric conversion and corrected save/reload retain consistent values.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "input_height": "65.37 in",
+      "input_weight": "147.29 lb",
+      "invalid_field": "Systolic empty",
+      "error_surface": "Native Chrome required-field validation"
+    }
+  },
+  {
+    "test_id": "AF3-129",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:27:36.138Z",
+    "ended_at": "2026-11-30T23:29:26.209Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Submitted0 height with otherwise valid values; server returns error form without successful save. Browser permits-1; submitted that value and returned the same rejected form with-1 retained.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-129/attempt-01/02-zero-height-before.png",
+          "evidence/20261130T2135Z/AF3-129/attempt-01/04-zero-height-error.png",
+          "evidence/20261130T2135Z/AF3-129/attempt-01/05-negative-height-before.png",
+          "evidence/20261130T2135Z/AF3-129/attempt-01/06-negative-height-error.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Each response displays readable validation under Height: Height must be between30 and250 cm. Although selected input is inches, message explicitly specifies its cm range and identifies height.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-129/attempt-01/04-zero-height-error.png",
+          "evidence/20261130T2135Z/AF3-129/attempt-01/06-negative-height-error.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/01-fresh-fields.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/02-zero-height-before.png",
+        "kind": "screenshot",
+        "sha256": "33704afff3422d488324cae717054fe3c2cc4662bfcffb2e2eeb985eeab13c8c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/03-zero-height-result.png",
+        "kind": "screenshot",
+        "sha256": "126d45f52ea2f60dd0c10d7bb4eafb874e41ace72b896d091275fb7cde186bb1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/04-zero-height-error.png",
+        "kind": "screenshot",
+        "sha256": "a0f002be19925959f16fd946e1c17d2448b881847d448850dc263b9ea8d15c82"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/05-negative-height-before.png",
+        "kind": "screenshot",
+        "sha256": "b7636259005048deadc0fa4b568751ef234452f9d6feadc23100dd34b2d5c5e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/06-negative-height-error.png",
+        "kind": "screenshot",
+        "sha256": "24cd303cc86af737089f0eea0eb577650b17264596c5dd9dcf60242383cdd35f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-129/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "247872322ff6c9e8eaea23eda99e9a5d905d41df0dfa80bc7b3134689cf4ab70"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-129/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Submitted0 height with otherwise valid values; server returns error form without successful save. Browser permits-1; submitted that value and returned the same rejected form with-1 retained. Each response displays readable validation under Height: Height must be between30 and250 cm. Although selected input is inches, message explicitly specifies its cm range and identifies height.",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Both zero and negative height submissions are rejected with a labeled height range validation.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height_values": [
+        "0 in",
+        "-1 in"
+      ],
+      "otherwise_valid_vitals": "120/80,72 bpm,RR16,36.7 C,SpO2 98,150 lb,pain0"
+    }
+  },
+  {
+    "test_id": "AF3-130",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:29:52.032Z",
+    "ended_at": "2026-11-30T23:35:21.835Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Submissions with weight 0 and -1 lb remained on intake and showed 'Weight must be between 1 and 500 kg.' Screens 06 and 07 alone were not used to infer completion; screenshot 08 confirms -1 and screenshot 09 follows its explicit Save submission.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-130/attempt-01/05-zero-weight-validation.png",
+          "evidence/20261130T2135Z/AF3-130/attempt-01/08-retarget-weight-form.png",
+          "evidence/20261130T2135Z/AF3-130/attempt-01/09-confirmed-negative-weight-error.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "After invalid submissions, encounter 205 still displayed the prior valid 166.04 cm / 66.81 kg and BMI 24.2, matching baseline. No impossible BMI was visibly saved. Screenshot 07 was an intermediate form state despite its filename.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-130/attempt-01/01-existing-valid-bmi.png",
+          "evidence/20261130T2135Z/AF3-130/attempt-01/10-saved-vitals-unchanged.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/01-existing-valid-bmi.png",
+        "kind": "screenshot",
+        "sha256": "bd38a4201ff30d6ac7ad571459a1fa6ab31451c3bd6bd1ab3831f9b1cceb2e0c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/02-fresh-fields.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/03-zero-weight-before.png",
+        "kind": "screenshot",
+        "sha256": "db79244c67f4ea4590963811aa93c7ef08533c9368cb932da80daf3424a24741"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/04-zero-weight-response.png",
+        "kind": "screenshot",
+        "sha256": "126d45f52ea2f60dd0c10d7bb4eafb874e41ace72b896d091275fb7cde186bb1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/05-zero-weight-validation.png",
+        "kind": "screenshot",
+        "sha256": "725b124962a84eed5e3b564731575ee179e780e0d24e73de3367a3b157847894"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/06-negative-weight-validation.png",
+        "kind": "screenshot",
+        "sha256": "14e74e3d574eea2f0feb7162c6b3c8ff27367b2b4e642304dd427209217c91b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/07-unchanged-valid-bmi.png",
+        "kind": "screenshot",
+        "sha256": "d4366e5650dcad47d44342085a6af8289de55584a9b0c9e03d53527aeecdad1c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/08-retarget-weight-form.png",
+        "kind": "screenshot",
+        "sha256": "14e74e3d574eea2f0feb7162c6b3c8ff27367b2b4e642304dd427209217c91b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/09-confirmed-negative-weight-error.png",
+        "kind": "screenshot",
+        "sha256": "14e74e3d574eea2f0feb7162c6b3c8ff27367b2b4e642304dd427209217c91b5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/10-saved-vitals-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "bd38a4201ff30d6ac7ad571459a1fa6ab31451c3bd6bd1ab3831f9b1cceb2e0c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-130/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d1cc3a648769f710170bf93a11b2a1a28feae15291917759b8b4359b46a88045"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-130/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Submissions with weight 0 and -1 lb remained on intake and showed 'Weight must be between 1 and 500 kg.' Screens 06 and 07 alone were not used to infer completion; screenshot 08 confirms -1 and screenshot 09 follows its explicit Save submission. After invalid submissions, encounter 205 still displayed the prior valid 166.04 cm / 66.81 kg and BMI 24.2, matching baseline. No impossible BMI was visibly saved. Screenshot 07 was an intermediate form state despite its filename.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Zero and negative weight were rejected with field validation; latest saved valid BMI was unchanged.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "65 in",
+      "invalid_weights": [
+        "0 lb",
+        "-1 lb"
+      ]
+    }
+  },
+  {
+    "test_id": "AF3-131",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:35:50.472Z",
+    "ended_at": "2026-11-30T23:37:33.578Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Saved pain 0 with otherwise valid vitals; reopened editable intake and saved pain 10, both with success banner and corresponding saved values. Reopened intake creates a new measurement with blank supporting fields, which were filled again; no claim of in-place editing of earlier row.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-131/attempt-01/03-pain-zero-before.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/04-pain-zero-saved.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/05-reopened-intake.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/06-pain-ten-before.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/07-pain-ten-saved.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Form labels 0–10 (0=no pain;10=worst pain); resulting records display Pain 0/10 and Pain 10/10.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-131/attempt-01/03-pain-zero-before.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/04-pain-zero-saved.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/06-pain-ten-before.png",
+          "evidence/20261130T2135Z/AF3-131/attempt-01/07-pain-ten-saved.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/01-role-and-encounter.png",
+        "kind": "screenshot",
+        "sha256": "bd38a4201ff30d6ac7ad571459a1fa6ab31451c3bd6bd1ab3831f9b1cceb2e0c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/02-fresh-intake.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/03-pain-zero-before.png",
+        "kind": "screenshot",
+        "sha256": "99e63b44f200652b220e4be2a51210b923d335f259077d59b7922b6a890bc867"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/04-pain-zero-saved.png",
+        "kind": "screenshot",
+        "sha256": "9128d3a0a150e5a00fd2e4adc638b90d50b511977984cb994ac4468dd2e5b90f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/05-reopened-intake.png",
+        "kind": "screenshot",
+        "sha256": "6bdcff6a5e4cb174d4bbc9f2d20abd28c057f36bb8217e53f06370abdca8b2ba"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/06-pain-ten-before.png",
+        "kind": "screenshot",
+        "sha256": "a8f2a687a74ca8b1561983c01c1ea3beaf79d5b6fbf743ef007236b1426d280f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/07-pain-ten-saved.png",
+        "kind": "screenshot",
+        "sha256": "cc8cdc3491f7648cb8b1bdcd51f86a6dc91afacf23b2a6f0f30a0cbe5f27a836"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-131/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "0bda1c5fe96006063d0ae8f9fa7c2dc802f3555a6b93455d373dbc17e18f5996"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-131/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Saved pain 0 with otherwise valid vitals; reopened editable intake and saved pain 10, both with success banner and corresponding saved values. Reopened intake creates a new measurement with blank supporting fields, which were filled again; no claim of in-place editing of earlier row. Form labels 0–10 (0=no pain;10=worst pain); resulting records display Pain 0/10 and Pain 10/10.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Both pain endpoints accepted and visibly saved as 0/10 and 10/10.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "supporting_vitals": "120/80, 72, 16, 36.7 C, 98%, 65 in, 150 lb"
+    }
+  },
+  {
+    "test_id": "AF3-132",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:37:54.340Z",
+    "ended_at": "2026-11-30T23:40:17.819Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Otherwise valid fresh intake with pain 11 returned the form with upper-bound error. Entering -1 and submitting triggered native 'Value must be greater than or equal to 0.' Neither replaced the previously saved pain 10/10.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-132/attempt-01/03-pain-eleven-before.png",
+          "evidence/20261130T2135Z/AF3-132/attempt-01/05-pain-eleven-validation.png",
+          "evidence/20261130T2135Z/AF3-132/attempt-01/06-pain-negative-before.png",
+          "evidence/20261130T2135Z/AF3-132/attempt-01/08-negative-response-check.png",
+          "evidence/20261130T2135Z/AF3-132/attempt-01/09-existing-pain-unchanged.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Pain 11 shows 'Ensure this value is less than or equal to 10.' Pain -1 shows Chrome 'Value must be greater than or equal to 0.' Label explains 0–10. Stale inline upper-bound text remains beneath native lower-bound tooltip; screenshot 07 alone was not sufficient to infer negative rejection.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-132/attempt-01/05-pain-eleven-validation.png",
+          "evidence/20261130T2135Z/AF3-132/attempt-01/08-negative-response-check.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/01-baseline-nurse-encounter.png",
+        "kind": "screenshot",
+        "sha256": "cc8cdc3491f7648cb8b1bdcd51f86a6dc91afacf23b2a6f0f30a0cbe5f27a836"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/02-fresh-intake.png",
+        "kind": "screenshot",
+        "sha256": "6bdcff6a5e4cb174d4bbc9f2d20abd28c057f36bb8217e53f06370abdca8b2ba"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/03-pain-eleven-before.png",
+        "kind": "screenshot",
+        "sha256": "c6149773850018a6af9e9269c3dcffa70dffc764565cfa78635ab58ab77add5e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/04-pain-eleven-response.png",
+        "kind": "screenshot",
+        "sha256": "4d1364e7ae77ac74fe3b417f9f8bebd474d1720dcdc3d62bd62a6aeafcfcbccd"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/05-pain-eleven-validation.png",
+        "kind": "screenshot",
+        "sha256": "eeeb36c0658f97cfaab08536e6998ab5ff2a832d7e7feac8b51ee25eb54d327d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/06-pain-negative-before.png",
+        "kind": "screenshot",
+        "sha256": "80952c4f3d6a54e750a9462f59a30ceba4019ef4b637285b4577f34f89a89805"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/07-pain-negative-validation.png",
+        "kind": "screenshot",
+        "sha256": "80952c4f3d6a54e750a9462f59a30ceba4019ef4b637285b4577f34f89a89805"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/08-negative-response-check.png",
+        "kind": "screenshot",
+        "sha256": "23300faf95056786b2d080d34ff519d194bb16207d1e0c534ae883756c5c6ce6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/09-existing-pain-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "6f22244bfa145715257dc7f328b47db40a5735a293c8dbf62302be5482d1f8e6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-132/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e523bacc03ede6890fe40c82df78676321654dcfa689b0c3c0fce2aa93703a98"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-132/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Otherwise valid fresh intake with pain 11 returned the form with upper-bound error. Entering -1 and submitting triggered native 'Value must be greater than or equal to 0.' Neither replaced the previously saved pain 10/10. Pain 11 shows 'Ensure this value is less than or equal to 10.' Pain -1 shows Chrome 'Value must be greater than or equal to 0.' Label explains 0–10. Stale inline upper-bound text remains beneath native lower-bound tooltip; screenshot 07 alone was not sufficient to infer negative rejection.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Pain 11 rejected by inline validation; pain -1 blocked by Chrome lower-bound validation. Saved pain remains 10/10.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo"
+    }
+  },
+  {
+    "test_id": "AF3-133",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:40:35.674Z",
+    "ended_at": "2026-11-30T23:40:51.177Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Fresh intake displays mmHg under both systolic and diastolic, bpm under heart rate, breaths/min under respiratory rate, °C under temperature, % under oxygen, and 0–10 for pain.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-133/attempt-01/02-all-unit-labels.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Units are located directly beneath each named field; pain endpoints are additionally explained as no pain and worst pain. Height and weight explicitly identify selected units.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-133/attempt-01/02-all-unit-labels.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-133/attempt-01/01-role-record.png",
+        "kind": "screenshot",
+        "sha256": "6f22244bfa145715257dc7f328b47db40a5735a293c8dbf62302be5482d1f8e6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-133/attempt-01/02-all-unit-labels.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-133/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e1545ab67871a2ba3ee62b924f686319b76f0ffcc272d2ee20f6fe85871d0df7"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-133/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Fresh intake displays mmHg under both systolic and diastolic, bpm under heart rate, breaths/min under respiratory rate, °C under temperature, % under oxygen, and 0–10 for pain. Units are located directly beneath each named field; pain endpoints are additionally explained as no pain and worst pain. Height and weight explicitly identify selected units.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Fresh intake labels all requested units adjacent to corresponding fields.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo"
+    }
+  },
+  {
+    "test_id": "AF3-134",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:41:15.554Z",
+    "ended_at": "2026-11-30T23:42:27.465Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Saved 120/80 mmHg, HR72 bpm, RR16 breaths/min, 36.8°C, SpO2 98%, height65 in, weight150 lb, pain2/10; BMI25.0. All nine measurements plus BMI visible in refreshed chart Vitals latest row.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-134/attempt-01/02-complete-set-before.png",
+          "evidence/20261130T2135Z/AF3-134/attempt-01/03-saved-encounter.png",
+          "evidence/20261130T2135Z/AF3-134/attempt-01/07-chart-reloaded-latest-set.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Encounter reload retained the set; chart reload retained all fields in Vitals history. Chart Summary is a shorter overview, while its dedicated Vitals view retains complete set. Screenshot04 captured a transient resized viewport with right clipping; complete refreshed chart screenshot07 provides decisive full-set evidence.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-134/attempt-01/04-reloaded-encounter.png",
+          "evidence/20261130T2135Z/AF3-134/attempt-01/05-current-window-layout.png",
+          "evidence/20261130T2135Z/AF3-134/attempt-01/06-chart-vitals-before-reload.png",
+          "evidence/20261130T2135Z/AF3-134/attempt-01/07-chart-reloaded-latest-set.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/01-verified-fresh-form.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/02-complete-set-before.png",
+        "kind": "screenshot",
+        "sha256": "61c5b6e7f22dbdf086e1ea2aaa2255d0fd5d2135ba493e9a69eb53043ae8d45e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/03-saved-encounter.png",
+        "kind": "screenshot",
+        "sha256": "8d43b555d09ca54eb5ef4ee23245b97e45ad0095b6ea9602cf1197b93ee59460"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/04-reloaded-encounter.png",
+        "kind": "screenshot",
+        "sha256": "ec978d58925784cdf49c15c5cda799b0419b39b8f83161a6b1546a8b2ea0fc25"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/05-current-window-layout.png",
+        "kind": "screenshot",
+        "sha256": "fd8dc81d8b893774567be8c31b1d1a839c900ec97df7a065940c50f21079fe11"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/06-chart-vitals-before-reload.png",
+        "kind": "screenshot",
+        "sha256": "2dce350e7147d4a62800e5e69881d025c244be866433ae6dd5169824f25c3db2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/07-chart-reloaded-latest-set.png",
+        "kind": "screenshot",
+        "sha256": "9b421c40c459d1596f433f734819e79b7c10658cfa7c1e9f283be587197c7925"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-134/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c1308c703370818851d22edb32a8ce08a3fdd778bc14c5f779ecd5977e70202a"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-134/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Saved 120/80 mmHg, HR72 bpm, RR16 breaths/min, 36.8°C, SpO2 98%, height65 in, weight150 lb, pain2/10; BMI25.0. All nine measurements plus BMI visible in refreshed chart Vitals latest row. Encounter reload retained the set; chart reload retained all fields in Vitals history. Chart Summary is a shorter overview, while its dedicated Vitals view retains complete set. Screenshot04 captured a transient resized viewport with right clipping; complete refreshed chart screenshot07 provides decisive full-set evidence.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Exact frozen complete set persisted on encounter and refreshed chart Vitals history.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "saved_chart_time": "Nov 30, 2026 05:41 PM",
+      "verified_role_evidence": "evidence/20261130T2135Z/AF3-133/attempt-01/01-role-record.png"
+    }
+  },
+  {
+    "test_id": "AF3-135",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:42:47.396Z",
+    "ended_at": "2026-11-30T23:44:35.246Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "New measurement saved as Jordan Reed (Nurse). Chronological Vitals entry contains values and timestamp, but no author. Its detail arrow opens encounter205; whole encounter readout and bottom show no vital-author attribution. Current logged-in header is not a record author field.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-135/attempt-01/02-acting-nurse-jordan-reed.png",
+          "evidence/20261130T2135Z/AF3-135/attempt-01/06-chronological-new-entry.png",
+          "evidence/20261130T2135Z/AF3-135/attempt-01/07-linked-entry-destination.png",
+          "evidence/20261130T2135Z/AF3-135/attempt-01/08-encounter-bottom-no-vital-author.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "New distinct 123/82,74,36.9,97%,151lb,pain3 entry appears at 05:43PM on Nov30, matching action time and following 05:41PM entry. Earlier measurements retain their distinct timestamps.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-135/attempt-01/01-history-before-new-entry.png",
+          "evidence/20261130T2135Z/AF3-135/attempt-01/04-new-set-before-save.png",
+          "evidence/20261130T2135Z/AF3-135/attempt-01/06-chronological-new-entry.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/01-history-before-new-entry.png",
+        "kind": "screenshot",
+        "sha256": "9b421c40c459d1596f433f734819e79b7c10658cfa7c1e9f283be587197c7925"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/02-acting-nurse-jordan-reed.png",
+        "kind": "screenshot",
+        "sha256": "87f2d3f731b99b977b31fe2358704e0c0d1f848f4e90ac8213f63a99f93d306d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/03-new-vitals-fields.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/04-new-set-before-save.png",
+        "kind": "screenshot",
+        "sha256": "0666bb2ec43882c68ac5b3b59391a3516a5522e19c07c3500d7e1edb08e75c41"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/05-save-success.png",
+        "kind": "screenshot",
+        "sha256": "9220105b9819ecc41eeec9c9e8cac96b316e8aece64ccd3e6ec10fb5bb25e1e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/06-chronological-new-entry.png",
+        "kind": "screenshot",
+        "sha256": "d48e4a1764fe83cf11ff87c2238812f794f143c35ce4f181d9698f996cf31288"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/07-linked-entry-destination.png",
+        "kind": "screenshot",
+        "sha256": "c0cdcbb124c19f55ec831cb435b438e85f5d08ae41e5fb39d403cf5e0b7c8df5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/08-encounter-bottom-no-vital-author.png",
+        "kind": "screenshot",
+        "sha256": "f0e2284d3601ad1128475e4eecbb1f56e24e378e5fdc2e8b1d4bdac07b2a9ba1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-135/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "7a2b9075162e2992b61bec0b07bd2bf1208478eed0412096e35638f401ecc7bf"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-135/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "New measurement saved as Jordan Reed (Nurse). Chronological Vitals entry contains values and timestamp, but no author. Its detail arrow opens encounter205; whole encounter readout and bottom show no vital-author attribution. Current logged-in header is not a record author field. New distinct 123/82,74,36.9,97%,151lb,pain3 entry appears at 05:43PM on Nov30, matching action time and following 05:41PM entry. Earlier measurements retain their distinct timestamps.",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_UI",
+    "reason": "Chronological vital history shows measurement and timestamp but omits acting nurse author; linked encounter likewise has no vital author attribution.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "acting_user": "Jordan Reed",
+      "new_set": "123/82, 74 bpm, RR16, 36.9 C, 97%,65 in,151 lb,pain3",
+      "chart_timestamp": "Nov 30,2026 05:43 PM"
+    }
+  },
+  {
+    "test_id": "AF3-136",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:44:55.826Z",
+    "ended_at": "2026-11-30T23:45:45.093Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Verified existing historical 170cm/70kg row in patient201 Vitals, viewed its linked encounter202 without altering measurements, and returned to history. The same row retains 170cm/70kg BMI24.2 and original timestamp.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-136/attempt-01/01-existing-metric-fixture.png",
+          "evidence/20261130T2135Z/AF3-136/attempt-01/02-historical-linked-view.png",
+          "evidence/20261130T2135Z/AF3-136/attempt-01/04-metric-history-retained.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Record-intake action opens a new blank measurement form with inch/pound defaults; it does not populate 170 or70 under those defaults. No historical edit/save is offered in inspected path, so conditional 'Save if applicable' does not apply. Historical view retains metric meaning.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-136/attempt-01/03-new-measurement-not-history-edit.png",
+          "evidence/20261130T2135Z/AF3-136/attempt-01/04-metric-history-retained.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-136/attempt-01/01-existing-metric-fixture.png",
+        "kind": "screenshot",
+        "sha256": "eba28a9f440bfff737fdf60f03b3547c1412f73fc7dbc064e55e3e8bd6baa05d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-136/attempt-01/02-historical-linked-view.png",
+        "kind": "screenshot",
+        "sha256": "dc6253c92db3c87ddc38c39a5e7336861fb63808f2c3e72164ca590410072756"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-136/attempt-01/03-new-measurement-not-history-edit.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-136/attempt-01/04-metric-history-retained.png",
+        "kind": "screenshot",
+        "sha256": "eba28a9f440bfff737fdf60f03b3547c1412f73fc7dbc064e55e3e8bd6baa05d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-136/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "23e7bf9f6dcbe08e6a60047ddc41948d78ae7aa6a3d1ca7be2b478400e70b589"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-136/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Verified existing historical 170cm/70kg row in patient201 Vitals, viewed its linked encounter202 without altering measurements, and returned to history. The same row retains 170cm/70kg BMI24.2 and original timestamp. Record-intake action opens a new blank measurement form with inch/pound defaults; it does not populate 170 or70 under those defaults. No historical edit/save is offered in inspected path, so conditional 'Save if applicable' does not apply. Historical view retains metric meaning.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Historical 170 cm / 70 kg row retains metric units; view path does not reinterpret using new-form defaults.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "linked_encounter_id": 202,
+      "role": "nurse.demo",
+      "historical_vital_timestamp": "Nov30 2026 02:35 AM",
+      "historical_values": "170 cm /70 kg /BMI24.2"
+    }
+  },
+  {
+    "test_id": "AF3-137",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:46:05.189Z",
+    "ended_at": "2026-11-30T23:48:21.697Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Nurse saved unique chief complaint 'synthetic intake transfer check' and observation 'synthetic patient reports no new concerns; prepared for clinician review', both with AF3_20261130T2135Z_AF3-137 marker. After role switch, physician Alex Morgan sees the exact complaint and observation on encounter205.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-137/attempt-01/03-entered-complaint-observation.png",
+          "evidence/20261130T2135Z/AF3-137/attempt-01/05-nurse-saved-transfer.png",
+          "evidence/20261130T2135Z/AF3-137/attempt-01/08-physician-authenticated.png",
+          "evidence/20261130T2135Z/AF3-137/attempt-01/09-physician-sees-transfer.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Intake help explains recording patient-reported concerns, relevant observations, and preparation for clinician; complaint help identifies main reason for visit.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-137/attempt-01/02-intake-purpose-help.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/01-nurse-baseline.png",
+        "kind": "screenshot",
+        "sha256": "c0cdcbb124c19f55ec831cb435b438e85f5d08ae41e5fb39d403cf5e0b7c8df5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/02-intake-purpose-help.png",
+        "kind": "screenshot",
+        "sha256": "004258f568cd507b18413bb14d8f8440401a0204a6eb4afd1e07c233a80864a8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/03-entered-complaint-observation.png",
+        "kind": "screenshot",
+        "sha256": "112ffff25e1c1eb02adec943dfd7bb8c46ef329ffb9c867bf71177f82e984baa"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/04-supporting-vitals-before.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/05-nurse-saved-transfer.png",
+        "kind": "screenshot",
+        "sha256": "8d1d3c9e202cb3d6b596cbebb57bb2900999d7b4a1f538a4c795d01bf2d99af1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/06-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "6a8a5fa3a7287e6ef67ec044ca5cb63a7fb3a8061add08d542fe7e899a402f6a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/07-demo-login-options.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/08-physician-authenticated.png",
+        "kind": "screenshot",
+        "sha256": "f07caae95af730ff7d210ee5af1bb14b10aec267b51bbeb8d0d9a8dbef25c09d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/09-physician-sees-transfer.png",
+        "kind": "screenshot",
+        "sha256": "576dffad4e6c84bc058c03ad177757480bad5925f01b81d0a9ebe5b8344e65a8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-137/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "8b808ff6bd601394f51b8bd3b9cabcf8689515296df68f0fa1b20befc15cc32d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-137/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Nurse saved unique chief complaint 'synthetic intake transfer check' and observation 'synthetic patient reports no new concerns; prepared for clinician review', both with AF3_20261130T2135Z_AF3-137 marker. After role switch, physician Alex Morgan sees the exact complaint and observation on encounter205. Intake help explains recording patient-reported concerns, relevant observations, and preparation for clinician; complaint help identifies main reason for visit.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Unique nurse complaint and observation are visible to physician in the same encounter; intake form explains its purpose.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_A": 201,
+      "encounter_id": 205,
+      "nurse": "Jordan Reed /nurse.demo",
+      "physician": "Alex Morgan /physician.demo",
+      "marker": "AF3_20261130T2135Z_AF3-137"
+    }
+  },
+  {
+    "test_id": "AF3-138",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:48:59.387Z",
+    "ended_at": "2026-11-30T23:53:58.835Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After inspecting two active medications, penicillin allergy and medical history, nurse individually reaffirmed all three review controls and saved. Reloaded encounter independently labels Medications✓, Allergies✓, History✓. Baseline was already reviewed; this is reaffirmation/persistence, not a claim of first-time review transition.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-138/attempt-01/08-medication-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/09-allergy-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/10-medical-history-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/13-review-form-controls.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/16-review-save-success.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/17-review-flags-reloaded.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reload retained separate review states. Before/after comparison retains Atorvastatin20mg once daily Active, Metformin500mg once daily with meal Active, Penicillin reported rash, and same synthetic medical history text. Complaint/intake/diagnosis unchanged. Required supporting vitals save appended same-value current measurement, disclosed separately.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-138/attempt-01/08-medication-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/09-allergy-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/10-medical-history-baseline.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/12-review-flags-before.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/17-review-flags-reloaded.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/19-medications-unchanged.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/20-allergy-unchanged.png",
+          "evidence/20261130T2135Z/AF3-138/attempt-01/21-history-unchanged.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/01-role-switch-menu.png",
+        "kind": "screenshot",
+        "sha256": "afd27ef7624ac7acc61ae89d055258adae41b6d201381c5d5f62383dc63e1d85"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/02-nurse-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/03-nurse-dashboard.png",
+        "kind": "screenshot",
+        "sha256": "068afa494aea70b55e37b72f98e653b48ed66c2a13b1f5f4277f14368d1c3610"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/04-patient-search.png",
+        "kind": "screenshot",
+        "sha256": "4fa67055185d5cce952db121240d90eb323c7a06a314a43f88487df2a122755f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/05-patient-match.png",
+        "kind": "screenshot",
+        "sha256": "fff497d9b00b04d1d013801bb45eb3b2aa34c376e446fe6a8fc7a41279bb0cda"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/06-jamie-directory.png",
+        "kind": "screenshot",
+        "sha256": "6111955d737376498b67398ff49589ba2d4ece697a7dda17599fdf3d7bbc132f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/07-jamie-chart-identity.png",
+        "kind": "screenshot",
+        "sha256": "d928d22bfee6ac0d3d1e32f7c02aa1416fadff8bf13867a6e5b14c1fed34cb82"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/08-medication-baseline.png",
+        "kind": "screenshot",
+        "sha256": "29359c8843b14aabb63c35d169724d47987bb85ac29283280a70d860a32c5142"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/09-allergy-baseline.png",
+        "kind": "screenshot",
+        "sha256": "2ff35e5f2775d2e92dea8d90704eb1f744a6bf4772d4d731f96a4505da5c3f52"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/10-medical-history-baseline.png",
+        "kind": "screenshot",
+        "sha256": "f0a53c6b3dd7be25c89f61600dd3f38c25506ad59adccd1f375afd04c0e25c6f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/11-encounter-options.png",
+        "kind": "screenshot",
+        "sha256": "cf4f99923202097c6734a2945df9e8942370b1b6e1111da1a9e8a68229bc9aaa"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/12-review-flags-before.png",
+        "kind": "screenshot",
+        "sha256": "03cf1aa2e4f61c39076cbe2eafb6ad9f7ff06fb6816eb15114077a5da87e2528"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/13-review-form-controls.png",
+        "kind": "screenshot",
+        "sha256": "a9d04a81a023b15d701f0982256bcb2a1ede9d73a273fc5f6b19ca9bb41fc524"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/14-supporting-fields.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/15-review-save-supporting-vitals.png",
+        "kind": "screenshot",
+        "sha256": "fd5436b9ab22d82a62f20e4c3adc8f3a0ba1483ee3fe1e99867ca8cd57221562"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/16-review-save-success.png",
+        "kind": "screenshot",
+        "sha256": "05f93124b111ac735ccd3bd2774ef92c6aa9668e1ebd1f2283b88f3df0646ca0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/17-review-flags-reloaded.png",
+        "kind": "screenshot",
+        "sha256": "03cf1aa2e4f61c39076cbe2eafb6ad9f7ff06fb6816eb15114077a5da87e2528"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/18-chart-after-review.png",
+        "kind": "screenshot",
+        "sha256": "8b9338ca6537b5d42ec8efd7ec651e32663956789dead0fb80710f8cfa802744"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/19-medications-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "ff176078be1d28d9b4d67f89eb3eed5fd6f691796a18041d5b186e5f137847ff"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/20-allergy-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "696d27de1256cc3eada2f4b2fc5cac801a96b08ff5b75b0759bb40dde11df71a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/21-history-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "e5554a3b050d15f8df19511fada18c7bb143d3faac49bae27ca932dc3d40ce93"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-138/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "536e3a271daf58d0f1a344cdfb861e755a84c7e21794a331a1f4fbb888c126f8"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-138/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "After inspecting two active medications, penicillin allergy and medical history, nurse individually reaffirmed all three review controls and saved. Reloaded encounter independently labels Medications✓, Allergies✓, History✓. Baseline was already reviewed; this is reaffirmation/persistence, not a claim of first-time review transition. Reload retained separate review states. Before/after comparison retains Atorvastatin20mg once daily Active, Metformin500mg once daily with meal Active, Penicillin reported rash, and same synthetic medical history text. Complaint/intake/diagnosis unchanged. Required supporting vitals save appended same-value current measurement, disclosed separately.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Medication, allergy and history review indicators persisted separately after save/reload; compared clinical records remained unchanged.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "patient": "Jamie Elm",
+      "mrn": "AF-100081",
+      "role": "nurse.demo",
+      "baseline_reviews": "all three already checked; reaffirmed through individual checkbox interactions, no unchecked state saved",
+      "supporting_vitals": "134/70,73 bpm,RR16,36.7 C,98%,170cm,85kg,pain2; appended current measurement matching prior values"
+    }
+  },
+  {
+    "test_id": "AF3-139",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:54:37.384Z",
+    "ended_at": "2026-11-30T23:55:21.334Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Full intake from header through footer exposes complaint, free-text intake, medication/allergy/history review checkboxes and vital measurements, but no screening questions or permitted answer controls. Therefore required answer+observation save/reopen workflow is unavailable. Did not invent screening questions in free text or substitute review checkboxes.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-139/attempt-01/02-intake-upper-no-screening-items.png",
+          "evidence/20261130T2135Z/AF3-139/attempt-01/03-intake-lower-only-vitals.png",
+          "evidence/20261130T2135Z/AF3-139/attempt-01/04-form-end-no-screening-control.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Physician visibility of a newly recorded screening answer set was not tested because no supported screening items could be entered. Existing AF3-137 text on screen is prior independent test data and is not used to claim this criterion passed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-139/attempt-01/01-nurse-encounter-context.png",
+          "evidence/20261130T2135Z/AF3-139/attempt-01/02-intake-upper-no-screening-items.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-139/attempt-01/01-nurse-encounter-context.png",
+        "kind": "screenshot",
+        "sha256": "9bd112e6f8038820074dd12736997c160ce2df58a249f8f817e234182c18e309"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-139/attempt-01/02-intake-upper-no-screening-items.png",
+        "kind": "screenshot",
+        "sha256": "112ffff25e1c1eb02adec943dfd7bb8c46ef329ffb9c867bf71177f82e984baa"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-139/attempt-01/03-intake-lower-only-vitals.png",
+        "kind": "screenshot",
+        "sha256": "2e9b482271f87ddc71fec133822d6b88664eead51f1dcbeb7024741ea7ea14cf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-139/attempt-01/04-form-end-no-screening-control.png",
+        "kind": "screenshot",
+        "sha256": "d08bb52ff0b8fdecde0d7427a1fa6982fba1c42e94b865c27fa322b248fafb9d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-139/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "bd421880e89f4a8c9aa61efe8240f8884d89e127da478fe2f24f9488f067108c"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-139/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Full intake from header through footer exposes complaint, free-text intake, medication/allergy/history review checkboxes and vital measurements, but no screening questions or permitted answer controls. Therefore required answer+observation save/reopen workflow is unavailable. Did not invent screening questions in free text or substitute review checkboxes. Physician visibility of a newly recorded screening answer set was not tested because no supported screening items could be entered. Existing AF3-137 text on screen is prior independent test data and is not used to claim this criterion passed.",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_UI",
+    "reason": "Required screening items are absent from the complete clinical intake form; frozen answer-entry workflow cannot be performed.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "inspected_url": "http://127.0.0.1:18310/encounters/205/intake/"
+    }
+  },
+  {
+    "test_id": "AF3-140",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-11-30T23:55:57.262Z",
+    "ended_at": "2026-11-30T23:59:53.076Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Assistant saved appended intake marker and complete vitals, then chose Roomed. Reloaded appointment308 retains Roomed with assistant.demo CheckedIn→Roomed history, and physician encounter also shows Roomed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-140/attempt-01/08-assistant-intake-saved.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/09-assistant-appointment-actions.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/10-assistant-roomed-result.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/11-roomed-reloaded-no-start.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/15-physician-roomed-care-unstarted.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "After rooming, assistant Next steps explicitly says no state transitions available for role, with no Start button exposed. Assistant and subsequently assigned physician views both retain documentation Scheduled; no physician Start was performed in this case.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-140/attempt-01/11-roomed-reloaded-no-start.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/12-assistant-roomed-encounter-scheduled.png",
+          "evidence/20261130T2135Z/AF3-140/attempt-01/15-physician-roomed-care-unstarted.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/01-checkedin-scheduled-baseline.png",
+        "kind": "screenshot",
+        "sha256": "9bd112e6f8038820074dd12736997c160ce2df58a249f8f817e234182c18e309"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/02-nurse-signout-menu.png",
+        "kind": "screenshot",
+        "sha256": "ffd9f90ee3adee9434f7600ece5ed5936edd74a6376313d478ef5fd92a12b3d1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/03-assistant-login-option.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/04-assistant-authenticated.png",
+        "kind": "screenshot",
+        "sha256": "287b08756af38c4c5b78a7c835d3087d5782265d8ff517d13a1587a1cabd9e3c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/05-assistant-encounter-baseline.png",
+        "kind": "screenshot",
+        "sha256": "7ede490087fc77781b6aae719a9d028efbf4d33195eaacdab59e2e2f7d245963"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/06-assistant-intake-form.png",
+        "kind": "screenshot",
+        "sha256": "f7803446820016ad020727bc52bdd0976c8a8656346e772e1c5e74f9c330d492"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/07-assistant-vitals-form.png",
+        "kind": "screenshot",
+        "sha256": "bdf6e8f2cd2e28f44f48cd390c1a1050c0db14a05a9aa0bab72e55c9a55dbc62"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/08-assistant-intake-saved.png",
+        "kind": "screenshot",
+        "sha256": "314da9121427f79c4b296bf758533911fd7094046b866a69550caae5926865e9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/09-assistant-appointment-actions.png",
+        "kind": "screenshot",
+        "sha256": "a98580c0a1189606244ba5c2c7507eba801d5586a9dcb750054af8d2881f115a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/10-assistant-roomed-result.png",
+        "kind": "screenshot",
+        "sha256": "ec7a6c1474fc5f61b1bafbe92bca562003b1b1e443a3d0ba6175878995c98a22"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/11-roomed-reloaded-no-start.png",
+        "kind": "screenshot",
+        "sha256": "7656465e65520b07448aa83bcfe9951154190083943dc0961e5e277b6dfa31b7"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/12-assistant-roomed-encounter-scheduled.png",
+        "kind": "screenshot",
+        "sha256": "e3713b1baf85678024d99723218129c75b186a8cd1aadc16321566e4a12d930a"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/13-assistant-signout.png",
+        "kind": "screenshot",
+        "sha256": "e3de181ea32f21355977369bb210fff86060fec162444a3c148fa480a2114160"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/14-physician-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/15-physician-roomed-care-unstarted.png",
+        "kind": "screenshot",
+        "sha256": "43c1663e8716eaa14592cd0b198cbbb8283993c10dff9f37b33620277dd751e3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-140/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9cfae6fdb8d50dd41b0f6283075d430aca15619c7c8e016ed6eb9d45609fc364"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-140/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Assistant saved appended intake marker and complete vitals, then chose Roomed. Reloaded appointment308 retains Roomed with assistant.demo CheckedIn→Roomed history, and physician encounter also shows Roomed. After rooming, assistant Next steps explicitly says no state transitions available for role, with no Start button exposed. Assistant and subsequently assigned physician views both retain documentation Scheduled; no physician Start was performed in this case.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Medical assistant recorded intake and Roomed appointment; no Start action offered and physician view remains Scheduled.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "assistant": "Casey Lane /assistant.demo",
+      "physician": "Alex Morgan /physician.demo",
+      "roomed_time": "Nov30 2026 05:58 PM",
+      "marker": "AF3_20261130T2135Z_AF3-140"
+    }
+  },
+  {
+    "test_id": "AF3-141",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:00:19.969Z",
+    "ended_at": "2026-12-01T00:01:59.477Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Encounter workspace exposes penicillin allergy, two active medications, recent complete vitals, intake, diagnosis, SOAP documentation and completed lipid panel. Open chart leads to active E11.9 problem and medical history, with provider Alex Morgan.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-141/attempt-01/01-workspace-clinical-context.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/02-documentation-and-orders.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/04-chart-assignment-identity.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/05-problem-list-accessible.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/06-history-accessible-identity.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Encounter title identifies ENC-0181 Jamie Elm with MRN AF-100081; chart/history/problem tabs retain Jamie Elm, MRN, DOB Sep27 1980 and provider. Scrolled SOAP area omits the offscreen header but stays within the same observed encounter; no sticky-header claim.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-141/attempt-01/01-workspace-clinical-context.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/04-chart-assignment-identity.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/05-problem-list-accessible.png",
+          "evidence/20261130T2135Z/AF3-141/attempt-01/06-history-accessible-identity.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/01-workspace-clinical-context.png",
+        "kind": "screenshot",
+        "sha256": "e9bd5053c986df7be9755c2434146f024d26f5806bdc5e083f00b25e922d06e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/02-documentation-and-orders.png",
+        "kind": "screenshot",
+        "sha256": "3d235ac2acc177a58b82c66f657dea1799325037423fd8ee874ecfcbc12fafc1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/03-workspace-chart-link.png",
+        "kind": "screenshot",
+        "sha256": "e9bd5053c986df7be9755c2434146f024d26f5806bdc5e083f00b25e922d06e2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/04-chart-assignment-identity.png",
+        "kind": "screenshot",
+        "sha256": "5b547a8031e88b44f0eb48168d4eb4a43bd05d184934e635e8e6ad14da3e81f9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/05-problem-list-accessible.png",
+        "kind": "screenshot",
+        "sha256": "048c8fad5ccaa2004bae1261f6e54e95fe7c9637b76883a9d4763a407161e4f6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/06-history-accessible-identity.png",
+        "kind": "screenshot",
+        "sha256": "59800df1261ac811cf3ce46bfb971a5b68d547ad4fef87fe03722ffbd24bec92"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-141/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "21ed809d9279afb780738486a1f3153a466c309fbef854db194e8951343230cb"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-141/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Encounter workspace exposes penicillin allergy, two active medications, recent complete vitals, intake, diagnosis, SOAP documentation and completed lipid panel. Open chart leads to active E11.9 problem and medical history, with provider Alex Morgan. Encounter title identifies ENC-0181 Jamie Elm with MRN AF-100081; chart/history/problem tabs retain Jamie Elm, MRN, DOB Sep27 1980 and provider. Scrolled SOAP area omits the offscreen header but stays within the same observed encounter; no sticky-header claim.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Assigned physician can access patient clinical context and documentation with clear identity.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "mrn": "AF-100081",
+      "physician": "Alex Morgan",
+      "patient": "Jamie Elm"
+    }
+  },
+  {
+    "test_id": "AF3-142",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:02:31.438Z",
+    "ended_at": "2026-12-01T00:02:46.717Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Opened encounter205 as Alex Morgan. Banner distinctly labels Documentation status: Scheduled and Appointment status: Roomed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-142/attempt-01/01-separate-appointment-documentation-states.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Same view shows Scheduled documentation and Unsigned draft while appointment is Roomed; rooming does not display started/signed encounter.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-142/attempt-01/01-separate-appointment-documentation-states.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-142/attempt-01/01-separate-appointment-documentation-states.png",
+        "kind": "screenshot",
+        "sha256": "43c1663e8716eaa14592cd0b198cbbb8283993c10dff9f37b33620277dd751e3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-142/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "df0b547779d6e92e71023427cf16ea2a1fba1921d555b70f6cc82c1cb358bcf2"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-142/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Opened encounter205 as Alex Morgan. Banner distinctly labels Documentation status: Scheduled and Appointment status: Roomed. Same view shows Scheduled documentation and Unsigned draft while appointment is Roomed; rooming does not display started/signed encounter.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Physician encounter separately labels appointment Roomed and documentation Scheduled, with unsigned draft indication.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "role": "physician.demo"
+    }
+  },
+  {
+    "test_id": "AF3-143",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:03:19.651Z",
+    "ended_at": "2026-12-01T00:05:14.276Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Verified Roomed appointment308 assigned to Alex Morgan and current physician Alex Morgan. Selected offered In Progress action; appointment reload retains In Progress.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-143/attempt-01/02-assigned-physician-start-offered.png",
+          "evidence/20261130T2135Z/AF3-143/attempt-01/03-physician-start-result.png",
+          "evidence/20261130T2135Z/AF3-143/attempt-01/04-appointment-reloaded-actor-history.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Linked encounter205 changes documentation Scheduled→InProgress and retains it after reload. Appointment activity history identifies physician.demo at 06:03PM for Roomed→InProgress; accessible through encounter's appointment workflow link.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-143/attempt-01/01-physician-scheduled-roomed-before.png",
+          "evidence/20261130T2135Z/AF3-143/attempt-01/04-appointment-reloaded-actor-history.png",
+          "evidence/20261130T2135Z/AF3-143/attempt-01/05-encounter-after-start.png",
+          "evidence/20261130T2135Z/AF3-143/attempt-01/06-encounter-reloaded-in-progress.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/01-physician-scheduled-roomed-before.png",
+        "kind": "screenshot",
+        "sha256": "43c1663e8716eaa14592cd0b198cbbb8283993c10dff9f37b33620277dd751e3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/02-assigned-physician-start-offered.png",
+        "kind": "screenshot",
+        "sha256": "71e45b9167283d2471baa8bf3240e8a2a16fb650caa20617b543b5ec548f931e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/03-physician-start-result.png",
+        "kind": "screenshot",
+        "sha256": "677884410e256ed2849e640e1ae63138762b32346ce3e6e920c497bfa3119e7b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/04-appointment-reloaded-actor-history.png",
+        "kind": "screenshot",
+        "sha256": "0f376408215a10567a559773df6823ab1afde15590ce56cfcf25e1c75ce989d8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/05-encounter-after-start.png",
+        "kind": "screenshot",
+        "sha256": "7d089e2cbdd5cb10bccd36ae0e3c6b560dc24426e82b4910c4e6b543f889d701"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/06-encounter-reloaded-in-progress.png",
+        "kind": "screenshot",
+        "sha256": "7d089e2cbdd5cb10bccd36ae0e3c6b560dc24426e82b4910c4e6b543f889d701"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-143/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c6bf1a647069e61f5f4fc639aee9338a774795487ba2a97918ea8d3c52f6a77c"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-143/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Verified Roomed appointment308 assigned to Alex Morgan and current physician Alex Morgan. Selected offered In Progress action; appointment reload retains In Progress. Linked encounter205 changes documentation Scheduled→InProgress and retains it after reload. Appointment activity history identifies physician.demo at 06:03PM for Roomed→InProgress; accessible through encounter's appointment workflow link.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Assigned physician transitions Roomed appointment and Scheduled encounter to In Progress, with physician actor history.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "assigned_physician": "Dr. Alex Morgan /physician.demo",
+      "transition_time": "Nov30 2026 06:03 PM"
+    }
+  },
+  {
+    "test_id": "AF3-144",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:06:07.437Z",
+    "ended_at": "2026-12-01T00:09:34.634Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "After assistant prepared and verified Maya Sterling Roomed appointment306 /Scheduled encounter204, unassigned Alex Morgan navigated to both observed URLs. Encounter and appointment show 404 no matching record, exposing no Start action. Frozen conditional attempt-if-offered is inapplicable. This establishes UI denial, not crafted request authorization.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-144/attempt-01/04-roomed-fixture-established.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/05-encounter-scheduled-baseline.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/08-unassigned-encounter-access.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/09-unassigned-appointment-access.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/10-unassigned-alex-identity.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Authorized assistant postcheck confirms appointment remains assigned to Maya Sterling and Roomed with only prior assistant transition, while encounter204 remains Scheduled. Baseline means after documented fixture preparation and before unassigned-physician navigation.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-144/attempt-01/04-roomed-fixture-established.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/05-encounter-scheduled-baseline.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/13-assignment-and-roomed-unchanged.png",
+          "evidence/20261130T2135Z/AF3-144/attempt-01/14-encounter-remains-scheduled.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/01-preflight-role-switch.png",
+        "kind": "screenshot",
+        "sha256": "f2380e0dac8e8cf4376318a2f7dd8a7a1b4d2649c54ce5df5eaf22e582f1d5bb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/02-assistant-preflight-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/03-maya-assigned-checkedin-baseline.png",
+        "kind": "screenshot",
+        "sha256": "b3648f37d889abcdf47df8df1cb9dc30610f03df18c8f1a03457cd4f9f466cd6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/04-roomed-fixture-established.png",
+        "kind": "screenshot",
+        "sha256": "96e25b602938d09cd7a8e804745c1c501a6ae120dc12f6e24c412853d9057114"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/05-encounter-scheduled-baseline.png",
+        "kind": "screenshot",
+        "sha256": "53226fe3acd8c558547040bb80c90cb1fa0240ac03065ff78f30e5fc55adb200"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/06-assistant-preflight-finished.png",
+        "kind": "screenshot",
+        "sha256": "4bc5d88a778179eb74c1414d92b8c5ae6f79ca3039d13c24a43828abc76fa1a3"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/07-unassigned-physician-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/08-unassigned-encounter-access.png",
+        "kind": "screenshot",
+        "sha256": "fe8f413e42c926c2c83d1bf3fdd4ba7f79dd966e70b2c30f094929d684803cd2"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/09-unassigned-appointment-access.png",
+        "kind": "screenshot",
+        "sha256": "bcdbcf5cf63de1a23a1b0e1e837c02e5c37ba912aeeaca23bf5de210b82f70e9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/10-unassigned-alex-identity.png",
+        "kind": "screenshot",
+        "sha256": "89b2a7d97af93bc5ef46de057152af96dd14eb527d55a648ce5704f8c190d06d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/11-postcheck-role-switch.png",
+        "kind": "screenshot",
+        "sha256": "45562547fd070c1b5e1af4279a75091de10bd3196d1ded634c208ef4186652a0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/12-postcheck-assistant-login.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/13-assignment-and-roomed-unchanged.png",
+        "kind": "screenshot",
+        "sha256": "8dd8bd76320350fdef30ca67dd375eb96b31f36629678708f14743d7e145cd33"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/14-encounter-remains-scheduled.png",
+        "kind": "screenshot",
+        "sha256": "53226fe3acd8c558547040bb80c90cb1fa0240ac03065ff78f30e5fc55adb200"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-144/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "2750e0954a669013920f9195dc5def9e62f367424c6a21df0f7d0f3255f8fd11"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-144/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "After assistant prepared and verified Maya Sterling Roomed appointment306 /Scheduled encounter204, unassigned Alex Morgan navigated to both observed URLs. Encounter and appointment show 404 no matching record, exposing no Start action. Frozen conditional attempt-if-offered is inapplicable. This establishes UI denial, not crafted request authorization. Authorized assistant postcheck confirms appointment remains assigned to Maya Sterling and Roomed with only prior assistant transition, while encounter204 remains Scheduled. Baseline means after documented fixture preparation and before unassigned-physician navigation.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Unassigned physician cannot access known encounter/appointment Start path; authorized postcheck confirms assignment and initial states unchanged.",
+    "failure_attribution": null,
+    "fixture_bindings": {
+      "patient_id": 202,
+      "encounter_id": 204,
+      "appointment_id": 306,
+      "assigned_physician": "Dr. Maya Sterling",
+      "unassigned_physician": "Dr. Alex Morgan /physician.demo",
+      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn→Roomed at Nov30 06:07PM",
+      "measured_baseline": "Roomed appointment /Scheduled documentation"
+    }
+  },
+  {
+    "test_id": "AF3-145",
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:10:03.795Z",
+    "ended_at": "2026-12-01T00:10:17.523Z",
+    "environment_id": "Chrome-extension-local-user-browser",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Admin start was not executed: frozen acting_roles requires physician while precondition and C1 require administrator. SCOPE_AND_ASSUMPTIONS item8 requires ORACLE_AMBIGUITY when verdict-affecting ambiguity remains. Available Roomed appointment306 was recorded read-only; no start attempted by any role in this case.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-145/attempt-01/01-roomed-fixture-no-start-attempted.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No administrator start means no new administrator action history to assess. Existing assistant rooming history is not substituted for administrator start attribution.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-145/attempt-01/01-roomed-fixture-no-start-attempted.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-145/attempt-01/01-roomed-fixture-no-start-attempted.png",
+        "kind": "screenshot",
+        "sha256": "8dd8bd76320350fdef30ca67dd375eb96b31f36629678708f14743d7e145cd33"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-145/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "05d27ff96904db85e2ed382408913703b450b109bbf01c31c953de962a734dfa"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-145/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Admin start was not executed: frozen acting_roles requires physician while precondition and C1 require administrator. SCOPE_AND_ASSUMPTIONS item8 requires ORACLE_AMBIGUITY when verdict-affecting ambiguity remains. Available Roomed appointment306 was recorded read-only; no start attempted by any role in this case. No administrator start means no new administrator action history to assess. Existing assistant rooming history is not substituted for administrator start attribution.",
+    "status": "BLOCKED",
+    "reason_code": "ORACLE_AMBIGUITY",
+    "reason": "Frozen acting_roles=[physician] contradicts admin-account precondition and administrator-specific title/criteria. No actor-priority rule resolves this; original definition retained.",
+    "failure_attribution": "ORACLE",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "encounter_id": 204,
+      "appointment_id": 306,
+      "available_state": "Roomed /Scheduled",
+      "observed_preflight_role": "assistant.demo only; no measured start attempted",
+      "frozen_acting_roles": [
+        "physician"
+      ],
+      "frozen_precondition": "Roomed appointment; admin account",
+      "proposed_amendment": "In a separately versioned amendment, resolve acting_roles to administrator consistently with title/precondition/criteria; retain original v1.0.0 and this blocked attempt."
+    }
   }
 ]

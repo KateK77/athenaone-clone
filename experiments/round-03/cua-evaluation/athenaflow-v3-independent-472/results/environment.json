@@ -158,6 +158,23 @@
       "viewport": "Original1425x891 or1440x900 screenshots, no override",
       "source_changes": false,
       "native_confirm": "No new native confirmation triggered; historical handling problem remains unverified"
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-12-01T00:11:30.420721+00:00",
+      "browser": "Chrome extension; metadata verified",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "current_role": "assistant.demo",
+      "scope": "AF3-126–145;146 historical PASS will be skipped",
+      "roles_used": [
+        "nurse.demo",
+        "physician.demo",
+        "assistant.demo"
+      ],
+      "viewport": "Mostly original1425x891 and1440x900;134 screenshot04 transient1425x589 clipping disclosed; no override",
+      "source_changes": false,
+      "native_confirm": "No native confirmation triggered in this batch; historical handling remains unverified"
     }
   ]
 }

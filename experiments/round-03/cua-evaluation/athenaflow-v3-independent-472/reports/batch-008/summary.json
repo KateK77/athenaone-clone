@@ -1,0 +1,21 @@
+{
+  "status": "BATCH_ATTEMPTS_COMPLETE_WITH_BLOCKED",
+  "planned_count": 20,
+  "attempted_count": 20,
+  "counts": {
+    "PASS": 17,
+    "FAIL": 2,
+    "BLOCKED": 1
+  },
+  "all_counts": {
+    "PASS": 117,
+    "BLOCKED": 18,
+    "FAIL": 15,
+    "NOT_RUN": 322
+  },
+  "next_not_run_test_id": "AF3-147",
+  "recorded_at": "2026-12-01T00:11:30.420721+00:00",
+  "application_commit": "UNVERIFIED",
+  "upload_status": "UPLOAD_PENDING",
+  "original_screenshots": 146
+}

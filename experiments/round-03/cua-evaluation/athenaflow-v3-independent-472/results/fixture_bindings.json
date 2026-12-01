@@ -1190,5 +1190,165 @@
       "entered_height": "65.00",
       "entered_weight": "150.00"
     }
+  },
+  "batch_008_completed": {
+    "AF3-126": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "input_height": "65.375 in",
+      "input_weight": "147.295 lb",
+      "displayed_height": "65.38 in",
+      "displayed_weight": "147.29 lb",
+      "internal_rounding_mode": "NOT_INFERRED"
+    },
+    "AF3-127": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "170 cm",
+      "weight": "154.32 lb",
+      "invalid_field": "Systolic left empty; all other required vitals valid",
+      "error_surface": "Native Chrome required-field validation"
+    },
+    "AF3-128": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "input_height": "65.37 in",
+      "input_weight": "147.29 lb",
+      "invalid_field": "Systolic empty",
+      "error_surface": "Native Chrome required-field validation"
+    },
+    "AF3-129": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height_values": [
+        "0 in",
+        "-1 in"
+      ],
+      "otherwise_valid_vitals": "120/80,72 bpm,RR16,36.7 C,SpO2 98,150 lb,pain0"
+    },
+    "AF3-130": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "height": "65 in",
+      "invalid_weights": [
+        "0 lb",
+        "-1 lb"
+      ]
+    },
+    "AF3-131": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "supporting_vitals": "120/80, 72, 16, 36.7 C, 98%, 65 in, 150 lb"
+    },
+    "AF3-132": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo"
+    },
+    "AF3-133": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo"
+    },
+    "AF3-134": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "saved_chart_time": "Nov 30, 2026 05:41 PM",
+      "verified_role_evidence": "evidence/20261130T2135Z/AF3-133/attempt-01/01-role-record.png"
+    },
+    "AF3-135": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "acting_user": "Jordan Reed",
+      "new_set": "123/82, 74 bpm, RR16, 36.9 C, 97%,65 in,151 lb,pain3",
+      "chart_timestamp": "Nov 30,2026 05:43 PM"
+    },
+    "AF3-136": {
+      "patient_id": 201,
+      "linked_encounter_id": 202,
+      "role": "nurse.demo",
+      "historical_vital_timestamp": "Nov30 2026 02:35 AM",
+      "historical_values": "170 cm /70 kg /BMI24.2"
+    },
+    "AF3-137": {
+      "patient_A": 201,
+      "encounter_id": 205,
+      "nurse": "Jordan Reed /nurse.demo",
+      "physician": "Alex Morgan /physician.demo",
+      "marker": "AF3_20261130T2135Z_AF3-137"
+    },
+    "AF3-138": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "patient": "Jamie Elm",
+      "mrn": "AF-100081",
+      "role": "nurse.demo",
+      "baseline_reviews": "all three already checked; reaffirmed through individual checkbox interactions, no unchecked state saved",
+      "supporting_vitals": "134/70,73 bpm,RR16,36.7 C,98%,170cm,85kg,pain2; appended current measurement matching prior values"
+    },
+    "AF3-139": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "role": "nurse.demo",
+      "inspected_url": "http://127.0.0.1:18310/encounters/205/intake/"
+    },
+    "AF3-140": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "assistant": "Casey Lane /assistant.demo",
+      "physician": "Alex Morgan /physician.demo",
+      "roomed_time": "Nov30 2026 05:58 PM",
+      "marker": "AF3_20261130T2135Z_AF3-140"
+    },
+    "AF3-141": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "mrn": "AF-100081",
+      "physician": "Alex Morgan",
+      "patient": "Jamie Elm"
+    },
+    "AF3-142": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "role": "physician.demo"
+    },
+    "AF3-143": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "assigned_physician": "Dr. Alex Morgan /physician.demo",
+      "transition_time": "Nov30 2026 06:03 PM"
+    },
+    "AF3-144": {
+      "patient_id": 202,
+      "encounter_id": 204,
+      "appointment_id": 306,
+      "assigned_physician": "Dr. Maya Sterling",
+      "unassigned_physician": "Dr. Alex Morgan /physician.demo",
+      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn→Roomed at Nov30 06:07PM",
+      "measured_baseline": "Roomed appointment /Scheduled documentation"
+    },
+    "AF3-145": {
+      "patient_id": 202,
+      "encounter_id": 204,
+      "appointment_id": 306,
+      "available_state": "Roomed /Scheduled",
+      "observed_preflight_role": "assistant.demo only; no measured start attempted",
+      "frozen_acting_roles": [
+        "physician"
+      ],
+      "frozen_precondition": "Roomed appointment; admin account",
+      "proposed_amendment": "In a separately versioned amendment, resolve acting_roles to administrator consistently with title/precondition/criteria; retain original v1.0.0 and this blocked attempt."
+    }
   }
 }
