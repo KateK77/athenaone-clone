@@ -23,3 +23,15 @@ Planned AF3-147–166. Recorded147–151:2 PASS,1 FAIL,2 BLOCKED;152–166 NOT_R
 All original screenshots and actual timestamped evaluator invocations retained and SHA-256 indexed. One earlier source-page scroll timed out but next screenshot verified it moved; no duplicate write involved. Browser modal screenshot unavailable because screenshot call rejected during native confirm. Model/effort/browser version unexposed; served appSHA unverified. Historical064–068 missing timestamps/screens remain disclosed. No app code, DOM, Playwright, Selenium or application API access.
 
 [Checkpoint](checkpoint.json), [results](results.json), [evidence](evidence-index.json), [interruption](browser-interruption.json), [validation](validation.json).
+
+## Continuation after user cancelled151
+
+Chrome recovered. Read-only inspection205 showed original149 template and marker, unsigned version2, no copied201 text. Recovery screenshots and actions: [recovery151](recovery151/recovery.json). No repeat Copy or Save.151 remains BLOCKED because automatic native acceptance is still unavailable.
+
+152 PASS: fixture appointment314 progressed CheckedIn→Roomed→InProgress via assigned physician UI; encounter206 initially unsigned version1 blank SOAP. Subjective-only incomplete draft saved once; reload shows DocumentationPending version2, appointment separately InProgress.
+
+153 FAIL: complete seed181 SOAP, diagnosisE11.9, completed LipidPanel and three review indicators verified. Checked acknowledgment and saved once without content change; version2 stillDocumentationPending. No Ready for Sign-off transition exposed. Clinical inbox JamieElm Sign encounter note Open.
+
+154 BLOCKED: encounter206 missing Objective Assessment Plan (also diagnosis/intake/vitals absent, disclosed). Reviewed checkbox checked and Sign saved note clicked once. Native confirm appears before application response. No accept invoked; no application validation/signature result claimed. Await dialog dismissal; next untouched155.
+
+Current counts:120 PASS,17 FAIL,21 BLOCKED,314 NOT_RUN. Batch009 remains incomplete:147–154 recorded,155–166 NOT_RUN.

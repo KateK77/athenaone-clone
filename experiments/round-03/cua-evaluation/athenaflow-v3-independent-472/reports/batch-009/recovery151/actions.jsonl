@@ -1,0 +1,4 @@
+{"start": "2026-12-01T00:42:41.477Z", "end": "2026-12-01T00:42:52.788Z", "code": "await testTab.cua.scroll({x:1070,y:377,scrollY:-590,scrollX:0});", "result": {"content": [{"type": "text", "text": "Error: Timed out after 10000ms waiting for CDP command Input.synthesizeScrollGesture."}], "structuredContent": {"error_code": "INVALID_ARGUMENT"}, "isError": true}}
+{"start": "2026-12-01T00:42:57.882Z", "end": "2026-12-01T00:43:00.739Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"start": "2026-12-01T00:43:06.788Z", "end": "2026-12-01T00:43:08.792Z", "code": "await testTab.cua.click({x:1070,y:747}); await testTab.cua.keypress({keys:['Control','Home']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"start": "2026-12-01T00:43:16.079Z", "end": "2026-12-01T00:43:17.628Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

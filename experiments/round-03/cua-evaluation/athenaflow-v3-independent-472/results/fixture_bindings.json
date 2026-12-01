@@ -762,7 +762,7 @@
         "Internal Medicine"
       ],
       "role": "frontdesk",
-      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08\u201317; independent baseline88 screenshots01\u201302 verifies no noon booking before creation; docs/workflows weekdayrule"
     },
     "AF3-089": {
       "date": "2026-11-30",
@@ -770,7 +770,7 @@
       "provider": "Dr. Alex Morgan",
       "patient_id": 201,
       "role": "frontdesk",
-      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08\u201317;docs/workflows weekday office hours. Bound prohibited interval18:00\u201318:30 before submission.",
       "before_after_count": [
         6,
         6
@@ -861,7 +861,7 @@
         "Internal Medicine"
       ],
       "role": "frontdesk",
-      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08\u201317; independent baseline88 screenshots01\u201302 verifies no noon booking before creation; docs/workflows weekdayrule"
     },
     "AF3-089": {
       "date": "2026-11-30",
@@ -869,7 +869,7 @@
       "provider": "Dr. Alex Morgan",
       "patient_id": 201,
       "role": "frontdesk",
-      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08\u201317;docs/workflows weekday office hours. Bound prohibited interval18:00\u201318:30 before submission.",
       "before_after_count": [
         6,
         6
@@ -1335,7 +1335,7 @@
       "appointment_id": 306,
       "assigned_physician": "Dr. Maya Sterling",
       "unassigned_physician": "Dr. Alex Morgan /physician.demo",
-      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn→Roomed at Nov30 06:07PM",
+      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn\u2192Roomed at Nov30 06:07PM",
       "measured_baseline": "Roomed appointment /Scheduled documentation"
     },
     "AF3-145": {
@@ -1388,6 +1388,30 @@
       "target_before": "Documentation Pending /appointment InProgress, unsigned version2 with AF3-149 template; no diagnoses/orders",
       "pending_operation": "Copy prior signed note confirm accept; unknown whether draft changed in UI; no Save draft invocation",
       "resume_safety": "Inspect dialog and target205 current values/version/provenance before any repeat. Do not reclick Copy or Save blind."
+    },
+    "AF3-152": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "setup": "Existing CheckedIn314 assignedAlex; visible Roomed thenInProgress actions as fixture preparation. Encounter206 unsigned version1 blank SOAP verified before measured draft save.",
+      "draft_marker": "AF3_20261130T2135Z_AF3-152",
+      "after": "Version2 DocumentationPending /appointmentInProgress"
+    },
+    "AF3-153": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Seed complete SOAP; E11.9 primary; Lipid Panel Completed; meds/allergy/history\u2713. Checked review acknowledgment then Save draft once without content edits, version1\u21922.",
+      "after": "DocumentationPending unsigned; JamieElm Sign encounter note taskOpen"
+    },
+    "AF3-154": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "before": "Unsigned version2; Subjective152 marker; Objective Assessment Plan blank. No encounter diagnosis, intake orvitals; additional missing prerequisites disclosed.",
+      "pending": "Reviewed checkbox checked; Sign saved note clicked once; native confirm active; accept never invoked in154."
     }
   }
 }

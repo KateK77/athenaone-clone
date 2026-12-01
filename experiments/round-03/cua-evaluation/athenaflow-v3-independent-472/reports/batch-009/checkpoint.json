@@ -152,16 +152,16 @@
     "AF3-149",
     "AF3-150",
     "AF3-151",
+    "AF3-152",
+    "AF3-153",
+    "AF3-154",
     "AF3-261",
     "AF3-314",
     "AF3-351",
     "AF3-376"
   ],
-  "next_test_id": "AF3-152",
+  "next_test_id": "AF3-155",
   "pending_ids": [
-    "AF3-152",
-    "AF3-153",
-    "AF3-154",
     "AF3-155",
     "AF3-156",
     "AF3-157",
@@ -478,33 +478,30 @@
     "AF3-447"
   ],
   "run_id": "20261130T2135Z",
-  "last_remote_commit": "3133438642278997af07b5041fe871f7a1e3ac16",
-  "last_uploaded_batch": "batch-008",
-  "status": "PAUSED_BROWSER_CONNECTION",
-  "resume_instruction": "Recover browser; inspect target205 and dialog without repeating Copy/Save. Preserve AF3-151 interrupted attempt and only resume after blocker resolved. Earliest untouched NOT_RUN152; completed147–149 and blocked150 must not be rerun. Batch009 incomplete,147–166 planned.",
-  "last_observed_state": "Before copy: physician.demo at encounter205 unsigned version2; source201 signed/closed. Native confirm detected after Copy click. No Save draft clicked.",
-  "browser_recovery": "Native confirm accept timed out; dialog query/markHandoff request then timed out. Current UI cannot be confirmed. Rebootstrap metadata still names Chrome, but nameSession/openTabs then MCP-timed-out; live connection not recovered.",
-  "updated_at": "2026-12-01T00:39:09.047399+00:00",
+  "last_remote_commit": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
+  "last_uploaded_batch": "batch-009-partial",
+  "status": "PAUSED_NATIVE_CONFIRMATION",
+  "resume_instruction": "Resolve154 native dialog without duplicate Sign. Check206 status before action. Continue155 earliest untouched; preserve151/154 interrupted evidence, no automatic retry of known unavailable native confirmations.",
+  "last_observed_state": "physician.demo encounter206 version2 incomplete Subjective-only note. Sign clicked once; native confirm active; no accept. ENC205 verified unchanged after user Cancel in151; version2 unsigned and149 template retained.",
+  "browser_recovery": "Connection recovered after user Cancel151. Native acceptance still not functional/verified;154 native confirm awaits dismissal.",
+  "updated_at": "2026-12-01T00:51:14.562426+00:00",
   "pending_write": {
-    "test_id": "AF3-151",
-    "operation": "Copy prior signed note; client-side application outcome unknown",
-    "save_draft_clicked": false
+    "test_id": "AF3-154",
+    "operation": "Sign saved note waiting native confirmation; no accept invoked"
   },
   "completed_batch": "batch-008",
   "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-009",
   "pending_native_confirmation": {
+    "test_id": "AF3-154",
     "type": "confirm",
-    "action": "Copy prior signed note",
-    "target_encounter_id": 205,
-    "source_encounter_id": 201,
-    "accept_result": "TIMED_OUT",
-    "followup_state_query": "MCP_REQUEST_TIMED_OUT",
-    "outcome": "UNKNOWN"
+    "operation": "Sign saved note",
+    "encounter_id": 206,
+    "accept_invoked": false
   },
   "current_batch": "batch-009",
   "last_completed_batch": "batch-008",
-  "last_verified_commit": "3133438642278997af07b5041fe871f7a1e3ac16",
+  "last_verified_commit": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -523,7 +520,7 @@
       "appointment310": "Scheduled after fresh login; cancellation not completed"
     }
   ],
-  "resume_blocked_test_id": "AF3-151",
+  "resume_blocked_test_id": "AF3-154",
   "next_batch_ids": [
     "AF3-152",
     "AF3-153",
@@ -547,6 +544,9 @@
     "AF3-148",
     "AF3-149",
     "AF3-150",
-    "AF3-151"
+    "AF3-151",
+    "AF3-152",
+    "AF3-153",
+    "AF3-154"
   ]
 }

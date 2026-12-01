@@ -157,5 +157,15 @@
     "verified_by": "All184 exact Git blob hashes and git ls-remote exact branch head",
     "file_count": 184,
     "new_original_screenshots": 146
+  },
+  {
+    "batch": "batch-009",
+    "segment": "Partial147\u2013151 native-confirm interruption checkpoint;152\u2013166 NOT_RUN",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
+    "verified_at": "2026-12-01T00:41:27.421675+00:00",
+    "verified_by": "All60 exact Git blob hashes and git ls-remote exact branch head",
+    "file_count": 60,
+    "new_original_screenshots": 36
   }
 ]

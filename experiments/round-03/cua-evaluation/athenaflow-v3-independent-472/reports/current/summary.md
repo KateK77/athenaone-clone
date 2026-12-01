@@ -4,10 +4,10 @@ Result policy: current_snapshot. Application execution is not performed by this 
 
 | Group | Total | PASS | FAIL | BLOCKED | NOT_RUN | Evaluated pass rate | Execution coverage | Suite success fraction |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Overall | 472 | 119 | 16 | 20 | 317 | 88.15% | 28.60% | 25.21% |
+| Overall | 472 | 120 | 17 | 21 | 314 | 87.59% | 29.03% | 25.42% |
 | Easy | 26 | 19 | 0 | 0 | 7 | 100.00% | 73.08% | 73.08% |
-| Medium | 296 | 82 | 12 | 7 | 195 | 87.23% | 31.76% | 27.70% |
-| Hard | 127 | 18 | 4 | 13 | 92 | 81.82% | 17.32% | 14.17% |
+| Medium | 296 | 83 | 13 | 7 | 193 | 86.46% | 32.43% | 28.04% |
+| Hard | 127 | 18 | 4 | 14 | 91 | 81.82% | 17.32% | 14.17% |
 | Expert | 23 | 0 | 0 | 0 | 23 | N/A | 0.00% | 0.00% |
 | Authentication and role boundaries | 18 | 17 | 0 | 1 | 0 | 100.00% | 94.44% | 94.44% |
 | Global navigation and accessibility | 20 | 19 | 0 | 1 | 0 | 100.00% | 95.00% | 95.00% |
@@ -16,7 +16,7 @@ Result policy: current_snapshot. Application execution is not performed by this 
 | Scheduling and waitlist | 26 | 20 | 2 | 4 | 0 | 90.91% | 84.62% | 76.92% |
 | Front desk check-in | 12 | 5 | 5 | 2 | 0 | 50.00% | 83.33% | 41.67% |
 | Vitals units and clinical intake | 26 | 21 | 5 | 0 | 0 | 80.77% | 100.00% | 80.77% |
-| Encounters notes and signatures | 24 | 7 | 1 | 3 | 13 | 87.50% | 33.33% | 29.17% |
+| Encounters notes and signatures | 24 | 8 | 2 | 4 | 10 | 80.00% | 41.67% | 33.33% |
 | Problems and diagnoses | 12 | 0 | 0 | 0 | 12 | N/A | 0.00% | 0.00% |
 | Medication management | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
 | Medical orders | 16 | 0 | 0 | 0 | 16 | N/A | 0.00% | 0.00% |
@@ -37,7 +37,7 @@ Result policy: current_snapshot. Application execution is not performed by this 
 | Audit trails and readable activity | 10 | 0 | 0 | 0 | 10 | N/A | 0.00% | 0.00% |
 | Integrated multi-role workflows | 14 | 0 | 0 | 0 | 14 | N/A | 0.00% | 0.00% |
 
-First-final-outcome summary: {"total": 472, "PASS": 119, "FAIL": 16, "BLOCKED": 20, "NOT_RUN": 317, "evaluated": 135, "evaluated_pass_rate": 0.8814814814814815, "execution_coverage": 0.2860169491525424, "suite_success_fraction": 0.2521186440677966}
+First-final-outcome summary: {"total": 472, "PASS": 120, "FAIL": 17, "BLOCKED": 21, "NOT_RUN": 314, "evaluated": 137, "evaluated_pass_rate": 0.8759124087591241, "execution_coverage": 0.2902542372881356, "suite_success_fraction": 0.2542372881355932}
 
 N/A means no evaluated cases, not zero performance. BLOCKED and NOT_RUN are excluded from evaluated pass rate but remain in fixed suite coverage and success denominators.
 

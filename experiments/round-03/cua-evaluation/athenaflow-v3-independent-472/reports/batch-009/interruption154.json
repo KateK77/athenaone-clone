@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-12-01T00:51:14.562426+00:00",
+  "test_id": "AF3-154",
+  "dialog_type": "confirm",
+  "encounter_id": 206,
+  "version_before": 2,
+  "sign_clicked_once": true,
+  "accept_invoked": false,
+  "application_validation_observed": false,
+  "required_recovery": "Dismiss native dialog; inspect206 current state without repeat Sign. Preserve blocked attempt."
+}

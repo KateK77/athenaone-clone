@@ -12,7 +12,7 @@
       {
         "criterion_id": "C1",
         "verdict": "SATISFIED",
-        "observation": "AF3-147 Plan marker persists after single Save draft and reload; version2→3.",
+        "observation": "AF3-147 Plan marker persists after single Save draft and reload; version2\u21923.",
         "evidence_paths": [
           "evidence/20261130T2135Z/AF3-147/attempt-01/09-original-plan.png",
           "evidence/20261130T2135Z/AF3-147/attempt-01/10-plan-edited-unsaved.png",
@@ -115,7 +115,7 @@
     "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
     "outcome_conclusive": true,
     "prior_attempts": [],
-    "observed_result": "AF3-147 Plan marker persists after single Save draft and reload; version2→3. Original complaint, AF3-146-HPI and AF3-146-ROS remain identical after reload; Objective and Assessment also unchanged. Reloaded version3 explicitly Unsigned draft; review checkbox unchecked, separate Sign saved note unperformed.",
+    "observed_result": "AF3-147 Plan marker persists after single Save draft and reload; version2\u21923. Original complaint, AF3-146-HPI and AF3-146-ROS remain identical after reload; Objective and Assessment also unchanged. Reloaded version3 explicitly Unsigned draft; review checkbox unchecked, separate Sign saved note unperformed.",
     "status": "PASS",
     "reason_code": "EXPECTED_BEHAVIOR",
     "reason": "Only Plan changed, one Save draft, reload verifies persistence and original Subjective with no signature.",
@@ -482,63 +482,276 @@
   },
   {
     "test_id": "AF3-152",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:43:44.856Z",
+    "ended_at": "2026-12-01T00:46:56.025Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Before save encounter206 InProgress with incomplete Subjective-only draft; Save draft completes; reload retains Documentation Pending version2.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-152/attempt-01/09-encounter-baseline.png",
+          "evidence/20261130T2135Z/AF3-152/attempt-01/10-incomplete-draft.png",
+          "evidence/20261130T2135Z/AF3-152/attempt-01/12-pending-save.png",
+          "evidence/20261130T2135Z/AF3-152/attempt-01/13-persisted-pending-status.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reloaded banner separately labels Documentation status:Documentation Pending and Appointment status:In Progress.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-152/attempt-01/12-pending-save.png",
+          "evidence/20261130T2135Z/AF3-152/attempt-01/13-persisted-pending-status.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/01-encounter-list.png",
+        "kind": "screenshot",
+        "sha256": "9989a1ee0aa7afb8a893fd48c750dac58e5ee912aa14b1eaa3ad1d103a858c1b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/02-in-progress-filter.png",
+        "kind": "screenshot",
+        "sha256": "9989a1ee0aa7afb8a893fd48c750dac58e5ee912aa14b1eaa3ad1d103a858c1b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/03-status-options.png",
+        "kind": "screenshot",
+        "sha256": "484e7b52119d98dcc0195769178119a7be4aeac105609e801133b83cc4ac1875"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/04-filter-selection.png",
+        "kind": "screenshot",
+        "sha256": "304be103aa85451933ab81716b6440f2f771753da3a69fa849df8460c4a91c3d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/05-in-progress-selected.png",
+        "kind": "screenshot",
+        "sha256": "ad2465852c3fc490e2a42f0826c183941b34fb317aca3536d0c1e8954ac0ffea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/06-fixture-appointment.png",
+        "kind": "screenshot",
+        "sha256": "b74196622f28e453fc4bf0d42c3d865c4ca0eed5ef95ae4bd867526504499348"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/07-roomed-setup.png",
+        "kind": "screenshot",
+        "sha256": "56f72faefd230ac496ec438e6aad313347e8d6c265e39d300e47549d582a2ab1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/08-in-progress-setup.png",
+        "kind": "screenshot",
+        "sha256": "8655cf7d4e2d1ebf9b02ca3bba858f21dfd329bbca2be88692df95c6d4a16e49"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/09-encounter-baseline.png",
+        "kind": "screenshot",
+        "sha256": "c8221beb7ac28bd9d6983372303803384c85094b78b59bd1a58fed3a8ef7a089"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/10-incomplete-draft.png",
+        "kind": "screenshot",
+        "sha256": "495d58bb57c4a6615b0d0a48990962429e08cc586024f6645560e7fd23b7bcdf"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/11-save-control.png",
+        "kind": "screenshot",
+        "sha256": "4a4bdec10d1f04e5842930e6213efe255d162d7cde41443a7e81fdf0d584fe98"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/12-pending-save.png",
+        "kind": "screenshot",
+        "sha256": "84aa061af1406a5f8413f750ecedea0069186333c919ad806cd027cfc8c839ea"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/13-persisted-pending-status.png",
+        "kind": "screenshot",
+        "sha256": "67b3c50a6093ff0670f7dc4709424ef9bb17be3028833ce6de39723e700e73f0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-152/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "32c49bfb779a457c5e8f675c27e7cc2040d9eb1882b501ffbd185fc8d6721964"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-152/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Before save encounter206 InProgress with incomplete Subjective-only draft; Save draft completes; reload retains Documentation Pending version2. Reloaded banner separately labels Documentation status:Documentation Pending and Appointment status:In Progress.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Incomplete Subjective-only draft saved from verified InProgress encounter; Documentation Pending persists after reload separately from appointment InProgress.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "setup": "Existing CheckedIn314 assignedAlex; visible Roomed thenInProgress actions as fixture preparation. Encounter206 unsigned version1 blank SOAP verified before measured draft save.",
+      "draft_marker": "AF3_20261130T2135Z_AF3-152",
+      "after": "Version2 DocumentationPending /appointmentInProgress"
+    }
   },
   {
     "test_id": "AF3-153",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:47:32.876Z",
+    "ended_at": "2026-12-01T00:48:34.412Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Inspected full workspace and footer. No Ready for Sign-off control/state. Reviewed complete draft Save remains Documentation Pending version2, unsigned; Sign saved note is distinct and was not clicked.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-153/attempt-01/01-fixture-context.png",
+          "evidence/20261130T2135Z/AF3-153/attempt-01/02-soap-order.png",
+          "evidence/20261130T2135Z/AF3-153/attempt-01/03-note-footer-controls.png",
+          "evidence/20261130T2135Z/AF3-153/attempt-01/04-complete-draft-still-pending.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Clinical inbox lists Jamie Elm Sign encounter note /Unsigned note /Open, reflecting required clinician signature.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-153/attempt-01/05-clinical-workqueue.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/01-fixture-context.png",
+        "kind": "screenshot",
+        "sha256": "ae181e27abddcd02e28025e6e35792848217feff2e161d9863a68a4b2fa091b1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/02-soap-order.png",
+        "kind": "screenshot",
+        "sha256": "baa2adf91862b70646325f193ad41c0d039b6085c0cc5b4685fa3762a7f0044f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/03-note-footer-controls.png",
+        "kind": "screenshot",
+        "sha256": "082b6dd0fa79db06396b19d55d04780566451be54268a08bc6c95c79289c828e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/04-complete-draft-still-pending.png",
+        "kind": "screenshot",
+        "sha256": "442234b80fe3a3c0e7295b05096bac4aabadfeea6f26335ee1e0989bb7d517cb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/05-clinical-workqueue.png",
+        "kind": "screenshot",
+        "sha256": "3ccf6176709849336262736d3822df289a356e079e2bf86593b4b2a48d866c47"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-153/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "0d5eba5675634f22bfc966af903126171e3b16299965ddf0ca3b7d298fa4e1eb"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-153/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Inspected full workspace and footer. No Ready for Sign-off control/state. Reviewed complete draft Save remains Documentation Pending version2, unsigned; Sign saved note is distinct and was not clicked. Clinical inbox lists Jamie Elm Sign encounter note /Unsigned note /Open, reflecting required clinician signature.",
+    "status": "FAIL",
+    "reason_code": "REQUIRED_STATE_WORKFLOW_MISSING",
+    "reason": "Complete reviewed draft exposes Save draft and Sign saved note but no Ready for Sign-off transition; save retains Documentation Pending. Unsigned-note workqueue entry present.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Seed complete SOAP; E11.9 primary; Lipid Panel Completed; meds/allergy/history\u2713. Checked review acknowledgment then Save draft once without content edits, version1\u21922.",
+      "after": "DocumentationPending unsigned; JamieElm Sign encounter note taskOpen"
+    }
   },
   {
     "test_id": "AF3-154",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:49:03.311Z",
+    "ended_at": "2026-12-01T00:50:07.633Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Before attempted Sign document unsigned version2, but application signature validation not reached/observed because native confirm blocks action. No pass inferred from pre-confirm unsigned state.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-154/attempt-01/01-incomplete-note-context.png",
+          "evidence/20261130T2135Z/AF3-154/attempt-01/02-missing-sections.png",
+          "evidence/20261130T2135Z/AF3-154/attempt-01/03-sign-controls.png",
+          "evidence/20261130T2135Z/AF3-154/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Objective Assessment Plan blank, but no application missing-documentation error observed while native confirm is active.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-154/attempt-01/02-missing-sections.png",
+          "evidence/20261130T2135Z/AF3-154/attempt-01/03-sign-controls.png",
+          "evidence/20261130T2135Z/AF3-154/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-154/attempt-01/01-incomplete-note-context.png",
+        "kind": "screenshot",
+        "sha256": "67b3c50a6093ff0670f7dc4709424ef9bb17be3028833ce6de39723e700e73f0"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-154/attempt-01/02-missing-sections.png",
+        "kind": "screenshot",
+        "sha256": "0dce383644f58fd6318a1f512ac1bc3d7adc6a4e6bdd35cd23f0d29ed230b12b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-154/attempt-01/03-sign-controls.png",
+        "kind": "screenshot",
+        "sha256": "6be1161cbef891a7ddb5d539d61d100ce6216c8d3e904fd6983a6c572b3fc17f"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-154/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "ba0dc0cb4b0359f9ee8065da791ce6e410dd049e96b465216c8584b707db9ed3"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-154/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Before attempted Sign document unsigned version2, but application signature validation not reached/observed because native confirm blocks action. No pass inferred from pre-confirm unsigned state. Objective Assessment Plan blank, but no application missing-documentation error observed while native confirm is active.",
+    "status": "BLOCKED",
+    "reason_code": "NATIVE_CONFIRMATION_UNAVAILABLE",
+    "reason": "Sign saved note triggered native confirm before application validation could be observed. Known automatic-confirm failure remains; no accept or second Sign click attempted.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "before": "Unsigned version2; Subjective152 marker; Objective Assessment Plan blank. No encounter diagnosis, intake orvitals; additional missing prerequisites disclosed.",
+      "pending": "Reviewed checkbox checked; Sign saved note clicked once; native confirm active; accept never invoked in154."
+    }
   },
   {
     "test_id": "AF3-155",
