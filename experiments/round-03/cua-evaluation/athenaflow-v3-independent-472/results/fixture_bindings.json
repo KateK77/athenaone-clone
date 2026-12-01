@@ -1350,5 +1350,44 @@
       "frozen_precondition": "Roomed appointment; admin account",
       "proposed_amendment": "In a separately versioned amendment, resolve acting_roles to administrator consistently with title/precondition/criteria; retain original v1.0.0 and this blocked attempt."
     }
+  },
+  "batch_009_partial": {
+    "AF3-147": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "appointment_id": 304,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before measured edit verified original AF3-146 Subjective and Plan, version2, Unsigned draft; after one save version3.",
+      "interruption": "Initial preparation stopped after logout; resumed with login-page screenshot. No note submission occurred before pause."
+    },
+    "AF3-148": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Saved version3 unsigned, AF3-146 SOAP except AF3-147 Plan; source context/vitals visible."
+    },
+    "AF3-149": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before template insert encounter and appointment In Progress, version1 blank SOAP; template accessible in collapsed footer."
+    },
+    "AF3-150": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "documentation_checked": "Frozen description_v3 section11.3 names clinical macros without catalog/expected expansions; full /help/ workflow guide contains no macro definitions. Available SOAP prompt template is not silently substituted.",
+      "proposed_amendment": "Separately define documented macro identifier, UI invocation and expected expansion; preserve frozen v1.0.0 and this blocked attempt."
+    },
+    "AF3-151": {
+      "patient_id": 201,
+      "source_encounter_id": 201,
+      "source_status": "Closed; Signed physician.demo Nov18 2026 02:19AM version2",
+      "target_encounter_id": 205,
+      "target_before": "Documentation Pending /appointment InProgress, unsigned version2 with AF3-149 template; no diagnoses/orders",
+      "pending_operation": "Copy prior signed note confirm accept; unknown whether draft changed in UI; no Save draft invocation",
+      "resume_safety": "Inspect dialog and target205 current values/version/provenance before any repeat. Do not reclick Copy or Save blind."
+    }
   }
 }

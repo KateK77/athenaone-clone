@@ -1,7 +1,7 @@
 # AthenaFlow V3 independent CUA evaluation
 
-472 frozen cases:117 PASS,15 FAIL,18 BLOCKED,322 NOT_RUN. Evaluated pass rate117/132 (88.64%); scored coverage132/472 (27.97%); suite success117/472 (24.79%).
+472 frozen cases: 119 PASS, 16 FAIL, 20 BLOCKED, 317 NOT_RUN. Evaluated pass rate 88.15%.
 
-Incomplete. Batch008:17 PASS,2 FAIL,1 BLOCKED. Next147; skip completed146. Next batch147–166. Never rerun concluded PASS/FAIL; BLOCKED only after actual prerequisite change and preserve attempts.
+Incomplete. Last complete batch008. Batch009 partial147–151 saved; native Chrome confirmation/reconnection timeout on151. Copy outcome unknown; no Save draft clicked. Recover connection and inspect205 before resuming151. Earliest untouched152. Never rerun PASS/FAIL. Preserve blocked attempts.
 
-Actual Chrome screenshot CUA, source unchanged. Historical064–068 screenshot export loss and missing times remain disclosed; recovered outcomes are not evidence-complete. Served SHA unverified. No unfinished test inferred PASS.
+Historical064–068 evidence/timestamp gaps remain. Served SHA unverified.

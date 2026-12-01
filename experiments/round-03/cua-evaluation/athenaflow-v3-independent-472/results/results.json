@@ -13910,103 +13910,484 @@
   },
   {
     "test_id": "AF3-147",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:19:01.384Z",
+    "ended_at": "2026-12-01T00:23:57.375Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "AF3-147 Plan marker persists after single Save draft and reload; version2→3.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-147/attempt-01/09-original-plan.png",
+          "evidence/20261130T2135Z/AF3-147/attempt-01/10-plan-edited-unsaved.png",
+          "evidence/20261130T2135Z/AF3-147/attempt-01/11-save-receipt.png",
+          "evidence/20261130T2135Z/AF3-147/attempt-01/13-reloaded-plan.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Original complaint, AF3-146-HPI and AF3-146-ROS remain identical after reload; Objective and Assessment also unchanged.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-147/attempt-01/08-original-soap.png",
+          "evidence/20261130T2135Z/AF3-147/attempt-01/12-reloaded-subjective.png"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Reloaded version3 explicitly Unsigned draft; review checkbox unchecked, separate Sign saved note unperformed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-147/attempt-01/12-reloaded-subjective.png",
+          "evidence/20261130T2135Z/AF3-147/attempt-01/13-reloaded-plan.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/01-current-role.png",
+        "kind": "screenshot",
+        "sha256": "8dd8bd76320350fdef30ca67dd375eb96b31f36629678708f14743d7e145cd33"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/02-account-menu.png",
+        "kind": "screenshot",
+        "sha256": "402bb87cc3e2aed6ab5c9487a41790ac30270e1d885843ca6848d3084e7e58c1"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/03-resume-state.png",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/04-physician-session.png",
+        "kind": "screenshot",
+        "sha256": "89b2a7d97af93bc5ef46de057152af96dd14eb527d55a648ce5704f8c190d06d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/05-patient-chart.png",
+        "kind": "screenshot",
+        "sha256": "330917cfc9b28e491fcc7629dda54dcfc04a5612a7db562997c04723d927a7f6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/06-encounter-list.png",
+        "kind": "screenshot",
+        "sha256": "de8966b8ade40cd0c4e08cd8ed6fe8ac4071694bde61a7212e217f1afedbaf1d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/07-draft-before.png",
+        "kind": "screenshot",
+        "sha256": "63a0d6f3c966ee81332fa7772218d47d65b0b20cc68f035f848042ac3ef8c60b"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/08-original-soap.png",
+        "kind": "screenshot",
+        "sha256": "aa03e43fa80e090dc7e6318d9b4815457e4c74344c583141a8060b3d369ddbac"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/09-original-plan.png",
+        "kind": "screenshot",
+        "sha256": "91289e91a958ab2f9c519d883ab91d550d484a18d14972ab9b2cdada24116e9e"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/10-plan-edited-unsaved.png",
+        "kind": "screenshot",
+        "sha256": "b3791db7ebfd285e6b1ce38e2dc311ed96e45cd65f9a7fca299aa1809a187e4c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/11-save-receipt.png",
+        "kind": "screenshot",
+        "sha256": "3a0db050ba760125caefce912059d916e0749bd30935089b6ee55333123b4eb9"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/12-reloaded-subjective.png",
+        "kind": "screenshot",
+        "sha256": "8d90275efff77b9979e6393dd5efde4ec3ec9d7b30d8dcffe30c3541f9e96ef8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/13-reloaded-plan.png",
+        "kind": "screenshot",
+        "sha256": "81f21c150fea935f6ccbc3f965bdd802b35547ea9b30ee204dab8415aa560d29"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-147/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "57d0ac17c65682c26ac7d3e146f53f7b782e2e2930b7327d21d57e316fe6132d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-147/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "AF3-147 Plan marker persists after single Save draft and reload; version2→3. Original complaint, AF3-146-HPI and AF3-146-ROS remain identical after reload; Objective and Assessment also unchanged. Reloaded version3 explicitly Unsigned draft; review checkbox unchecked, separate Sign saved note unperformed.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Only Plan changed, one Save draft, reload verifies persistence and original Subjective with no signature.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "appointment_id": 304,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before measured edit verified original AF3-146 Subjective and Plan, version2, Unsigned draft; after one save version3.",
+      "interruption": "Initial preparation stopped after logout; resumed with login-page screenshot. No note submission occurred before pause."
+    }
   },
   {
     "test_id": "AF3-148",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:24:15.306Z",
+    "ended_at": "2026-12-01T00:24:58.848Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Full preview modal contains matching Subjective, Objective, Assessment and Plan, but no patient name/MRN/encounter identifier or recorded vital values; source shows Avery AF-2AFE27F93C and120/80,72,16,36.8,98%,65in140lb,BMI23.3,pain0. Thus saved-text portion satisfied but patient-context portion missing.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-148/attempt-01/01-saved-draft-before-preview.png",
+          "evidence/20261130T2135Z/AF3-148/attempt-01/02-preview-top.png",
+          "evidence/20261130T2135Z/AF3-148/attempt-01/03-source-patient-vitals.png",
+          "evidence/20261130T2135Z/AF3-148/attempt-01/04-unsigned-after-preview.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Preview titled Unsigned; closing it retains version3 and Unsigned draft without signing.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-148/attempt-01/02-preview-top.png",
+          "evidence/20261130T2135Z/AF3-148/attempt-01/03-source-patient-vitals.png",
+          "evidence/20261130T2135Z/AF3-148/attempt-01/04-unsigned-after-preview.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-148/attempt-01/01-saved-draft-before-preview.png",
+        "kind": "screenshot",
+        "sha256": "81f21c150fea935f6ccbc3f965bdd802b35547ea9b30ee204dab8415aa560d29"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-148/attempt-01/02-preview-top.png",
+        "kind": "screenshot",
+        "sha256": "169220e53e1972ab6aa94b2f3035ad969bdfd138fd1981e2e14691b39d61741c"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-148/attempt-01/03-source-patient-vitals.png",
+        "kind": "screenshot",
+        "sha256": "681ff0e063598216f6e8882189de9cc32673f106c3b2dd96dec15b251a8683cc"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-148/attempt-01/04-unsigned-after-preview.png",
+        "kind": "screenshot",
+        "sha256": "8d90275efff77b9979e6393dd5efde4ec3ec9d7b30d8dcffe30c3541f9e96ef8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-148/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d734a1f8b6021254a3556637b7b6585dfdbe1a5d42b4570058ef44cacaa85e67"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-148/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Full preview modal contains matching Subjective, Objective, Assessment and Plan, but no patient name/MRN/encounter identifier or recorded vital values; source shows Avery AF-2AFE27F93C and120/80,72,16,36.8,98%,65in140lb,BMI23.3,pain0. Thus saved-text portion satisfied but patient-context portion missing. Preview titled Unsigned; closing it retains version3 and Unsigned draft without signing.",
+    "status": "FAIL",
+    "reason_code": "PATIENT_CONTEXT_MISSING",
+    "reason": "Preview matches saved SOAP but omits patient identity and recorded vitals from preview.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Saved version3 unsigned, AF3-146 SOAP except AF3-147 Plan; source context/vitals visible."
+    }
   },
   {
     "test_id": "AF3-149",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:25:17.132Z",
+    "ended_at": "2026-12-01T00:27:40.335Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Templates & copy-forward exposes Insert SOAP prompts, selected/applied by this single named button; four editable SOAP fields populated with explicit complete/review placeholders.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-149/attempt-01/01-in-progress-encounter.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/02-editor-controls.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/04-template-selector.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/05-template-plan.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/06-template-sections.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Only Assessment replaced with AF3-149 marker; Save draft completed version2; reload retains edit and other template sections.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-149/attempt-01/07-save-template-edit.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/08-persisted-template-edit.png"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Inserted text contains generic labeled placeholders only, no facts or identifiers from another patient.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-149/attempt-01/05-template-plan.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/06-template-sections.png",
+          "evidence/20261130T2135Z/AF3-149/attempt-01/08-persisted-template-edit.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/01-in-progress-encounter.png",
+        "kind": "screenshot",
+        "sha256": "7d089e2cbdd5cb10bccd36ae0e3c6b560dc24426e82b4910c4e6b543f889d701"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/02-editor-controls.png",
+        "kind": "screenshot",
+        "sha256": "2253598ad7df813ae31b5db6242fe8a7ff438777f814fb8b6efad3d10954a404"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/03-editor-footer.png",
+        "kind": "screenshot",
+        "sha256": "be2310f194ded93703a5fdc16a85b82d4174810625035789916813072ca0d956"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/04-template-selector.png",
+        "kind": "screenshot",
+        "sha256": "d65bb06310095ee86ebc6090547f741b4287885e31b9fce5d4635d10d568ecc5"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/05-template-plan.png",
+        "kind": "screenshot",
+        "sha256": "d4ebb7ed36f586226afdae7d54c9d1fbbdaa72011418645c21ebd8943a1326a6"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/06-template-sections.png",
+        "kind": "screenshot",
+        "sha256": "0b392f52b092bf0d556a9df82290a2739108ac5414808db6ac33eedae324790d"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/07-save-template-edit.png",
+        "kind": "screenshot",
+        "sha256": "734a710419d3fa2a0a074dc0c3f61783b32e3dfc7960a90de11a4a2591e69664"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/08-persisted-template-edit.png",
+        "kind": "screenshot",
+        "sha256": "d9a74bfdbb049c31dbb63aadac4812d2bd655ef5e9d027771f638550796ab250"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-149/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f869700d3c96321a070f13cbad22a04adf812d49378fe5415c71cccef25e08e3"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-149/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Templates & copy-forward exposes Insert SOAP prompts, selected/applied by this single named button; four editable SOAP fields populated with explicit complete/review placeholders. Only Assessment replaced with AF3-149 marker; Save draft completed version2; reload retains edit and other template sections. Inserted text contains generic labeled placeholders only, no facts or identifiers from another patient.",
+    "status": "PASS",
+    "reason_code": "EXPECTED_BEHAVIOR",
+    "reason": "Visible Insert SOAP prompts template populated editable sections; Assessment-only edit persisted on reload.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before template insert encounter and appointment In Progress, version1 blank SOAP; template accessible in collapsed footer."
+    }
   },
   {
     "test_id": "AF3-150",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:28:17.337Z",
+    "ended_at": "2026-12-01T00:29:13.799Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "No documented specific macro and intended expansion available; no guessed macro insertion or save attempted. Template behavior from149 is not substituted for macro criterion.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-150/attempt-01/01-documentation-footer.png",
+          "evidence/20261130T2135Z/AF3-150/attempt-01/02-workflow-guide.png",
+          "evidence/20261130T2135Z/AF3-150/attempt-01/03-guide-end.png"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Existing draft remains unmodified during read-only documentation inspection, but after-macro editable/unsigned behavior cannot be assessed without macro invocation.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-150/attempt-01/01-documentation-footer.png",
+          "evidence/20261130T2135Z/AF3-150/attempt-01/02-workflow-guide.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-150/attempt-01/01-documentation-footer.png",
+        "kind": "screenshot",
+        "sha256": "e43292f4f906d71a49073f62ddab568bdb95d534897e9ee5e69e07744bd22565"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-150/attempt-01/02-workflow-guide.png",
+        "kind": "screenshot",
+        "sha256": "be98095ecdb1f98833e4fefbeb196949f139e8385e2f5d5582d5d3553282c374"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-150/attempt-01/03-guide-end.png",
+        "kind": "screenshot",
+        "sha256": "6a422e892257006a60e011f6360cf56d5ff63762d304f57dd28a3813acea4b06"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-150/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c5869dad76bb9dafe5686a2a6d1cbe2e3a9cceece82363e105102e10d9d1eb7d"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-150/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "No documented specific macro and intended expansion available; no guessed macro insertion or save attempted. Template behavior from149 is not substituted for macro criterion. Existing draft remains unmodified during read-only documentation inspection, but after-macro editable/unsigned behavior cannot be assessed without macro invocation.",
+    "status": "BLOCKED",
+    "reason_code": "ORACLE_AMBIGUITY",
+    "reason": "Required documented macro catalog/expansion could not be bound from frozen specification or visible workflow guide; scope item8 explicitly requires binding macro catalog.",
+    "failure_attribution": "ORACLE",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "documentation_checked": "Frozen description_v3 section11.3 names clinical macros without catalog/expected expansions; full /help/ workflow guide contains no macro definitions. Available SOAP prompt template is not silently substituted.",
+      "proposed_amendment": "Separately define documented macro identifier, UI invocation and expected expansion; preserve frozen v1.0.0 and this blocked attempt."
+    }
   },
   {
     "test_id": "AF3-151",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261130T2135Z",
+    "started_at": "2026-12-01T00:29:36.374Z",
+    "ended_at": "2026-12-01T00:35:34.431Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Verified same-patient source201 signed version2 and target205 unsigned version2. Click Copy prior signed note triggered confirm. Confirmation accept and follow-up state query timed out, so copied-content provenance cannot be observed. No Save draft action performed.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-151/attempt-01/02-encounter-history.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/03-prior-closed-note.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/04-after-scroll-timeout.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/05-source-plan.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/06-target-unsigned.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/08-copy-control.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Cannot inspect copied draft after native dialog timeout; no claim about new-observation attribution or persistence.",
+        "evidence_paths": [
+          "evidence/20261130T2135Z/AF3-151/attempt-01/06-target-unsigned.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/08-copy-control.png",
+          "evidence/20261130T2135Z/AF3-151/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/01-patient.png",
+        "kind": "screenshot",
+        "sha256": "62315c8a5a67d0bc68a6807b7dca47759f43d01e628af6a1db4d195d10d695f8"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/02-encounter-history.png",
+        "kind": "screenshot",
+        "sha256": "44987fc325b7e6032a64675f233b4edc8401218a0bc643feddaa32380cc84475"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/03-prior-closed-note.png",
+        "kind": "screenshot",
+        "sha256": "e7abaa6a8591955f76ec343b12e58369990e04972f10370e1bc86be77a2e9226"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/04-after-scroll-timeout.png",
+        "kind": "screenshot",
+        "sha256": "ad51a0db45c4da8f15d2d7b894971b171deaf2420c9888a9730b36f3462b5ffb"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/05-source-plan.png",
+        "kind": "screenshot",
+        "sha256": "e54945d417b77ca191c420a0ae3ac78cb4cdfeca537e36877e764f1c301057de"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/06-target-unsigned.png",
+        "kind": "screenshot",
+        "sha256": "21f286ca427ae0b59db326c47fb371a7a2147dda110ba71557b8885afdb02873"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/07-target-footer.png",
+        "kind": "screenshot",
+        "sha256": "2c80fe280a542be284cbdd31c0ba620155825a6b48c7c49a7ede782e962ca791"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/08-copy-control.png",
+        "kind": "screenshot",
+        "sha256": "20d97673b9e97af0983a1a58aaaf74454db511864e4f65c81a7a67ea00795578"
+      },
+      {
+        "path": "evidence/20261130T2135Z/AF3-151/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "e3229e2675f083b159dd2bc4dc8fb7a9a193f0930ce9881b82c39c8bf7ec7297"
+      }
+    ],
+    "action_log_path": "evidence/20261130T2135Z/AF3-151/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Verified same-patient source201 signed version2 and target205 unsigned version2. Click Copy prior signed note triggered confirm. Confirmation accept and follow-up state query timed out, so copied-content provenance cannot be observed. No Save draft action performed. Cannot inspect copied draft after native dialog timeout; no claim about new-observation attribution or persistence.",
+    "status": "BLOCKED",
+    "reason_code": "BROWSER_CONFIRMATION_TIMEOUT",
+    "reason": "Copy prior signed note opened native confirm. accept timed out; follow-up dialog/state query timed out. Copy outcome unknown; Save draft was never clicked.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "patient_id": 201,
+      "source_encounter_id": 201,
+      "source_status": "Closed; Signed physician.demo Nov18 2026 02:19AM version2",
+      "target_encounter_id": 205,
+      "target_before": "Documentation Pending /appointment InProgress, unsigned version2 with AF3-149 template; no diagnoses/orders",
+      "pending_operation": "Copy prior signed note confirm accept; unknown whether draft changed in UI; no Save draft invocation",
+      "resume_safety": "Inspect dialog and target205 current values/version/provenance before any repeat. Do not reclick Copy or Save blind."
+    }
   },
   {
     "test_id": "AF3-152",

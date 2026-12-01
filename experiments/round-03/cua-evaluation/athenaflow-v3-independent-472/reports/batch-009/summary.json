@@ -1,0 +1,22 @@
+{
+  "status": "PARTIAL_BROWSER_INTERRUPTION",
+  "planned_count": 20,
+  "recorded_attempts": 5,
+  "counts": {
+    "PASS": 2,
+    "FAIL": 1,
+    "BLOCKED": 2,
+    "NOT_RUN": 15
+  },
+  "all_counts": {
+    "PASS": 119,
+    "BLOCKED": 20,
+    "FAIL": 16,
+    "NOT_RUN": 317
+  },
+  "resume_blocked_test_id": "AF3-151",
+  "next_not_run_test_id": "AF3-152",
+  "recorded_at": "2026-12-01T00:39:09.047399+00:00",
+  "upload_status": "UPLOAD_PENDING",
+  "original_screenshots": 36
+}

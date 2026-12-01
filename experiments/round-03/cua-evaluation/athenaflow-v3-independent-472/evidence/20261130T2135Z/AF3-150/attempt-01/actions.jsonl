@@ -1,0 +1,6 @@
+{"test": "AF3-150", "start": "2026-12-01T00:28:17.337Z", "end": "2026-12-01T00:28:29.057Z", "code": "await testTab.cua.click({x:1072,y:750}); await testTab.cua.keypress({keys:['Control','End']}); await testTab.cua.scroll({x:162,y:762,scrollY:684,scrollX:0});"}
+{"test": "AF3-150", "start": "2026-12-01T00:28:37.808Z", "end": "2026-12-01T00:28:39.424Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-150", "start": "2026-12-01T00:28:47.520Z", "end": "2026-12-01T00:28:48.849Z", "code": "await testTab.cua.click({x:77,y:860});"}
+{"test": "AF3-150", "start": "2026-12-01T00:28:55.795Z", "end": "2026-12-01T00:28:57.662Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-150", "start": "2026-12-01T00:29:04.160Z", "end": "2026-12-01T00:29:05.557Z", "code": "await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-150", "start": "2026-12-01T00:29:11.904Z", "end": "2026-12-01T00:29:13.799Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

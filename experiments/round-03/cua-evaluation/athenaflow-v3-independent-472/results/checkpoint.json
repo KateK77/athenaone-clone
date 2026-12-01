@@ -147,18 +147,18 @@
     "AF3-144",
     "AF3-145",
     "AF3-146",
-    "AF3-261",
-    "AF3-314",
-    "AF3-351",
-    "AF3-376"
-  ],
-  "next_test_id": "AF3-147",
-  "pending_ids": [
     "AF3-147",
     "AF3-148",
     "AF3-149",
     "AF3-150",
     "AF3-151",
+    "AF3-261",
+    "AF3-314",
+    "AF3-351",
+    "AF3-376"
+  ],
+  "next_test_id": "AF3-152",
+  "pending_ids": [
     "AF3-152",
     "AF3-153",
     "AF3-154",
@@ -478,21 +478,33 @@
     "AF3-447"
   ],
   "run_id": "20261130T2135Z",
-  "last_remote_commit": "c6347266dd079a908522dc43a2e46aa4b0a47514",
-  "last_uploaded_batch": "batch-007",
-  "status": "IN_PROGRESS",
-  "resume_instruction": "Continue earliest NOT_RUN AF3-147 in frozen execution order;146 already PASS, do not rerun. Batch009 next20 pending IDs. Never rerun PASS/FAIL; BLOCKED only after real prerequisite change with original attempts retained. Native confirmation handling remains unverified.",
-  "last_observed_state": "Chrome assistant.demo Casey Lane at /records/schedule/306/. Appointment306 assigned Maya Sterling Roomed; encounter204 Scheduled. Appointment308/encounter205 both In Progress after physician start AF3-143. No unsaved form or dialog. Patient181/encounter181 review indicators reaffirmed; original meds/allergy/history unchanged; same-value vitals appended. Next147.",
-  "browser_recovery": "Chrome connected; Medical Assistant authenticated; no dialog. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-01T00:11:30.420721+00:00",
-  "pending_write": null,
+  "last_remote_commit": "3133438642278997af07b5041fe871f7a1e3ac16",
+  "last_uploaded_batch": "batch-008",
+  "status": "PAUSED_BROWSER_CONNECTION",
+  "resume_instruction": "Recover browser; inspect target205 and dialog without repeating Copy/Save. Preserve AF3-151 interrupted attempt and only resume after blocker resolved. Earliest untouched NOT_RUN152; completed147–149 and blocked150 must not be rerun. Batch009 incomplete,147–166 planned.",
+  "last_observed_state": "Before copy: physician.demo at encounter205 unsigned version2; source201 signed/closed. Native confirm detected after Copy click. No Save draft clicked.",
+  "browser_recovery": "Native confirm accept timed out; dialog query/markHandoff request then timed out. Current UI cannot be confirmed. Rebootstrap metadata still names Chrome, but nameSession/openTabs then MCP-timed-out; live connection not recovered.",
+  "updated_at": "2026-12-01T00:39:09.047399+00:00",
+  "pending_write": {
+    "test_id": "AF3-151",
+    "operation": "Copy prior signed note; client-side application outcome unknown",
+    "save_draft_clicked": false
+  },
   "completed_batch": "batch-008",
   "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-009",
-  "pending_native_confirmation": null,
+  "pending_native_confirmation": {
+    "type": "confirm",
+    "action": "Copy prior signed note",
+    "target_encounter_id": 205,
+    "source_encounter_id": 201,
+    "accept_result": "TIMED_OUT",
+    "followup_state_query": "MCP_REQUEST_TIMED_OUT",
+    "outcome": "UNKNOWN"
+  },
   "current_batch": "batch-009",
   "last_completed_batch": "batch-008",
-  "last_verified_commit": "c6347266dd079a908522dc43a2e46aa4b0a47514",
+  "last_verified_commit": "3133438642278997af07b5041fe871f7a1e3ac16",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -511,13 +523,8 @@
       "appointment310": "Scheduled after fresh login; cancellation not completed"
     }
   ],
-  "resume_blocked_test_id": null,
+  "resume_blocked_test_id": "AF3-151",
   "next_batch_ids": [
-    "AF3-147",
-    "AF3-148",
-    "AF3-149",
-    "AF3-150",
-    "AF3-151",
     "AF3-152",
     "AF3-153",
     "AF3-154",
@@ -533,5 +540,13 @@
     "AF3-164",
     "AF3-165",
     "AF3-166"
+  ],
+  "partial_batch": "batch-009",
+  "partial_batch_ids": [
+    "AF3-147",
+    "AF3-148",
+    "AF3-149",
+    "AF3-150",
+    "AF3-151"
   ]
 }

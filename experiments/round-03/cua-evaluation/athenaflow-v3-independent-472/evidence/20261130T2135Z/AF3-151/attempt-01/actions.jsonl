@@ -1,0 +1,18 @@
+{"test": "AF3-151", "start": "2026-12-01T00:29:36.374Z", "end": "2026-12-01T00:29:45.606Z", "code": "await testTab.goto('http://127.0.0.1:18310/patients/201/');"}
+{"test": "AF3-151", "start": "2026-12-01T00:29:52.872Z", "end": "2026-12-01T00:29:55.043Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-151", "start": "2026-12-01T00:30:00.053Z", "end": "2026-12-01T00:30:01.549Z", "code": "await testTab.cua.click({x:397,y:372});"}
+{"test": "AF3-151", "start": "2026-12-01T00:30:08.421Z", "end": "2026-12-01T00:30:10.323Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-151", "start": "2026-12-01T00:30:16.979Z", "end": "2026-12-01T00:30:18.955Z", "code": "await testTab.cua.click({x:568,y:646});"}
+{"test": "AF3-151", "start": "2026-12-01T00:30:27.290Z", "end": "2026-12-01T00:30:40.011Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url()); await testTab.cua.scroll({x:1069,y:750,scrollY:607,scrollX:0});"}
+{"test": "AF3-151", "start": "2026-12-01T00:30:53.419Z", "end": "2026-12-01T00:30:55.566Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:02.273Z", "end": "2026-12-01T00:31:04.063Z", "code": "await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:11.941Z", "end": "2026-12-01T00:31:14.860Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.goto('http://127.0.0.1:18310/encounters/205/');"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:23.822Z", "end": "2026-12-01T00:31:26.040Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:31.563Z", "end": "2026-12-01T00:31:33.324Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:40.143Z", "end": "2026-12-01T00:31:42.453Z", "code": "await testTab.cua.click({x:461,y:689}); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:48.329Z", "end": "2026-12-01T00:31:50.100Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-151", "start": "2026-12-01T00:31:57.150Z", "end": "2026-12-01T00:32:01.971Z", "code": "await testTab.cua.click({x:405,y:668});"}
+{"test": "AF3-151", "start": "2026-12-01T00:32:08.440Z", "end": "2026-12-01T00:32:09.804Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write((await testTab.getJsDialog())?.type);"}
+{"test": "AF3-151", "start": "2026-12-01T00:32:17.195Z", "end": "2026-12-01T00:32:18.430Z", "code": "await nodeRepl.write((await testTab.getJsDialog())?.type);", "result": {"content": [{"type": "text", "text": "confirm"}], "structuredContent": null, "isError": false}}
+{"test": "AF3-151", "start": "2026-12-01T00:32:26.132Z", "end": "2026-12-01T00:33:27.795Z", "code": "await (await testTab.getJsDialog()).accept();", "status": "TOOL_ERROR", "result": {"content": [{"type": "text", "text": "Error: Timed out waiting for JavaScript dialog to close."}], "structuredContent": {"error_code": "INVALID_ARGUMENT"}, "isError": true}}
+{"test": "AF3-151", "start": "2026-12-01T00:33:34.348Z", "end": "2026-12-01T00:35:34.431Z", "code": "await nodeRepl.write((await testTab.getJsDialog())?.type); await testTab.markHandoff();", "result": {"content": [{"type": "text", "text": "tool call error: tool call failed for `codex_apps/browser.js`\n\nCaused by:\n    Mcp error: -32603: MCP request timed out"}], "isError": true}}

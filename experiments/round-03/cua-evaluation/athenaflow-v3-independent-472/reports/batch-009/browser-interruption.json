@@ -1,0 +1,16 @@
+{
+  "test_id": "AF3-151",
+  "source_encounter": 201,
+  "target_encounter": 205,
+  "last_verified_target": "Unsigned version2, Documentation Pending, appointment InProgress",
+  "operation": "Copy prior signed note",
+  "native_dialog_type": "confirm",
+  "copy_click_result": "Input dispatch timeout; subsequent dialog query confirms native confirm",
+  "accept_result": "Timed out waiting for JavaScript dialog to close",
+  "followup_result": "MCP request timed out",
+  "reconnect_result": "Persistent browser binding lost; setup returned Chrome metadata; nameSession/openTabs MCP timed out",
+  "copy_application_outcome": "UNKNOWN",
+  "save_draft_invoked": false,
+  "required_resume": "Inspect target205 current content/version and any dialog before any repeat. Preserve interrupted attempt. No blind resubmission.",
+  "note": "Original screenshots exclude native modal because screenshot API rejected while native dialog active. Genuine tool errors stored where available in action log; earlier errors are in conversation transcript and this authored interruption description."
+}

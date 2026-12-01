@@ -1,0 +1,24 @@
+{"test": "AF3-147", "start": "2026-12-01T00:19:01.384Z", "end": "2026-12-01T00:19:11.379Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:19:18.411Z", "end": "2026-12-01T00:19:20.942Z", "code": "await testTab.cua.click({x:1308,y:44}); await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:19:25.291Z", "end": "2026-12-01T00:19:26.822Z", "code": "await testTab.cua.click({x:1257,y:155});"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:12.979Z", "end": "2026-12-01T00:21:15.155Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:20.582Z", "end": "2026-12-01T00:21:22.777Z", "code": "await testTab.cua.click({x:892,y:662}); await testTab.cua.click({x:1080,y:432});"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:28.463Z", "end": "2026-12-01T00:21:30.041Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:34.617Z", "end": "2026-12-01T00:21:37.192Z", "code": "await testTab.goto('http://127.0.0.1:18310/patients/202/');"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:46.167Z", "end": "2026-12-01T00:21:47.795Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:51.724Z", "end": "2026-12-01T00:21:53.234Z", "code": "await testTab.cua.click({x:397,y:372});"}
+{"test": "AF3-147", "start": "2026-12-01T00:21:57.766Z", "end": "2026-12-01T00:21:59.598Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:04.401Z", "end": "2026-12-01T00:22:05.794Z", "code": "await testTab.cua.click({x:655,y:588});"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:11.648Z", "end": "2026-12-01T00:22:13.198Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await nodeRepl.write(await testTab.url());"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:19.132Z", "end": "2026-12-01T00:22:20.763Z", "code": "await testTab.cua.scroll({x:1004,y:751,scrollY:610,scrollX:0});"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:27.020Z", "end": "2026-12-01T00:22:28.921Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:33.787Z", "end": "2026-12-01T00:22:35.424Z", "code": "await testTab.cua.scroll({x:1006,y:754,scrollY:475,scrollX:0});"}
+{"test": "AF3-147", "start": "2026-12-01T00:22:41.757Z", "end": "2026-12-01T00:22:43.478Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:04.688Z", "end": "2026-12-01T00:23:07.483Z", "code": "await testTab.cua.click({x:585,y:495}); await testTab.cua.keypress({keys:['Control','a']}); await testTab.cua.type({text:'Plan: AF3_20261130T2135Z_AF3-147 revised synthetic follow-up plan; review demo symptoms at next simulated visit.'}); await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:13.386Z", "end": "2026-12-01T00:23:15.478Z", "code": "await testTab.cua.click({x:984,y:698});"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:20.746Z", "end": "2026-12-01T00:23:22.413Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:26.112Z", "end": "2026-12-01T00:23:27.721Z", "code": "await testTab.reload();"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:33.275Z", "end": "2026-12-01T00:23:35.309Z", "code": "await testTab.cua.scroll({x:1004,y:751,scrollY:610,scrollX:0});"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:41.570Z", "end": "2026-12-01T00:23:43.283Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:48.202Z", "end": "2026-12-01T00:23:50.441Z", "code": "await testTab.cua.scroll({x:1006,y:754,scrollY:475,scrollX:0});"}
+{"test": "AF3-147", "start": "2026-12-01T00:23:55.595Z", "end": "2026-12-01T00:23:57.375Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

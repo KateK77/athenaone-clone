@@ -7385,6 +7385,211 @@
     "sha256": "05d27ff96904db85e2ed382408913703b450b109bbf01c31c953de962a734dfa"
   },
   {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/01-current-role.png",
+    "bytes": 102891,
+    "sha256": "8dd8bd76320350fdef30ca67dd375eb96b31f36629678708f14743d7e145cd33"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/02-account-menu.png",
+    "bytes": 105048,
+    "sha256": "402bb87cc3e2aed6ab5c9487a41790ac30270e1d885843ca6848d3084e7e58c1"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/03-resume-state.png",
+    "bytes": 82368,
+    "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/04-physician-session.png",
+    "bytes": 116701,
+    "sha256": "89b2a7d97af93bc5ef46de057152af96dd14eb527d55a648ce5704f8c190d06d"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/05-patient-chart.png",
+    "bytes": 112150,
+    "sha256": "330917cfc9b28e491fcc7629dda54dcfc04a5612a7db562997c04723d927a7f6"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/06-encounter-list.png",
+    "bytes": 102907,
+    "sha256": "de8966b8ade40cd0c4e08cd8ed6fe8ac4071694bde61a7212e217f1afedbaf1d"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/07-draft-before.png",
+    "bytes": 117709,
+    "sha256": "63a0d6f3c966ee81332fa7772218d47d65b0b20cc68f035f848042ac3ef8c60b"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/08-original-soap.png",
+    "bytes": 120565,
+    "sha256": "aa03e43fa80e090dc7e6318d9b4815457e4c74344c583141a8060b3d369ddbac"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/09-original-plan.png",
+    "bytes": 114898,
+    "sha256": "91289e91a958ab2f9c519d883ab91d550d484a18d14972ab9b2cdada24116e9e"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/10-plan-edited-unsaved.png",
+    "bytes": 122021,
+    "sha256": "b3791db7ebfd285e6b1ce38e2dc311ed96e45cd65f9a7fca299aa1809a187e4c"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/11-save-receipt.png",
+    "bytes": 114924,
+    "sha256": "3a0db050ba760125caefce912059d916e0749bd30935089b6ee55333123b4eb9"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/12-reloaded-subjective.png",
+    "bytes": 120501,
+    "sha256": "8d90275efff77b9979e6393dd5efde4ec3ec9d7b30d8dcffe30c3541f9e96ef8"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/13-reloaded-plan.png",
+    "bytes": 118231,
+    "sha256": "81f21c150fea935f6ccbc3f965bdd802b35547ea9b30ee204dab8415aa560d29"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-147/attempt-01/actions.jsonl",
+    "bytes": 4110,
+    "sha256": "57d0ac17c65682c26ac7d3e146f53f7b782e2e2930b7327d21d57e316fe6132d"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-148/attempt-01/01-saved-draft-before-preview.png",
+    "bytes": 118231,
+    "sha256": "81f21c150fea935f6ccbc3f965bdd802b35547ea9b30ee204dab8415aa560d29"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-148/attempt-01/02-preview-top.png",
+    "bytes": 115084,
+    "sha256": "169220e53e1972ab6aa94b2f3035ad969bdfd138fd1981e2e14691b39d61741c"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-148/attempt-01/03-source-patient-vitals.png",
+    "bytes": 117729,
+    "sha256": "681ff0e063598216f6e8882189de9cc32673f106c3b2dd96dec15b251a8683cc"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-148/attempt-01/04-unsigned-after-preview.png",
+    "bytes": 120501,
+    "sha256": "8d90275efff77b9979e6393dd5efde4ec3ec9d7b30d8dcffe30c3541f9e96ef8"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-148/attempt-01/actions.jsonl",
+    "bytes": 993,
+    "sha256": "d734a1f8b6021254a3556637b7b6585dfdbe1a5d42b4570058ef44cacaa85e67"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/01-in-progress-encounter.png",
+    "bytes": 121617,
+    "sha256": "7d089e2cbdd5cb10bccd36ae0e3c6b560dc24426e82b4910c4e6b543f889d701"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/02-editor-controls.png",
+    "bytes": 104233,
+    "sha256": "2253598ad7df813ae31b5db6242fe8a7ff438777f814fb8b6efad3d10954a404"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/03-editor-footer.png",
+    "bytes": 72227,
+    "sha256": "be2310f194ded93703a5fdc16a85b82d4174810625035789916813072ca0d956"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/04-template-selector.png",
+    "bytes": 76569,
+    "sha256": "d65bb06310095ee86ebc6090547f741b4287885e31b9fce5d4635d10d568ecc5"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/05-template-plan.png",
+    "bytes": 83247,
+    "sha256": "d4ebb7ed36f586226afdae7d54c9d1fbbdaa72011418645c21ebd8943a1326a6"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/06-template-sections.png",
+    "bytes": 96538,
+    "sha256": "0b392f52b092bf0d556a9df82290a2739108ac5414808db6ac33eedae324790d"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/07-save-template-edit.png",
+    "bytes": 122488,
+    "sha256": "734a710419d3fa2a0a074dc0c3f61783b32e3dfc7960a90de11a4a2591e69664"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/08-persisted-template-edit.png",
+    "bytes": 98201,
+    "sha256": "d9a74bfdbb049c31dbb63aadac4812d2bd655ef5e9d027771f638550796ab250"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-149/attempt-01/actions.jsonl",
+    "bytes": 2613,
+    "sha256": "f869700d3c96321a070f13cbad22a04adf812d49378fe5415c71cccef25e08e3"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-150/attempt-01/01-documentation-footer.png",
+    "bytes": 83316,
+    "sha256": "e43292f4f906d71a49073f62ddab568bdb95d534897e9ee5e69e07744bd22565"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-150/attempt-01/02-workflow-guide.png",
+    "bytes": 113087,
+    "sha256": "be98095ecdb1f98833e4fefbeb196949f139e8385e2f5d5582d5d3553282c374"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-150/attempt-01/03-guide-end.png",
+    "bytes": 140480,
+    "sha256": "6a422e892257006a60e011f6360cf56d5ff63762d304f57dd28a3813acea4b06"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-150/attempt-01/actions.jsonl",
+    "bytes": 1097,
+    "sha256": "c5869dad76bb9dafe5686a2a6d1cbe2e3a9cceece82363e105102e10d9d1eb7d"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/01-patient.png",
+    "bytes": 104670,
+    "sha256": "62315c8a5a67d0bc68a6807b7dca47759f43d01e628af6a1db4d195d10d695f8"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/02-encounter-history.png",
+    "bytes": 100558,
+    "sha256": "44987fc325b7e6032a64675f233b4edc8401218a0bc643feddaa32380cc84475"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/03-prior-closed-note.png",
+    "bytes": 104881,
+    "sha256": "e7abaa6a8591955f76ec343b12e58369990e04972f10370e1bc86be77a2e9226"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/04-after-scroll-timeout.png",
+    "bytes": 110660,
+    "sha256": "ad51a0db45c4da8f15d2d7b894971b171deaf2420c9888a9730b36f3462b5ffb"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/05-source-plan.png",
+    "bytes": 94887,
+    "sha256": "e54945d417b77ca191c420a0ae3ac78cb4cdfeca537e36877e764f1c301057de"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/06-target-unsigned.png",
+    "bytes": 123472,
+    "sha256": "21f286ca427ae0b59db326c47fb371a7a2147dda110ba71557b8885afdb02873"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/07-target-footer.png",
+    "bytes": 84084,
+    "sha256": "2c80fe280a542be284cbdd31c0ba620155825a6b48c7c49a7ede782e962ca791"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/08-copy-control.png",
+    "bytes": 83249,
+    "sha256": "20d97673b9e97af0983a1a58aaaf74454db511864e4f65c81a7a67ea00795578"
+  },
+  {
+    "path": "evidence/20261130T2135Z/AF3-151/attempt-01/actions.jsonl",
+    "bytes": 3634,
+    "sha256": "e3229e2675f083b159dd2bc4dc8fb7a9a193f0930ce9881b82c39c8bf7ec7297"
+  },
+  {
     "path": "evidence/recovery-20261130/native-confirm-user.png",
     "bytes": 36883,
     "sha256": "bcad9a7ad9996822c0dea893c15482020e1eccd729cfa22e5532843f8c90f1b7"

@@ -1,0 +1,14 @@
+{"test": "AF3-149", "start": "2026-12-01T00:25:17.132Z", "end": "2026-12-01T00:25:18.848Z", "code": "await testTab.goto('http://127.0.0.1:18310/encounters/205/');"}
+{"test": "AF3-149", "start": "2026-12-01T00:25:27.431Z", "end": "2026-12-01T00:25:29.751Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.scroll({x:1010,y:750,scrollY:620,scrollX:0});"}
+{"test": "AF3-149", "start": "2026-12-01T00:25:36.696Z", "end": "2026-12-01T00:25:38.669Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.scroll({x:1020,y:746,scrollY:600,scrollX:0});"}
+{"test": "AF3-149", "start": "2026-12-01T00:25:43.980Z", "end": "2026-12-01T00:25:49.151Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-149", "start": "2026-12-01T00:25:53.195Z", "end": "2026-12-01T00:25:55.014Z", "code": "await testTab.cua.click({x:454,y:787});"}
+{"test": "AF3-149", "start": "2026-12-01T00:25:58.713Z", "end": "2026-12-01T00:26:00.328Z", "code": "await testTab.cua.scroll({x:1070,y:749,scrollY:426,scrollX:0});"}
+{"test": "AF3-149", "start": "2026-12-01T00:26:06.770Z", "end": "2026-12-01T00:26:08.259Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-149", "start": "2026-12-01T00:26:15.147Z", "end": "2026-12-01T00:26:17.124Z", "code": "await testTab.cua.click({x:402,y:610});"}
+{"test": "AF3-149", "start": "2026-12-01T00:26:25.943Z", "end": "2026-12-01T00:26:27.931Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.scroll({x:1069,y:390,scrollY:-590,scrollX:0});"}
+{"test": "AF3-149", "start": "2026-12-01T00:26:35.350Z", "end": "2026-12-01T00:26:36.926Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-149", "start": "2026-12-01T00:26:48.903Z", "end": "2026-12-01T00:26:51.875Z", "code": "await testTab.cua.click({x:582,y:484}); await testTab.cua.keypress({keys:['Control','a']}); await testTab.cua.type({text:'Assessment: AF3_20261130T2135Z_AF3-149 synthetic template edit retained.'}); await testTab.cua.click({x:982,y:875});"}
+{"test": "AF3-149", "start": "2026-12-01T00:27:05.776Z", "end": "2026-12-01T00:27:08.173Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.reload();"}
+{"test": "AF3-149", "start": "2026-12-01T00:27:20.135Z", "end": "2026-12-01T00:27:21.830Z", "code": "await testTab.cua.scroll({x:1069,y:749,scrollY:877,scrollX:0});"}
+{"test": "AF3-149", "start": "2026-12-01T00:27:38.670Z", "end": "2026-12-01T00:27:40.335Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

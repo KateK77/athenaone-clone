@@ -148,5 +148,14 @@
     "verified_by": "All185 exact Git blob hashes and git ls-remote exact branch head",
     "file_count": 185,
     "new_original_screenshots": 147
+  },
+  {
+    "batch": "batch-008",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "3133438642278997af07b5041fe871f7a1e3ac16",
+    "verified_at": "2026-12-01T00:16:13.460248+00:00",
+    "verified_by": "All184 exact Git blob hashes and git ls-remote exact branch head",
+    "file_count": 184,
+    "new_original_screenshots": 146
   }
 ]

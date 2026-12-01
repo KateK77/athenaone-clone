@@ -175,6 +175,18 @@
       "viewport": "Mostly original1425x891 and1440x900;134 screenshot04 transient1425x589 clipping disclosed; no override",
       "source_changes": false,
       "native_confirm": "No native confirmation triggered in this batch; historical handling remains unverified"
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-12-01T00:39:09.047399+00:00",
+      "scope": "AF3-147–151 partial batch009",
+      "browser": "Chrome extension screenshot CUA; native-confirm accept timeout and reconnection timeout",
+      "current_role_last_verified": "physician.demo",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "source_changes": false,
+      "viewport": "1425x891 and1440x900 original screenshots",
+      "pending_operation": "AF3-151 copy prior signed note outcome unknown; Save draft not clicked"
     }
   ]
 }
