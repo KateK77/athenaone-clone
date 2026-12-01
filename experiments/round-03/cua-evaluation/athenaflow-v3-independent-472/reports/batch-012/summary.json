@@ -1,0 +1,180 @@
+{
+  "suite_id": "AthenaFlow-V3-Independent-CUA-472",
+  "batch": "batch-012",
+  "ids": [
+    "AF3-207",
+    "AF3-208",
+    "AF3-209",
+    "AF3-210",
+    "AF3-211",
+    "AF3-212",
+    "AF3-213",
+    "AF3-214",
+    "AF3-215",
+    "AF3-216",
+    "AF3-217",
+    "AF3-218",
+    "AF3-219",
+    "AF3-220",
+    "AF3-221",
+    "AF3-222",
+    "AF3-223",
+    "AF3-224",
+    "AF3-225",
+    "AF3-226"
+  ],
+  "counts": {
+    "PASS": 164,
+    "BLOCKED": 42,
+    "FAIL": 24,
+    "NOT_RUN": 242
+  },
+  "batch_counts": {
+    "BLOCKED": 3,
+    "PASS": 14,
+    "FAIL": 3
+  },
+  "next_test_id": "AF3-227",
+  "stats": {
+    "module": {
+      "AI assistance and unsigned documentation": {
+        "NOT_RUN": 23,
+        "BLOCKED": 1
+      },
+      "Administration and safe demo management": {
+        "NOT_RUN": 12
+      },
+      "Analytics cohorts filters and CSV parity": {
+        "NOT_RUN": 24
+      },
+      "Audit trails and readable activity": {
+        "NOT_RUN": 10
+      },
+      "Authentication and role boundaries": {
+        "PASS": 17,
+        "BLOCKED": 1
+      },
+      "Charge capture and coding": {
+        "NOT_RUN": 16
+      },
+      "Claim validation and payer lifecycle": {
+        "NOT_RUN": 25,
+        "BLOCKED": 1
+      },
+      "Clinical inbox and tasks": {
+        "NOT_RUN": 10
+      },
+      "Denials and appeals": {
+        "NOT_RUN": 12
+      },
+      "Encounters notes and signatures": {
+        "PASS": 10,
+        "BLOCKED": 12,
+        "FAIL": 2
+      },
+      "Front desk check-in": {
+        "FAIL": 5,
+        "PASS": 5,
+        "BLOCKED": 2
+      },
+      "Global navigation and accessibility": {
+        "PASS": 19,
+        "BLOCKED": 1
+      },
+      "Insurance coverage and eligibility": {
+        "PASS": 2,
+        "NOT_RUN": 14
+      },
+      "Integrated multi-role workflows": {
+        "NOT_RUN": 14
+      },
+      "Laboratory processing and result release": {
+        "PASS": 11,
+        "FAIL": 3,
+        "BLOCKED": 2
+      },
+      "Longitudinal patient chart": {
+        "PASS": 9,
+        "FAIL": 3,
+        "BLOCKED": 2
+      },
+      "Medical orders": {
+        "PASS": 7,
+        "BLOCKED": 7,
+        "FAIL": 2
+      },
+      "Medication management": {
+        "PASS": 10,
+        "FAIL": 2,
+        "BLOCKED": 4
+      },
+      "Messaging unread state and privacy": {
+        "PASS": 1,
+        "NOT_RUN": 17
+      },
+      "Patient portal workflows": {
+        "NOT_RUN": 18
+      },
+      "Payments responsibility and receipts": {
+        "NOT_RUN": 23,
+        "BLOCKED": 1
+      },
+      "Prior authorization": {
+        "NOT_RUN": 14
+      },
+      "Problems and diagnoses": {
+        "PASS": 12
+      },
+      "Read-only interoperability through browser": {
+        "NOT_RUN": 10
+      },
+      "Registration and patient selection": {
+        "BLOCKED": 4,
+        "PASS": 20
+      },
+      "Scheduling and waitlist": {
+        "PASS": 20,
+        "BLOCKED": 4,
+        "FAIL": 2
+      },
+      "Vitals units and clinical intake": {
+        "PASS": 21,
+        "FAIL": 5
+      }
+    },
+    "difficulty": {
+      "Easy": {
+        "PASS": 20,
+        "NOT_RUN": 6
+      },
+      "Expert": {
+        "NOT_RUN": 23
+      },
+      "Hard": {
+        "PASS": 30,
+        "BLOCKED": 24,
+        "FAIL": 5,
+        "NOT_RUN": 68
+      },
+      "Medium": {
+        "PASS": 114,
+        "BLOCKED": 18,
+        "FAIL": 19,
+        "NOT_RUN": 145
+      }
+    }
+  },
+  "evidence_original_jpeg_count": 284,
+  "interruption": "AF3-220 preparatory form fill only; measured screenshots intact",
+  "historical_original_export_gaps": [
+    "AF3-201",
+    "AF3-202"
+  ],
+  "historical_prior_execution_gaps": [
+    "AF3-196",
+    "AF3-197",
+    "AF3-198"
+  ],
+  "served_commit": "UNVERIFIED",
+  "suite_complete": false
+}

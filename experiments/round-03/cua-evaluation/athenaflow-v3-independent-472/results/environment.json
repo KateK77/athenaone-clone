@@ -228,6 +228,22 @@
       "evidence_gap_report": "reports/batch-011/evidence-export-gap.json",
       "application_timezone": "America/Chicago",
       "execution_timestamps": "UTC"
+    },
+    {
+      "run_id": "20261201T0500Z",
+      "recorded_at": "2026-12-01T05:59:25.144032+00:00",
+      "browser": "Chrome extension ID0",
+      "tool": "mcp__codex_apps__browser_js screenshot-driven tab.cua only",
+      "viewport": "1440x900 requested. Transient display changes during216/220setup restored before measurements. Reset at handoff.",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "model": "UNKNOWN_UNEXPOSED",
+      "reasoning_effort": "UNKNOWN_UNEXPOSED",
+      "native_confirm": "UNVERIFIED; plain order/result transitions do not prove native confirm handler recovery",
+      "application_timezone": "America/Chicago",
+      "execution_timestamps": "UTC",
+      "interruption_report": "reports/batch-012/interruption-220.json",
+      "preflight_doc": "README.md at c9c27fa136bcb2334ae6ac0032b369aa138433ec read solely for documented demo patient account fixtures; no application source used to judge results."
     }
   ]
 }

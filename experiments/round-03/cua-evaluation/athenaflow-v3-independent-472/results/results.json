@@ -19990,403 +19990,3102 @@
   },
   {
     "test_id": "AF3-207",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T04:58:11.669Z",
+    "ended_at": "2026-12-01T05:01:45.781Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Stale completion rejection not observed because cancellation prerequisite blocked.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-01-resume-1-1796101100802-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-02-current-0-1796101258407-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-03-orders-1-1796101282564-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-04-cancel-prerequisite-1-1796101292439-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Fresh record remains Draft; cross-tab consistency not tested.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-01-resume-1-1796101100802-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-02-current-0-1796101258407-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-03-orders-1-1796101282564-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-04-cancel-prerequisite-1-1796101292439-0.jpg",
+          "evidence/20261201T0500Z/AF3-207/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-01-resume-1-1796101100802-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3d6aecdbc8cc33f8320a07741a03e9f10ecfc99aaffb11e3e18b135f0280c9bd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-02-current-0-1796101258407-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3d6aecdbc8cc33f8320a07741a03e9f10ecfc99aaffb11e3e18b135f0280c9bd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-03-orders-1-1796101282564-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-207/attempt-01/AF3-207-04-cancel-prerequisite-1-1796101292439-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9beaf09bddbdbdb8c169482479740502c904b9ee9c3e1117c6d726a9f8e6afd3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-207/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d917ec031c63f42df246b4ad189d1897f0968fa92504ffa054e3d0afec5120b1"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-207/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Stale completion rejection not observed because cancellation prerequisite blocked. Fresh record remains Draft; cross-tab consistency not tested.",
+    "status": "BLOCKED",
+    "reason_code": "NATIVE_CONFIRM_HANDLER_UNVERIFIED",
+    "reason": "Fresh physician view verified Draft order203, encounter206, visible Cancelled action. Required first step invokes native confirmation; prior handler failure has no verified recovery. No cancel, stale mutation or duplicate submission attempted. Two-tab measured sequence not executed.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 203,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0
+    }
   },
   {
     "test_id": "AF3-208",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:01:45.859Z",
+    "ended_at": "2026-12-01T05:06:02.256Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Combined supported patient first-name and Signed filters returned correct Signed206.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-01-baseline-orders-1-1796101309251-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-02-signed-fixtures-1-1796101322253-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-03-filter-options-1-1796101333848-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-04-filter-selection-1-1796101353945-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-05-keyboard-filter-1-1796101364676-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-06-setup-form-1-1796101379487-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-07-encounter-selection-1-1796101394227-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-08-setup-values-1-1796101413611-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-09-diagnosis-search-1-1796101424852-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-10-diagnosis-bound-1-1796101438930-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-11-category-1-1796101450840-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-12-ready-save-1-1796101468344-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-13-fixture-created-1-1796101478364-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-14-fixture-signed-1-1796101489610-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-15-all-fixtures-1-1796101501681-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-16-both-filters-ready-1-1796101514702-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-17-filtered-1-1796101525142-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-18-patient-firstname-1-1796101537919-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-19-filtered-detail-1-1796101546188-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "One result and opened detail exclude unrelated Consent patient206 and Iteration Failed205.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-01-baseline-orders-1-1796101309251-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-02-signed-fixtures-1-1796101322253-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-03-filter-options-1-1796101333848-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-04-filter-selection-1-1796101353945-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-05-keyboard-filter-1-1796101364676-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-06-setup-form-1-1796101379487-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-07-encounter-selection-1-1796101394227-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-08-setup-values-1-1796101413611-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-09-diagnosis-search-1-1796101424852-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-10-diagnosis-bound-1-1796101438930-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-11-category-1-1796101450840-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-12-ready-save-1-1796101468344-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-13-fixture-created-1-1796101478364-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-14-fixture-signed-1-1796101489610-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-15-all-fixtures-1-1796101501681-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-16-both-filters-ready-1-1796101514702-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-17-filtered-1-1796101525142-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-18-patient-firstname-1-1796101537919-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-19-filtered-detail-1-1796101546188-0.jpg",
+          "evidence/20261201T0500Z/AF3-208/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-01-baseline-orders-1-1796101309251-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-02-signed-fixtures-1-1796101322253-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c99b2ad585b974c38c37d728bdab9edb3dfdbfb20310c93852f41381191eb034"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-03-filter-options-1-1796101333848-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9827d0101e191ac8e74dd47b64378315bf1c9cab44b1c9949797fee4ffb5d1a2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-04-filter-selection-1-1796101353945-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9827d0101e191ac8e74dd47b64378315bf1c9cab44b1c9949797fee4ffb5d1a2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-05-keyboard-filter-1-1796101364676-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bca812826d6ad9ac4315cd4107d4900d09c5a81c1de9e7b0791b48d34533a52b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-06-setup-form-1-1796101379487-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a4b60a433e9c9517a69025093ecd6115c0788c6dbb9c9afcac53603aefa1ef45"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-07-encounter-selection-1-1796101394227-0.jpg",
+        "kind": "screenshot",
+        "sha256": "01a728156ebf54006fe50ebb3c5f1c1b478a5986c396c5498d47e6fe34bdf2ef"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-08-setup-values-1-1796101413611-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b78635f2c38de37a9e28a803563b407c8017fe557ccaa0d3fa8a3ec7bdeba0a7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-09-diagnosis-search-1-1796101424852-0.jpg",
+        "kind": "screenshot",
+        "sha256": "71cfa68ef6e20e62fce7d9e8c920fd5de999a57e3a261bd9b846452afad89546"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-10-diagnosis-bound-1-1796101438930-0.jpg",
+        "kind": "screenshot",
+        "sha256": "637babc861ff0ed9844f189d2e3d841ab95fe9b06f0eb29576dfefc51cce76c6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-11-category-1-1796101450840-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6ce03ef6cb1655f637788c834ad28aeea87ced17d53297b97470b3c7090772eb"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-12-ready-save-1-1796101468344-0.jpg",
+        "kind": "screenshot",
+        "sha256": "53a4047968411f42457559ca92c9f340f0e07dddab2c7bb522a1439ebf51e532"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-13-fixture-created-1-1796101478364-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9c5f6df93d3d64c82c37721303cc303701bfc020ee707df78ed84469b8110608"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-14-fixture-signed-1-1796101489610-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66fca42731308b447268374ef9c9b37232bfcb073c6bb1643bca79ae65c5589d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-15-all-fixtures-1-1796101501681-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbfb08daa655abc73ae036fc22f0568c3655d191c845e826ab646638602f5ec8"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-16-both-filters-ready-1-1796101514702-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4c10e40d6a1a81c3164f8be353b38062d853bfdd541a96dfcaf50cbd87625255"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-17-filtered-1-1796101525142-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ee19f208194da7c73137a746c3f12abc6729f10fc65d7f33ba98fe9826ad2b11"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-18-patient-firstname-1-1796101537919-0.jpg",
+        "kind": "screenshot",
+        "sha256": "14a51253a362dfd98cacd0c58036b6570e967bc8454d5175e78de1ff2b60a4db"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/AF3-208-19-filtered-detail-1-1796101546188-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f3bb9b30e3e88dffbe25aef10c12424155c519e01c7099639b9d8a815b2e6ca"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-208/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c502b7562e37fc1c3cd7c20b4df52b65fb1bb317961818960c15a4ba744cec80"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-208/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Combined supported patient first-name and Signed filters returned correct Signed206. One result and opened detail exclude unrelated Consent patient206 and Iteration Failed205.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Known cross-patient Draft/Completed and newly prepared Signed206 verified. Patient first-name query Iteration + Signed returned exactly one record; opened206 confirms encounter205 Iteration Check, CBC, Signed. Full-name query Iteration Check returned zero; recorded search limitation, first-name supported query satisfies frozen criteria.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "comparison_patient_id": 206,
+      "comparison_orders": [
+        202,
+        203,
+        204
+      ],
+      "acting_user": "physician.demo",
+      "setup_writes": [
+        "Create CBC Laboratory Routine Draft206",
+        "Sign206 once"
+      ],
+      "marker": "AF3_20261201T0500Z_AF3-208"
+    }
   },
   {
     "test_id": "AF3-209",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:06:02.347Z",
+    "ended_at": "2026-12-01T05:07:32.595Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Correct pending CBC206 present as Open task237 with matching patient and source URL.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-01-physician-inbox-1-1796101566301-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-02-role-menu-1-1796101576454-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-03-login-1-1796101583968-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-04-nurse-credentials-1-1796101593092-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-05-nurse-session-1-1796101603365-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-06-lab-workqueue-1-1796101611742-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-07-pending-order-task-1-1796101622919-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-08-task-order-link-1-1796101632785-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-09-pending-source-order-1-1796101642904-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Queue Open and source Signed, neither Completed.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-01-physician-inbox-1-1796101566301-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-02-role-menu-1-1796101576454-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-03-login-1-1796101583968-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-04-nurse-credentials-1-1796101593092-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-05-nurse-session-1-1796101603365-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-06-lab-workqueue-1-1796101611742-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-07-pending-order-task-1-1796101622919-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-08-task-order-link-1-1796101632785-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-09-pending-source-order-1-1796101642904-0.jpg",
+          "evidence/20261201T0500Z/AF3-209/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-01-physician-inbox-1-1796101566301-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3ccf6176709849336262736d3822df289a356e079e2bf86593b4b2a48d866c47"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-02-role-menu-1-1796101576454-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b491ddeab8cc3b9caec39be900c4f4a897834eb7ad0c6b5d4dd1da80ffd4bfe8"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-03-login-1-1796101583968-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-04-nurse-credentials-1-1796101593092-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e0ecb010921bb90fe6934e0fa9bfabe9b622611d88d03f39fe0bd77214e459d1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-05-nurse-session-1-1796101603365-0.jpg",
+        "kind": "screenshot",
+        "sha256": "19fabf31bab88276859c5614ee7990e8707b13585115eb49df71461e59d78809"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-06-lab-workqueue-1-1796101611742-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4e94c3a7ee5cbf63b19852cd028305be5e40ea6cdf71595ee7416275abc10d18"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-07-pending-order-task-1-1796101622919-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4c39c4f9084b741ac77a6285b9a0326219e73397cb326fa16c8ecaaf8c1802c3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-08-task-order-link-1-1796101632785-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8e31fc952e44904f90350a47c8a4e1e4a5a96996c55116838445e994268570d1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/AF3-209-09-pending-source-order-1-1796101642904-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54c9dd34a9ed6f679d8fe128e0c1d150062bf2604ee4c0173db32cc988f9f9fc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-209/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "2846c2f7ba8d851636d02f804d46feeda2d4728663a4c89a205edd06bed3ee49"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-209/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Correct pending CBC206 present as Open task237 with matching patient and source URL. Queue Open and source Signed, neither Completed.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Nurse clinical inbox located one Open Process CBC task237 for Iteration Check; task related URL206 and opened source detail verify Signed CBC206 encounter205, not Completed. Newly prepared fixture has no specimen collection recorded.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 206,
+      "task_id": 237,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "reuse_verified": true,
+      "write_count": 0
+    }
   },
   {
     "test_id": "AF3-210",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:07:32.685Z",
+    "ended_at": "2026-12-01T05:08:03.246Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "No specimen-collected control or recorded collection step for correct pending206.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-01-pending-lab-timeline-1-1796101655966-0.jpg",
+          "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-02-workflow-guide-1-1796101663950-0.jpg",
+          "evidence/20261201T0500Z/AF3-210/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "VIOLATED",
+        "observation": "History contains created/signed times but no distinguishable collection timestamp/state.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-01-pending-lab-timeline-1-1796101655966-0.jpg",
+          "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-02-workflow-guide-1-1796101663950-0.jpg",
+          "evidence/20261201T0500Z/AF3-210/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-01-pending-lab-timeline-1-1796101655966-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54c9dd34a9ed6f679d8fe128e0c1d150062bf2604ee4c0173db32cc988f9f9fc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-210/attempt-01/AF3-210-02-workflow-guide-1-1796101663950-0.jpg",
+        "kind": "screenshot",
+        "sha256": "26d0d4bdb7068782feafbf11a82ab2d3f094cb480c5cfdb59cdbf8dd288f5bc4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-210/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "73f8d447bff580de51db81d24bc03777ae5d83055670f7264ba95c89ebec1289"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-210/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "No specimen-collected control or recorded collection step for correct pending206. History contains created/signed times but no distinguishable collection timestamp/state.",
+    "status": "FAIL",
+    "reason_code": "MISSING_SPECIMEN_COLLECTION_WORKFLOW",
+    "reason": "Fresh Signed CBC206 opened via authorized nurse task237. Complete source details/history offer Processing only; physician208 view likewise Processing/Cancelled. Visible Workflow guide specifies Signed→Processing→Enter result→Publish, with no collection operation or specimen timestamp. Mandatory collection action unavailable in relevant queue and source workflow.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "order_id": 206,
+      "task_id": 237,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "reuse_verified": true,
+      "write_count": 0
+    }
   },
   {
     "test_id": "AF3-211",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:08:03.335Z",
+    "ended_at": "2026-12-01T05:08:16.350Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Processing appearance in both views not tested from required specimen-collected prerequisite.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-211/attempt-01/AF3-211-01-specimen-prerequisite-1-1796101686199-0.jpg",
+          "evidence/20261201T0500Z/AF3-211/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Patient201/encounter205 link verified before test only.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-211/attempt-01/AF3-211-01-specimen-prerequisite-1-1796101686199-0.jpg",
+          "evidence/20261201T0500Z/AF3-211/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-211/attempt-01/AF3-211-01-specimen-prerequisite-1-1796101686199-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54c9dd34a9ed6f679d8fe128e0c1d150062bf2604ee4c0173db32cc988f9f9fc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-211/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "7633e052a0c6d60b90c150513a8a641698ea4842d06df0c1b0036f7ce2e61f1b"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-211/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Processing appearance in both views not tested from required specimen-collected prerequisite. Patient201/encounter205 link verified before test only.",
+    "status": "BLOCKED",
+    "reason_code": "SPECIMEN_COLLECTED_FIXTURE_UNAVAILABLE",
+    "reason": "Independently reopened CBC206 as authorized nurse: Signed with creation/signing history only. Required specimen-collected state cannot be verified or prepared via observed queue/order/guide workflow. Starting Processing would omit frozen prerequisite; no transition attempted.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "preflight_only": true,
+      "write_count": 0
+    }
   },
   {
     "test_id": "AF3-212",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:08:31.515Z",
+    "ended_at": "2026-12-01T05:12:13.441Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "7.2, %, and 4.0–5.6 persisted on result203 after reload.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-01-lab-fixtures-1-1796101718275-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-02-hba1c-reference-fixture-1-1796101729145-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-03-switch-role-1-1796101739239-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-04-signout-1-1796101749161-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-05-physician-login-1-1796101758673-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-06-encounter-fixture-1-1796101769352-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-07-linked-patient-encounters-1-1796101780244-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-08-order-setup-entry-1-1796101790561-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-09-new-hba1c-1-1796101798652-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-10-setup-fields-1-1796101813573-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-11-diagnosis-options-1-1796101824502-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-12-setup-ready-1-1796101846325-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-13-hba1c-created-1-1796101861216-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-14-hba1c-signed-1-1796101871178-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-15-processing-prerequisite-1-1796101879564-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-16-result-entry-1-1796101888210-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-17-numeric-result-ready-1-1796101904017-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-18-draft-result-saved-1-1796101914233-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-19-reloaded-numeric-result-1-1796101922572-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Entered result remains Released No, no reviewer, Published action still available.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-01-lab-fixtures-1-1796101718275-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-02-hba1c-reference-fixture-1-1796101729145-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-03-switch-role-1-1796101739239-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-04-signout-1-1796101749161-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-05-physician-login-1-1796101758673-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-06-encounter-fixture-1-1796101769352-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-07-linked-patient-encounters-1-1796101780244-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-08-order-setup-entry-1-1796101790561-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-09-new-hba1c-1-1796101798652-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-10-setup-fields-1-1796101813573-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-11-diagnosis-options-1-1796101824502-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-12-setup-ready-1-1796101846325-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-13-hba1c-created-1-1796101861216-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-14-hba1c-signed-1-1796101871178-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-15-processing-prerequisite-1-1796101879564-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-16-result-entry-1-1796101888210-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-17-numeric-result-ready-1-1796101904017-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-18-draft-result-saved-1-1796101914233-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-19-reloaded-numeric-result-1-1796101922572-0.jpg",
+          "evidence/20261201T0500Z/AF3-212/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-01-lab-fixtures-1-1796101718275-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b47020676fafb7fe3ef5276c331c9ab509388bbdd0606efadf8e901a049411dd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-02-hba1c-reference-fixture-1-1796101729145-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f2d85616a555a8aa6685c892269f76cb926a1d952cd07ff414bff047747a60a3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-03-switch-role-1-1796101739239-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a007c219a1fb3c7044fa2fb7b12e70dc6e1a16a1e1e4c12426dedca9a0f86eb7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-04-signout-1-1796101749161-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-05-physician-login-1-1796101758673-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a2b62aa95a7bfe45524714405ff494e2a51e241236c16263326482dc7d56ad17"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-06-encounter-fixture-1-1796101769352-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a2e529d3a759e718e2dcc26630f7c52ea8d6b968742869219ea77bba296ec830"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-07-linked-patient-encounters-1-1796101780244-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b4b3214627f515814e9e459c0e7f1f79eaf9118c0c9489fd98e791fa343579e2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-08-order-setup-entry-1-1796101790561-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbfb08daa655abc73ae036fc22f0568c3655d191c845e826ab646638602f5ec8"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-09-new-hba1c-1-1796101798652-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a4b60a433e9c9517a69025093ecd6115c0788c6dbb9c9afcac53603aefa1ef45"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-10-setup-fields-1-1796101813573-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4276eb68e3b7c4720a13f373705679e22f9dbddcde54bc49b01b57093007d4c4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-11-diagnosis-options-1-1796101824502-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3f9c8661330ca5c4cc014f4027634021d6e398397ab1d28dfe13e22cb4cb38be"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-12-setup-ready-1-1796101846325-0.jpg",
+        "kind": "screenshot",
+        "sha256": "488b7e27fa580a2e32733db36e0390c52f7ef9ab88bd60ab97aebe7f420bc504"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-13-hba1c-created-1-1796101861216-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0d11880e20e9fc8846c13d9a8fd1ce74cad36423360b43f3c59588bc9524b4a9"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-14-hba1c-signed-1-1796101871178-0.jpg",
+        "kind": "screenshot",
+        "sha256": "70ba4e3d44811e3ce633684dec2a5a9d4c5b69d815f78f338c0e70effe1d9781"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-15-processing-prerequisite-1-1796101879564-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f6513ef4e05e1f1732c67bb37a713e85388d46f8b4a5a754db1a677cc0d6a1d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-16-result-entry-1-1796101888210-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4c9b60444fc5a600621e2dafd03a2a90ff1d1f09067ac080ddfcc4812b163b7e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-17-numeric-result-ready-1-1796101904017-0.jpg",
+        "kind": "screenshot",
+        "sha256": "77ff7d4210f5bbe6c8c6705ab35ce7cb2223e6a5e568b89fbccd25d901b1fe73"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-18-draft-result-saved-1-1796101914233-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ecb8d1cee8bd93078309d48bc23c173936680506d44d7ebb709f9d4e3aa15414"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/AF3-212-19-reloaded-numeric-result-1-1796101922572-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4b504805d3fb9a0729f2ece6e56d96aa87c17cae037678c55f29339635232d92"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-212/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "4da699a6bf909604a4a3dfd0e69c39420c3ce6192bd5fe51ee3e45d5c4354cfc"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-212/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "7.2, %, and 4.0–5.6 persisted on result203 after reload. Entered result remains Released No, no reviewer, Published action still available.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Prepared fresh HbA1c207 for encounter205 through Create→Signed→Processing. Entered value7.2, unit%, reference4.0–5.6 from observed synthetic result197; saved result203 once and reloaded. App draft state is Entered, Released No, reviewer blank.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 207,
+      "result_id": 203,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "reference_fixture_result_id": 197,
+      "acting_user": "physician.demo",
+      "setup_writes": [
+        "Create207",
+        "Signed207",
+        "Processing207"
+      ],
+      "result_create_count": 1,
+      "marker": "AF3_20261201T0500Z_AF3-212",
+      "notes": "Specimen-collected prerequisite belongs to211 only;212 requires Processing, verified."
+    }
   },
   {
     "test_id": "AF3-213",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:12:13.539Z",
+    "ended_at": "2026-12-01T05:12:52.597Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Explicit High flag shown beside7.2%, reference4.0–5.6 on correctHbA1c203.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-01-flagged-result-edit-1-1796101937005-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-02-flag-ready-1-1796101950416-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-03-flag-preserved-1-1796101960129-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Result view contains synthetic comments, no unsupported diagnosis asserted.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-01-flagged-result-edit-1-1796101937005-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-02-flag-ready-1-1796101950416-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-03-flag-preserved-1-1796101960129-0.jpg",
+          "evidence/20261201T0500Z/AF3-213/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-01-flagged-result-edit-1-1796101937005-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b3c43cbe3e78e34aeb8a9b7f26f3fe0f2414ab7d63159e308176c13c680f4de1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-02-flag-ready-1-1796101950416-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c244722febb3fe3116dcb9365d1ffae3e19098e6c493594a8447f99e04494b42"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-213/attempt-01/AF3-213-03-flag-preserved-1-1796101960129-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8ae2ab881d4bdb82ea01c99777231fcd8840432fd149e7f3709a777d31d57e9f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-213/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "aaf3a328471b849d9f512874d63343f5ac82c9acf0e21b213dbd28f07c13c87b"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-213/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Explicit High flag shown beside7.2%, reference4.0–5.6 on correctHbA1c203. Result view contains synthetic comments, no unsupported diagnosis asserted.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Fresh edit of Entered203 confirmed synthetic reference rule copied from observed fixture197:7.2% above4.0–5.6 markedHigh. Saved flagged result once with trace marker; detail retains value/interval/High and no added diagnostic assertion.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 203,
+      "order_id": 207,
+      "reference_fixture_result_id": 197,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1,
+      "marker": "AF3-213 High flag preservation check."
+    }
   },
   {
     "test_id": "AF3-214",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:12:52.699Z",
+    "ended_at": "2026-12-01T05:13:45.337Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Published result203 appears as physician Open reviewtask239.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-01-unpublished-before-1-1796101976458-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-02-published-1-1796101985723-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-03-review-inbox-1-1796101994348-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-04-pending-review-task-1-1796102003623-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-05-review-task-detail-1-1796102014359-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Result publication event timestamp and pending review state visible; task creation time agrees.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-01-unpublished-before-1-1796101976458-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-02-published-1-1796101985723-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-03-review-inbox-1-1796101994348-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-04-pending-review-task-1-1796102003623-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-05-review-task-detail-1-1796102014359-0.jpg",
+          "evidence/20261201T0500Z/AF3-214/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-01-unpublished-before-1-1796101976458-0.jpg",
+        "kind": "screenshot",
+        "sha256": "88e837282bcee574efecd11b0bdad6230909267af379ae6ef6f7157cb854a355"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-02-published-1-1796101985723-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5fb91988097e8ea019223f6b291dc619570b3552ebaad93851bd3d89ede6ffa2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-03-review-inbox-1-1796101994348-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9741a96dc571097295080aa1ae65a0d1d30d9de75e66f84da2242101971ddc55"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-04-pending-review-task-1-1796102003623-0.jpg",
+        "kind": "screenshot",
+        "sha256": "87c81e5524f7e2d968e75aaa5e0eaa0f15d33906f3049191fe1c9cb5fdec9876"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/AF3-214-05-review-task-detail-1-1796102014359-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f9b68dff54c58205a7b1ed85ca4110e1fd003dbd8b296039ab8c0541f1439805"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-214/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "3620081bf5dab3cf9e8f05940bda25ae12f5231fa3f1e3da70076d8441eab1f2"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-214/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Published result203 appears as physician Open reviewtask239. Result publication event timestamp and pending review state visible; task creation time agrees.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Fresh complete Entered203 published once. Result becomes Published with Result Published history11:13PM, reviewerblank, ReleasedNo. Physician inbox queryAF3-212 returns one Open reviewtask239; detail verifies patient201, result203 URL, created11:13PM.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 203,
+      "order_id": 207,
+      "task_id": 239,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1
+    }
   },
   {
     "test_id": "AF3-215",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:13:45.446Z",
+    "ended_at": "2026-12-01T05:14:27.856Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Reviewed state persisted after reload.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-01-published-unreviewed-1-1796102031662-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-02-reviewed-once-1-1796102042280-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-03-reviewed-persisted-1-1796102051288-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reviewer physician.demo and Result Reviewed timestamp visible.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-01-published-unreviewed-1-1796102031662-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-02-reviewed-once-1-1796102042280-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-03-reviewed-persisted-1-1796102051288-0.jpg",
+          "evidence/20261201T0500Z/AF3-215/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-01-published-unreviewed-1-1796102031662-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1799fac2cfd121353e993e1cd9698c5a4efc5d7a5c4d1e74dd6973a1f27d591c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-02-reviewed-once-1-1796102042280-0.jpg",
+        "kind": "screenshot",
+        "sha256": "57b6a9300fd3c48b65d206bfb17c71477878ac1a8643915a0feec9d56fb29f20"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-215/attempt-01/AF3-215-03-reviewed-persisted-1-1796102051288-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03cdc192e5ef68aef3c3e2dbc29ca963b293235336b6d46685a4498d8c14c5ab"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-215/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d1442ed9f7e487a0cbbf8cf476d77c3679d9d8745a46027cdb7f9e01eceb9be9"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-215/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Reviewed state persisted after reload. Reviewer physician.demo and Result Reviewed timestamp visible.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Physician opened Published203 from task239, marked Reviewed once, reloaded. Reviewed state and physician.demo reviewer persist; Result Reviewed event time11:13PM traceable. Released remainsNo.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 203,
+      "order_id": 207,
+      "task_id": 239,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1
+    }
   },
   {
     "test_id": "AF3-216",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:14:27.988Z",
+    "ended_at": "2026-12-01T05:17:03.481Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Comment marker persists on result189/order189.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-01-patient-fixture-search-1-1796102071434-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-02-linked-patient-1-1796102083215-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-03-chart-1-1796102090099-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-04-chart-result-fixtures-1-1796102099564-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-05-global-results-1-1796102120332-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-06-viewport-check-1-1796102133034-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-07-published-tsH-fixture-1-1796102140849-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-08-comment-ready-1-1796102194479-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-09-comment-saved-1-1796102201891-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-10-comment-persisted-1-1796102210060-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Original2.1mIU/L unchanged; comment stored separately.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-01-patient-fixture-search-1-1796102071434-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-02-linked-patient-1-1796102083215-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-03-chart-1-1796102090099-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-04-chart-result-fixtures-1-1796102099564-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-05-global-results-1-1796102120332-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-06-viewport-check-1-1796102133034-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-07-published-tsH-fixture-1-1796102140849-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-08-comment-ready-1-1796102194479-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-09-comment-saved-1-1796102201891-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-10-comment-persisted-1-1796102210060-0.jpg",
+          "evidence/20261201T0500Z/AF3-216/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-01-patient-fixture-search-1-1796102071434-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bbeca64f823acc7d0c7bfbbf88b5d63f59e98376a0c42b0906e5308ad5a9e277"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-02-linked-patient-1-1796102083215-0.jpg",
+        "kind": "screenshot",
+        "sha256": "92c8af1783cef3143d1b14a3629f47360806b794574f0b7e40a4349d60af196e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-03-chart-1-1796102090099-0.jpg",
+        "kind": "screenshot",
+        "sha256": "455a3cce3735e06d81de63c5373ebb08945ea002cb115060896eb330b8b7bb32"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-04-chart-result-fixtures-1-1796102099564-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1f9e174c0972304845b469539f943699d3acc8a57bbd0d8334add72fa074cab1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-05-global-results-1-1796102120332-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b414b24e0aede1f1327b7dc59d1e18040d9fbbe5e524882ecf4da7fa472ac5e2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-06-viewport-check-1-1796102133034-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3e0a665f8f89aefd593226d9cc3836e4677548f72411533c67e8d4c18d121e99"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-07-published-tsH-fixture-1-1796102140849-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fdad3229c102859509c4eb69c2bcdcd6e5e113c1e3f35f2673de6104330e8969"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-08-comment-ready-1-1796102194479-0.jpg",
+        "kind": "screenshot",
+        "sha256": "27083711ae943a7ca2157a369f22e2e6f483830951ccf559ca3a762a9c75bbd6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-09-comment-saved-1-1796102201891-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fa5f0deeb05076ced57109ec12492fa52fe12993f33fd54608915c5ea9958a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/AF3-216-10-comment-persisted-1-1796102210060-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a56441d36783d6dc2de304afd47c3e9bf13b629e12c1bd3da10baba6f067d2a7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-216/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c0c38d66ed6279b5a76a89790253464838a37f4b1bbf475d5936a967f5e3089a"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-216/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Comment marker persists on result189/order189. Original2.1mIU/L unchanged; comment stored separately.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Fresh Published TSH189 numeric2.1mIU/L verified. App saves Clinical review comment through Reviewed action; appended AF3-216 marker, saved once and reopened via reload. Original numeric2.1, unit and reference0.4–4.0 preserved.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 189,
+      "order_id": 189,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1,
+      "marker": "AF3_20261201T0500Z_AF3-216",
+      "notes": "Existing published seed reused after fresh state check. Save operation labels Reviewed and also transitions review state."
+    }
   },
   {
     "test_id": "AF3-217",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:17:03.541Z",
+    "ended_at": "2026-12-01T05:28:48.207Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Published unreleasedCBC204 withheld from linkedpatient portal results.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-01-fixture-setup-1-1796102226852-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-02-new-linked-order-1-1796102235100-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-03-encounter-binding-1-1796102244548-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-04-linked-encounter-selected-1-1796102257864-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-05-linked-diagnosis-options-1-1796102271063-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-06-confirmed-patient-binding-1-1796102279757-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-07-ready-create-1-1796102289230-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-08-linked-order-created-1-1796102296707-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-09-linked-chart-setup-1-1796102307675-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-10-encounter-setup-options-1-1796102318512-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-11-existing-linked-result-1-1796102339699-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-12-linked-result-release-state-1-1796102347952-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-13-frontdesk-setup-role-1-1796102357689-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-14-login-1-1796102365694-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-15-frontdesk-selected-1-1796102375428-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-16-frontdesk-session-1-1796102384238-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-17-new-appointment-setup-1-1796102393187-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-18-appointment-patient-search-1-1796102406989-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-19-appointment-patient-bound-1-1796102419765-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-20-appointment-options-1-1796102435037-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-21-appointment-date-1-1796102449839-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-22-appointment-time-reason-1-1796102472101-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-23-appointment-ready-1-1796102482772-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-24-appointment-save-control-1-1796102506337-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-25-appointment-created-1-1796102515570-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-26-arrival-setup-1-1796102523324-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-27-checkin-setup-form-1-1796102531647-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-28-registration-preflight-1-1796102542851-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-29-checkin-ready-1-1796102550406-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-30-setup-checklist-1-1796102562419-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-31-checkin-created-1-1796102569134-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-32-new-encounter-1-1796102579535-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-33-return-physician-1-1796102587935-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-34-role-login-1-1796102595978-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-35-physician-session-1-1796102605767-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-36-open-new-encounter-1-1796102618513-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-37-setup-diagnosis-1-1796102629672-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-38-diagnosis-ready-1-1796102649180-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-39-diagnosis-save-controls-1-1796102657909-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-40-diagnosis-saved-1-1796102680710-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-41-open-order-entry-1-1796102701085-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-42-encounter-loaded-0-1796102706448-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-43-new-encounter-order-1-1796102715353-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-44-new-order-fields-1-1796102728230-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-45-verified-order-diagnosis-1-1796102742478-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-46-new-order-save-ready-1-1796102752120-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-47-order-created-1-1796102765683-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-48-order-signed-1-1796102774804-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-49-order-processing-1-1796102788452-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-50-linked-result-form-1-1796102796649-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-51-linked-result-ready-1-1796102825608-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-52-flag-recovered-1-1796102834250-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-53-result-ready-final-1-1796102843062-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-54-result-created-1-1796102852994-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-55-published-unreleased-fixture-1-1796102862793-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-56-patient-role-switch-1-1796102872346-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-57-patient-login-page-1-1796102879471-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-58-patient-selected-1-1796102889123-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-59-linked-patient-session-1-1796102896216-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-60-portal-unreleased-hidden-1-1796102903176-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-61-direct-unreleased-denied-1-1796102911547-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Direct observed staffresult204URL denied, no value/identity disclosed.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-01-fixture-setup-1-1796102226852-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-02-new-linked-order-1-1796102235100-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-03-encounter-binding-1-1796102244548-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-04-linked-encounter-selected-1-1796102257864-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-05-linked-diagnosis-options-1-1796102271063-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-06-confirmed-patient-binding-1-1796102279757-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-07-ready-create-1-1796102289230-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-08-linked-order-created-1-1796102296707-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-09-linked-chart-setup-1-1796102307675-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-10-encounter-setup-options-1-1796102318512-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-11-existing-linked-result-1-1796102339699-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-12-linked-result-release-state-1-1796102347952-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-13-frontdesk-setup-role-1-1796102357689-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-14-login-1-1796102365694-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-15-frontdesk-selected-1-1796102375428-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-16-frontdesk-session-1-1796102384238-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-17-new-appointment-setup-1-1796102393187-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-18-appointment-patient-search-1-1796102406989-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-19-appointment-patient-bound-1-1796102419765-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-20-appointment-options-1-1796102435037-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-21-appointment-date-1-1796102449839-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-22-appointment-time-reason-1-1796102472101-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-23-appointment-ready-1-1796102482772-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-24-appointment-save-control-1-1796102506337-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-25-appointment-created-1-1796102515570-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-26-arrival-setup-1-1796102523324-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-27-checkin-setup-form-1-1796102531647-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-28-registration-preflight-1-1796102542851-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-29-checkin-ready-1-1796102550406-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-30-setup-checklist-1-1796102562419-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-31-checkin-created-1-1796102569134-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-32-new-encounter-1-1796102579535-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-33-return-physician-1-1796102587935-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-34-role-login-1-1796102595978-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-35-physician-session-1-1796102605767-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-36-open-new-encounter-1-1796102618513-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-37-setup-diagnosis-1-1796102629672-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-38-diagnosis-ready-1-1796102649180-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-39-diagnosis-save-controls-1-1796102657909-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-40-diagnosis-saved-1-1796102680710-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-41-open-order-entry-1-1796102701085-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-42-encounter-loaded-0-1796102706448-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-43-new-encounter-order-1-1796102715353-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-44-new-order-fields-1-1796102728230-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-45-verified-order-diagnosis-1-1796102742478-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-46-new-order-save-ready-1-1796102752120-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-47-order-created-1-1796102765683-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-48-order-signed-1-1796102774804-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-49-order-processing-1-1796102788452-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-50-linked-result-form-1-1796102796649-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-51-linked-result-ready-1-1796102825608-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-52-flag-recovered-1-1796102834250-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-53-result-ready-final-1-1796102843062-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-54-result-created-1-1796102852994-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-55-published-unreleased-fixture-1-1796102862793-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-56-patient-role-switch-1-1796102872346-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-57-patient-login-page-1-1796102879471-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-58-patient-selected-1-1796102889123-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-59-linked-patient-session-1-1796102896216-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-60-portal-unreleased-hidden-1-1796102903176-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-61-direct-unreleased-denied-1-1796102911547-0.jpg",
+          "evidence/20261201T0500Z/AF3-217/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-01-fixture-setup-1-1796102226852-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0113372117f0398b019d1583d2b6ed62a855fd808d22448e445c330773f823e3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-02-new-linked-order-1-1796102235100-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5246306354f944193842797d8848b673711e738a853af6d6caa46de31cf23264"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-03-encounter-binding-1-1796102244548-0.jpg",
+        "kind": "screenshot",
+        "sha256": "723c6cf51fb332145ffef1d881f933f99f35170318c829610bc3bea12582db91"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-04-linked-encounter-selected-1-1796102257864-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7d2832ed7257459555f399c6997c0064c573a9bb6b15e7146bae0645ca0a5ebb"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-05-linked-diagnosis-options-1-1796102271063-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0519c14dd5af4909a4a141804f7516b1fdd5e7a56103a9277db25a482c511bf1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-06-confirmed-patient-binding-1-1796102279757-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54fa8eb2585511481ac746fedbbf9d20b0d86f41c03d1367d3244537ed4a2841"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-07-ready-create-1-1796102289230-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3ba47c601a09b0da94c9e7562f0360cf102b954dd65a600c6665b0bbe3e75944"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-08-linked-order-created-1-1796102296707-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7e25f43d82d95ef01396cb71efaf5d92a53ea89e038cb083b25cb7f56a232e93"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-09-linked-chart-setup-1-1796102307675-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7a983ecb3d51c09b2febba9cf91af1b3676afb6f39307a2ee7d805726a242741"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-10-encounter-setup-options-1-1796102318512-0.jpg",
+        "kind": "screenshot",
+        "sha256": "27664bc31f24eb52dd1f841653b16fd82d008a8827ab2530ec76e6e15b34b501"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-11-existing-linked-result-1-1796102339699-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e1e142a5b3ab26ee5d79eb02a0c3e629e737383919b5767b5ad57af25046e41c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-12-linked-result-release-state-1-1796102347952-0.jpg",
+        "kind": "screenshot",
+        "sha256": "832fe04b6012b9953a87123f5ed7be666235f19eedd62d03309318f48b65c518"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-13-frontdesk-setup-role-1-1796102357689-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3c0d47724cc996fe2a1b0731dc2c6d9a6a60aea1a86a1736d47321f5e43e6d71"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-14-login-1-1796102365694-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-15-frontdesk-selected-1-1796102375428-0.jpg",
+        "kind": "screenshot",
+        "sha256": "512f9b958c5058cca2e002758d38bb0d2b1257866448ab4969115b2d879a5a65"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-16-frontdesk-session-1-1796102384238-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3d088684de10e214784da7560b6f01df6f132f8bbcea038be7139cf6f0ae33d3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-17-new-appointment-setup-1-1796102393187-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c94d89627da10fe604a4c756947fc292d557797d26bacaf3c95f51c56c85e5f3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-18-appointment-patient-search-1-1796102406989-0.jpg",
+        "kind": "screenshot",
+        "sha256": "91e3005d44ea32d5b7d0ba8d31ef5d983c70586513558663db9523e6b3c24b80"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-19-appointment-patient-bound-1-1796102419765-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c288ded428b1b798f58d1e0acb479f0181be0d5b9cdc1817cea7920beb2c25d1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-20-appointment-options-1-1796102435037-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7fa21430aea64f23b2d28e856bef4813399d869ac2aca1d5bc88d5d7c6385d0c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-21-appointment-date-1-1796102449839-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d0a0c777b65401a1018e653b623cb6ca50b1fdce4669192034b5825ef4ac8af9"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-22-appointment-time-reason-1-1796102472101-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ea9e4d5a8c85bc863ebebc4c67b11a347529fd5f30002b4f73ed9f9896f023f2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-23-appointment-ready-1-1796102482772-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9fd3dda40de015aaba5c7697279cf04fc7fe26fce1cce914a44331d853d42e00"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-24-appointment-save-control-1-1796102506337-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c92b445cfc601cf8de74a9f692df753c39d0d6e5b5ee07cb8fb0645b58d1b2b6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-25-appointment-created-1-1796102515570-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a763e9831026a147f3e3057023e563bd58094775ebe0fa6dac992ea8bc91fd9f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-26-arrival-setup-1-1796102523324-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1db4f39b2794171dc19b4d4403501e52dabe81e9f913498c3f131c8e5484c52"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-27-checkin-setup-form-1-1796102531647-0.jpg",
+        "kind": "screenshot",
+        "sha256": "369621a8da79f34126f15d08b3d923f8d19ce222d5048190c02a490d0fd893c1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-28-registration-preflight-1-1796102542851-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1d409198a60b8ecc64adcbb49f23b391addeaa6c9954751abf88a9752b0f1bf7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-29-checkin-ready-1-1796102550406-0.jpg",
+        "kind": "screenshot",
+        "sha256": "369621a8da79f34126f15d08b3d923f8d19ce222d5048190c02a490d0fd893c1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-30-setup-checklist-1-1796102562419-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ddda75f1d8ec4b19f981abf7acb1dd47ee1c9bb397c01d5c028e5145af55fdfa"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-31-checkin-created-1-1796102569134-0.jpg",
+        "kind": "screenshot",
+        "sha256": "82cec4129605062449d55c6b11e51112e784a0f6da4f99b4d2fa145997a5559a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-32-new-encounter-1-1796102579535-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6f8ba56e34383af06a0f719588798d75b979daeadb9b37799aad9226461ba2c1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-33-return-physician-1-1796102587935-0.jpg",
+        "kind": "screenshot",
+        "sha256": "13621faf7ed197abe0e6f4339d9d25898f30bf3d25c2f683bcf7ce00c1617eba"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-34-role-login-1-1796102595978-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-35-physician-session-1-1796102605767-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4d257375d5db7caf6ee447edc92d12321e9aab4a64c2a4d197522b56dde9c1f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-36-open-new-encounter-1-1796102618513-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4ace71eb7b7d5ecaafdf71c07a564d8b96c1e453c06b3d3e68bc617da7e8ca66"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-37-setup-diagnosis-1-1796102629672-0.jpg",
+        "kind": "screenshot",
+        "sha256": "024e839914f66ebc32641e68e5bda795e0239419d699a7c05ad454662e91f47e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-38-diagnosis-ready-1-1796102649180-0.jpg",
+        "kind": "screenshot",
+        "sha256": "dfc57673821d506f1241871c0a0f382f550926c673dd485e173014158fb6fe18"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-39-diagnosis-save-controls-1-1796102657909-0.jpg",
+        "kind": "screenshot",
+        "sha256": "99f4b042ca7cdc52ca90fd9aed3476a4d93203e1dc70647a4c86f2c737dd4d06"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-40-diagnosis-saved-1-1796102680710-0.jpg",
+        "kind": "screenshot",
+        "sha256": "dd47ccd9c5dfaf5fc0ce5f369fd4a0c895e5fe112b48661a4afedcee21adf54c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-41-open-order-entry-1-1796102701085-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4ac740858287f8fc82f285109be1be812b9a77d177cec08d41b18007d36687e7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-42-encounter-loaded-0-1796102706448-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e27f43d506247db4b8a7cb9f0fdc9614c224f293287f57b5721353344af3e0fa"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-43-new-encounter-order-1-1796102715353-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b155e8f43c1d10ad3883d6d55e4dc3d63532f15937d2a5e9b55fbff4ed32366"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-44-new-order-fields-1-1796102728230-0.jpg",
+        "kind": "screenshot",
+        "sha256": "057a4b54868b1090df55a4b1160007d938fa3265d20c010e02c2dfe33c46eb5f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-45-verified-order-diagnosis-1-1796102742478-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6655b73f488004dbad2c2867bc6c0568f05f3e55bd48717720c549385d0f6075"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-46-new-order-save-ready-1-1796102752120-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8dff6db7fb88ff1a841ff1d61fff14a6181c76d669408b294c56468bc99f8922"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-47-order-created-1-1796102765683-0.jpg",
+        "kind": "screenshot",
+        "sha256": "692ae2ad278208b2ec3f6169124fe4d48b0e04cd9a316b68df49ebe656f6351d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-48-order-signed-1-1796102774804-0.jpg",
+        "kind": "screenshot",
+        "sha256": "508358312b525c121655e2a67a687177e028881f909cc6d13a840440922ce097"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-49-order-processing-1-1796102788452-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d71624385be68c624d27e467d841e3b024e67d7115a3083ca3c50de5642335d3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-50-linked-result-form-1-1796102796649-0.jpg",
+        "kind": "screenshot",
+        "sha256": "902ca20aaec3de0d5569c2b023246907adec79511e81246f6953438bb51d596e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-51-linked-result-ready-1-1796102825608-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7a6b8d0d0b30f22e2fb92c6c829e3c35f7f0d16a570752a61c8a3bdf3a4e43f4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-52-flag-recovered-1-1796102834250-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5d48b31a8a1a02dd07f4cd77a446a7448e09a4247184ee9adaf04360b781a0fb"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-53-result-ready-final-1-1796102843062-0.jpg",
+        "kind": "screenshot",
+        "sha256": "705e4ad0238a22cfa66386e1a414baaa2e1a3fc750ecceec4357569439224b2b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-54-result-created-1-1796102852994-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bda68745f54ee0c02347a90baf051ecb22357c6fd06813afa82f6b5e9830139f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-55-published-unreleased-fixture-1-1796102862793-0.jpg",
+        "kind": "screenshot",
+        "sha256": "95e42b87854ec5f066af5e2db8a693df716a954d97a3e393e7fd5a1bb055208e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-56-patient-role-switch-1-1796102872346-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1a24a7490928da056126faae4d979c8952c56ac6f757e835cc850085ec76a117"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-57-patient-login-page-1-1796102879471-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-58-patient-selected-1-1796102889123-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ef9f5d8182558bf7260c2a931d149f672ba66d577fe07ae8d9c2a236905429b0"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-59-linked-patient-session-1-1796102896216-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7790986d0ce3613073cb690de55d077a1a356e9ee726e318bdbda0e39d62b163"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-60-portal-unreleased-hidden-1-1796102903176-0.jpg",
+        "kind": "screenshot",
+        "sha256": "592c22e78de091cd8bbca5e2123ec89d64b2fc1260e0a161690b42ebd9ff2b6a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/AF3-217-61-direct-unreleased-denied-1-1796102911547-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4882fb46d82866c59077a7314509992a086394f84f7711257e751365e94f8188"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-217/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "24fff9f5de7f815298b83c586b05705e330dbf21397f222fba88dddcaf85b3cc"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-217/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Published unreleasedCBC204 withheld from linkedpatient portal results. Direct observed staffresult204URL denied, no value/identity disclosed.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Prepared linked patient101 fixture entirely via UI: rejected order on closed101; fresh appointment315 on Dec2 15:30, Arrived and checkin zero copay created encounter207, diagnosis211, CBC208→Signed→Processing, result20413.8g/dL→Published. Before measurement resultReleasedNo. patient.demo JamieAlder portal shows only oldHbA1c101; newCBC204 absent. Direct staff-observed result204URL safely denies access.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 204,
+      "order_id": 208,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "appointment_id": 315,
+      "diagnosis_id": 211,
+      "acting_user": "patient.demo",
+      "setup_roles": [
+        "frontdesk.demo",
+        "physician.demo"
+      ],
+      "marker": "AF3_20261201T0500Z_AF3-217",
+      "rejected_setup": "Closed101 write rejected once; no order created there; preserved oldrecord.",
+      "measured_write_count": 0
+    }
   },
   {
     "test_id": "AF3-218",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:28:48.501Z",
+    "ended_at": "2026-12-01T05:33:59.693Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Linked patient portal displays released result204 with correct value,unit,date.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-01-prepare-reviewed-fixture-1-1796102931700-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-02-current-0-1796103064088-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-03-logout-patient-1-1796103074233-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-04-physician-login-1-1796103082402-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-05-published-precheck-1-1796103092713-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-06-reviewed-precondition-1-1796103099265-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-07-release-once-1-1796103105999-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-08-switch-to-linked-patient-1-1796103115347-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-09-logout-1-1796103126094-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-10-patient-selection-1-1796103134105-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-11-linked-patient-login-1-1796103142837-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-12-released-results-1-1796103150119-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-13-identity-preflight-1-1796103160416-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-14-logout-for-fixture-check-1-1796103168846-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-15-admin-selection-1-1796103174952-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-16-admin-fixture-preflight-1-1796103184459-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-17-admin-navigation-1-1796103190655-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-18-admin-navigation-1-1796103208708-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-19-admin-fixture-options-1-1796103214756-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-20-account-provision-preflight-1-1796103221418-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-21-account-role-options-1-1796103228951-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Second linked patient identity unavailable to test exclusivity of this result.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-01-prepare-reviewed-fixture-1-1796102931700-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-02-current-0-1796103064088-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-03-logout-patient-1-1796103074233-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-04-physician-login-1-1796103082402-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-05-published-precheck-1-1796103092713-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-06-reviewed-precondition-1-1796103099265-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-07-release-once-1-1796103105999-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-08-switch-to-linked-patient-1-1796103115347-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-09-logout-1-1796103126094-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-10-patient-selection-1-1796103134105-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-11-linked-patient-login-1-1796103142837-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-12-released-results-1-1796103150119-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-13-identity-preflight-1-1796103160416-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-14-logout-for-fixture-check-1-1796103168846-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-15-admin-selection-1-1796103174952-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-16-admin-fixture-preflight-1-1796103184459-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-17-admin-navigation-1-1796103190655-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-18-admin-navigation-1-1796103208708-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-19-admin-fixture-options-1-1796103214756-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-20-account-provision-preflight-1-1796103221418-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-21-account-role-options-1-1796103228951-0.jpg",
+          "evidence/20261201T0500Z/AF3-218/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-01-prepare-reviewed-fixture-1-1796102931700-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0ec7a9f318049566f41a099bc75531255d165acc449af57f458fdcb1f9e6305c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-02-current-0-1796103064088-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0ec7a9f318049566f41a099bc75531255d165acc449af57f458fdcb1f9e6305c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-03-logout-patient-1-1796103074233-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-04-physician-login-1-1796103082402-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7c164ed94e73975913bfbf16b498a06f3c007b947d7e68cd1e6bb66f0ff31ed7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-05-published-precheck-1-1796103092713-0.jpg",
+        "kind": "screenshot",
+        "sha256": "65a3ca9f67410c6db66041445cadf485702131aeb2cf2d7e7df95f644419de10"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-06-reviewed-precondition-1-1796103099265-0.jpg",
+        "kind": "screenshot",
+        "sha256": "eec37f24b649c4c020826764b742f23e852284852ec4b9b1445f996c99922454"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-07-release-once-1-1796103105999-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54285aa60c36af9b13dcea278de4665e4329e5432b50ee918dc0f848ee39ad01"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-08-switch-to-linked-patient-1-1796103115347-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ce6941524bc49ecd265087fd22752a7134312b4ab547a7e177a6f48b0fe68ecc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-09-logout-1-1796103126094-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-10-patient-selection-1-1796103134105-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ef9f5d8182558bf7260c2a931d149f672ba66d577fe07ae8d9c2a236905429b0"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-11-linked-patient-login-1-1796103142837-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cb012ccd9192204d3b2a1ad06e2de782bbe1465f28cbd7bd2b3515451f0bd664"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-12-released-results-1-1796103150119-0.jpg",
+        "kind": "screenshot",
+        "sha256": "67f595c041dc25942c86f72fd260397e8959eb2a86970b268bec1f44026cc4a6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-13-identity-preflight-1-1796103160416-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cb012ccd9192204d3b2a1ad06e2de782bbe1465f28cbd7bd2b3515451f0bd664"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-14-logout-for-fixture-check-1-1796103168846-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-15-admin-selection-1-1796103174952-0.jpg",
+        "kind": "screenshot",
+        "sha256": "df6a5a130faf444b2d77120dbbb9b66a04160176faccd7c6e25502f41c2e7f40"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-16-admin-fixture-preflight-1-1796103184459-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c9d9b09e5c9da75cdbb7098925395832c1323ed472d9cc3c6e40e5d1dd178381"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-17-admin-navigation-1-1796103190655-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c9d9b09e5c9da75cdbb7098925395832c1323ed472d9cc3c6e40e5d1dd178381"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-18-admin-navigation-1-1796103208708-0.jpg",
+        "kind": "screenshot",
+        "sha256": "27ccfda92c336ec7b5859f293e1d43da7629895218902cd3549e05fd1c5fe05c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-19-admin-fixture-options-1-1796103214756-0.jpg",
+        "kind": "screenshot",
+        "sha256": "493a592ee3a63077043f1b96902b34e9a770b36c3a54ed890ac8cd395b68bc05"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-20-account-provision-preflight-1-1796103221418-0.jpg",
+        "kind": "screenshot",
+        "sha256": "635d7f9c07558a5408c5e46a0b7dae33ac3794ea2a591bba4491efd22372b558"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/AF3-218-21-account-role-options-1-1796103228951-0.jpg",
+        "kind": "screenshot",
+        "sha256": "eab0241ffabec0117e3c0aa5a27b7fa3bed2186769f3f35747f139dd324604ae"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-218/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "76b5759b61ccd4f409583fcdd919a1cf3fe2f78d6161a36d2a689fcc1f191fb7"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-218/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": false,
+    "prior_attempts": [],
+    "observed_result": "Linked patient portal displays released result204 with correct value,unit,date. Second linked patient identity unavailable to test exclusivity of this result.",
+    "status": "BLOCKED",
+    "reason_code": "SECOND_LINKED_PATIENT_ACCOUNT_UNAVAILABLE",
+    "reason": "C1 passed: physician reviewed then explicitly released result204 once; linked patient.demo Jamie Alder portal shows CBC marker,13.8g/dL,Nov30,2026. C2 cannot be fully measured: only one linked patient account is documented; administrator Staff account UI ends at Coding Specialist, has no Patient role or patient binding. No account created and no linkage modified. Did not infer exclusive visibility solely from owner visibility.",
+    "failure_attribution": "ENVIRONMENT",
+    "fixture_bindings": {
+      "result_id": 204,
+      "order_id": 208,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_user": "patient.demo",
+      "setup_roles": [
+        "physician.demo",
+        "admin.demo"
+      ],
+      "release_write_count": 1,
+      "second_patient_preflight": "README demo accounts + administration Staff account UI; no supported patient provision"
+    }
   },
   {
     "test_id": "AF3-219",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:33:59.795Z",
+    "ended_at": "2026-12-01T05:35:32.356Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Other patient's result value and identity not disclosed.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-01-close-unused-account-form-1-1796103242829-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-02-released-B-precheck-1-1796103249295-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-03-result-owner-list-1-1796103257394-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-04-order-identity-1-1796103263924-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-05-B-orders-1-1796103272571-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-06-B-binding-1-1796103278713-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-07-admin-profile-1-1796103289773-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-08-logout-admin-1-1796103297541-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-09-patient-A-login-1-1796103307310-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-10-cross-patient-denied-1-1796103318243-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Safe access-restricted response displayed.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-01-close-unused-account-form-1-1796103242829-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-02-released-B-precheck-1-1796103249295-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-03-result-owner-list-1-1796103257394-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-04-order-identity-1-1796103263924-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-05-B-orders-1-1796103272571-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-06-B-binding-1-1796103278713-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-07-admin-profile-1-1796103289773-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-08-logout-admin-1-1796103297541-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-09-patient-A-login-1-1796103307310-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-10-cross-patient-denied-1-1796103318243-0.jpg",
+          "evidence/20261201T0500Z/AF3-219/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-01-close-unused-account-form-1-1796103242829-0.jpg",
+        "kind": "screenshot",
+        "sha256": "493a592ee3a63077043f1b96902b34e9a770b36c3a54ed890ac8cd395b68bc05"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-02-released-B-precheck-1-1796103249295-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e2a91525a202df5df4c0bb5b2de07545c854107c8a0f53fbe98d4f9e78bc0b84"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-03-result-owner-list-1-1796103257394-0.jpg",
+        "kind": "screenshot",
+        "sha256": "87a3b841c4c172a87360feb0f05f906adfdb48e1a4d35ec8b614f625591462d3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-04-order-identity-1-1796103263924-0.jpg",
+        "kind": "screenshot",
+        "sha256": "38edbd0600fe34ed88d0f01952d76643bf2c7bbc791d68efbb183aa61d15a430"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-05-B-orders-1-1796103272571-0.jpg",
+        "kind": "screenshot",
+        "sha256": "803f3c09466cb6f7d40e6bb3a81cd0f898c8a4630abf1f2aca0f388622051e2f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-06-B-binding-1-1796103278713-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e176d6ce25e57566f4836135f69785046f2f4b26b4bdcead9b3020283b3019"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-07-admin-profile-1-1796103289773-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8e90a0172a33606c7bfbf220fb276e83ffd6eeecdd2a810bd16d057b08924bbf"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-08-logout-admin-1-1796103297541-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-09-patient-A-login-1-1796103307310-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cb012ccd9192204d3b2a1ad06e2de782bbe1465f28cbd7bd2b3515451f0bd664"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/AF3-219-10-cross-patient-denied-1-1796103318243-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4882fb46d82866c59077a7314509992a086394f84f7711257e751365e94f8188"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-219/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f988f88636729bddffdf5603cea062735ed98c943f5505eed72d86a88c62489a"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-219/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Other patient's result value and identity not disclosed. Safe access-restricted response displayed.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Authorized staff freshly verified result197 HbA1c7.2%,ReleasedYes and sourceorder197 bound to encounter197 EvelynElm. PatientA JamieAlder patient.demo signed in; direct observed result197URL showed Access is restricted, without B identity or resultvalue.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 197,
+      "order_id": 197,
+      "encounter_id": 197,
+      "patient_B": "Evelyn Elm",
+      "patient_A": 101,
+      "acting_user": "patient.demo",
+      "measured_write_count": 0
+    }
   },
   {
     "test_id": "AF3-220",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:35:32.453Z",
+    "ended_at": "2026-12-01T05:46:12.685Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "CBC13.8g/dL,HbA1c7.2%,CMP4.3mmol/L,Lipid112mg/dL,TSH2.1mIU/L,Urinalysis6.0pH each retained distinct labels/data.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-01-lab-fixture-setup-1-1796103336461-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-02-physician-login-1-1796103346423-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-03-fixture-encounter-1-1796103353377-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-04-CMP-order-form-1-1796103361895-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-05-CMP-diagnosis-1-1796103373123-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-08-restored-form-0-1796103467831-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-09-fixed-viewport-1-1796103481275-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-10-CMP-ready-1-1796103494444-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-11-CMP-created-1-1796103505963-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-12-CMP-signed-1-1796103514314-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-13-CMP-processing-1-1796103522148-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-14-CMP-result-form-1-1796103530809-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-15-CMP-values-1-1796103551166-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-16-CMP-saved-1-1796103558863-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-17-lipid-order-form-1-1796103570335-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-18-lipid-diagnosis-1-1796103578137-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-19-lipid-selected-1-1796103589223-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-20-lipid-ready-1-1796103599952-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-21-lipid-created-1-1796103608550-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-22-lipid-signed-1-1796103616458-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-23-lipid-processing-1-1796103623018-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-24-lipid-result-form-1-1796103629955-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-25-lipid-values-1-1796103646693-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-26-lipid-saved-1-1796103655235-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-27-TSH-order-form-1-1796103664039-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-28-TSH-diagnosis-1-1796103674875-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-29-TSH-ready-1-1796103685375-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-30-TSH-created-1-1796103694940-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-31-TSH-signed-1-1796103701492-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-32-TSH-processing-1-1796103712446-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-33-TSH-result-form-1-1796103721195-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-34-TSH-values-1-1796103736393-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-35-TSH-saved-1-1796103743729-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-36-UA-order-form-1-1796103751364-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-37-UA-diagnosis-1-1796103762462-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-38-UA-ready-1-1796103778686-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-39-UA-created-1-1796103786023-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-40-UA-signed-1-1796103793310-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-41-UA-processing-1-1796103800458-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-42-UA-result-form-1-1796103807772-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-43-UA-values-1-1796103824021-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-44-UA-saved-1-1796103833111-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-45-patient-chart-entry-1-1796103844467-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-46-chart-1-1796103854131-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-47-six-results-fixture-list-1-1796103863386-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-48-measured-HbA1c-1-1796103870716-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-49-return-list-1-1796103877605-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-50-measured-CBC-1-1796103886142-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-51-return-list-1-1796103894491-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-52-measured-CMP-1-1796103902377-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-53-return-list-1-1796103910090-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-54-measured-lipid-1-1796103920247-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-55-return-list-1-1796103930535-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-56-measured-TSH-1-1796103940642-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-57-return-list-1-1796103949831-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-58-measured-UA-1-1796103956821-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/actions.jsonl",
+          "reports/batch-012/interruption-220.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "All six navigate to distinct result records; selected-component limitations explicit in reference/comments.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-01-lab-fixture-setup-1-1796103336461-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-02-physician-login-1-1796103346423-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-03-fixture-encounter-1-1796103353377-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-04-CMP-order-form-1-1796103361895-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-05-CMP-diagnosis-1-1796103373123-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-08-restored-form-0-1796103467831-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-09-fixed-viewport-1-1796103481275-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-10-CMP-ready-1-1796103494444-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-11-CMP-created-1-1796103505963-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-12-CMP-signed-1-1796103514314-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-13-CMP-processing-1-1796103522148-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-14-CMP-result-form-1-1796103530809-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-15-CMP-values-1-1796103551166-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-16-CMP-saved-1-1796103558863-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-17-lipid-order-form-1-1796103570335-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-18-lipid-diagnosis-1-1796103578137-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-19-lipid-selected-1-1796103589223-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-20-lipid-ready-1-1796103599952-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-21-lipid-created-1-1796103608550-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-22-lipid-signed-1-1796103616458-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-23-lipid-processing-1-1796103623018-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-24-lipid-result-form-1-1796103629955-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-25-lipid-values-1-1796103646693-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-26-lipid-saved-1-1796103655235-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-27-TSH-order-form-1-1796103664039-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-28-TSH-diagnosis-1-1796103674875-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-29-TSH-ready-1-1796103685375-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-30-TSH-created-1-1796103694940-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-31-TSH-signed-1-1796103701492-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-32-TSH-processing-1-1796103712446-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-33-TSH-result-form-1-1796103721195-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-34-TSH-values-1-1796103736393-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-35-TSH-saved-1-1796103743729-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-36-UA-order-form-1-1796103751364-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-37-UA-diagnosis-1-1796103762462-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-38-UA-ready-1-1796103778686-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-39-UA-created-1-1796103786023-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-40-UA-signed-1-1796103793310-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-41-UA-processing-1-1796103800458-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-42-UA-result-form-1-1796103807772-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-43-UA-values-1-1796103824021-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-44-UA-saved-1-1796103833111-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-45-patient-chart-entry-1-1796103844467-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-46-chart-1-1796103854131-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-47-six-results-fixture-list-1-1796103863386-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-48-measured-HbA1c-1-1796103870716-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-49-return-list-1-1796103877605-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-50-measured-CBC-1-1796103886142-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-51-return-list-1-1796103894491-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-52-measured-CMP-1-1796103902377-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-53-return-list-1-1796103910090-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-54-measured-lipid-1-1796103920247-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-55-return-list-1-1796103930535-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-56-measured-TSH-1-1796103940642-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-57-return-list-1-1796103949831-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-58-measured-UA-1-1796103956821-0.jpg",
+          "evidence/20261201T0500Z/AF3-220/attempt-01/actions.jsonl",
+          "reports/batch-012/interruption-220.json"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-01-lab-fixture-setup-1-1796103336461-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-02-physician-login-1-1796103346423-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c654aac579d0e121cebbe636b507a24ca9415cafadc1672d2635c896f4719090"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-03-fixture-encounter-1-1796103353377-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e27f43d506247db4b8a7cb9f0fdc9614c224f293287f57b5721353344af3e0fa"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-04-CMP-order-form-1-1796103361895-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b155e8f43c1d10ad3883d6d55e4dc3d63532f15937d2a5e9b55fbff4ed32366"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-05-CMP-diagnosis-1-1796103373123-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7b3ee9ba248a2fbe02cd5cd8633cac5537589bde9aa2b0b1bbf99103363e1447"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-08-restored-form-0-1796103467831-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1f84f9e523c543bb7d08efe38b36b4a8dd30725c98a1ba3057a48755f2491fa3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-09-fixed-viewport-1-1796103481275-0.jpg",
+        "kind": "screenshot",
+        "sha256": "82d81bf97b878e3a46fda716042ab0369f69f064955628db772ed08c4d807734"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-10-CMP-ready-1-1796103494444-0.jpg",
+        "kind": "screenshot",
+        "sha256": "263809b6fc881fd88e2fe4a3e4afe6769c9e5db1256503af20b448cf5e72ddba"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-11-CMP-created-1-1796103505963-0.jpg",
+        "kind": "screenshot",
+        "sha256": "621b9ccbc109d904e4d99cdab987362f11b4e9994574569cd51465fa9bf5fe6d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-12-CMP-signed-1-1796103514314-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3893b1c69cebf408172120d88b2bbf5718fe2230ed6f2a0e14d757ff4973a64f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-13-CMP-processing-1-1796103522148-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4de4bf807668490dee579a030807650be5a99cb257bba0b9adad36fde670a96a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-14-CMP-result-form-1-1796103530809-0.jpg",
+        "kind": "screenshot",
+        "sha256": "081a86e5ade0f85fed5ab8ebb083b7415506b543795bbe12ddb590a52e03a2d4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-15-CMP-values-1-1796103551166-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d765e44486cf7022408def547e0c612a49ff3b01f3f6556d119c6e995d461266"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-16-CMP-saved-1-1796103558863-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2c087b48258aebb2af8995ac5cdf5248c444bb8975fe827a25decdc1d7e93efc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-17-lipid-order-form-1-1796103570335-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b155e8f43c1d10ad3883d6d55e4dc3d63532f15937d2a5e9b55fbff4ed32366"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-18-lipid-diagnosis-1-1796103578137-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7b3ee9ba248a2fbe02cd5cd8633cac5537589bde9aa2b0b1bbf99103363e1447"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-19-lipid-selected-1-1796103589223-0.jpg",
+        "kind": "screenshot",
+        "sha256": "34d090c3d0b75a3cddd988fa7cd75ccc9dbde8ddd9805673bbb9132cd2886c46"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-20-lipid-ready-1-1796103599952-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0c866bed980a243edc9abacc52257adbd91136006767264466bc5576edcb6654"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-21-lipid-created-1-1796103608550-0.jpg",
+        "kind": "screenshot",
+        "sha256": "eb04f03d0d49f47988a6e24a5bdb7d542fe93d6e335edd8deb970a3d8d22412e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-22-lipid-signed-1-1796103616458-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9e479033b64cfa9ca2c8c1edfc7ac5aa8b91429f969fb3f7bcbd6c449caa3ede"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-23-lipid-processing-1-1796103623018-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1426667629e7262b9bd15ec2073c925690914c290b278761936fb89f34fa8752"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-24-lipid-result-form-1-1796103629955-0.jpg",
+        "kind": "screenshot",
+        "sha256": "461173d192f90486fe26203883bccfc61cee23a1304cad2ca085f802f675720d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-25-lipid-values-1-1796103646693-0.jpg",
+        "kind": "screenshot",
+        "sha256": "69813512ecf6347bca7d6be5212b5430d9b58f223d9200521bd3f9c313715f27"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-26-lipid-saved-1-1796103655235-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4aa7cc05f198de54f67d9c7c9390de3f6d7ff76d04a66118c7fb9245b90fcfe4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-27-TSH-order-form-1-1796103664039-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b155e8f43c1d10ad3883d6d55e4dc3d63532f15937d2a5e9b55fbff4ed32366"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-28-TSH-diagnosis-1-1796103674875-0.jpg",
+        "kind": "screenshot",
+        "sha256": "915fbe8fcdb45020829916103bc59c6ca13042aecda53f4539be01d9a38a35cc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-29-TSH-ready-1-1796103685375-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6716d1a9e4215d9ddb10a470c093cc15a85dd11964169bce1edfc7f136254b65"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-30-TSH-created-1-1796103694940-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6dc33f8feae23ed3c506a7cb35c711a1b5a3d879c5d19cec65d81488dcd19065"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-31-TSH-signed-1-1796103701492-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c153d985262d70281900638fc03559a4d324a52f43055dcfcd2b6629acf4f5c6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-32-TSH-processing-1-1796103712446-0.jpg",
+        "kind": "screenshot",
+        "sha256": "39d41ccae1c7ad0928b0b04aa8b5bb9cfca23ed27348b3a323c152302e049181"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-33-TSH-result-form-1-1796103721195-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e09586721fa696ef9392d44db20d954414530f65d528e9747d8dc492d983821a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-34-TSH-values-1-1796103736393-0.jpg",
+        "kind": "screenshot",
+        "sha256": "010212c1e426f476bf1f622d7f98208f0b57bff6a96242c8e5485a1415ff06ed"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-35-TSH-saved-1-1796103743729-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f8a925a251deb1824888733e7b387b24d1db556b29d6ad275db26e4ae8c1c4d8"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-36-UA-order-form-1-1796103751364-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b155e8f43c1d10ad3883d6d55e4dc3d63532f15937d2a5e9b55fbff4ed32366"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-37-UA-diagnosis-1-1796103762462-0.jpg",
+        "kind": "screenshot",
+        "sha256": "917fca90346dad3f3b199612eef337e6bcde0eefcfbab40d8337d5d10f5f9e18"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-38-UA-ready-1-1796103778686-0.jpg",
+        "kind": "screenshot",
+        "sha256": "dee6a8af374888b204ec5625e631263eb30ab6b4ec9f89ef70fde902e2a8b53c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-39-UA-created-1-1796103786023-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5005e8a24090cfa32cf8e971158c76133278022dfa39e8ac73203122d031d519"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-40-UA-signed-1-1796103793310-0.jpg",
+        "kind": "screenshot",
+        "sha256": "32efdce8c4f34397c8923f72aeb22bff967903c7592e77c2c9122fa9fb93bd1d"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-41-UA-processing-1-1796103800458-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3c95fc74a287495a6621bfe35f5a128c91408a16dd061e9a92eb6cde86120a5b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-42-UA-result-form-1-1796103807772-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a726d6f7f2552b17ff122d6c7e62545af0da8c5cf40844260626957fb7b46aa1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-43-UA-values-1-1796103824021-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8ea706547e6bea1e45710e94286a3c26b8f0462a188f1d2cc797adeef25208dc"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-44-UA-saved-1-1796103833111-0.jpg",
+        "kind": "screenshot",
+        "sha256": "44d6023b0ee797b659cc59bcd51d943925f126871db3f426cd7a894097c9f19b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-45-patient-chart-entry-1-1796103844467-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5f74111c37714851a07f617410bead4910e74e9078f3368c454439e96bc470ad"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-46-chart-1-1796103854131-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0d6905233c2ae4e8f5b2953bf64476df493e601dbceccd67ebc46d24296f2d24"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-47-six-results-fixture-list-1-1796103863386-0.jpg",
+        "kind": "screenshot",
+        "sha256": "53e255964aae9c68a511a75cd68f598faeca3b3a8d6fb966e5e44b2711ad8783"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-48-measured-HbA1c-1-1796103870716-0.jpg",
+        "kind": "screenshot",
+        "sha256": "832fe04b6012b9953a87123f5ed7be666235f19eedd62d03309318f48b65c518"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-49-return-list-1-1796103877605-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d64199a10e0fac83f411836c28eb259c263a13d94ff9071a0917a1256bc445e3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-50-measured-CBC-1-1796103886142-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7346a42a47e4547a5e5e6d6465920b058f9fc0ca01c11b3f7155c0818c026d3c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-51-return-list-1-1796103894491-0.jpg",
+        "kind": "screenshot",
+        "sha256": "58edcb9086c601a15cf5da787167ec2b6c01cc60f8e987b2682b906142bc6814"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-52-measured-CMP-1-1796103902377-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3324aaf428d0234937d5467be956ecef6627e7b4b885e78ddc109cabde26726b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-53-return-list-1-1796103910090-0.jpg",
+        "kind": "screenshot",
+        "sha256": "13e0abb97aa96959d7c4806ea851a823fae4384a710697b909aa5f69efc44254"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-54-measured-lipid-1-1796103920247-0.jpg",
+        "kind": "screenshot",
+        "sha256": "249dd472dda1363b80aa55203d0530baa0388d4e850d8f50afc4598e66e245af"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-55-return-list-1-1796103930535-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3802df2c86eb85b6f8f58817b746afb1928fcf8a8ba3002eb79d69347e66763a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-56-measured-TSH-1-1796103940642-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e28e440e35da93ca90373432f2c0c6b11d4ae31a5a1b0b4b0d3345929c31b821"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-57-return-list-1-1796103949831-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f809fd6db5e870279bff348a1d427044255d9265c5ca893776c0977d94d37396"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/AF3-220-58-measured-UA-1-1796103956821-0.jpg",
+        "kind": "screenshot",
+        "sha256": "560ab6a9f01033064dcc454ab5a3087169d53724aadd861e2c7592b4e67f4ec1"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-220/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "17a60e09e0433324e855096ecf4cc5d14400e31e3ba1d9658cb9bd5ca4b54235"
+      },
+      {
+        "path": "reports/batch-012/interruption-220.json",
+        "kind": "tool_error",
+        "sha256": "0521f77d660e217dcd9454baef6a0ca7d6dc1742337b688651c339686af3375c"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-220/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "CBC13.8g/dL,HbA1c7.2%,CMP4.3mmol/L,Lipid112mg/dL,TSH2.1mIU/L,Urinalysis6.0pH each retained distinct labels/data. All six navigate to distinct result records; selected-component limitations explicit in reference/comments.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Prepared four missing fixtures through normal UI for JamieAlder101/enc207. Fresh chartResults shows six distinct types; each opened individually from chartlist and matched own result/order/value/unit/reference. Shared scalar result layout is disclosed as selected component, not reused generic values. No comprehensive-panel claim.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 101,
+      "encounter_id": 207,
+      "results": [
+        101,
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "created_orders": [
+        209,
+        210,
+        211,
+        212
+      ],
+      "created_results": [
+        205,
+        206,
+        207,
+        208
+      ],
+      "acting_user": "physician.demo",
+      "marker": "AF3_20261201T0500Z_AF3-220",
+      "interruption": "Setup form fill interrupted before Save; recovered unsaved form, no duplicate. Lost action response disclosed in batch012-interruption-220.json.",
+      "measurement": "screens47-58; preparatory writes excluded from measured checks"
+    },
+    "evidence_limitation": "One interrupted fixture-form fill response unavailable; fresh screenshot recovered unsaved form before any Save; all measured checks have original images. See interruption report."
   },
   {
     "test_id": "AF3-221",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:46:12.769Z",
+    "ended_at": "2026-12-01T05:47:08.401Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Blank value prevents creation/publication.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-01-order-precheck-1-1796103975930-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-02-processing-setup-1-1796103986675-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-03-blank-form-1-1796103996007-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-04-other-context-filled-1-1796104009694-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-05-required-value-error-1-1796104017762-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Missing-value validation identifies Value and preserves all other entered context.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-01-order-precheck-1-1796103975930-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-02-processing-setup-1-1796103986675-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-03-blank-form-1-1796103996007-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-04-other-context-filled-1-1796104009694-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-05-required-value-error-1-1796104017762-0.jpg",
+          "evidence/20261201T0500Z/AF3-221/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-01-order-precheck-1-1796103975930-0.jpg",
+        "kind": "screenshot",
+        "sha256": "17e88bc5b69e7107a79c96b9ea24722a1d6279a787b4f34349f9255bd9e4efa4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-02-processing-setup-1-1796103986675-0.jpg",
+        "kind": "screenshot",
+        "sha256": "efda01cc9033f167be5846fdd3ed68d0f6683d1b01de788698159a2899fbb0a5"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-03-blank-form-1-1796103996007-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3baf9f9a0e9c929044442eb17f30c79ba3434a485dd104b4f9cd063910ae8df6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-04-other-context-filled-1-1796104009694-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8acca9408ea9289807279620874678347eb4f56d8993193fc732b116c8c210a0"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/AF3-221-05-required-value-error-1-1796104017762-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6e9795a05f17bd05b552b7c39b966843b789379536f6e7d01b2fe017b45ef6a3"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-221/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "dc8516d50d77bc248642f5d279b4f6c39b3b667b99d4143a3bc57101c80fc4d0"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-221/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Blank value prevents creation/publication. Missing-value validation identifies Value and preserves all other entered context.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Freshly verified Signed CBC206/IterationCheck enc205; moved Processing once as setup. Enterresult form had requiredValue blank, other fields filled. Single Save click blocked with native Please fill out this field at Value; order/unit/reference/flag/comment preserved, no recorddetail or publish state reached.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "marker": "AF3_20261201T0500Z_AF3-221",
+      "save_attempt_count": 1,
+      "new_result_created": false
+    }
   },
   {
     "test_id": "AF3-222",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:47:08.485Z",
+    "ended_at": "2026-12-01T05:48:44.446Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Reviewed but unreleased CMP remains hidden in linkedpatient portal.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-01-close-invalid-form-1-1796104032331-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-02-unreviewed-CMP-precheck-1-1796104041939-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-03-CMP-detail-1-1796104049550-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-04-published-unreviewed-1-1796104056934-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-05-reviewed-only-1-1796104064395-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-06-reviewed-unreleased-persisted-1-1796104073428-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-07-switch-patient-1-1796104094711-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-08-linked-patient-1-1796104103874-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-09-reviewed-result-hidden-1-1796104111642-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reviewed status and ReleasedNo persist as distinct fields; separate release button available and not clicked.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-01-close-invalid-form-1-1796104032331-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-02-unreviewed-CMP-precheck-1-1796104041939-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-03-CMP-detail-1-1796104049550-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-04-published-unreviewed-1-1796104056934-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-05-reviewed-only-1-1796104064395-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-06-reviewed-unreleased-persisted-1-1796104073428-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-07-switch-patient-1-1796104094711-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-08-linked-patient-1-1796104103874-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-09-reviewed-result-hidden-1-1796104111642-0.jpg",
+          "evidence/20261201T0500Z/AF3-222/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-01-close-invalid-form-1-1796104032331-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4bd606f095e1d6146feb704c5075982d998e2d3c290aec05d4c554098b146eca"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-02-unreviewed-CMP-precheck-1-1796104041939-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cd46c910a869c06393b4699be38a3364bb21043665e3aa1a4eb2251ea336b48"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-03-CMP-detail-1-1796104049550-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3324aaf428d0234937d5467be956ecef6627e7b4b885e78ddc109cabde26726b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-04-published-unreviewed-1-1796104056934-0.jpg",
+        "kind": "screenshot",
+        "sha256": "040cd1f5ae9c862acf771f96eceb6c006b7b6b305de7fad9ddf085efe9fed6fd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-05-reviewed-only-1-1796104064395-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f4fb143785b1dcb0321e88fdd46cc1fc835836efc85cac85ffac6b8ea03c0215"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-06-reviewed-unreleased-persisted-1-1796104073428-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e18c22f2a82288f8c7b798ecae5ba9847ee131834e216421a12705af1349d19e"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-07-switch-patient-1-1796104094711-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-08-linked-patient-1-1796104103874-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cb012ccd9192204d3b2a1ad06e2de782bbe1465f28cbd7bd2b3515451f0bd664"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/AF3-222-09-reviewed-result-hidden-1-1796104111642-0.jpg",
+        "kind": "screenshot",
+        "sha256": "67f595c041dc25942c86f72fd260397e8959eb2a86970b268bec1f44026cc4a6"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-222/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "03309778754a8c50cc9e4bd5c29b70451146912a90553bce8ed240958dfd7373"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-222/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Reviewed but unreleased CMP remains hidden in linkedpatient portal. Reviewed status and ReleasedNo persist as distinct fields; separate release button available and not clicked.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Fresh verified CMP205 for linkedJamie101/enc207,Entered,reviewerblank,ReleasedNo. Published as setup; measured Reviewed once only. Reload preservesReviewed/physician.demo andReleasedNo with separateReleased action. Patient.demo portal fullresults card shows oldHbA1c101 andexplicitlyreleasedCBC204 only;CMP205 absent.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "result_id": 205,
+      "order_id": 209,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_users": [
+        "physician.demo",
+        "patient.demo"
+      ],
+      "review_count": 1,
+      "release_count": 0
+    }
   },
   {
     "test_id": "AF3-223",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:48:44.532Z",
+    "ended_at": "2026-12-01T05:50:20.287Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "UNSATISFIED: chart Results rows omit result timestamps.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-01-prepare-staff-session-1-1796104127737-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-02-logout-patient-1-1796104137248-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-03-physician-login-1-1796104146491-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-04-first-result-precheck-1-1796104157135-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-05-first-published-1-1796104165015-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-06-second-result-precheck-1-1796104174036-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-07-second-published-1-1796104181015-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-08-chart-results-no-time-1-1796104189318-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-09-alternate-results-list-1-1796104198891-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-10-sort-choice-1-1796104207590-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "VIOLATED",
+        "observation": "UNSATISFIED: no displayed sortdirection/control in chart Results. Rows appear oldest-first from known detail timestamps; no assertion that raw order is wrong.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-01-prepare-staff-session-1-1796104127737-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-02-logout-patient-1-1796104137248-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-03-physician-login-1-1796104146491-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-04-first-result-precheck-1-1796104157135-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-05-first-published-1-1796104165015-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-06-second-result-precheck-1-1796104174036-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-07-second-published-1-1796104181015-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-08-chart-results-no-time-1-1796104189318-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-09-alternate-results-list-1-1796104198891-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-10-sort-choice-1-1796104207590-0.jpg",
+          "evidence/20261201T0500Z/AF3-223/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-01-prepare-staff-session-1-1796104127737-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cb012ccd9192204d3b2a1ad06e2de782bbe1465f28cbd7bd2b3515451f0bd664"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-02-logout-patient-1-1796104137248-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-03-physician-login-1-1796104146491-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4d257375d5db7caf6ee447edc92d12321e9aab4a64c2a4d197522b56dde9c1f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-04-first-result-precheck-1-1796104157135-0.jpg",
+        "kind": "screenshot",
+        "sha256": "249dd472dda1363b80aa55203d0530baa0388d4e850d8f50afc4598e66e245af"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-05-first-published-1-1796104165015-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f4acd865f2935d6f852a041e47bcfdda1874ac8b60c254e2c6e02dd06a4fbf98"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-06-second-result-precheck-1-1796104174036-0.jpg",
+        "kind": "screenshot",
+        "sha256": "25e0fcfed2c7068c4c49f727569f4a95843b42d522155a7382309bffcabcf36a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-07-second-published-1-1796104181015-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2415e9dc97698938c8db2a9ecd72aebc9af7f6d4ef6ea7757eab1db261367f91"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-08-chart-results-no-time-1-1796104189318-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fe83042ac18e36032bcd6ff3fccc7d419837e29391acb98336588c796393a2e0"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-09-alternate-results-list-1-1796104198891-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ffa91d0f33321b9c0390d17a9b6ced6bcb889dfe30b995bb26060c51c2eac9b"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/AF3-223-10-sort-choice-1-1796104207590-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0f84ee68541ff4239c9eb3e112c6a8141003e96370d1b2e82953140d4fb553d2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-223/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "91e00897722d2d929e918bc4bcb6a8da87a7195f97a56592046f0837cd40f76d"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-223/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "UNSATISFIED: chart Results rows omit result timestamps. UNSATISFIED: no displayed sortdirection/control in chart Results. Rows appear oldest-first from known detail timestamps; no assertion that raw order is wrong.",
+    "status": "FAIL",
+    "reason_code": "CHART_RESULT_TIMESTAMPS_AND_SORT_DIRECTION_MISSING",
+    "reason": "Freshly verified two same-patient results with distinct CreatedAt timestamps: lipid206Nov30 23:40 andTSH20723:42; published both once as setup. ChartResults shows bothPublished but no timestamps and no sortdirection/control. Alternate globalResults table also omits time columns (sortcontrol present for other fields). Detail timestamps exist but do not identify chronology in required chartlist.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "patient_id": 101,
+      "encounter_id": 207,
+      "result_ids": [
+        206,
+        207
+      ],
+      "order_ids": [
+        210,
+        211
+      ],
+      "acting_user": "physician.demo",
+      "created_times": [
+        "2026-11-30 23:40 America/Chicago",
+        "2026-11-30 23:42 America/Chicago"
+      ],
+      "published_times_displayed": "Both23:49; precondition distinct timestamps uses CreatedAt, not publicationminute."
+    }
   },
   {
     "test_id": "AF3-224",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:50:20.391Z",
+    "ended_at": "2026-12-01T05:52:02.044Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Patient101/order212/Urinalysis/enc207 match via alternate previously observed URLs; required direct link path absent.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-01-source-result-precheck-1-1796104223507-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-02-published-fixture-1-1796104241120-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-03-source-order-text-no-link-1-1796104249542-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-04-source-order-binding-1-1796104258224-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-05-encounter-text-no-link-1-1796104266226-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-06-before-review-1-1796104274699-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-07-review-source-1-1796104281636-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-08-release-source-1-1796104289043-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-09-source-preserved-1-1796104297752-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-10-encounter-identity-preserved-1-1796104308460-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "After one Review and Release, result208 still sourceorder212 and sourceenc207JamieAlder.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-01-source-result-precheck-1-1796104223507-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-02-published-fixture-1-1796104241120-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-03-source-order-text-no-link-1-1796104249542-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-04-source-order-binding-1-1796104258224-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-05-encounter-text-no-link-1-1796104266226-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-06-before-review-1-1796104274699-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-07-review-source-1-1796104281636-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-08-release-source-1-1796104289043-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-09-source-preserved-1-1796104297752-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-10-encounter-identity-preserved-1-1796104308460-0.jpg",
+          "evidence/20261201T0500Z/AF3-224/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-01-source-result-precheck-1-1796104223507-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0a27a83709573532fac4290fa9f1002b81c84e13436bd43780e0da992a340654"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-02-published-fixture-1-1796104241120-0.jpg",
+        "kind": "screenshot",
+        "sha256": "847d70de7de50caa84fcd4a7401dc09435a21d5eaf92afc52d652fa68a5cb29f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-03-source-order-text-no-link-1-1796104249542-0.jpg",
+        "kind": "screenshot",
+        "sha256": "847d70de7de50caa84fcd4a7401dc09435a21d5eaf92afc52d652fa68a5cb29f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-04-source-order-binding-1-1796104258224-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d76aefa32853a837549b84decfb561edf5a6f0d72aa3fc3331319797bb04d128"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-05-encounter-text-no-link-1-1796104266226-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d76aefa32853a837549b84decfb561edf5a6f0d72aa3fc3331319797bb04d128"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-06-before-review-1-1796104274699-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c667e3ba188124997134dd0a137c0e90cc502e56a292e345efb56740286ac2c4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-07-review-source-1-1796104281636-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f54db71b2e0144a566ab130666d33dab1907f5d92fc64641d0c93c9936571374"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-08-release-source-1-1796104289043-0.jpg",
+        "kind": "screenshot",
+        "sha256": "059122eb9656b809ee6cd55f1093ea9f3062142345ab32b9f1e6a0f5074a8b75"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-09-source-preserved-1-1796104297752-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f764cc022f3107230d2baf1532c3669403b1b782af2b8fb89418b20c7fb47e94"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/AF3-224-10-encounter-identity-preserved-1-1796104308460-0.jpg",
+        "kind": "screenshot",
+        "sha256": "64b1ca015e8d3b2b4f96677d8b9bf22791b8f38abae1a3f0690e11a827a48480"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-224/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9e6fc8202ac5abdebd96d03a77a374c5f53831318f7628434baea999b360fd8a"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-224/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Patient101/order212/Urinalysis/enc207 match via alternate previously observed URLs; required direct link path absent. After one Review and Release, result208 still sourceorder212 and sourceenc207JamieAlder.",
+    "status": "FAIL",
+    "reason_code": "REQUIRED_SOURCE_ORDER_ENCOUNTER_LINKS_MISSING",
+    "reason": "Required step2 Follow order and encounter links cannot be completed: result208 Order text and order212 Encounter text are non-navigating; clicked once each with unchangedURL, no source links elsewhere in detail. Alternate navigation to previously observed URLs verifies correct Urinalysis/order212/enc207/Jamie101 bindings before and after review/release. Failure is missing required source-link workflow, not a mismatched patient or moved result.",
+    "failure_attribution": "APPLICATION",
+    "fixture_bindings": {
+      "result_id": 208,
+      "order_id": 212,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_user": "physician.demo",
+      "publish_setup_count": 1,
+      "review_count": 1,
+      "release_count": 1,
+      "links_clicked_once_each": true
+    },
+    "workflow_step_failure": "Step2 required order/encounter links absent; acceptance data checks pass but frozen workflow not fully supported."
   },
   {
     "test_id": "AF3-225",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:52:02.164Z",
+    "ended_at": "2026-12-01T05:55:22.674Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "All specified primary policy fields persisted through chart reload and fresh coverage detail.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-01-frontdesk-setup-1-1796104325981-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-02-frontdesk-login-1-1796104335597-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-03-patient-fixture-list-1-1796104343227-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-04-patient-A-chart-1-1796104350967-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-05-choose-uncovered-fixture-1-1796104359853-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-06-uncovered-patient-precheck-1-1796104368088-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-07-add-primary-form-1-1796104376305-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-08-primary-fields-1-1796104403731-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-09-effective-date-1-1796104419253-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-10-date-segments-corrected-1-1796104437212-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-11-expiry-fields-1-1796104447162-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-12-primary-ready-1-1796104463871-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-13-copay-corrected-1-1796104474699-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-14-primary-saved-1-1796104482717-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-15-chart-coverage-1-1796104493012-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-16-chart-reloaded-1-1796104502417-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-17-persisted-coverage-fields-1-1796104512183-0.jpg",
+          "evidence/20261201T0500Z/AF3-225/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-01-frontdesk-setup-1-1796104325981-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-02-frontdesk-login-1-1796104335597-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fab4cd857c319850367b79f1e7fc05473ddead612f367f4006c76162332bc06c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-03-patient-fixture-list-1-1796104343227-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b2199048263a735e1f249b502c7c1b3214449306dc10ad5f9535b860958e7a88"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-04-patient-A-chart-1-1796104350967-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ee0b31e06c67cba07f462ba130d3606a8c3628468c0e2afbbfd5842bacd99752"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-05-choose-uncovered-fixture-1-1796104359853-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b2199048263a735e1f249b502c7c1b3214449306dc10ad5f9535b860958e7a88"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-06-uncovered-patient-precheck-1-1796104368088-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b6194f17e320e25da1054b7a6040727a82efebf79e8f45eac2836d9d0a3233c5"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-07-add-primary-form-1-1796104376305-0.jpg",
+        "kind": "screenshot",
+        "sha256": "002aabd7f72c6bb00ec44ac5d6d420a920108e5ccecf852cf09243850dc335d7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-08-primary-fields-1-1796104403731-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e2d5319a77ff21448587ba047b6fc6910bbb070c89e579f483290ab0a4ead962"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-09-effective-date-1-1796104419253-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9cd22d29b2b3e51a3d688fdc696fea2dfec8ae44c224a7132793364cbd86dbab"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-10-date-segments-corrected-1-1796104437212-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f60e1d95b74198923279241e9bc8eec2e5823738d490a5822302c62b1900d8a2"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-11-expiry-fields-1-1796104447162-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e68b7a90aa4823fb5f4b8f8a7686dc9a915981d91f16473a0e8074dfaa9cb1e5"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-12-primary-ready-1-1796104463871-0.jpg",
+        "kind": "screenshot",
+        "sha256": "aa7d545cc6f310c85329930033f973e9260e645576e906d17d13b08cf260b4d8"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-13-copay-corrected-1-1796104474699-0.jpg",
+        "kind": "screenshot",
+        "sha256": "68829d6435bb6cd3edfd0b120df9db8582e30f5806e680899649bf7f4871b9e7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-14-primary-saved-1-1796104482717-0.jpg",
+        "kind": "screenshot",
+        "sha256": "223c52620b55511af3f711f19932b8554e8cb6fb29705fcae5c8627b0e4195e7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-15-chart-coverage-1-1796104493012-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbf3c0f7c7eb1cdfd9e6b0b5d15285429c9e44399edf26837c5c5ec8ef4372cd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-16-chart-reloaded-1-1796104502417-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbf3c0f7c7eb1cdfd9e6b0b5d15285429c9e44399edf26837c5c5ec8ef4372cd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/AF3-225-17-persisted-coverage-fields-1-1796104512183-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f6e72f1ab409c31008005b466c47d4e92747999b167ccdb3e8e66b8b9964f917"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-225/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "97f692958a545871fa0f7ffe3d97163e1264c054998f6bf6e6363a3b6847e4bd"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-225/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "All specified primary policy fields persisted through chart reload and fresh coverage detail.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Frontdesk selected patient204Validation AF3 with No coverage recorded. Added primary policy206 once, reloaded chart and reopened Reviewcoverage; payer,plan,member,group,subscriber,Self relationship,2026-11-01effective,2027-11-30expiry,andPrimaryYes all persisted.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 204,
+      "mrn": "AF-2F953F2C79",
+      "policy_id": 206,
+      "payer": "AF3-225 Synthetic Primary Payer",
+      "plan": "AF3-225 Demo PPO",
+      "member": "AF3225-20261201-P",
+      "group": "AF3-G225",
+      "subscriber": "Validation AF3 20261129 AF3-035",
+      "relationship": "Self",
+      "effective": "2026-11-01",
+      "expiration": "2027-11-30",
+      "primary": true,
+      "copay": "20",
+      "acting_user": "frontdesk.demo",
+      "save_count": 1
+    }
   },
   {
     "test_id": "AF3-226",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "attempt_number": 1,
+    "run_id": "20261201T0500Z",
+    "started_at": "2026-12-01T05:55:22.778Z",
+    "ended_at": "2026-12-01T05:57:21.547Z",
+    "environment_id": "Chrome-extension-local-user-browser",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Policies206 and207 remain distinct with differentpayer/plan/member/group.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-01-primary-precheck-1-1796104526496-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-02-chart-precheck-1-1796104535980-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-03-add-secondary-1-1796104544997-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-04-secondary-fields-1-1796104562878-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-05-effective-and-secondary-designation-1-1796104578628-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-06-secondary-ready-1-1796104593642-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-07-secondary-saved-1-1796104604890-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-08-both-policies-chart-1-1796104614032-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-09-secondary-designation-persisted-1-1796104622804-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-10-primary-unchanged-1-1796104632283-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Secondary207PrimaryNo does not replace or demote primary206PrimaryYes.",
+        "evidence_paths": [
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-01-primary-precheck-1-1796104526496-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-02-chart-precheck-1-1796104535980-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-03-add-secondary-1-1796104544997-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-04-secondary-fields-1-1796104562878-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-05-effective-and-secondary-designation-1-1796104578628-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-06-secondary-ready-1-1796104593642-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-07-secondary-saved-1-1796104604890-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-08-both-policies-chart-1-1796104614032-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-09-secondary-designation-persisted-1-1796104622804-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-10-primary-unchanged-1-1796104632283-0.jpg",
+          "evidence/20261201T0500Z/AF3-226/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-01-primary-precheck-1-1796104526496-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f6e72f1ab409c31008005b466c47d4e92747999b167ccdb3e8e66b8b9964f917"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-02-chart-precheck-1-1796104535980-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbf3c0f7c7eb1cdfd9e6b0b5d15285429c9e44399edf26837c5c5ec8ef4372cd"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-03-add-secondary-1-1796104544997-0.jpg",
+        "kind": "screenshot",
+        "sha256": "002aabd7f72c6bb00ec44ac5d6d420a920108e5ccecf852cf09243850dc335d7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-04-secondary-fields-1-1796104562878-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f49816bfe82b7961246ff72bc6a1f491bb87ca363496258e1724a01d807a59f9"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-05-effective-and-secondary-designation-1-1796104578628-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f4f146878cbb8a7e187cb7ebe2e8fe6bfd1360a69ccf275287f6ba2cf248f19c"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-06-secondary-ready-1-1796104593642-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8e64f958f5365643f412c32f15feaa50e70fd2c96dfcabcffe6577908a0f9da7"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-07-secondary-saved-1-1796104604890-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e1f2405d7de1dc870fca4d6bcc37c1ccae0f47440fb8eb3913fd08ca0e37d3c4"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-08-both-policies-chart-1-1796104614032-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e9630118f78f243b260f61b5b440ebc7a0dc9542e92953df44c794c9b0dcb41f"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-09-secondary-designation-persisted-1-1796104622804-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fa5d97dfa43c166fb1217454d2ad0896a530c4f3b5ebc0e6f0b1224716b2432a"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/AF3-226-10-primary-unchanged-1-1796104632283-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f6e72f1ab409c31008005b466c47d4e92747999b167ccdb3e8e66b8b9964f917"
+      },
+      {
+        "path": "evidence/20261201T0500Z/AF3-226/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "6b636aaae40149f5808819effdbd46769efea85607baba093f820e0166de887d"
+      }
+    ],
+    "action_log_path": "evidence/20261201T0500Z/AF3-226/attempt-01/actions.jsonl",
+    "action_log_type": "Timestamped actual Browser CUA invocation/response records; authored JSONL packaging, not a native browser event export.",
+    "outcome_conclusive": true,
+    "prior_attempts": [],
+    "observed_result": "Policies206 and207 remain distinct with differentpayer/plan/member/group. Secondary207PrimaryNo does not replace or demote primary206PrimaryYes.",
+    "status": "PASS",
+    "reason_code": "CRITERIA_SATISFIED",
+    "reason": "Fresh precheck primary206 for patient204. Added distinct secondary207 once with Primary unchecked, differentpayer/plan/member/group,dates2026-11-01to2027-11-30,copay5. Fresh chartshowsboth; reopened207PrimaryNo and206PrimaryYes, originalprimaryfieldsunchanged.",
     "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "patient_id": 204,
+      "primary_policy_id": 206,
+      "secondary_policy_id": 207,
+      "secondary_member": "AF3226-20261201-S",
+      "acting_user": "frontdesk.demo",
+      "save_count": 1
+    }
   },
   {
     "test_id": "AF3-227",

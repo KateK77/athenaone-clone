@@ -1985,5 +1985,254 @@
       "successful_writes": 0,
       "marker": "AF3_20261201T0415Z_AF3-206 synthetic CBC"
     }
+  },
+  "batch_012_completed": {
+    "AF3-207": {
+      "order_id": 203,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "preflight_only": true,
+      "write_count": 0
+    },
+    "AF3-208": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "comparison_patient_id": 206,
+      "comparison_orders": [
+        202,
+        203,
+        204
+      ],
+      "acting_user": "physician.demo",
+      "setup_writes": [
+        "Create CBC Laboratory Routine Draft206",
+        "Sign206 once"
+      ],
+      "marker": "AF3_20261201T0500Z_AF3-208"
+    },
+    "AF3-209": {
+      "order_id": 206,
+      "task_id": 237,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "reuse_verified": true,
+      "write_count": 0
+    },
+    "AF3-210": {
+      "order_id": 206,
+      "task_id": 237,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "reuse_verified": true,
+      "write_count": 0
+    },
+    "AF3-211": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "nurse.demo",
+      "preflight_only": true,
+      "write_count": 0
+    },
+    "AF3-212": {
+      "order_id": 207,
+      "result_id": 203,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "reference_fixture_result_id": 197,
+      "acting_user": "physician.demo",
+      "setup_writes": [
+        "Create207",
+        "Signed207",
+        "Processing207"
+      ],
+      "result_create_count": 1,
+      "marker": "AF3_20261201T0500Z_AF3-212",
+      "notes": "Specimen-collected prerequisite belongs to211 only;212 requires Processing, verified."
+    },
+    "AF3-213": {
+      "result_id": 203,
+      "order_id": 207,
+      "reference_fixture_result_id": 197,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1,
+      "marker": "AF3-213 High flag preservation check."
+    },
+    "AF3-214": {
+      "result_id": 203,
+      "order_id": 207,
+      "task_id": 239,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1
+    },
+    "AF3-215": {
+      "result_id": 203,
+      "order_id": 207,
+      "task_id": 239,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1
+    },
+    "AF3-216": {
+      "result_id": 189,
+      "order_id": 189,
+      "acting_user": "physician.demo",
+      "reuse_verified": true,
+      "write_count": 1,
+      "marker": "AF3_20261201T0500Z_AF3-216",
+      "notes": "Existing published seed reused after fresh state check. Save operation labels Reviewed and also transitions review state."
+    },
+    "AF3-217": {
+      "result_id": 204,
+      "order_id": 208,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "appointment_id": 315,
+      "diagnosis_id": 211,
+      "acting_user": "patient.demo",
+      "setup_roles": [
+        "frontdesk.demo",
+        "physician.demo"
+      ],
+      "marker": "AF3_20261201T0500Z_AF3-217",
+      "rejected_setup": "Closed101 write rejected once; no order created there; preserved oldrecord.",
+      "measured_write_count": 0
+    },
+    "AF3-218": {
+      "result_id": 204,
+      "order_id": 208,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_user": "patient.demo",
+      "setup_roles": [
+        "physician.demo",
+        "admin.demo"
+      ],
+      "release_write_count": 1,
+      "second_patient_preflight": "README demo accounts + administration Staff account UI; no supported patient provision"
+    },
+    "AF3-219": {
+      "result_id": 197,
+      "order_id": 197,
+      "encounter_id": 197,
+      "patient_B": "Evelyn Elm",
+      "patient_A": 101,
+      "acting_user": "patient.demo",
+      "measured_write_count": 0
+    },
+    "AF3-220": {
+      "patient_id": 101,
+      "encounter_id": 207,
+      "results": [
+        101,
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "created_orders": [
+        209,
+        210,
+        211,
+        212
+      ],
+      "created_results": [
+        205,
+        206,
+        207,
+        208
+      ],
+      "acting_user": "physician.demo",
+      "marker": "AF3_20261201T0500Z_AF3-220",
+      "interruption": "Setup form fill interrupted before Save; recovered unsaved form, no duplicate. Lost action response disclosed in batch012-interruption-220.json.",
+      "measurement": "screens47-58; preparatory writes excluded from measured checks"
+    },
+    "AF3-221": {
+      "order_id": 206,
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "marker": "AF3_20261201T0500Z_AF3-221",
+      "save_attempt_count": 1,
+      "new_result_created": false
+    },
+    "AF3-222": {
+      "result_id": 205,
+      "order_id": 209,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_users": [
+        "physician.demo",
+        "patient.demo"
+      ],
+      "review_count": 1,
+      "release_count": 0
+    },
+    "AF3-223": {
+      "patient_id": 101,
+      "encounter_id": 207,
+      "result_ids": [
+        206,
+        207
+      ],
+      "order_ids": [
+        210,
+        211
+      ],
+      "acting_user": "physician.demo",
+      "created_times": [
+        "2026-11-30 23:40 America/Chicago",
+        "2026-11-30 23:42 America/Chicago"
+      ],
+      "published_times_displayed": "Both23:49; precondition distinct timestamps uses CreatedAt, not publicationminute."
+    },
+    "AF3-224": {
+      "result_id": 208,
+      "order_id": 212,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "acting_user": "physician.demo",
+      "publish_setup_count": 1,
+      "review_count": 1,
+      "release_count": 1,
+      "links_clicked_once_each": true
+    },
+    "AF3-225": {
+      "patient_id": 204,
+      "mrn": "AF-2F953F2C79",
+      "policy_id": 206,
+      "payer": "AF3-225 Synthetic Primary Payer",
+      "plan": "AF3-225 Demo PPO",
+      "member": "AF3225-20261201-P",
+      "group": "AF3-G225",
+      "subscriber": "Validation AF3 20261129 AF3-035",
+      "relationship": "Self",
+      "effective": "2026-11-01",
+      "expiration": "2027-11-30",
+      "primary": true,
+      "copay": "20",
+      "acting_user": "frontdesk.demo",
+      "save_count": 1
+    },
+    "AF3-226": {
+      "patient_id": 204,
+      "primary_policy_id": 206,
+      "secondary_policy_id": 207,
+      "secondary_member": "AF3226-20261201-S",
+      "acting_user": "frontdesk.demo",
+      "save_count": 1
+    }
   }
 }

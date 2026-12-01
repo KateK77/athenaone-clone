@@ -1,0 +1,8 @@
+{
+  "case": "AF3-220",
+  "time": "2026-12-01T05:38:01.345Z",
+  "interrupted_step": "06 CMP fixture form fill",
+  "lost_tool_response": true,
+  "recovery": "Fresh screen shows same unsaved NewOrder enc207,diagnosisselected,Category/Testblank. NoSave had been scheduled or clicked. Resume filling from fresh screenshot; no duplicate submission.",
+  "measurement_started": false
+}
