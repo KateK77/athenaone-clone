@@ -1,37 +1,40 @@
-# Batch009 — partial interruption checkpoint
+# Batch009 — twenty frozen case records
 
-Planned AF3-147–166. Recorded147–151:2 PASS,1 FAIL,2 BLOCKED;152–166 NOT_RUN. This is not a completed20-case batch.
+AF3-147–166:7 PASS,2 FAIL,11 BLOCKED. NextAF3-167. A BLOCKED preflight is not a completed measured test.
 
 | Test | Status | Observation |
 |---|---|---|
-|AF3-147|PASS|Only Plan changed, one Save draft, reload verifies persistence and original Subjective with no signature.|
-|AF3-148|FAIL|Preview matches saved SOAP but omits patient identity and recorded vitals from preview.|
-|AF3-149|PASS|Visible Insert SOAP prompts template populated editable sections; Assessment-only edit persisted on reload.|
-|AF3-150|BLOCKED|Required documented macro catalog/expansion could not be bound from frozen specification or visible workflow guide; scope item8 explicitly requires binding macro catalog.|
-|AF3-151|BLOCKED|Copy prior signed note opened native confirm. accept timed out; follow-up dialog/state query timed out. Copy outcome unknown; Save draft was never clicked.|
+| AF3-147 | PASS | Only Plan changed, one Save draft, reload verifies persistence and original Subjective with no signature. |
+| AF3-148 | FAIL | Preview matches saved SOAP but omits patient identity and recorded vitals from preview. |
+| AF3-149 | PASS | Visible Insert SOAP prompts template populated editable sections; Assessment-only edit persisted on reload. |
+| AF3-150 | BLOCKED | Required documented macro catalog/expansion could not be bound from frozen specification or visible workflow guide; scope item8 explicitly requires binding macro catalog. |
+| AF3-151 | BLOCKED | Copy prior signed note opened native confirm. accept timed out; follow-up dialog/state query timed out. Copy outcome unknown; Save draft was never clicked. |
+| AF3-152 | PASS | Incomplete Subjective-only draft saved from verified InProgress encounter; Documentation Pending persists after reload separately from appointment InProgress. |
+| AF3-153 | FAIL | Complete reviewed draft exposes Save draft and Sign saved note but no Ready for Sign-off transition; save retains Documentation Pending. Unsigned-note workqueue entry present. |
+| AF3-154 | BLOCKED | Sign saved note triggered native confirm before application validation could be observed. Known automatic-confirm failure remains; no accept or second Sign click attempted. |
+| AF3-155 | BLOCKED | Preflight only. Required Sign saved note uses the native-confirm path that remains unavailable after AF3-154. No Sign, acknowledgment, Save or edit was attempted in155; no missing-diagnosis validation outcome inferred. |
+| AF3-156 | BLOCKED | No documented order status that blocks sign-off could be bound. Frozen description_v3 11.4 requires order-status validation but defines no blocking status; full visible workflow guide only instructs placing/signing orders. FIXTURES forbids inferring missing policy. No signing or order changes attempted. |
+| AF3-157 | BLOCKED | Step1 observed required checkbox validation; step2 completed acknowledgment. Step3 acknowledged-sign retry deferred because native-confirm operation failure observed154 remains unresolved. Do not infer C2 from C1. |
+| AF3-158 | BLOCKED | Preflight only; explicit signing is required but native-confirm acceptance remains unavailable (151/154 environment evidence). No Sign action in158; no signing details/persistence conclusion. |
+| AF3-159 | BLOCKED | Frozen prerequisite requires edit-page URL recorded before signing. Candidate201 was signedNov18, already signed before this benchmark's first observation; saved history has no verified pre-sign edit URL for this signed record. Native-confirm blocker prevents constructing a new signed fixture with captured pre-sign URL. No substitute prerequisite or silent edit attempted. |
+| AF3-160 | PASS | One Sign addendum activation succeeded; reload retains original signedSOAP/version2 and separately signed correction with author/time. |
+| AF3-161 | BLOCKED | All18 records on one-page physician encounter queue inspected; observed Closed or DocumentationPending records, no Signed-but-open candidate. Known201 is alreadyClosed. Creating a newly signed candidate requires unresolved native-confirm signing operation. No Close performed. |
+| AF3-162 | BLOCKED | Closed signed candidate201 verified but no prior draft-edit URL for that record in saved evidence; route was first observed alreadyClosed. A current detail URL is not substituted for a verified prior draft edit URL. Newly signed/closed fixture construction blocked by native-confirm limitation. |
+| AF3-163 | PASS | Two deliberate draft saves v2to3to4; reload matches second marker, history retains first marker asversion3 with physician.demo/time. |
+| AF3-164 | BLOCKED | Current assigned physician queue Scheduled filter returns No matching records. No Scheduled encounter containing an authored draft bound. Existing authored drafts are DocumentationPending; earlier UI saves transition tothatstate. Cannot alter fixtures throughAPI/source or reset lifecycle tosimulate prerequisite. |
+| AF3-165 | PASS | Created one curatedE11.9 Active longitudinalproblem withmarker note, encounterblank. Afterreload login interruption, samephysician restored and exactcreatedrecord reopened; allvaluespersist. No repeatSave. |
+| AF3-166 | PASS | AppendedAF166note toexistingactiveproblem202; oneSave,reloadretainsnewnote+oldnote; identity unchanged. Separately comparedunrelatedproblem201 fullfields andhistoryunchanged. |
 
-147: resumed after user pause. Verified original encounter203 unsigned version2 and original146 Plan before changing Plan only and saving once. Reloaded version3, Subjective intact, unsigned. No repeated submission.
+## Evidence and limitations
 
-148: full preview matched current saved SOAP, but omitted patient identity and recorded vitals. Preview remained unsigned.
+147 singlePlanedit retained otherSOAP;149 inserted template then editedAssessment;152 firstdraftSave movedInProgress toDocumentationPending whileappointment stayedInProgress.148 Preview omittedpatientcontext;153 noReadyforSign-offtransition wasexposed.
 
-149: encounter205 initially InProgress, blank unsigned version1. Expanded footer Templates & copy-forward and clicked Insert SOAP prompts. Generic placeholders populated editable fields; Assessment-only marker persisted after one save/reload, version2.
+150 macro catalog oracle missing.156 exactblockingorderstatus undefined; proposedclarification is separate and unapplied.159 and162 lack verified prior draft-edit URL for historicallysignedcandidate201; no guessedURLsubstitution.161 all18 physicianqueue records inspected, noSigned-openfixture.164 Scheduledfilter returnednomatches, requiredScheduled-authoreddraft unavailable. These blockers are not applicationPASS/FAIL.
 
-150: scope item8 requires binding documented macro catalog. Source11.3 and full visible /help/ guide do not define macro identifiers/expansions. BLOCKED/ORACLE_AMBIGUITY; no invented macro or template substitution. Proposed separate amendment: define macro identifier/invocation/expected expansion. Original frozen suite unchanged.
+151 CopypriorSigned nativeconfirm acceptance timedout. UserlaterCancel; recovery151proved205v2templateunchanged.154 Signsavednote nativeconfirm beforevalidation; aftertakeover userreportednodialog, subsequent206v2unsignedscreenshot. Howdialogclearedunconfirmed. Recovery154 storedscreenshot is croppedviewport, previousfullscreenshot alsoobservedunsigned.155/158 preflightonly, noSign;157 uncheckedSign producedrequiredcheckbox validation, thencheckedbox butdidnotretry native-confirmSign. Knownenvironmentblock notsilentlyconvertedtoapplicationfailure. Originalattemptsretained.
 
-151: source201 is Closed/Signed physician.demo Nov18 2026 02:19AM version2. Target205 is newer unsigned version2. Copy prior signed note triggered native confirm; accept timed out, follow-up query timed out, and recovery openTabs timed out after rebootstrap. No Save draft clicked. Copy application unknown; no PASS inference. Inspect current UI before any repeat. Original source content inspected read-only.
+160 oneSignaddendum viafocusedbuttonEnter completed; reloadretainsoriginalSOAP/signaturev2 plusdistinctphysician.demo correctionNov30 7:09PM.163 twoSaveactions producev3firstmarker/v4secondmarker; currentv4andhistoryv3/authorverified.165 createdproblem203E11.9Active forpatient202 noencounter; reload unexpectedlyredirectedlogin, recoveredpublicdemophysician andreopenedrecordwithoutrepeatingSave.166 onlyappendednote toproblem202 forpatient201, originalAF076note retained; unrelatedproblem201fullfields/activityhistoryunchanged.
 
-All original screenshots and actual timestamped evaluator invocations retained and SHA-256 indexed. One earlier source-page scroll timed out but next screenshot verified it moved; no duplicate write involved. Browser modal screenshot unavailable because screenshot call rejected during native confirm. Model/effort/browser version unexposed; served appSHA unverified. Historical064–068 missing timestamps/screens remain disclosed. No app code, DOM, Playwright, Selenium or application API access.
+All472 frozen definitions unchanged. Original PNGs and genuine timestamped CUAinvocation records hashed. Actionlogs are evaluator-authored invocation traces, notnativebrowser eventexports. Screenshot/scrolltimeouterrors retained whereavailable; subsequentstate checked. No appsource/API/DOM/Playwright/Selenium used. ServedapplicationSHA/model/effort/browserversionunverified/unexposed. Historical064–068 missingoriginalscreens/times remain; validator retains exactlyfiveknownerrors.
 
-[Checkpoint](checkpoint.json), [results](results.json), [evidence](evidence-index.json), [interruption](browser-interruption.json), [validation](validation.json).
-
-## Continuation after user cancelled151
-
-Chrome recovered. Read-only inspection205 showed original149 template and marker, unsigned version2, no copied201 text. Recovery screenshots and actions: [recovery151](recovery151/recovery.json). No repeat Copy or Save.151 remains BLOCKED because automatic native acceptance is still unavailable.
-
-152 PASS: fixture appointment314 progressed CheckedIn→Roomed→InProgress via assigned physician UI; encounter206 initially unsigned version1 blank SOAP. Subjective-only incomplete draft saved once; reload shows DocumentationPending version2, appointment separately InProgress.
-
-153 FAIL: complete seed181 SOAP, diagnosisE11.9, completed LipidPanel and three review indicators verified. Checked acknowledgment and saved once without content change; version2 stillDocumentationPending. No Ready for Sign-off transition exposed. Clinical inbox JamieElm Sign encounter note Open.
-
-154 BLOCKED: encounter206 missing Objective Assessment Plan (also diagnosis/intake/vitals absent, disclosed). Reviewed checkbox checked and Sign saved note clicked once. Native confirm appears before application response. No accept invoked; no application validation/signature result claimed. Await dialog dismissal; next untouched155.
-
-Current counts:120 PASS,17 FAIL,21 BLOCKED,314 NOT_RUN. Batch009 remains incomplete:147–154 recorded,155–166 NOT_RUN.
+[Results](results.json) · [Evidence](evidence-index.json) · [Checkpoint](checkpoint.json) · [Validation](validation.json). Uploadreceipt followsremoteverification; commitcannotcontainitsownSHA.

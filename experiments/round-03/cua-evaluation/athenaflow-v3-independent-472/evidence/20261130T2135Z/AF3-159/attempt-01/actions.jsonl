@@ -1,0 +1,3 @@
+{"test": "AF3-159", "start": "2026-12-01T01:07:43.321Z", "end": "2026-12-01T01:07:44.932Z", "code": "await testTab.goto('http://127.0.0.1:18310/encounters/201/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-159", "start": "2026-12-01T01:07:54.100Z", "end": "2026-12-01T01:07:56.038Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-159", "start": "2026-12-01T01:08:02.840Z", "end": "2026-12-01T01:08:04.362Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

@@ -187,6 +187,18 @@
       "source_changes": false,
       "viewport": "1425x891 and1440x900 original screenshots",
       "pending_operation": "AF3-151 copy prior signed note outcome unknown; Save draft not clicked"
+    },
+    {
+      "run_id": "20261130T2135Z",
+      "recorded_at": "2026-12-01T01:28:08.649258+00:00",
+      "browser": "Chrome extension; verifiedbrowserID0",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "current_role": "physician.demo",
+      "scope": "AF3-147–166 recorded inclpreflightBLOCKED",
+      "viewport": "Original screenshots vary; continuation155–166 mostly1265x523/579. No viewport override.",
+      "source_changes": false,
+      "native_confirm": "151accept timeout;154Signnativeconfirm blocked;155/158preflight deferred;157uncheckedvalidation observed, acknowledgedretry deferred.160Signaddendum completed without observednativeconfirm; does not prove saved-note confirmation fixed."
     }
   ]
 }

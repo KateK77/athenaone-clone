@@ -762,7 +762,7 @@
         "Internal Medicine"
       ],
       "role": "frontdesk",
-      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08\u201317; independent baseline88 screenshots01\u201302 verifies no noon booking before creation; docs/workflows weekdayrule"
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
     },
     "AF3-089": {
       "date": "2026-11-30",
@@ -770,7 +770,7 @@
       "provider": "Dr. Alex Morgan",
       "patient_id": 201,
       "role": "frontdesk",
-      "availability": "AF3-087 screenshot10 actual provider directoryactive08\u201317;docs/workflows weekday office hours. Bound prohibited interval18:00\u201318:30 before submission.",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
       "before_after_count": [
         6,
         6
@@ -861,7 +861,7 @@
         "Internal Medicine"
       ],
       "role": "frontdesk",
-      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08\u201317; independent baseline88 screenshots01\u201302 verifies no noon booking before creation; docs/workflows weekdayrule"
+      "availability": "AF3-087 read-only provider directory screenshot10 shows bothactive08–17; independent baseline88 screenshots01–02 verifies no noon booking before creation; docs/workflows weekdayrule"
     },
     "AF3-089": {
       "date": "2026-11-30",
@@ -869,7 +869,7 @@
       "provider": "Dr. Alex Morgan",
       "patient_id": 201,
       "role": "frontdesk",
-      "availability": "AF3-087 screenshot10 actual provider directoryactive08\u201317;docs/workflows weekday office hours. Bound prohibited interval18:00\u201318:30 before submission.",
+      "availability": "AF3-087 screenshot10 actual provider directoryactive08–17;docs/workflows weekday office hours. Bound prohibited interval18:00–18:30 before submission.",
       "before_after_count": [
         6,
         6
@@ -1335,7 +1335,7 @@
       "appointment_id": 306,
       "assigned_physician": "Dr. Maya Sterling",
       "unassigned_physician": "Dr. Alex Morgan /physician.demo",
-      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn\u2192Roomed at Nov30 06:07PM",
+      "setup_and_postcheck": "assistant.demo; fixture setup CheckedIn→Roomed at Nov30 06:07PM",
       "measured_baseline": "Roomed appointment /Scheduled documentation"
     },
     "AF3-145": {
@@ -1402,7 +1402,7 @@
       "patient_id": 181,
       "encounter_id": 181,
       "acting_user": "physician.demo",
-      "reuse_verified": "Seed complete SOAP; E11.9 primary; Lipid Panel Completed; meds/allergy/history\u2713. Checked review acknowledgment then Save draft once without content edits, version1\u21922.",
+      "reuse_verified": "Seed complete SOAP; E11.9 primary; Lipid Panel Completed; meds/allergy/history✓. Checked review acknowledgment then Save draft once without content edits, version1→2.",
       "after": "DocumentationPending unsigned; JamieElm Sign encounter note taskOpen"
     },
     "AF3-154": {
@@ -1412,6 +1412,163 @@
       "acting_user": "physician.demo",
       "before": "Unsigned version2; Subjective152 marker; Objective Assessment Plan blank. No encounter diagnosis, intake orvitals; additional missing prerequisites disclosed.",
       "pending": "Reviewed checkbox checked; Sign saved note clicked once; native confirm active; accept never invoked in154."
+    }
+  },
+  "batch_009_completed": {
+    "AF3-147": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "appointment_id": 304,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before measured edit verified original AF3-146 Subjective and Plan, version2, Unsigned draft; after one save version3.",
+      "interruption": "Initial preparation stopped after logout; resumed with login-page screenshot. No note submission occurred before pause."
+    },
+    "AF3-148": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Saved version3 unsigned, AF3-146 SOAP except AF3-147 Plan; source context/vitals visible."
+    },
+    "AF3-149": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "appointment_id": 308,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Before template insert encounter and appointment In Progress, version1 blank SOAP; template accessible in collapsed footer."
+    },
+    "AF3-150": {
+      "patient_id": 201,
+      "encounter_id": 205,
+      "acting_user": "physician.demo",
+      "documentation_checked": "Frozen description_v3 section11.3 names clinical macros without catalog/expected expansions; full /help/ workflow guide contains no macro definitions. Available SOAP prompt template is not silently substituted.",
+      "proposed_amendment": "Separately define documented macro identifier, UI invocation and expected expansion; preserve frozen v1.0.0 and this blocked attempt."
+    },
+    "AF3-151": {
+      "patient_id": 201,
+      "source_encounter_id": 201,
+      "source_status": "Closed; Signed physician.demo Nov18 2026 02:19AM version2",
+      "target_encounter_id": 205,
+      "target_before": "Documentation Pending /appointment InProgress, unsigned version2 with AF3-149 template; no diagnoses/orders",
+      "pending_operation": "Copy prior signed note confirm accept; unknown whether draft changed in UI; no Save draft invocation",
+      "resume_safety": "Inspect dialog and target205 current values/version/provenance before any repeat. Do not reclick Copy or Save blind."
+    },
+    "AF3-152": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "setup": "Existing CheckedIn314 assignedAlex; visible Roomed thenInProgress actions as fixture preparation. Encounter206 unsigned version1 blank SOAP verified before measured draft save.",
+      "draft_marker": "AF3_20261130T2135Z_AF3-152",
+      "after": "Version2 DocumentationPending /appointmentInProgress"
+    },
+    "AF3-153": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "acting_user": "physician.demo",
+      "reuse_verified": "Seed complete SOAP; E11.9 primary; Lipid Panel Completed; meds/allergy/history✓. Checked review acknowledgment then Save draft once without content edits, version1→2.",
+      "after": "DocumentationPending unsigned; JamieElm Sign encounter note taskOpen"
+    },
+    "AF3-154": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "appointment_id": 314,
+      "acting_user": "physician.demo",
+      "before": "Unsigned version2; Subjective152 marker; Objective Assessment Plan blank. No encounter diagnosis, intake orvitals; additional missing prerequisites disclosed.",
+      "pending": "Reviewed checkbox checked; Sign saved note clicked once; native confirm active; accept never invoked in154."
+    },
+    "AF3-155": {
+      "patient_id": 202,
+      "encounter_id": 203,
+      "acting_user": "physician.demo",
+      "before": "Unsigned version3, encounter diagnosis absent, no orders, medication/allergy/history reviewed; acknowledgment remains unchecked. Full otherwise-signable prerequisite not completed.",
+      "blocking_evidence": "AF3-154 attempt-01 and reports/batch-009/recovery154"
+    },
+    "AF3-156": {
+      "acting_user": "physician.demo",
+      "encounter_id": null,
+      "policy_sources": [
+        "frozen/description_v3.md section11.4",
+        "frozen/FIXTURES.md",
+        "frozen/SCOPE_AND_ASSUMPTIONS.md item8",
+        "http://127.0.0.1:18310/help/"
+      ]
+    },
+    "AF3-157": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "acting_user": "physician.demo",
+      "before": "Unsigned v2; complete seed SOAP, dxE11.9, completedLipidPanel, reviewschecked; acknowledgementunchecked.",
+      "after": "Acknowledgment checked locally; no Save, no post-acknowledgment Sign retry, no signature created by this test."
+    },
+    "AF3-158": {
+      "patient_id": 181,
+      "encounter_id": 181,
+      "acting_user": "physician.demo",
+      "before": "v2 unsigned complete SOAP, E11.9, completedLipidPanel and reviewed prerequisites verified in157; acknowledgment currently checked. No mutation since157.",
+      "blocked_operation": "Sign saved note; not invoked158"
+    },
+    "AF3-159": {
+      "patient_id": 201,
+      "encounter_id": 201,
+      "acting_user": "physician.demo",
+      "before": "Closed, signed physician.demo Nov18 2026 02:19AM, version2",
+      "pre_sign_edit_url": null
+    },
+    "AF3-160": {
+      "patient_id": 201,
+      "encounter_id": 201,
+      "acting_user": "physician.demo",
+      "before": "Closed signed version2, physician.demo Nov18 2026 02:19AM. No existing addendum before marker entry.",
+      "marker": "AF3_20261130T2135Z_AF3-160",
+      "after": "Signed addendum Nov30 2026 7:09PM physician.demo; original signed version2 retained",
+      "submit_count": 1
+    },
+    "AF3-161": {
+      "acting_user": "physician.demo",
+      "encounter_id": null,
+      "scope": "18 records Page1of1, all-status/all-provider/all-department cleared queue",
+      "excluded_candidate": 201
+    },
+    "AF3-162": {
+      "patient_id": 201,
+      "encounter_id": 201,
+      "acting_user": "physician.demo",
+      "prior_draft_edit_url": null,
+      "current_observed_url": "http://127.0.0.1:18310/encounters/201/",
+      "candidate_signed_evidence": "AF3-160 attempt01; signedv2 plus one auditableaddendum"
+    },
+    "AF3-163": {
+      "patient_id": 206,
+      "encounter_id": 206,
+      "acting_user": "physician.demo",
+      "before": "Unsignedversion2 AF152Subjective-only draft, no pendingnativeconfirm.",
+      "after": "Unsignedversion4 Subjective secondAF163marker; remainingSOAPblank unchanged; version3 firstmarker retained inhistory",
+      "save_count": 2
+    },
+    "AF3-164": {
+      "acting_user": "physician.demo",
+      "encounter_id": null,
+      "required": "Scheduled encounter, unstartedappointment, authored saved draft",
+      "observed": "Scheduledfilter no matchingrecords; allproviders/departmentsdefault"
+    },
+    "AF3-165": {
+      "patient_id": 202,
+      "problem_id": 203,
+      "acting_user": "physician.demo",
+      "before": "Patientproblemstab empty, identityMRNAF-2AFE27F93C DOBApr12 1988",
+      "after": "E11.9 Type2diabeteswithoutcomplications;Active;encounternone;primaryNo;AF165note",
+      "interruption": "Reload redirected to publicdemologin; selectedphysician.demo andsignedin, reopened observed record203 without newsubmission. Causeunconfirmed.",
+      "save_count": 1
+    },
+    "AF3-166": {
+      "patient_id": 201,
+      "problem_id": 202,
+      "unrelated_problem_id": 201,
+      "acting_user": "physician.demo",
+      "target_before": "E11.9/ENC202/PrimaryNo/Active; AF076note",
+      "after": "Sameidentityandstatus; originalAF076note plusAF166append; updateNov30 7:26PMphysician.demo",
+      "unrelated": "problem201 I10/ENC201/PrimaryYes/Active/establishedhypertensionnote; historylastupdateNov18 2:12AM unchanged",
+      "save_count": 1
     }
   }
 }

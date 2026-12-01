@@ -167,5 +167,15 @@
     "verified_by": "All60 exact Git blob hashes and git ls-remote exact branch head",
     "file_count": 60,
     "new_original_screenshots": 36
+  },
+  {
+    "batch": "batch-009",
+    "segment": "151 cancellation recovery;152\u2013154 continuation checkpoint",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "47080d381735379854c3f274d1772abda364f9d7",
+    "verified_at": "2026-12-01T00:53:05.241154+00:00",
+    "verified_by": "46 exact Git blob hashes; git ls-remote exact branch head",
+    "file_count": 46,
+    "new_original_screenshots": 24
   }
 ]

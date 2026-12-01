@@ -1,0 +1,6 @@
+{"test": "AF3-156", "start": "2026-12-01T01:03:31.313Z", "end": "2026-12-01T01:03:32.635Z", "code": "await testTab.goto('http://127.0.0.1:18310/help/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-156", "start": "2026-12-01T01:03:39.309Z", "end": "2026-12-01T01:03:46.716Z", "code": "await nodeRepl.write(await testTab.screenshot({fullPage:true})); await testTab.markHandoff();"}
+{"test": "AF3-156", "start": "2026-12-01T01:04:00.621Z", "end": "2026-12-01T01:04:07.428Z", "code": "await nodeRepl.write(await testTab.screenshot({}));", "result": []}
+{"test": "AF3-156", "start": "2026-12-01T01:04:16.743Z", "end": "2026-12-01T01:04:18.209Z", "code": "await testTab.cua.keypress({keys:['PageDown']});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-156", "start": "2026-12-01T01:04:26.028Z", "end": "2026-12-01T01:04:27.962Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-156", "start": "2026-12-01T01:04:37.679Z", "end": "2026-12-01T01:04:39.691Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

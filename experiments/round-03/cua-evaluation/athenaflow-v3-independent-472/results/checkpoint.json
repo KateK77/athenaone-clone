@@ -155,13 +155,6 @@
     "AF3-152",
     "AF3-153",
     "AF3-154",
-    "AF3-261",
-    "AF3-314",
-    "AF3-351",
-    "AF3-376"
-  ],
-  "next_test_id": "AF3-155",
-  "pending_ids": [
     "AF3-155",
     "AF3-156",
     "AF3-157",
@@ -174,6 +167,13 @@
     "AF3-164",
     "AF3-165",
     "AF3-166",
+    "AF3-261",
+    "AF3-314",
+    "AF3-351",
+    "AF3-376"
+  ],
+  "next_test_id": "AF3-167",
+  "pending_ids": [
     "AF3-167",
     "AF3-168",
     "AF3-169",
@@ -478,30 +478,21 @@
     "AF3-447"
   ],
   "run_id": "20261130T2135Z",
-  "last_remote_commit": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
+  "last_remote_commit": "47080d381735379854c3f274d1772abda364f9d7",
   "last_uploaded_batch": "batch-009-partial",
-  "status": "PAUSED_NATIVE_CONFIRMATION",
-  "resume_instruction": "Resolve154 native dialog without duplicate Sign. Check206 status before action. Continue155 earliest untouched; preserve151/154 interrupted evidence, no automatic retry of known unavailable native confirmations.",
-  "last_observed_state": "physician.demo encounter206 version2 incomplete Subjective-only note. Sign clicked once; native confirm active; no accept. ENC205 verified unchanged after user Cancel in151; version2 unsigned and149 template retained.",
-  "browser_recovery": "Connection recovered after user Cancel151. Native acceptance still not functional/verified;154 native confirm awaits dismissal.",
-  "updated_at": "2026-12-01T00:51:14.562426+00:00",
-  "pending_write": {
-    "test_id": "AF3-154",
-    "operation": "Sign saved note waiting native confirmation; no accept invoked"
-  },
-  "completed_batch": "batch-008",
+  "status": "IN_PROGRESS",
+  "resume_instruction": "Continue earliest NOT_RUN AF3-167; next20 IDs167–186. Never rerun PASS/FAIL. BLOCKED only after verified prerequisite change, retain original attempts. Native confirm acceptance remains unavailable; do not blindly resubmit interrupted actions.",
+  "last_observed_state": "Chrome physician.demo at /records/problems/201/ read-only details. Problem202 notes appendedAF166 once; patient201 otherproblem201 unchanged. Problem203 belongs patient202, newAF165 E11.9Active longitudinalnoencounter. Encounter206 unsignedv4 SubjectiveAF163secondrevision; ENC201Closed signedv2 plusAF160signedaddendum; ENC205unchangedv2template. No pending form or native dialog.",
+  "browser_recovery": "Actual Chrome extension connected, physician.demo authenticated. AF165 reload unexpectedly reachedlogin; reauthenticated demo physician and reopened exactproblem203; no duplicate submit. Native confirm acceptance remains unresolved.",
+  "updated_at": "2026-12-01T01:28:08.649258+00:00",
+  "pending_write": null,
+  "completed_batch": "batch-009",
   "upload_status": "UPLOAD_PENDING",
-  "active_batch": "batch-009",
-  "pending_native_confirmation": {
-    "test_id": "AF3-154",
-    "type": "confirm",
-    "operation": "Sign saved note",
-    "encounter_id": 206,
-    "accept_invoked": false
-  },
-  "current_batch": "batch-009",
-  "last_completed_batch": "batch-008",
-  "last_verified_commit": "8bf038fcd66f0231bce7c15cf23afeeffabb0cba",
+  "active_batch": "batch-010",
+  "pending_native_confirmation": null,
+  "current_batch": "batch-010",
+  "last_completed_batch": "batch-009",
+  "last_verified_commit": "47080d381735379854c3f274d1772abda364f9d7",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -520,33 +511,29 @@
       "appointment310": "Scheduled after fresh login; cancellation not completed"
     }
   ],
-  "resume_blocked_test_id": "AF3-154",
+  "resume_blocked_test_id": null,
   "next_batch_ids": [
-    "AF3-152",
-    "AF3-153",
-    "AF3-154",
-    "AF3-155",
-    "AF3-156",
-    "AF3-157",
-    "AF3-158",
-    "AF3-159",
-    "AF3-160",
-    "AF3-161",
-    "AF3-162",
-    "AF3-163",
-    "AF3-164",
-    "AF3-165",
-    "AF3-166"
+    "AF3-167",
+    "AF3-168",
+    "AF3-169",
+    "AF3-170",
+    "AF3-171",
+    "AF3-172",
+    "AF3-173",
+    "AF3-174",
+    "AF3-175",
+    "AF3-176",
+    "AF3-177",
+    "AF3-178",
+    "AF3-179",
+    "AF3-180",
+    "AF3-181",
+    "AF3-182",
+    "AF3-183",
+    "AF3-184",
+    "AF3-185",
+    "AF3-186"
   ],
-  "partial_batch": "batch-009",
-  "partial_batch_ids": [
-    "AF3-147",
-    "AF3-148",
-    "AF3-149",
-    "AF3-150",
-    "AF3-151",
-    "AF3-152",
-    "AF3-153",
-    "AF3-154"
-  ]
+  "partial_batch": null,
+  "partial_batch_ids": []
 }

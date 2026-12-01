@@ -1,0 +1,9 @@
+{"test": "AF3-157", "start": "2026-12-01T01:05:13.177Z", "end": "2026-12-01T01:05:14.579Z", "code": "await testTab.goto('http://127.0.0.1:18310/encounters/181/');", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-157", "start": "2026-12-01T01:05:23.360Z", "end": "2026-12-01T01:05:25.166Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-157", "start": "2026-12-01T01:05:32.394Z", "end": "2026-12-01T01:05:34.292Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['PageDown']});"}
+{"test": "AF3-157", "start": "2026-12-01T01:05:40.426Z", "end": "2026-12-01T01:05:42.222Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','End']});"}
+{"test": "AF3-157", "start": "2026-12-01T01:05:52.743Z", "end": "2026-12-01T01:05:54.355Z", "code": "await nodeRepl.write(await testTab.screenshot({}));"}
+{"test": "AF3-157", "start": "2026-12-01T01:06:00.284Z", "end": "2026-12-01T01:06:02.390Z", "code": "await testTab.cua.click({x:377,y:246});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-157", "start": "2026-12-01T01:06:09.195Z", "end": "2026-12-01T01:06:11.295Z", "code": "await nodeRepl.write(await testTab.screenshot({}));", "result": []}
+{"test": "AF3-157", "start": "2026-12-01T01:06:21.561Z", "end": "2026-12-01T01:06:23.759Z", "code": "await testTab.cua.click({x:318,y:179});", "result": {"content": [], "structuredContent": null, "isError": false}}
+{"test": "AF3-157", "start": "2026-12-01T01:06:35.387Z", "end": "2026-12-01T01:06:37.164Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

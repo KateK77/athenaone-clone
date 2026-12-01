@@ -1,23 +1,23 @@
 {
-  "status": "PARTIAL_NATIVE_CONFIRMATION_INTERRUPTION",
+  "status": "BATCH_ATTEMPTS_COMPLETE_WITH_BLOCKED",
   "planned_count": 20,
-  "recorded_attempts": 8,
+  "recorded_count": 20,
   "counts": {
-    "PASS": 3,
+    "PASS": 7,
     "FAIL": 2,
-    "BLOCKED": 3,
-    "NOT_RUN": 12
+    "BLOCKED": 11
   },
   "all_counts": {
-    "PASS": 120,
-    "BLOCKED": 21,
+    "PASS": 124,
+    "BLOCKED": 29,
     "FAIL": 17,
-    "NOT_RUN": 314
+    "NOT_RUN": 302
   },
-  "resume_blocked_test_id": "AF3-154",
-  "next_not_run_test_id": "AF3-155",
-  "recorded_at": "2026-12-01T00:51:14.562426+00:00",
-  "original_screenshots": 57,
-  "recovery151_screenshots": 3,
-  "upload_status": "UPLOAD_PENDING"
+  "next_not_run_test_id": "AF3-167",
+  "recorded_at": "2026-12-01T01:28:08.649258+00:00",
+  "application_commit": "UNVERIFIED",
+  "upload_status": "UPLOAD_PENDING",
+  "original_test_screenshots": 132,
+  "recovery_artifacts": 7,
+  "note": "BLOCKED includes explicitly documented preflight-only cases; not all measured steps executed."
 }

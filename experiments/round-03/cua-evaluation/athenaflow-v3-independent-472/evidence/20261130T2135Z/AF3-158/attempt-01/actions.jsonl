@@ -1,0 +1,2 @@
+{"test": "AF3-158", "start": "2026-12-01T01:07:08.942Z", "end": "2026-12-01T01:07:10.899Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.cua.keypress({keys:['Control','Home']});"}
+{"test": "AF3-158", "start": "2026-12-01T01:07:18.371Z", "end": "2026-12-01T01:07:19.882Z", "code": "await nodeRepl.write(await testTab.screenshot({})); await testTab.markHandoff();"}

@@ -1,7 +1,7 @@
 # AthenaFlow V3 independent CUA evaluation
 
-472 frozen cases:120 PASS,17 FAIL,21 BLOCKED,314 NOT_RUN. Evaluated pass rate120/137 (87.59%).
+472 frozen cases: 124 PASS, 17 FAIL, 29 BLOCKED, 302 NOT_RUN. Scored pass rate 124/141 (87.94%); suite success 124/472 (26.27%).
 
-Last completed batch008. Batch009 partial147–154 saved;155–166 untouched. Recovered151 after user Cancel:205 unchanged.154 blocked by native Sign confirmation before application validation; no accept invoked. Inspect206 before any repeat.
+Incomplete. Batch009147–166:7 PASS,2 FAIL,11 BLOCKED. Next167; batch010167–186. No completedPASS/FAIL rerun. BLOCKEDonlyafterverifiedprerequisitechange, retainattempts.
 
-No app source changes, DOM, Playwright, Selenium or application API. Historical064–068 evidence/time gaps remain. Served SHA unverified.
+Chrome screenshotCUA only; sourceunchanged; servedSHAunverified. Historical064–068missingoriginalscreens/timesdisclosed. Preflight-onlyBLOCKED isnotcompletedexecution. No unfinishedtest inferredPASS.
