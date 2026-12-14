@@ -2592,5 +2592,27 @@
     "recorded_at": "2026-12-14T04:50:11.748455+00:00",
     "recovery": "User confirm native Submit dialog for CLM-00144, then inspect claim144 and history without repeating Submit. Continue payer response only once Submitted verified.",
     "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out."
+  },
+  "continuation-275": {
+    "AF3-275": {
+      "claim": 144,
+      "encounter": 164,
+      "patient": "Olivia Dale",
+      "scenario": "Reject",
+      "state": "Rejected",
+      "total": 125,
+      "balance": 125
+    }
+  },
+  "AF3-276_pending": {
+    "case_id": "AF3-276",
+    "claim": 143,
+    "scenario": "Deny",
+    "type": "confirm",
+    "tab_id": "432239018",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-14T05:07:38.056816+00:00",
+    "recovery": "User confirm native Submit dialog for CLM-00143, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
+    "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out."
   }
 }

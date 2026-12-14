@@ -28254,23 +28254,253 @@
   },
   {
     "test_id": "AF3-275",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "FAIL",
+    "attempt_number": 1,
+    "reason_code": "CRITERION_VIOLATED",
+    "reason": "Claim144 Reject scenario transitioned Submitted→Rejected and retained original submission history, but record detail and edit page showed no rejection reason. Correct action exists. Native Submit confirmation during setup was manually handled.",
+    "observed_result": "Claim144 Reject scenario transitioned Submitted→Rejected and retained original submission history, but record detail and edit page showed no rejection reason. Correct action exists. Native Submit confirmation during setup was manually handled.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Rejected state and Correct path visible, but no rejection reason in full record detail/history or edit view (only Policy/Scenario). Validation Errors and Warnings both none.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-275/attempt-01/24.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/13.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/7.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/21.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/19.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/actions.jsonl",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/15.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/25.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/16.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/18.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/22.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/12.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/8.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/23.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/20.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/17.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/10.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/9.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/14.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/11.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/7.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/5.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/actions.jsonl",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/8.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/6.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/3.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/1.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/4.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/2.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Claim Submit at Dec13 22:51, Validated→Submitted, and Submitted At retained after Payer response at23:05.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-275/attempt-01/24.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/13.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/7.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/21.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/19.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/actions.jsonl",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/15.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/25.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/16.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/18.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/22.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/12.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/8.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/23.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/20.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/17.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/10.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/9.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/14.jpg",
+          "evidence/20261214T044647Z/AF3-275/attempt-01/11.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/7.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/5.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/actions.jsonl",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/8.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/6.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/3.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/1.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/4.jpg",
+          "evidence/20261214T050503Z/AF3-275/attempt-01/2.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261214T050503Z",
+    "started_at": "2026-12-14T05:05:03.201Z",
+    "ended_at": "2026-12-14T05:05:51.022Z",
+    "environment_id": "20261214T050503Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
-    "failure_attribution": null,
-    "prior_attempts": []
+    "fixture_bindings": {
+      "claim": 144,
+      "encounter": 164,
+      "patient": "Olivia Dale",
+      "scenario": "Reject",
+      "state": "Rejected",
+      "total": 125,
+      "balance": 125
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/24.jpg",
+        "kind": "screenshot",
+        "sha256": "fd78291a2bbd74bbf5299731553f38830a37ea052cbd9d255d024c623cf18b72"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/13.jpg",
+        "kind": "screenshot",
+        "sha256": "fcf82bb762700a571c9af33ccc35568abcec90ae1ec220a3139dc5ace887be97"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/7.jpg",
+        "kind": "screenshot",
+        "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/21.jpg",
+        "kind": "screenshot",
+        "sha256": "fca154396451a6f350ea72bafe6578aed2f04595fe91464c7c6d9a9eea2265a6"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/19.jpg",
+        "kind": "screenshot",
+        "sha256": "50c4553a32d65b085c1af95824820e58764c606331504ccf32d19022339b3d16"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "184d022989fdb05e57ecb25adfcff946b10175ee76e1c744ec7a9f2fbf134a95"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/15.jpg",
+        "kind": "screenshot",
+        "sha256": "f35d92d5ba3039130c68fed91a9c4516665186b3e3afc4ae1facb53ffc2f7eae"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/25.jpg",
+        "kind": "screenshot",
+        "sha256": "0a55e21b77dcdc1fcc6b0f70b3aa5c9c326bf333f0d3153481e3507ac9f08734"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/16.jpg",
+        "kind": "screenshot",
+        "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/18.jpg",
+        "kind": "screenshot",
+        "sha256": "4072d384eb37480b2b37a4ebc9bed3b30d22ca7dfa32df48751eefd449dfd49d"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/22.jpg",
+        "kind": "screenshot",
+        "sha256": "921e4c603d803d1de8e401e0e3636cdfc519bcc07e7ed7ab4ff7db7046545a07"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/12.jpg",
+        "kind": "screenshot",
+        "sha256": "0176e3add4d86e0d91a9760420a7eed27ba011f342f4413c7f9cd812784c4dab"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/8.jpg",
+        "kind": "screenshot",
+        "sha256": "c3c14dc27e70a6e99bcf87e33677304315c16a53679f7d50990fc675a473fecc"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/23.jpg",
+        "kind": "screenshot",
+        "sha256": "6a5096def6d0d024b9a454916d2f83ca23b0d13df368e85fd6989c7a9ae95157"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/20.jpg",
+        "kind": "screenshot",
+        "sha256": "5023534ecffa096e75932a16f8d86590be383e90c527ecf523ded74a2fca718f"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/17.jpg",
+        "kind": "screenshot",
+        "sha256": "f15f9a3af2a731d9379c18a03208d4fd9d70d3c76fc0a93bb59b0a72b7185a71"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/10.jpg",
+        "kind": "screenshot",
+        "sha256": "55d4d51930044350afc120655e88e4ab2bd1d892a99873395366ae8c3c0931f9"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/9.jpg",
+        "kind": "screenshot",
+        "sha256": "c3c14dc27e70a6e99bcf87e33677304315c16a53679f7d50990fc675a473fecc"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/14.jpg",
+        "kind": "screenshot",
+        "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-275/attempt-01/11.jpg",
+        "kind": "screenshot",
+        "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/7.jpg",
+        "kind": "screenshot",
+        "sha256": "b3ba90a2d184f823d3840ed7adc8228d74c86b293d985a33e9c7ec23f50c147c"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/5.jpg",
+        "kind": "screenshot",
+        "sha256": "32152d1d99e764cfd65a883cdc86d751550acd5553f161a7ab537c1890bf720f"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "da9d11ec47360bafc666ac31042e0ad10c1257983fa62bc99a87426980c269e9"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/8.jpg",
+        "kind": "screenshot",
+        "sha256": "a48ca66e8b927ccb4385601111b1b10f84da21f2e159d2df5769ebaa6d6e97f6"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/6.jpg",
+        "kind": "screenshot",
+        "sha256": "d56586605103a2fa949e98528f32d3332f0a6b9e64f81c0f704b021774d8e529"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/3.jpg",
+        "kind": "screenshot",
+        "sha256": "d92eac19f915c65a2346564f5f75c0807131ec05080d1d7c917dc879c09777c5"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/1.jpg",
+        "kind": "screenshot",
+        "sha256": "b87576aefada5641659801383bf13001580ecd546866487696a6004bf5610874"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/4.jpg",
+        "kind": "screenshot",
+        "sha256": "4b0f9c861522ce7390de98f34c3e1572b97eb1bf9a60067f8a240dddb4c95a7e"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-275/attempt-01/2.jpg",
+        "kind": "screenshot",
+        "sha256": "d56586605103a2fa949e98528f32d3332f0a6b9e64f81c0f704b021774d8e529"
+      }
+    ],
+    "action_log_path": "evidence/20261214T050503Z/AF3-275/attempt-01/actions.jsonl",
+    "failure_attribution": "APPLICATION",
+    "prior_attempts": [],
+    "manual_assistance": "Native submit confirmation handled outside automated tool; screenshot-verified resulting Submitted state.",
+    "outcome_conclusive": true,
+    "action_log_type": "Actual timestamped Browser calls; not a native event export"
   },
   {
     "test_id": "AF3-276",
