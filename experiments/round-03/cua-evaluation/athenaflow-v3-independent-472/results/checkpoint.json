@@ -477,14 +477,14 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261214T050503Z",
+  "run_id": "20261214T061031Z",
   "last_remote_commit": "cc37c1f9642c256ca592ae397996fa35c07ff439",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "Recover AF3-276 native confirmation on claim143; read state first. Completed 278; finish remaining through287 to complete Batch015. Do not repeat finalized cases.",
-  "last_observed_state": "Claim143 configured Deny, reviewed and validated successfully. Submit clicked once; native confirm pending. Prior finalized results retained.",
+  "last_observed_state": "Claim143 reauthenticated; Validated, no submission timestamp/history; fresh native Submit confirmation pending.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-14T05:07:38.056816+00:00",
+  "updated_at": "2026-12-14T06:11:40.992737+00:00",
   "pending_write": {
     "case_id": "AF3-276",
     "claim": 143,
@@ -492,12 +492,11 @@
     "type": "confirm",
     "tab_id": "432239018",
     "post_action_state": "UNKNOWN",
-    "recorded_at": "2026-12-14T05:07:38.056816+00:00",
-    "recovery": "User confirm native Submit dialog for CLM-00143, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
-    "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out."
+    "recorded_at": "2026-12-14T06:11:40.992737+00:00",
+    "recovery": "After reauthentication and verified no prior submission, Submit clicked once; user confirm then inspect state/history without replay."
   },
   "completed_batch": "batch-014",
-  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
     "case_id": "AF3-276",
@@ -506,9 +505,8 @@
     "type": "confirm",
     "tab_id": "432239018",
     "post_action_state": "UNKNOWN",
-    "recorded_at": "2026-12-14T05:07:38.056816+00:00",
-    "recovery": "User confirm native Submit dialog for CLM-00143, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
-    "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out."
+    "recorded_at": "2026-12-14T06:11:40.992737+00:00",
+    "recovery": "After reauthentication and verified no prior submission, Submit clicked once; user confirm then inspect state/history without replay."
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
@@ -574,6 +572,18 @@
       "recovery": "User confirm native Submit dialog for CLM-00144, then inspect claim144 and history without repeating Submit. Continue payer response only once Submitted verified.",
       "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out.",
       "resolved": "Confirmed Submitted via screenshot on resume; result and actual action evidence retained."
+    },
+    {
+      "case_id": "AF3-276",
+      "claim": 143,
+      "scenario": "Deny",
+      "type": "confirm",
+      "tab_id": "432239018",
+      "post_action_state": "UNKNOWN",
+      "recorded_at": "2026-12-14T05:07:38.056816+00:00",
+      "recovery": "User confirm native Submit dialog for CLM-00143, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
+      "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out.",
+      "resolved": "On resume no dialog; reload required login. After public demo login, claim143 Validated, Submitted At empty, no Submit history. Previous submission did not persist."
     }
   ],
   "resume_blocked_test_id": "AF3-276",

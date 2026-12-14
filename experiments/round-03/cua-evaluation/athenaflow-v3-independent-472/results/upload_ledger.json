@@ -370,5 +370,13 @@
     "recorded_at": "2026-12-14T05:07:38.056816+00:00",
     "commit": "cc37c1f9642c256ca592ae397996fa35c07ff439",
     "verified_files": 27
+  },
+  {
+    "batch": "batch-015",
+    "segment": "recovery-276-session",
+    "run_id": "20261214T061031Z",
+    "status": "UPLOAD_PENDING",
+    "pending_test": "AF3-276",
+    "completed": 278
   }
 ]
