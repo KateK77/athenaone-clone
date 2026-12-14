@@ -2390,5 +2390,142 @@
       "reuse": "Fresh independent before-state; existingprocedure deliberately reselected.",
       "catalog_disclosure_url": "http://127.0.0.1:18310/help/"
     }
-  }
+  },
+  "batch_014": {
+    "AF3-247": {
+      "user": "billing.demo",
+      "checked_encounters": [
+        120,
+        206
+      ],
+      "charge_id": 162,
+      "charge_state_divergence": "Now Approved Yes; history Dec1 00:49; historical checkpoint said No. Preserved without re-approval."
+    },
+    "AF3-248": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "created_charge": null
+    },
+    "AF3-249": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "created_charge": null
+    },
+    "AF3-250": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "procedure": "99214",
+      "units": 1,
+      "amount": "180.00",
+      "submit_count": 1,
+      "created_charge": null
+    },
+    "AF3-251": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "charge_id": 163,
+      "procedure": "99395",
+      "diagnosis": "J06.9",
+      "units": 1,
+      "amount": "125.00",
+      "approval_count": 1
+    },
+    "AF3-252": {
+      "user": "billing.demo",
+      "charge_id": 164,
+      "encounter_id": 120,
+      "approval_count": 1
+    },
+    "AF3-253": {
+      "user": "billing.demo",
+      "prerequisite_evidence_cases": [
+        "AF3-248",
+        "AF3-249"
+      ],
+      "created_records": 0
+    },
+    "AF3-254": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "procedure": "80053",
+      "amount": "-10.00",
+      "submit_count": 1
+    },
+    "AF3-255": {
+      "user": "billing.demo",
+      "encounter_id": 120,
+      "units": 0,
+      "submit_count": 1,
+      "created_charge": null
+    },
+    "AF3-256": {
+      "user": "coder.demo",
+      "encounter_id": 206,
+      "charges": 0,
+      "signing_attempts": 0
+    },
+    "AF3-257": {
+      "encounters": [
+        120,
+        201,
+        206
+      ],
+      "generated": false
+    },
+    "AF3-258": {
+      "claim": 140,
+      "encounter": 160,
+      "state": "Ready for Review"
+    },
+    "AF3-259": {
+      "claim": 139,
+      "encounter": 159,
+      "state": "Ready for Review"
+    },
+    "AF3-260": {
+      "claim": 140,
+      "state": "Validated",
+      "never_validated_before": true,
+      "fixture_note": "Existing seeded unvalidated claim; no new claim creation."
+    },
+    "AF3-262": {
+      "claim_inspected": 139,
+      "setup_evidence_case": "AF3-249",
+      "unchanged": true
+    },
+    "AF3-263": {
+      "claim": 139,
+      "encounter": 159,
+      "policy": null,
+      "state": "Validation Failed"
+    },
+    "AF3-264": {
+      "claim": 139,
+      "insurance": 159,
+      "member_id": "INVALID264",
+      "original_member_id": "NS100058",
+      "state": "Validation Failed"
+    },
+    "AF3-265": {
+      "claim_inspected": 139,
+      "encounter": 159,
+      "unchanged": true
+    },
+    "AF3-266": {
+      "existing_claim": 161,
+      "encounter": 201,
+      "second_claim": null
+    },
+    "AF3-267": {
+      "patient": 159,
+      "claim": 139,
+      "unchanged": true
+    }
+  },
+  "batch_014_state_notes": [
+    "Charge162 already Approved Yes on resume, differing from historical checkpoint; not re-approved.",
+    "Charges163/164 created and approved through UI; claim100 later observed total605, Validation Failed.",
+    "Claim139 reused only after explicit state checks: Review test, then missing-policy fixture, then invalid-member fixture.",
+    "Insurance159 member changed NS100058 to INVALID264; kept as recorded test fixture. Unfinished new insurance form canceled unsaved."
+  ]
 }

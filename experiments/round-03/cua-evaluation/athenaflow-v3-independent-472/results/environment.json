@@ -259,6 +259,20 @@
       "application_timezone": "America/Chicago",
       "execution_timestamps": "UTC",
       "preflight_doc": "README.md,docs/workflows.md,docs/features.md at403920e3ece54c31063bbd94c4a53021d0320588 read for documented fixtures and workflow boundaries only; no app source used for measurement."
+    },
+    {
+      "run_id": "20261214T0308Z",
+      "recorded_at": "2026-12-14T03:31:01.916685+00:00",
+      "browser": "Chrome extension ID0",
+      "tool": "mcp__codex_apps__browser_js; screenshot-driven cua only for measurement",
+      "viewport": "1440x900 override requested; original image dimensions retained, including 1425x891 captures",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "execution_timestamps": "UTC",
+      "application_timezone": "America/Chicago",
+      "model": "UNKNOWN_UNEXPOSED",
+      "native_confirm": "UNVERIFIED; none attempted",
+      "server": "User reported Django5.2.19 running port18310 with project work/venv; no code/package changes by evaluator."
     }
   ]
 }

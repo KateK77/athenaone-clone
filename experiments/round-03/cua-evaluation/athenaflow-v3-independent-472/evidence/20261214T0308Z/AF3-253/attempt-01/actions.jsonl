@@ -1,0 +1,1 @@
+{"case_id": "AF3-253", "started_at": "2026-12-14T03:14:34.237Z", "ended_at": "2026-12-14T03:14:36.186Z", "code": "await afResume.cua.click({x:77,y:522})", "title": "核对修正编码测试所需的缺码收费数据", "screenshot_paths": ["evidence/20261214T0308Z/AF3-253/attempt-01/042.jpg"], "is_error": false}

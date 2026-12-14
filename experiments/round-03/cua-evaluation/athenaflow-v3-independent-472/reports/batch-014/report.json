@@ -1,0 +1,2308 @@
+{
+  "batch": "batch-014",
+  "run_id": "20261214T0308Z",
+  "test_ids": [
+    "AF3-247",
+    "AF3-248",
+    "AF3-249",
+    "AF3-250",
+    "AF3-251",
+    "AF3-252",
+    "AF3-253",
+    "AF3-254",
+    "AF3-255",
+    "AF3-256",
+    "AF3-257",
+    "AF3-258",
+    "AF3-259",
+    "AF3-260",
+    "AF3-262",
+    "AF3-263",
+    "AF3-264",
+    "AF3-265",
+    "AF3-266",
+    "AF3-267"
+  ],
+  "counts": {
+    "BLOCKED": 10,
+    "PASS": 10
+  },
+  "cumulative_counts": {
+    "PASS": 185,
+    "BLOCKED": 56,
+    "FAIL": 29,
+    "NOT_RUN": 202
+  },
+  "completed": 270,
+  "remaining": 202,
+  "next_test_id": "AF3-268",
+  "skipped_pilot_id": "AF3-261",
+  "base_commit": "0d99283a07e02c65ab5eb81bff59e4153e2303ed",
+  "preflight": {
+    "frozen_validator_passed": true,
+    "all_tests_sha256": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "execution_order_sha256": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4",
+    "completed_ids_before": 250,
+    "old_results_preserved": true,
+    "old_attempts_preserved": 256,
+    "served_commit_verified": false
+  },
+  "limitations": [
+    "No historical evidence gap repaired or inferred away. Historical screenshot bytes not downloaded for local full-ledger hash verification.",
+    "Authored action logs contain actual invocations and timestamps, not native event-export traces.",
+    "AF3-251 review decision is represented by approved flag/history; no distinct Reviewed state exists in observed UI.",
+    "AF3-260 reused existing seeded never-validated claim; first validation confirmed in UI.",
+    "Blocked malformed-fixture cases do not certify downstream scrub behavior.",
+    "Browser screenshot capture can precede visual settle; fresh captures were taken when needed. Tool timeouts preserved."
+  ],
+  "results": [
+    {
+      "test_id": "AF3-247",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Required multi-diagnosis encounter with an existing editable charge was not bound. ENC120 has one diagnosis and approved charges; ENC206 has five diagnoses but Documentation Pending and no charges. Did not sign a clinical note or change prior records solely to manufacture a fixture.",
+      "observed_result": "Required multi-diagnosis encounter with an existing editable charge was not bound. ENC120 has one diagnosis and approved charges; ENC206 has five diagnoses but Documentation Pending and no charges. Did not sign a clinical note or change prior records solely to manufacture a fixture.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No eligible second-diagnosis charge fixture bound.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No charge diagnosis save performed.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:07:07.861Z",
+      "ended_at": "2026-12-14T03:10:39.241Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "checked_encounters": [
+          120,
+          206
+        ],
+        "charge_id": 162,
+        "charge_state_divergence": "Now Approved Yes; history Dec1 00:49; historical checkpoint said No. Preserved without re-approval."
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-247/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+          "kind": "screenshot",
+          "sha256": "bf166a82d6521d9ea2cc0b6a2afffec996b1a504ec8b29e25b64c89dbd2f8f32"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+          "kind": "screenshot",
+          "sha256": "7b0ffbb3445e1680bcbc01131f4152bd20eb2ecd408586d38f847f08076642d4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+          "kind": "screenshot",
+          "sha256": "06764f089058e340800919785c6eb9c1b486fcd8bc9d6ca6e077c01eb30f708b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+          "kind": "screenshot",
+          "sha256": "c6091b112ea2f9ac2e50ddcec1bbeef1770d18eeae65522583a94264c602e03d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+          "kind": "screenshot",
+          "sha256": "824e215ce9282ffee27c8d89658094963b4f655ba32485d1889dc3699e2a99bf"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "b5544494a3b36cbc0000e95067988eb2288413bd8c64290080a594024d9cbe4f"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-248",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "The required existing editable charge without diagnosis could not be constructed through the normal form: submission with ENC120, procedure99213, units1, amount125 and blank diagnosis is stopped by 'Please select an item in the list.' No coding-review/approval attempt on a saved malformed charge was possible; this creation gate is not counted as the frozen review test.",
+      "observed_result": "The required existing editable charge without diagnosis could not be constructed through the normal form: submission with ENC120, procedure99213, units1, amount125 and blank diagnosis is stopped by 'Please select an item in the list.' No coding-review/approval attempt on a saved malformed charge was possible; this creation gate is not counted as the frozen review test.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Coding review for saved missing-diagnosis charge not reached.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Approval gate on the malformed fixture not reached.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:10:39.241Z",
+      "ended_at": "2026-12-14T03:11:30.609Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "created_charge": null
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-248/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+          "kind": "screenshot",
+          "sha256": "937fbe4965f1fc6e4f9a25d37a25ffb5d28c38d138e34927440033be01278eb5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+          "kind": "screenshot",
+          "sha256": "2374375dc0bacb2a400641357c33790c0c5c2c5a3e878d2b6a396981da9dfa20"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+          "kind": "screenshot",
+          "sha256": "dbce949968eb94abc7118ae6ec870f692f349bb33f20384a8f2460af16783ff5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+          "kind": "screenshot",
+          "sha256": "6398b4be4ece4e1c9f4b32e39995f6b5d7193a6571ed9d4da08072e02863fce3"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+          "kind": "screenshot",
+          "sha256": "dc117794053eee8300e591553d2f219353bba01e42d4612791f41cbc55325949"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "44325b7360de66e4502411160f1ae7910ea71d18996896b47e8430e5d9a778d1"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-249",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Normal new-charge form rejected a missing procedure with 'Please select an item in the list.' Required saved charge lacking procedure could not be bound; downstream coding review and approval were not reached.",
+      "observed_result": "Normal new-charge form rejected a missing procedure with 'Please select an item in the list.' Required saved charge lacking procedure could not be bound; downstream coding review and approval were not reached.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No saved malformed-charge coding review reached.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No procedure was invented, but frozen review-stage criterion could not be exercised.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:11:30.609Z",
+      "ended_at": "2026-12-14T03:12:01.765Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "created_charge": null
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-249/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+          "kind": "screenshot",
+          "sha256": "c73b37ae88698253ba154c8cb40808bce6bd0a159e4b071cad00c539cde70259"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+          "kind": "screenshot",
+          "sha256": "f73cb515e7bebdbb4e45f9308643981eda76d38f967b4f268d9c0dc70e8530a4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+          "kind": "screenshot",
+          "sha256": "ba2176ec7187bc19e6875964cff847cb923d107d6b067af6240e1382f86c3fb3"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+          "kind": "screenshot",
+          "sha256": "1b0e7017ad3ca32cf1459cb3675cc3b519208883c436c886add386e131934a96"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "99b2a988f73150bad4c885fa763550d7161fced5fc9a137b6298acce848e1ed4"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-250",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "An equivalent ENC120 /99214 /J06.9 /1 unit /180.00 charge was rejected with 'Charge with this Encounter and Procedure already exists.' Reopened encounter still displays only the original99214 and99213 lines.",
+      "observed_result": "An equivalent ENC120 /99214 /J06.9 /1 unit /180.00 charge was rejected with 'Charge with this Encounter and Procedure already exists.' Reopened encounter still displays only the original99214 and99213 lines.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Duplicate encounter/procedure was explicitly identified.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-250/attempt-01/024.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/025.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/026.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/027.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Save rejected; reopened encounter contains no additional equivalent charge.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-250/attempt-01/024.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/025.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/026.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/027.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+            "evidence/20261214T0308Z/AF3-250/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:12:01.765Z",
+      "ended_at": "2026-12-14T03:12:41.248Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "procedure": "99214",
+        "units": 1,
+        "amount": "180.00",
+        "submit_count": 1,
+        "created_charge": null
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-250/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-250/attempt-01/024.jpg",
+          "kind": "screenshot",
+          "sha256": "6ff4ca4c01910b9c36d92377c88c3d18c61a245d2dd1d5b781912a0b5a41293b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-250/attempt-01/025.jpg",
+          "kind": "screenshot",
+          "sha256": "a3ad4f0b837579fe5aa4e791f0d106778f9be2df71a7687b3f595c49c5c41a01"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-250/attempt-01/026.jpg",
+          "kind": "screenshot",
+          "sha256": "95ca602f3c4b430cb9a4d87876f53c8de5662b3327ea5a14b2979fffba36408e"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-250/attempt-01/027.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+          "kind": "screenshot",
+          "sha256": "bf166a82d6521d9ea2cc0b6a2afffec996b1a504ec8b29e25b64c89dbd2f8f32"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+          "kind": "screenshot",
+          "sha256": "7b0ffbb3445e1680bcbc01131f4152bd20eb2ecd408586d38f847f08076642d4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+          "kind": "screenshot",
+          "sha256": "06764f089058e340800919785c6eb9c1b486fcd8bc9d6ca6e077c01eb30f708b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+          "kind": "screenshot",
+          "sha256": "c6091b112ea2f9ac2e50ddcec1bbeef1770d18eeae65522583a94264c602e03d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+          "kind": "screenshot",
+          "sha256": "824e215ce9282ffee27c8d89658094963b4f655ba32485d1889dc3699e2a99bf"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-250/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "1297f244048ef9cb23beeda9b56356b1ec30c7d7ca8bcd4eda0c648fe7f8fd57"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-251",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Reviewed complete charge163 and saved the exposed 'Approve charge' decision once. Reload retained Approved Yes and billing.demo approval history; encounter120,99395,J06.9,units1,125.00 remained unchanged. The application represents coding review completion as approval; no separate Reviewed state was shown.",
+      "observed_result": "Reviewed complete charge163 and saved the exposed 'Approve charge' decision once. Reload retained Approved Yes and billing.demo approval history; encounter120,99395,J06.9,units1,125.00 remained unchanged. The application represents coding review completion as approval; no separate Reviewed state was shown.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Review decision persisted as Approved Yes with actor/timestamp history after reload.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-251/attempt-01/028.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/029.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/030.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/031.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/032.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/033.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "All displayed charge fields match the before-approval record.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-251/attempt-01/028.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/029.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/030.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/031.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/032.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/033.jpg",
+            "evidence/20261214T0308Z/AF3-251/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:12:41.249Z",
+      "ended_at": "2026-12-14T03:13:31.834Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "charge_id": 163,
+        "procedure": "99395",
+        "diagnosis": "J06.9",
+        "units": 1,
+        "amount": "125.00",
+        "approval_count": 1
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-251/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/028.jpg",
+          "kind": "screenshot",
+          "sha256": "937fbe4965f1fc6e4f9a25d37a25ffb5d28c38d138e34927440033be01278eb5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/029.jpg",
+          "kind": "screenshot",
+          "sha256": "273f480477bb620f34c38491ed9e6fa98928a2b811c36e8b8be06e292502089b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/030.jpg",
+          "kind": "screenshot",
+          "sha256": "2f62f23479bb5d1ab78a126be20fb90dc16b0e5679a82c555842775f0c48cb79"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/031.jpg",
+          "kind": "screenshot",
+          "sha256": "6beefd771ede2acc11ddaa32d473c08567658434d865afb9afca2af650100e2b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/032.jpg",
+          "kind": "screenshot",
+          "sha256": "e77cdbaa0c8266a94633c88355abcf667f2851b121554fb04fe911adab1c2706"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/033.jpg",
+          "kind": "screenshot",
+          "sha256": "5db9696870effc5b283745bce19f0aaa914e4c09e1235f010376ec7530b2fd88"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-251/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "b2987f2280c9ec4f12bf25e764ae75383e49e03ade6fc8202983cf11ebee8c46"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-252",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Reviewed charge164 (ENC120,83036,J06.9,units1,75.00), clicked Approve once, then independently reopened Billing and encounter coding workspace. Both display the charge as Approved Yes; the permitted Generate claim workflow is present. No new claim was generated in this case.",
+      "observed_result": "Reviewed charge164 (ENC120,83036,J06.9,units1,75.00), clicked Approve once, then independently reopened Billing and encounter coding workspace. Both display the charge as Approved Yes; the permitted Generate claim workflow is present. No new claim was generated in this case.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Approved Yes persisted in freshly loaded Billing queue and encounter workspace.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-252/attempt-01/034.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/035.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/036.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/037.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/038.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/039.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/040.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/041.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Approved charge is listed in the permitted claim-generation workspace. Actual generation is reserved for its separate test.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-252/attempt-01/034.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/035.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/036.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/037.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/038.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/039.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/040.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/041.jpg",
+            "evidence/20261214T0308Z/AF3-252/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:13:31.834Z",
+      "ended_at": "2026-12-14T03:14:34.237Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "charge_id": 164,
+        "encounter_id": 120,
+        "approval_count": 1
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-252/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/034.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/035.jpg",
+          "kind": "screenshot",
+          "sha256": "937fbe4965f1fc6e4f9a25d37a25ffb5d28c38d138e34927440033be01278eb5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/036.jpg",
+          "kind": "screenshot",
+          "sha256": "fec6c52367c6a2a9febcef39ae8008e08dd47a364ab05069be1b562f3718a26b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/037.jpg",
+          "kind": "screenshot",
+          "sha256": "8c8726166a64c6ea591bc14df59987a6dcb15273a545c84d292613c017efc0bf"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/038.jpg",
+          "kind": "screenshot",
+          "sha256": "54d42eead12702a16793453809ad715f454413621a31350e45df0a46cfc57e12"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/039.jpg",
+          "kind": "screenshot",
+          "sha256": "3ff7886845dca5e34a39d450040e6fda98afa5185db61fa2dfd9535404999346"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/040.jpg",
+          "kind": "screenshot",
+          "sha256": "6c384c35eef37c0aad641e3be42cb3384f7fb9b67d9b6f2aec6e1033b3831771"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/041.jpg",
+          "kind": "screenshot",
+          "sha256": "f7a41d1415bb5d22a628fc0df790147fab1410aecd1c63fbaa5cf7da35a82cd4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-252/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "af49b183f926e89cfa8396a8b221788b69ff86b65341c493e86add31d44540a0"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-253",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "No saved charge with a known missing-code review warning was bound. Fresh Billing view shows populated codes for inspected records; the immediately preceding AF3-248/249 fixture attempts were prevented by native required selectors. Those original screenshots are retained and referenced as setup evidence; fixing an unsaved form would not exercise the required re-review workflow.",
+      "observed_result": "No saved charge with a known missing-code review warning was bound. Fresh Billing view shows populated codes for inspected records; the immediately preceding AF3-248/249 fixture attempts were prevented by native required selectors. Those original screenshots are retained and referenced as setup evidence; fixing an unsaved form would not exercise the required re-review workflow.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No saved missing-code warning available to resolve.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-253/attempt-01/042.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-253/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Cannot compare old versus new review state without required malformed fixture.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-253/attempt-01/042.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+            "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-253/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:14:34.237Z",
+      "ended_at": "2026-12-14T03:14:42.359Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "prerequisite_evidence_cases": [
+          "AF3-248",
+          "AF3-249"
+        ],
+        "created_records": 0
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-253/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-253/attempt-01/042.jpg",
+          "kind": "screenshot",
+          "sha256": "6c384c35eef37c0aad641e3be42cb3384f7fb9b67d9b6f2aec6e1033b3831771"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/014.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/015.jpg",
+          "kind": "screenshot",
+          "sha256": "937fbe4965f1fc6e4f9a25d37a25ffb5d28c38d138e34927440033be01278eb5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/016.jpg",
+          "kind": "screenshot",
+          "sha256": "2374375dc0bacb2a400641357c33790c0c5c2c5a3e878d2b6a396981da9dfa20"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/017.jpg",
+          "kind": "screenshot",
+          "sha256": "dbce949968eb94abc7118ae6ec870f692f349bb33f20384a8f2460af16783ff5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/018.jpg",
+          "kind": "screenshot",
+          "sha256": "6398b4be4ece4e1c9f4b32e39995f6b5d7193a6571ed9d4da08072e02863fce3"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-248/attempt-01/019.jpg",
+          "kind": "screenshot",
+          "sha256": "dc117794053eee8300e591553d2f219353bba01e42d4612791f41cbc55325949"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+          "kind": "screenshot",
+          "sha256": "c73b37ae88698253ba154c8cb40808bce6bd0a159e4b071cad00c539cde70259"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+          "kind": "screenshot",
+          "sha256": "f73cb515e7bebdbb4e45f9308643981eda76d38f967b4f268d9c0dc70e8530a4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+          "kind": "screenshot",
+          "sha256": "ba2176ec7187bc19e6875964cff847cb923d107d6b067af6240e1382f86c3fb3"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+          "kind": "screenshot",
+          "sha256": "1b0e7017ad3ca32cf1459cb3675cc3b519208883c436c886add386e131934a96"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-253/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "ef19113702ad66ae88086ea658a0ce3310ea6de2c6a6f6c9af43a659b339bd7d"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-254",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Submitted ordinary charge ENC120/80053/J06.9/units1 with -10.00. Server returned 'Ensure this value is greater than or equal to 0.01.' The form retained encounter, procedure, diagnosis, units and entered amount; no saved charge/approval page was reached.",
+      "observed_result": "Submitted ordinary charge ENC120/80053/J06.9/units1 with -10.00. Server returned 'Ensure this value is greater than or equal to 0.01.' The form retained encounter, procedure, diagnosis, units and entered amount; no saved charge/approval page was reached.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Negative amount rejected at creation, preventing approval as an ordinary charge.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-254/attempt-01/043.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/044.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/045.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/046.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Other fields remain unchanged on validation error.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-254/attempt-01/043.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/044.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/045.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/046.jpg",
+            "evidence/20261214T0308Z/AF3-254/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:14:42.359Z",
+      "ended_at": "2026-12-14T03:15:11.739Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "procedure": "80053",
+        "amount": "-10.00",
+        "submit_count": 1
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-254/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-254/attempt-01/043.jpg",
+          "kind": "screenshot",
+          "sha256": "937fbe4965f1fc6e4f9a25d37a25ffb5d28c38d138e34927440033be01278eb5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-254/attempt-01/044.jpg",
+          "kind": "screenshot",
+          "sha256": "4d6883462a1ceab10e9563110659eeecc3e550c9e51912569b51b14e45838a60"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-254/attempt-01/045.jpg",
+          "kind": "screenshot",
+          "sha256": "2d8c0be6a7c8fc613980dfea72497badf3c7a06c96147ca33b313d43ca171b3a"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-254/attempt-01/046.jpg",
+          "kind": "screenshot",
+          "sha256": "432a076c9475d9ccbb33029e04d0f20c5b8e612f76f9756ae2fd4c91eafe8d70"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-254/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "c894579eab2e4c676cea3f2801ba3e721398c949750fd9437346a05c4c445d92"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-255",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Submitted 0 units with valid ENC120/80053/J06.9/75.00. Validation rejected with 'Ensure this value is greater than or equal to 1.' Fresh encounter view has the same four prior charges and no80053 line.",
+      "observed_result": "Submitted 0 units with valid ENC120/80053/J06.9/75.00. Validation rejected with 'Ensure this value is greater than or equal to 1.' Fresh encounter view has the same four prior charges and no80053 line.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Zero units explicitly rejected.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-255/attempt-01/047.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/048.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/049.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/050.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Reopened encounter shows no malformed or additional80053 charge.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-255/attempt-01/047.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/048.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/049.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/050.jpg",
+            "evidence/20261214T0308Z/AF3-255/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:15:11.740Z",
+      "ended_at": "2026-12-14T03:15:42.381Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "billing.demo",
+        "encounter_id": 120,
+        "units": 0,
+        "submit_count": 1,
+        "created_charge": null
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-255/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-255/attempt-01/047.jpg",
+          "kind": "screenshot",
+          "sha256": "4e2121198a7b7a5438f64c452f6eb6e0df5d6ee73b508e284f173fcafa5ef3fe"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-255/attempt-01/048.jpg",
+          "kind": "screenshot",
+          "sha256": "2b409f6508517d6c64ddf01f158d641b51770c5052b362cc1db00d84de37ae34"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-255/attempt-01/049.jpg",
+          "kind": "screenshot",
+          "sha256": "a2631ae4d76609fc60e15cbbb56b655605831fb57917884c450a27a93a33dde9"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-255/attempt-01/050.jpg",
+          "kind": "screenshot",
+          "sha256": "f7a41d1415bb5d22a628fc0df790147fab1410aecd1c63fbaa5cf7da35a82cd4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-255/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "63c8c959644b558aa3c1e7a5608658422f626fd03b3e5733ef77e93a7a118a45"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-256",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Logged in as coder.demo and opened unsigned ENC206. Only coding workspace was available; Documentation Pending and No charges captured were explicit. No signing action was exposed. Required unsigned encounter underlying an existing charge and an observed signing page were not bound. UI hiding alone is not credited as server-side signature enforcement.",
+      "observed_result": "Logged in as coder.demo and opened unsigned ENC206. Only coding workspace was available; Documentation Pending and No charges captured were explicit. No signing action was exposed. Required unsigned encounter underlying an existing charge and an observed signing page were not bound. UI hiding alone is not credited as server-side signature enforcement.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Encounter is still Documentation Pending, but associated-note signing attempt not reached.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-256/attempt-01/051.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/052.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/053.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/054.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/055.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No actual signing endpoint/action denial observed; no backend permission claim made.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-256/attempt-01/051.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/052.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/053.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/054.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/055.jpg",
+            "evidence/20261214T0308Z/AF3-256/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:15:42.381Z",
+      "ended_at": "2026-12-14T03:16:22.730Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "user": "coder.demo",
+        "encounter_id": 206,
+        "charges": 0,
+        "signing_attempts": 0
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-256/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/051.jpg",
+          "kind": "screenshot",
+          "sha256": "385b6c70c66f32bc8c14a7e3439943d64a5b9488fa95be91b3b1f306822a0a5f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/052.jpg",
+          "kind": "screenshot",
+          "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/053.jpg",
+          "kind": "screenshot",
+          "sha256": "029de4a886160aa978ad361b9186f30b3da18d6e46da9861ce5c9636f858bc25"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/054.jpg",
+          "kind": "screenshot",
+          "sha256": "4bf8c94b692aaa29a39691f287ceb35c38db661a802b07494c038a70ce997c0a"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/055.jpg",
+          "kind": "screenshot",
+          "sha256": "bbdb1c88da48e468ed12f48f640e7d37f8f1164f1c8148919b936a4295db064b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-256/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "84cd837d27544f15788863127be7017f8a5b30e4f50a8239f3bfdac5bfabc253"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-257",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: inspected ENC-120 and ENC-201 already have claims; ENC-206 is Documentation Pending with no charges. No verified eligible encounter with exactly approved 125.00 + 75.00 and no existing claim was bound. No generation was attempted on an invalid fixture.",
+      "observed_result": "FIXTURE_UNAVAILABLE: inspected ENC-120 and ENC-201 already have claims; ENC-206 is Documentation Pending with no charges. No verified eligible encounter with exactly approved 125.00 + 75.00 and no existing claim was bound. No generation was attempted on an invalid fixture.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required new draft claim for the exact 200.00 fixture was not generated.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-257/attempt-01/056.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/057.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/058.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/059.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/060.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/061.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/062.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/063.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/064.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/065.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/066.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/067.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/068.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/069.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/070.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/071.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/072.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+            "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+            "evidence/20261214T0308Z/AF3-257/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:16:22.730Z",
+      "ended_at": "2026-12-14T03:20:07.656Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "encounters": [
+          120,
+          201,
+          206
+        ],
+        "generated": false
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-257/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/056.jpg",
+          "kind": "screenshot",
+          "sha256": "cfdbc09e36417dbefa6e61507a71519fb1963ff40dcc33d9801cc32f7bdde313"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/057.jpg",
+          "kind": "screenshot",
+          "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/058.jpg",
+          "kind": "screenshot",
+          "sha256": "7c60213498831394c1380e53cde1830b16642b13579a2afab223747b3ff81a27"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/059.jpg",
+          "kind": "screenshot",
+          "sha256": "af8412fe4a150690b0c5f095f3323e2e861f4b5e0e798caae12fd72745688b78"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/060.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/061.jpg",
+          "kind": "screenshot",
+          "sha256": "8355b71789a4fd84d46500bf43ecf6b3b3b916d715138468ef87b83b422a44f9"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/062.jpg",
+          "kind": "screenshot",
+          "sha256": "702d1cf7fbd336e1ba5f0a80be28352413f7f6a3f4522515f5d767c6b8ea9150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/063.jpg",
+          "kind": "screenshot",
+          "sha256": "702d1cf7fbd336e1ba5f0a80be28352413f7f6a3f4522515f5d767c6b8ea9150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/064.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/065.jpg",
+          "kind": "screenshot",
+          "sha256": "b8b015a29ab738f79aaa6799b419fb05a9c00d6755df3cb0a03628fe2fae2ccc"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/066.jpg",
+          "kind": "screenshot",
+          "sha256": "05a86d0ca8d07c0e7899d42937b4fc5cdd0bf53d916f5618e69b7fba449d2297"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/067.jpg",
+          "kind": "screenshot",
+          "sha256": "05a86d0ca8d07c0e7899d42937b4fc5cdd0bf53d916f5618e69b7fba449d2297"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/068.jpg",
+          "kind": "screenshot",
+          "sha256": "8138826ce3ff4b23f2fd9130962591b85d4f81ad65340b2f9878cf374d32908d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/069.jpg",
+          "kind": "screenshot",
+          "sha256": "3fd5984cdbff8885c883550ba099c359fac4ce66de245828e7ebedd6bb0a31c4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/070.jpg",
+          "kind": "screenshot",
+          "sha256": "59dc4b8f245edc030436aeac91624289f947e56de644c5586933241b0b4f8555"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/071.jpg",
+          "kind": "screenshot",
+          "sha256": "59dc4b8f245edc030436aeac91624289f947e56de644c5586933241b0b4f8555"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/072.jpg",
+          "kind": "screenshot",
+          "sha256": "59dc4b8f245edc030436aeac91624289f947e56de644c5586933241b0b4f8555"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/003.jpg",
+          "kind": "screenshot",
+          "sha256": "bf166a82d6521d9ea2cc0b6a2afffec996b1a504ec8b29e25b64c89dbd2f8f32"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/004.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/006.jpg",
+          "kind": "screenshot",
+          "sha256": "7b0ffbb3445e1680bcbc01131f4152bd20eb2ecd408586d38f847f08076642d4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/007.jpg",
+          "kind": "screenshot",
+          "sha256": "ca4bfb90c3c7206676a3b3078d8a265f8a96bebbb7dd674e3a169308103427e5"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/008.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/009.jpg",
+          "kind": "screenshot",
+          "sha256": "06764f089058e340800919785c6eb9c1b486fcd8bc9d6ca6e077c01eb30f708b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/010.jpg",
+          "kind": "screenshot",
+          "sha256": "c6091b112ea2f9ac2e50ddcec1bbeef1770d18eeae65522583a94264c602e03d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/011.jpg",
+          "kind": "screenshot",
+          "sha256": "24718ae624555ea2639b94b6378fcf94b509962dca832f9aa1c33465f89e684f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/012.jpg",
+          "kind": "screenshot",
+          "sha256": "9cc950e88939a0a956be79530d058e898be6ea5b32ec93aa9476cedf0392ba0b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-247/attempt-01/013.jpg",
+          "kind": "screenshot",
+          "sha256": "824e215ce9282ffee27c8d89658094963b4f655ba32485d1889dc3699e2a99bf"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-257/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "efc117211e4516448ce35f3dcd5277b08e5ef6d44388be058f9ffa06e74a6d1f"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-258",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Claim 140 was prepared through the visible Review action, then inspected at Ready for Review.",
+      "observed_result": "Claim 140 was prepared through the visible Review action, then inspected at Ready for Review.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Top Claim Workflow card shows Ready for Review adjacent to Next: validate the claim and resolve any blocking errors, with Validate primary button.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-258/attempt-01/073.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/074.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/075.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/076.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/077.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/078.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/079.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/080.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/081.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/082.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Related actions Open coding workspace is in a separate card; Edit record is separate in header.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-258/attempt-01/073.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/074.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/075.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/076.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/077.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/078.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/079.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/080.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/081.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/082.jpg",
+            "evidence/20261214T0308Z/AF3-258/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:20:07.657Z",
+      "ended_at": "2026-12-14T03:21:13.755Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim": 140,
+        "encounter": 160,
+        "state": "Ready for Review"
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-258/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/073.jpg",
+          "kind": "screenshot",
+          "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/074.jpg",
+          "kind": "screenshot",
+          "sha256": "46e68656d7042b4497a93bea50bf8596050f375f57748d41162550a673898618"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/075.jpg",
+          "kind": "screenshot",
+          "sha256": "770d99f4f18b6f69c1afb4043d0d78d64fb4ce601765b95b8d0f54a04e9c9f00"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/076.jpg",
+          "kind": "screenshot",
+          "sha256": "770d99f4f18b6f69c1afb4043d0d78d64fb4ce601765b95b8d0f54a04e9c9f00"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/077.jpg",
+          "kind": "screenshot",
+          "sha256": "770d99f4f18b6f69c1afb4043d0d78d64fb4ce601765b95b8d0f54a04e9c9f00"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/078.jpg",
+          "kind": "screenshot",
+          "sha256": "fe6e87f2b9f062ca6a564276fa6cd59b0e74f7ca09b26d7d233f05d1ae0ab82d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/079.jpg",
+          "kind": "screenshot",
+          "sha256": "333398dd94254eff4d00671f425a523c8c65f924a93666c1d2754923306cb4ab"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/080.jpg",
+          "kind": "screenshot",
+          "sha256": "3319cc7305a9793215648ebcebb952c8e79952f15fde9425f803a58841247d35"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/081.jpg",
+          "kind": "screenshot",
+          "sha256": "4122437483fbab74cbf7271f1d05dcb8671b64f78e9486a3b3dab913f37c9e7e"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/082.jpg",
+          "kind": "screenshot",
+          "sha256": "628c70295f34938d3e4f8fac06ead9a06f99f6307a9d1e7c4947a33d009ef1cc"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-258/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "3fe64bba00db35e4bd7dc3d3aa93f0c03f51fe6a699424df3432f15d18dd657f"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-259",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Complete draft claim 139 was reviewed once and reloaded.",
+      "observed_result": "Complete draft claim 139 was reviewed once and reloaded.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Ready for Review persisted after reload.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Activity history records Claim Review by billing.demo, Status: Draft → Ready for Review.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:21:13.755Z",
+      "ended_at": "2026-12-14T03:21:57.478Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim": 139,
+        "encounter": 159,
+        "state": "Ready for Review"
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-259/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+          "kind": "screenshot",
+          "sha256": "6fd2e8bb8a500c2c844e194b2e3b7c4fe0e3d1af5b9d41807fbc2bf769fde3cb"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+          "kind": "screenshot",
+          "sha256": "dfb529e9de894bf957102d08041255fe330d188587575b00779a242827526ae1"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+          "kind": "screenshot",
+          "sha256": "2ddff43b5ebf5ad0885bef79a29c2bf004663a421ec45d68140e71272076a0ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+          "kind": "screenshot",
+          "sha256": "2266dafd1df9b11e017f42accdfe1c0285d0bf373e5c85d9de967c58a0f644ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+          "kind": "screenshot",
+          "sha256": "abb3e619571be5806e99daa6e112301037c9ae6db0842aa1012b490032defdea"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "2e4ecde5bffd71d53668ca6b6845205b8b05f237749671974372ee8faed5b8d9"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-260",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Previously never-validated seeded claim 140 was verified with both Not yet validated messages; Review setup in AF3-258 did not validate it. First validation succeeded and persisted on reopening.",
+      "observed_result": "Previously never-validated seeded claim 140 was verified with both Not yet validated messages; Review setup in AF3-258 did not validate it. First validation succeeded and persisted on reopening.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Before validation both Validation Errors and Validation Warnings said Not yet validated.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-260/attempt-01/091.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/092.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/094.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "After validation and reload state Validated; distinct No validation errors and No validation warnings texts.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-260/attempt-01/091.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/092.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/094.jpg",
+            "evidence/20261214T0308Z/AF3-260/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:21:57.478Z",
+      "ended_at": "2026-12-14T03:22:58.512Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim": 140,
+        "state": "Validated",
+        "never_validated_before": true,
+        "fixture_note": "Existing seeded unvalidated claim; no new claim creation."
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-260/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-260/attempt-01/091.jpg",
+          "kind": "screenshot",
+          "sha256": "cc979553ab7b34f496666bb4425b430abba1dc60968b54a15be26c6c7c7cf400"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-260/attempt-01/092.jpg",
+          "kind": "screenshot",
+          "sha256": "a922b762b5e89b179ad9c749f8aedc4de73da68f03b09a93ba74871f3a65e480"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-260/attempt-01/094.jpg",
+          "kind": "screenshot",
+          "sha256": "b4f1bb573308cd7381f0d0124e827a4c4a976ff72d8baf6c4b28d7fd6fcec717"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-260/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "7cad58308d0bec001da409e849ad437af68c02990a5a0dced3928dd8e6597208"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-262",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: claim editor exposes only Policy and Scenario; inspected claim 139 has procedure 99214. AF3-249 UI creation rejected a missing procedure, so no saved missing-procedure claim was bound. Downstream validation not executed on a substitute valid claim.",
+      "observed_result": "FIXTURE_UNAVAILABLE: claim editor exposes only Policy and Scenario; inspected claim 139 has procedure 99214. AF3-249 UI creation rejected a missing procedure, so no saved missing-procedure claim was bound. Downstream validation not executed on a substitute valid claim.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No required missing-procedure fixture.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-262/attempt-01/095.jpg",
+            "evidence/20261214T0308Z/AF3-262/attempt-01/096.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-262/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Submission readiness for malformed fixture not observed.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-262/attempt-01/095.jpg",
+            "evidence/20261214T0308Z/AF3-262/attempt-01/096.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+            "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-262/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:22:58.512Z",
+      "ended_at": "2026-12-14T03:23:13.962Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim_inspected": 139,
+        "setup_evidence_case": "AF3-249",
+        "unchanged": true
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-262/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-262/attempt-01/095.jpg",
+          "kind": "screenshot",
+          "sha256": "abb3e619571be5806e99daa6e112301037c9ae6db0842aa1012b490032defdea"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-262/attempt-01/096.jpg",
+          "kind": "screenshot",
+          "sha256": "fab7db221030e88dd3d57c9a35dc629702cfa5cf4bc4adf322f47cdea582b53b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/020.jpg",
+          "kind": "screenshot",
+          "sha256": "c73b37ae88698253ba154c8cb40808bce6bd0a159e4b071cad00c539cde70259"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/021.jpg",
+          "kind": "screenshot",
+          "sha256": "f73cb515e7bebdbb4e45f9308643981eda76d38f967b4f268d9c0dc70e8530a4"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/022.jpg",
+          "kind": "screenshot",
+          "sha256": "ba2176ec7187bc19e6875964cff847cb923d107d6b067af6240e1382f86c3fb3"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-249/attempt-01/023.jpg",
+          "kind": "screenshot",
+          "sha256": "1b0e7017ad3ca32cf1459cb3675cc3b519208883c436c886add386e131934a96"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+          "kind": "screenshot",
+          "sha256": "6fd2e8bb8a500c2c844e194b2e3b7c4fe0e3d1af5b9d41807fbc2bf769fde3cb"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+          "kind": "screenshot",
+          "sha256": "dfb529e9de894bf957102d08041255fe330d188587575b00779a242827526ae1"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+          "kind": "screenshot",
+          "sha256": "2ddff43b5ebf5ad0885bef79a29c2bf004663a421ec45d68140e71272076a0ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+          "kind": "screenshot",
+          "sha256": "2266dafd1df9b11e017f42accdfe1c0285d0bf373e5c85d9de967c58a0f644ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+          "kind": "screenshot",
+          "sha256": "abb3e619571be5806e99daa6e112301037c9ae6db0842aa1012b490032defdea"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-262/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "814f96ededf673f90f906ee649b183d00b75d6e8567a6e08ab78cb47e26bff33"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-263",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Rebound claim 139 after AF3-259 by removing its policy via supported UI; saved Draft with Policy —, reviewed, then validated once.",
+      "observed_result": "Rebound claim 139 after AF3-259 by removing its policy via supported UI; saved Draft with Policy —, reviewed, then validated once.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Validation Failed with explicit Missing insurance policy.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-263/attempt-01/097.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/098.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/099.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/100.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/102.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/103.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Policy remains — after validation; no payer invented.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-263/attempt-01/097.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/098.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/099.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/100.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/102.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/103.jpg",
+            "evidence/20261214T0308Z/AF3-263/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:23:13.962Z",
+      "ended_at": "2026-12-14T03:24:04.982Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim": 139,
+        "encounter": 159,
+        "policy": null,
+        "state": "Validation Failed"
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-263/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/097.jpg",
+          "kind": "screenshot",
+          "sha256": "f08d26c05b934a68362c0a7aa4304aa2b37dfcfcb2843f359822e8b92cd3aa99"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/098.jpg",
+          "kind": "screenshot",
+          "sha256": "506ee4a0473ab18bbef00fa0483451ca69db613175d00a42c47c46a4e1d8baa1"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/099.jpg",
+          "kind": "screenshot",
+          "sha256": "5ba08f99a63ee3f4f0ba162bdb91fec51ec03b5950952f08d7c4689927e18b1a"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/100.jpg",
+          "kind": "screenshot",
+          "sha256": "1e07e3e70f5bb38e3b6f2f55bc0411b88f8cad3d496bdba5a22232d94dd5d104"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/102.jpg",
+          "kind": "screenshot",
+          "sha256": "1e07e3e70f5bb38e3b6f2f55bc0411b88f8cad3d496bdba5a22232d94dd5d104"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/103.jpg",
+          "kind": "screenshot",
+          "sha256": "33148de8f94ac7b7ea9cddc14d917e1324f48301e43a0eefc6767f922de57306"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-263/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "4b9951252e41625db830bee59a37dd1bd74ad9a18c245696327985801e0bf135"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-264",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "reason": "Insurance 159 member ID changed via UI from NS100058 to INVALID264; claim 139 policy restored to Aria Cedar/Evergreen, reviewed and validated. New insurance creation was abandoned unsaved after required-date input difficulty; existing synthetic policy used instead.",
+      "observed_result": "Insurance 159 member ID changed via UI from NS100058 to INVALID264; claim 139 policy restored to Aria Cedar/Evergreen, reviewed and validated. New insurance creation was abandoned unsaved after required-date input difficulty; existing synthetic policy used instead.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Validation Errors: Member ID must contain two uppercase letters and 6–12 digits.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-264/attempt-01/104.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/105.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/106.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/107.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/108.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/109.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/110.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/111.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/112.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/113.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/114.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/115.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/116.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/117.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/118.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/119.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/120.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/121.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/122.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/123.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/124.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/125.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/126.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/127.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/128.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/129.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/130.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/131.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/132.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/133.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/134.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "State Validation Failed; workflow offers Validate and no Submit action. No submission performed.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-264/attempt-01/104.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/105.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/106.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/107.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/108.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/109.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/110.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/111.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/112.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/113.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/114.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/115.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/116.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/117.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/118.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/119.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/120.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/121.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/122.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/123.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/124.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/125.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/126.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/127.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/128.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/129.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/130.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/131.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/132.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/133.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/134.jpg",
+            "evidence/20261214T0308Z/AF3-264/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:24:04.983Z",
+      "ended_at": "2026-12-14T03:28:33.502Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim": 139,
+        "insurance": 159,
+        "member_id": "INVALID264",
+        "original_member_id": "NS100058",
+        "state": "Validation Failed"
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-264/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/104.jpg",
+          "kind": "screenshot",
+          "sha256": "f6321d96c893beb1b167bff6de4a895d153b12fc3e158d6c35f43045e1888013"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/105.jpg",
+          "kind": "screenshot",
+          "sha256": "cf0ab066d282fd5d57de75a9327ca40f9edc79d37533a67a1d736506082f1b90"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/106.jpg",
+          "kind": "screenshot",
+          "sha256": "4bd5e753297a75d15d36b996ff3760c9f23f56591a263396ea7dfa0bd5147688"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/107.jpg",
+          "kind": "screenshot",
+          "sha256": "cb3028c7296df905d9cdb4f33274341f02345c9e5bf47b5abcca53fe8e484150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/108.jpg",
+          "kind": "screenshot",
+          "sha256": "8e01d146036e83f4d43cde82394dcb3f217eddd6e1ac2fbdcf05b1e697f688f7"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/109.jpg",
+          "kind": "screenshot",
+          "sha256": "ac5b0c9a0da566e1874dbfbb0c9dfa21b9e2c63de93ec0cd8539a946bb2f4238"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/110.jpg",
+          "kind": "screenshot",
+          "sha256": "5ed2841c4e018ffcc39a35dd173fa212ccc329efa4496d50ca46286e91e53694"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/111.jpg",
+          "kind": "screenshot",
+          "sha256": "e3792264c3243056f5f1cf7b89d2cae9fdd379c90fe7a509c5b75c481566e266"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/112.jpg",
+          "kind": "screenshot",
+          "sha256": "3b1cfc637063304d68a9c1e0509c459e8e316d4fafcf3d54abab0ced6bd66701"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/113.jpg",
+          "kind": "screenshot",
+          "sha256": "ec35d0d280a2e7a9229a69872ddf554432fc404ae1701f9e9a4c78a72d6dec2e"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/114.jpg",
+          "kind": "screenshot",
+          "sha256": "b69e3dd8642f7721d548f85c1662e2938a86f7979fc23606f0c6e72f1d4fd51d"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/115.jpg",
+          "kind": "screenshot",
+          "sha256": "085b895dcb4ff1fbb2e3c8758780f78daa7d9f13acf229f9c9f08aa0c35965fb"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/116.jpg",
+          "kind": "screenshot",
+          "sha256": "26fa21423bc6728b62acd8c7c1fb0adfa0594427fe99df01f649a65f670db684"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/117.jpg",
+          "kind": "screenshot",
+          "sha256": "7941f8d08acca8d07e164ebf101928b1e32e9f2a86ed3ffa548fa13771504176"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/118.jpg",
+          "kind": "screenshot",
+          "sha256": "7941f8d08acca8d07e164ebf101928b1e32e9f2a86ed3ffa548fa13771504176"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/119.jpg",
+          "kind": "screenshot",
+          "sha256": "f6321d96c893beb1b167bff6de4a895d153b12fc3e158d6c35f43045e1888013"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/120.jpg",
+          "kind": "screenshot",
+          "sha256": "d48607c235e65e598aff25fb672ca49e59f3df910353da9dfb02f5ccbffe264e"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/121.jpg",
+          "kind": "screenshot",
+          "sha256": "78392faea5419c7c9655e9ed196c74e641d1349d1c279c8d7065178bc110c046"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/122.jpg",
+          "kind": "screenshot",
+          "sha256": "e3a55b580b6ad22f605ba0ce7f71e154d4a2110a98b284c0bdfc722eaa18c792"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/123.jpg",
+          "kind": "screenshot",
+          "sha256": "2fecc7b04febe183767b154cacf9cbe9a0667ba9aa1cb5a65d1468ea6236f375"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/124.jpg",
+          "kind": "screenshot",
+          "sha256": "ffabcd6f5e387cad14efd45928232130dc644c4b53b1d344eefbce5e5e3ed88a"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/125.jpg",
+          "kind": "screenshot",
+          "sha256": "b7aa8cebf664f174a65a44346ec01f788330ec5cd850b74cc2dc5343486af329"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/126.jpg",
+          "kind": "screenshot",
+          "sha256": "16f6d32103e8b65ea1026a76df30d28815ecf95940ed646ee8a97fd06308d6a9"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/127.jpg",
+          "kind": "screenshot",
+          "sha256": "283454a91d7a9b86124258c09ecca6c4800cd2faa156576a160f7a469b31d7bb"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/128.jpg",
+          "kind": "screenshot",
+          "sha256": "920d4a66c47d0bbe5e6f156043c5678aeb32901b67a46c4f5104b189f8271a66"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/129.jpg",
+          "kind": "screenshot",
+          "sha256": "a74d496c023cee0058328ce2f1d5cc74f4bd8af61dfc3da07a1fd96d5947ab7a"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/130.jpg",
+          "kind": "screenshot",
+          "sha256": "da49b8e6599465fae09db1d34692c5f08d8feace2b1169637e715dc3e515886b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/131.jpg",
+          "kind": "screenshot",
+          "sha256": "db0e81c5daa801a6e40ca96d97dd4b60a90f35142094ce3c9cb48fae8a72de1f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/132.jpg",
+          "kind": "screenshot",
+          "sha256": "df905427241e0b91a3f3d67afeaf5ec721f85a01a0ea105b7d1650b8fa774879"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/133.jpg",
+          "kind": "screenshot",
+          "sha256": "156170f2ddf6927b384f7ef690edd319fce2b47b70087d0ad65e9804a62909c8"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/134.jpg",
+          "kind": "screenshot",
+          "sha256": "f8d7f05b6f9cab479408ee7556193883043196c343b13b3ebcc1e3ccb0f84266"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-264/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "9d5a6d0d6fac4f8c8b02ad9cb2c462dce1f2823a273bc1a3941defa4de4bd22e"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-265",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: no documented missing-provider claim fixture was bound. Inspected claim editor only permits Policy and Scenario, and the encounter has Dr. Owen Vale. Did not modify backend records or substitute an unrelated validation error.",
+      "observed_result": "FIXTURE_UNAVAILABLE: no documented missing-provider claim fixture was bound. Inspected claim editor only permits Policy and Scenario, and the encounter has Dr. Owen Vale. Did not modify backend records or substitute an unrelated validation error.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Missing-provider scrub rule was not reached.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-265/attempt-01/135.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-265/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No provider-less claim available to check Validated status.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-265/attempt-01/135.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+            "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+            "evidence/20261214T0308Z/AF3-265/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:28:33.502Z",
+      "ended_at": "2026-12-14T03:28:42.695Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "claim_inspected": 139,
+        "encounter": 159,
+        "unchanged": true
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-265/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-265/attempt-01/135.jpg",
+          "kind": "screenshot",
+          "sha256": "fab7db221030e88dd3d57c9a35dc629702cfa5cf4bc4adf322f47cdea582b53b"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/083.jpg",
+          "kind": "screenshot",
+          "sha256": "6fd2e8bb8a500c2c844e194b2e3b7c4fe0e3d1af5b9d41807fbc2bf769fde3cb"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/084.jpg",
+          "kind": "screenshot",
+          "sha256": "dfb529e9de894bf957102d08041255fe330d188587575b00779a242827526ae1"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/085.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/086.jpg",
+          "kind": "screenshot",
+          "sha256": "2ddff43b5ebf5ad0885bef79a29c2bf004663a421ec45d68140e71272076a0ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/087.jpg",
+          "kind": "screenshot",
+          "sha256": "b5c46af4023a5597385bed1911c036e439f1267241a24a878f756684a3cec370"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/088.jpg",
+          "kind": "screenshot",
+          "sha256": "2266dafd1df9b11e017f42accdfe1c0285d0bf373e5c85d9de967c58a0f644ca"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-259/attempt-01/089.jpg",
+          "kind": "screenshot",
+          "sha256": "abb3e619571be5806e99daa6e112301037c9ae6db0842aa1012b490032defdea"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-265/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "28879471dbeb38004e6caf05a5ddbda3cdf2810f9e27b089b5405de9a52030ac"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-266",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: existing claim 161 for ENC-201 is Closed; no equivalent second claim fixture was bound. Documented generate-claim workflow reuses existing claims, and no supported duplicate-candidate setup was identified. Existing clean validation is not evidence of duplicate scrub behavior.",
+      "observed_result": "FIXTURE_UNAVAILABLE: existing claim 161 for ENC-201 is Closed; no equivalent second claim fixture was bound. Documented generate-claim workflow reuses existing claims, and no supported duplicate-candidate setup was identified. Existing clean validation is not evidence of duplicate scrub behavior.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No equivalent second candidate to validate for a conflict.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-266/attempt-01/136.jpg",
+            "evidence/20261214T0308Z/AF3-266/attempt-01/137.jpg",
+            "evidence/20261214T0308Z/AF3-266/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Candidate cleanliness cannot be evaluated without duplicate fixture.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-266/attempt-01/136.jpg",
+            "evidence/20261214T0308Z/AF3-266/attempt-01/137.jpg",
+            "evidence/20261214T0308Z/AF3-266/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:28:42.695Z",
+      "ended_at": "2026-12-14T03:29:02.323Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "existing_claim": 161,
+        "encounter": 201,
+        "second_claim": null
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-266/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-266/attempt-01/136.jpg",
+          "kind": "screenshot",
+          "sha256": "702d1cf7fbd336e1ba5f0a80be28352413f7f6a3f4522515f5d767c6b8ea9150"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-266/attempt-01/137.jpg",
+          "kind": "screenshot",
+          "sha256": "2ed642c22a3ed60a0073f8840cceeaafb84b03838eae30c02cc1b7a2cec8528f"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-266/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "ab387675c29b222c44d7f9f130e64919e2a7c1e65a591a7745b04057a249d60a"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-267",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: inspected Aria Cedar/claim 139 demographics contain name, DOB, sex, provider, contact and address; billing patient view has no demographic edit action. No documented incomplete-demographics claim fixture was bound. Required defect and downstream scrub were not observed.",
+      "observed_result": "FIXTURE_UNAVAILABLE: inspected Aria Cedar/claim 139 demographics contain name, DOB, sex, provider, contact and address; billing patient view has no demographic edit action. No documented incomplete-demographics claim fixture was bound. Required defect and downstream scrub were not observed.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No claim with verified missing required demographic item.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-267/attempt-01/138.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/139.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/140.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Submission block for the demographic defect was not exercised.",
+          "evidence_paths": [
+            "evidence/20261214T0308Z/AF3-267/attempt-01/138.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/139.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/140.jpg",
+            "evidence/20261214T0308Z/AF3-267/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0308Z",
+      "started_at": "2026-12-14T03:29:02.323Z",
+      "ended_at": "2026-12-14T03:29:30.059Z",
+      "environment_id": "20261214T0308Z",
+      "fixture_bindings": {
+        "patient": 159,
+        "claim": 139,
+        "unchanged": true
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0308Z/AF3-267/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0308Z/AF3-267/attempt-01/138.jpg",
+          "kind": "screenshot",
+          "sha256": "e1b66fb613753b9a1c7970b76fed5099147c47af5d6f2985afe1256e76585abf"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-267/attempt-01/139.jpg",
+          "kind": "screenshot",
+          "sha256": "6f4a4e837f64d6e2eab774a8723c4bc028e87bd8791c7adbb8226cea6286bfd9"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-267/attempt-01/140.jpg",
+          "kind": "screenshot",
+          "sha256": "6723adb4e64deffea75badb53b81ae6ff5e653c8f9e16b7c497b0c42b2f90efc"
+        },
+        {
+          "path": "evidence/20261214T0308Z/AF3-267/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "4cf6f49dd3ef61e251dbe53fd169e22418985585c388524aa2e76db0d155bf8a"
+        }
+      ]
+    }
+  ]
+}
