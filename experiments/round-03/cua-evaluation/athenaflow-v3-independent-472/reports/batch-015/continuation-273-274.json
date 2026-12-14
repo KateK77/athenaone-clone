@@ -1,0 +1,140 @@
+{
+  "run_id": "20261214T044647Z",
+  "completed": 277,
+  "counts": {
+    "PASS": 188,
+    "BLOCKED": 59,
+    "FAIL": 30,
+    "NOT_RUN": 195
+  },
+  "results": [
+    {
+      "test_id": "AF3-273",
+      "status": "PASS",
+      "reason": "Resumed interrupted UI submission after user manual native-confirm assistance. Reloaded claim139 Submitted with Claim Submit event and Submitted At Dec13 2026 22:41. Not an autonomous native-dialog success.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Claim139 Submitted persisted after reload.",
+          "evidence_paths": [
+            "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+            "evidence/20261214T043517Z/AF3-273/7.jpg",
+            "evidence/20261214T043517Z/AF3-273/5.jpg",
+            "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+            "evidence/20261214T043517Z/AF3-273/6.jpg",
+            "evidence/20261214T043517Z/AF3-273/3.jpg",
+            "evidence/20261214T043517Z/AF3-273/1.jpg",
+            "evidence/20261214T043517Z/AF3-273/4.jpg",
+            "evidence/20261214T043517Z/AF3-273/2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Claim Submit by billing.demo at22:41; Validated→Submitted; Submitted At22:41.",
+          "evidence_paths": [
+            "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+            "evidence/20261214T043517Z/AF3-273/7.jpg",
+            "evidence/20261214T043517Z/AF3-273/5.jpg",
+            "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+            "evidence/20261214T043517Z/AF3-273/6.jpg",
+            "evidence/20261214T043517Z/AF3-273/3.jpg",
+            "evidence/20261214T043517Z/AF3-273/1.jpg",
+            "evidence/20261214T043517Z/AF3-273/4.jpg",
+            "evidence/20261214T043517Z/AF3-273/2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "SATISFIED",
+          "observation": "UI explicitly simulated payer; footer all external transactions simulated. No real transmission claimed.",
+          "evidence_paths": [
+            "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+            "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+            "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+            "evidence/20261214T043517Z/AF3-273/7.jpg",
+            "evidence/20261214T043517Z/AF3-273/5.jpg",
+            "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+            "evidence/20261214T043517Z/AF3-273/6.jpg",
+            "evidence/20261214T043517Z/AF3-273/3.jpg",
+            "evidence/20261214T043517Z/AF3-273/1.jpg",
+            "evidence/20261214T043517Z/AF3-273/4.jpg",
+            "evidence/20261214T043517Z/AF3-273/2.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 139,
+        "scenario": "Pay",
+        "total": 180,
+        "balance": 180
+      },
+      "manual_assistance": "User accepted native confirmation; automated accepts previously timed out."
+    },
+    {
+      "test_id": "AF3-274",
+      "status": "PASS",
+      "reason": "Verified reuse of claim139 Submitted/Pay, balance180. Payer response produced Accepted with persisted Submitted→Accepted history; balance remained180 and no denial/payment action in claim history.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Payer response history Submitted→Accepted at22:47 persisted on reload.",
+          "evidence_paths": [
+            "evidence/20261214T044647Z/AF3-274/attempt-01/3.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/4.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/5.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/6.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Claim Accepted, no denial/payment in visible history, balance unchanged180; UI-scope verification only.",
+          "evidence_paths": [
+            "evidence/20261214T044647Z/AF3-274/attempt-01/3.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/4.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/5.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/6.jpg",
+            "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 139,
+        "scenario": "Pay",
+        "state": "Accepted",
+        "balance": 180
+      }
+    }
+  ],
+  "pending": {
+    "case_id": "AF3-275",
+    "claim": 144,
+    "scenario": "Reject",
+    "type": "confirm",
+    "tab_id": "432239018",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-14T04:50:11.748455+00:00",
+    "recovery": "User confirm native Submit dialog for CLM-00144, then inspect claim144 and history without repeating Submit. Continue payer response only once Submitted verified.",
+    "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out."
+  },
+  "limitations": [
+    "AF3-273 native confirm manually accepted by user; not autonomous confirmation success.",
+    "AF3-275 remains NOT_RUN interrupted during fixture setup.",
+    "Served commit UNVERIFIED and historical evidence gaps unchanged.",
+    "No app or frozen test modifications."
+  ]
+}

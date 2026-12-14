@@ -275,12 +275,12 @@
     "AF3-269",
     "AF3-270",
     "AF3-271",
-    "AF3-272"
-  ],
-  "next_test_id": "AF3-273",
-  "pending_ids": [
+    "AF3-272",
     "AF3-273",
-    "AF3-274",
+    "AF3-274"
+  ],
+  "next_test_id": "AF3-275",
+  "pending_ids": [
     "AF3-275",
     "AF3-276",
     "AF3-277",
@@ -477,36 +477,38 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261214T043517Z",
+  "run_id": "20261214T044647Z",
   "last_remote_commit": "5cda540aa0d44f9ce08df01c796c0b7e848b0eef",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
-  "resume_instruction": "Resume interrupted AF3-273 after user confirms; inspect claim139 state/history without repeating Submit. Completed count275 unchanged. Continue274..287 only after273 resolved.",
-  "last_observed_state": "Restored billing.demo login; claim139 Validated with empty Submitted At and no Submit history. New Submit clicked once; native confirm pending in tab432239018.",
+  "resume_instruction": "AF3-273 and274 PASS completed. Recover275 native confirmation on claim144, inspect state first. Finish275..287 to complete Batch015. No repeated completed cases.",
+  "last_observed_state": "Claim139 Accepted, Pay scenario, balance180. Claim144 Olivia Dale, policyNorthstar, scenario changed Pay→Reject, Review and Validate successful. Submit clicked once; native confirm pending.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-14T04:36:57.990082+00:00",
+  "updated_at": "2026-12-14T04:50:11.748455+00:00",
   "pending_write": {
-    "case_id": "AF3-273",
-    "claim": 139,
+    "case_id": "AF3-275",
+    "claim": 144,
+    "scenario": "Reject",
     "type": "confirm",
     "tab_id": "432239018",
     "post_action_state": "UNKNOWN",
-    "acceptance": "Not attempted for this new prompt; historical automatic accept repeatedly timed out.",
-    "recorded_at": "2026-12-14T04:36:57.990082+00:00",
-    "recovery": "User confirm new local synthetic Submit prompt, then read claim139 state/history before any further mutation."
+    "recorded_at": "2026-12-14T04:50:11.748455+00:00",
+    "recovery": "User confirm native Submit dialog for CLM-00144, then inspect claim144 and history without repeating Submit. Continue payer response only once Submitted verified.",
+    "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out."
   },
   "completed_batch": "batch-014",
-  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
-    "case_id": "AF3-273",
-    "claim": 139,
+    "case_id": "AF3-275",
+    "claim": 144,
+    "scenario": "Reject",
     "type": "confirm",
     "tab_id": "432239018",
     "post_action_state": "UNKNOWN",
-    "acceptance": "Not attempted for this new prompt; historical automatic accept repeatedly timed out.",
-    "recorded_at": "2026-12-14T04:36:57.990082+00:00",
-    "recovery": "User confirm new local synthetic Submit prompt, then read claim139 state/history before any further mutation."
+    "recorded_at": "2026-12-14T04:50:11.748455+00:00",
+    "recovery": "User confirm native Submit dialog for CLM-00144, then inspect claim144 and history without repeating Submit. Continue payer response only once Submitted verified.",
+    "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out."
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
@@ -549,12 +551,21 @@
       "recovery": "User may confirm this synthetic Submit prompt. Then inspect claim139 and history without repeating Submit. Manual assistance must be disclosed.",
       "recorded_at": "2026-12-14T04:07:44.325457+00:00",
       "resolved": "After user-reported OK, UI still Validated, Submitted At empty, no Submit history; login required."
+    },
+    {
+      "case_id": "AF3-273",
+      "claim": 139,
+      "type": "confirm",
+      "tab_id": "432239018",
+      "post_action_state": "UNKNOWN",
+      "acceptance": "Not attempted for this new prompt; historical automatic accept repeatedly timed out.",
+      "recorded_at": "2026-12-14T04:36:57.990082+00:00",
+      "recovery": "User confirm new local synthetic Submit prompt, then read claim139 state/history before any further mutation.",
+      "resolved": "Claim139 Submitted with timestamp/event at22:41; verified on reload after manual user confirmation."
     }
   ],
-  "resume_blocked_test_id": "AF3-273",
+  "resume_blocked_test_id": "AF3-275",
   "next_batch_ids": [
-    "AF3-273",
-    "AF3-274",
     "AF3-275",
     "AF3-276",
     "AF3-277",
@@ -575,7 +586,9 @@
     "AF3-269",
     "AF3-270",
     "AF3-271",
-    "AF3-272"
+    "AF3-272",
+    "AF3-273",
+    "AF3-274"
   ],
   "last_uploaded_partial_batch": "batch-015"
 }

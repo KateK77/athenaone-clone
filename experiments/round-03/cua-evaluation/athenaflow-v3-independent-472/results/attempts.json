@@ -28850,5 +28850,238 @@
     "prior_attempts": [],
     "outcome_conclusive": true,
     "action_log_type": "Timestamped actual Browser calls; not native trace export"
+  },
+  {
+    "test_id": "AF3-273",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Resumed interrupted UI submission after user manual native-confirm assistance. Reloaded claim139 Submitted with Claim Submit event and Submitted At Dec13 2026 22:41. Not an autonomous native-dialog success.",
+    "observed_result": "Resumed interrupted UI submission after user manual native-confirm assistance. Reloaded claim139 Submitted with Claim Submit event and Submitted At Dec13 2026 22:41. Not an autonomous native-dialog success.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Claim139 Submitted persisted after reload.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+          "evidence/20261214T043517Z/AF3-273/7.jpg",
+          "evidence/20261214T043517Z/AF3-273/5.jpg",
+          "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+          "evidence/20261214T043517Z/AF3-273/6.jpg",
+          "evidence/20261214T043517Z/AF3-273/3.jpg",
+          "evidence/20261214T043517Z/AF3-273/1.jpg",
+          "evidence/20261214T043517Z/AF3-273/4.jpg",
+          "evidence/20261214T043517Z/AF3-273/2.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Claim Submit by billing.demo at22:41; Validated→Submitted; Submitted At22:41.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+          "evidence/20261214T043517Z/AF3-273/7.jpg",
+          "evidence/20261214T043517Z/AF3-273/5.jpg",
+          "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+          "evidence/20261214T043517Z/AF3-273/6.jpg",
+          "evidence/20261214T043517Z/AF3-273/3.jpg",
+          "evidence/20261214T043517Z/AF3-273/1.jpg",
+          "evidence/20261214T043517Z/AF3-273/4.jpg",
+          "evidence/20261214T043517Z/AF3-273/2.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "UI explicitly simulated payer; footer all external transactions simulated. No real transmission claimed.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+          "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+          "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+          "evidence/20261214T043517Z/AF3-273/7.jpg",
+          "evidence/20261214T043517Z/AF3-273/5.jpg",
+          "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+          "evidence/20261214T043517Z/AF3-273/6.jpg",
+          "evidence/20261214T043517Z/AF3-273/3.jpg",
+          "evidence/20261214T043517Z/AF3-273/1.jpg",
+          "evidence/20261214T043517Z/AF3-273/4.jpg",
+          "evidence/20261214T043517Z/AF3-273/2.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261214T044647Z",
+    "started_at": "2026-12-14T04:46:47.645Z",
+    "ended_at": "2026-12-14T04:46:57.770Z",
+    "environment_id": "20261214T044647Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "claim": 139,
+      "scenario": "Pay",
+      "total": 180,
+      "balance": 180
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261214T044647Z/AF3-273/attempt-01/1.jpg",
+        "kind": "screenshot",
+        "sha256": "cea2c43e0bb835b92b48d91b150dc4f6f6d8417c71afb8caa32ab38445f6a3af"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-273/attempt-01/2.jpg",
+        "kind": "screenshot",
+        "sha256": "e3708944799637d8e08620b050d1ba14b12367c23609c2168bd3549d179613bd"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "77de3deda596b74efe98731dfec140a1ffe288807d2774d7e0a65c15849fbeaf"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-273/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "ba761069fd49eeb324d0bfdc4e1098f1a6c2201c35319dd927c075dcf8a8f350"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-273/recovery-15.jpg",
+        "kind": "screenshot",
+        "sha256": "551790c8bc580c4e7c57b5b25dc01c53c1137d2d4789c79ddac02167ca11e81c"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/7.jpg",
+        "kind": "screenshot",
+        "sha256": "551790c8bc580c4e7c57b5b25dc01c53c1137d2d4789c79ddac02167ca11e81c"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/5.jpg",
+        "kind": "screenshot",
+        "sha256": "551790c8bc580c4e7c57b5b25dc01c53c1137d2d4789c79ddac02167ca11e81c"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "181d880bb4a26233f5ee72e6abdd5c60164694945f3f9a9543fc85c481521a32"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/6.jpg",
+        "kind": "screenshot",
+        "sha256": "d8e94f432ec4f071a1b2e59f4e6bca66453903ad90fd5e9258bfb264086a6a39"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/3.jpg",
+        "kind": "screenshot",
+        "sha256": "7c60213498831394c1380e53cde1830b16642b13579a2afab223747b3ff81a27"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/1.jpg",
+        "kind": "screenshot",
+        "sha256": "324027e6d9703e13dfce14a3daccb4fcc969f30c6699de46b3cada061adda8df"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/4.jpg",
+        "kind": "screenshot",
+        "sha256": "af8412fe4a150690b0c5f095f3323e2e861f4b5e0e798caae12fd72745688b78"
+      },
+      {
+        "path": "evidence/20261214T043517Z/AF3-273/2.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      }
+    ],
+    "action_log_path": "evidence/20261214T044647Z/AF3-273/attempt-01/actions.jsonl",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "manual_assistance": "User accepted native confirmation; automated accepts previously timed out.",
+    "outcome_conclusive": true,
+    "action_log_type": "Actual timestamped Browser calls; not a native event export"
+  },
+  {
+    "test_id": "AF3-274",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Verified reuse of claim139 Submitted/Pay, balance180. Payer response produced Accepted with persisted Submitted→Accepted history; balance remained180 and no denial/payment action in claim history.",
+    "observed_result": "Verified reuse of claim139 Submitted/Pay, balance180. Payer response produced Accepted with persisted Submitted→Accepted history; balance remained180 and no denial/payment action in claim history.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Payer response history Submitted→Accepted at22:47 persisted on reload.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-274/attempt-01/3.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/4.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/5.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/6.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Claim Accepted, no denial/payment in visible history, balance unchanged180; UI-scope verification only.",
+        "evidence_paths": [
+          "evidence/20261214T044647Z/AF3-274/attempt-01/3.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/4.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/5.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/6.jpg",
+          "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261214T044647Z",
+    "started_at": "2026-12-14T04:47:08.811Z",
+    "ended_at": "2026-12-14T04:47:22.681Z",
+    "environment_id": "20261214T044647Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "claim": 139,
+      "scenario": "Pay",
+      "state": "Accepted",
+      "balance": 180
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261214T044647Z/AF3-274/attempt-01/3.jpg",
+        "kind": "screenshot",
+        "sha256": "cea2c43e0bb835b92b48d91b150dc4f6f6d8417c71afb8caa32ab38445f6a3af"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-274/attempt-01/4.jpg",
+        "kind": "screenshot",
+        "sha256": "bee9c8f7ebfd3328522460590962ac3199e30e67a28fffa02ed5dc69dac2b3ea"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-274/attempt-01/5.jpg",
+        "kind": "screenshot",
+        "sha256": "4676fd7678d6cdf689972efeaa12466d70c326d92194475b96a237aaba43cd1c"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-274/attempt-01/6.jpg",
+        "kind": "screenshot",
+        "sha256": "0dd11c8a76a0fc1cd4285adb058e3a3b3e2f7a0622ba7bc090e1e94fc8c58ab2"
+      },
+      {
+        "path": "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "3cf87044e3d7607e7a1d3de12ef674bc9da20c60ffec456cedf3a9bf9aeb32f6"
+      }
+    ],
+    "action_log_path": "evidence/20261214T044647Z/AF3-274/attempt-01/actions.jsonl",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "Actual timestamped Browser calls; not a native event export"
   }
 ]
