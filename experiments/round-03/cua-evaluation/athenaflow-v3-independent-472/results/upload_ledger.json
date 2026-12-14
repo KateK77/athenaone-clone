@@ -268,5 +268,14 @@
     "base_commit": "0d99283a07e02c65ab5eb81bff59e4153e2303ed",
     "next_test_id": "AF3-268",
     "recorded_at": "2026-12-14T03:31:01.916685+00:00"
+  },
+  {
+    "batch": "batch-014",
+    "status": "UPLOADED_VERIFIED",
+    "commit_sha": "c7c58d47a593ea232028af8312cd986748e01612",
+    "tree_sha": "611ef50bcca871e4e308ec90c5879dec9c743772",
+    "verified_at": "2026-12-14T03:34:41.983Z",
+    "file_count": 166,
+    "verification": "Exact branch ref plus every uploaded remote tree blob SHA and byte size matches local original bytes."
   }
 ]
