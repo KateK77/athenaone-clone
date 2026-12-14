@@ -1,0 +1,350 @@
+{
+  "run_id": "20261214T0333Z",
+  "status": "PARTIAL_4_OF_20",
+  "results": [
+    {
+      "test_id": "AF3-268",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: authorization40 is Denied for Synthetic imaging referral; inspected claim100 charges are office/lab/preventive services and current errors are member format/eligibility. No documented authorization-required charge with missing matching approval was bound, so no unrelated validation was substituted.",
+      "observed_result": "FIXTURE_UNAVAILABLE: authorization40 is Denied for Synthetic imaging referral; inspected claim100 charges are office/lab/preventive services and current errors are member format/eligibility. No documented authorization-required charge with missing matching approval was bound, so no unrelated validation was substituted.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Missing required authorization scrub not reached with valid fixture.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-268/attempt-01/001.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/002.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/003.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/004.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/005.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/006.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/007.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Authorization-specific submission gate not exercised.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-268/attempt-01/001.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/002.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/003.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/004.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/005.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/006.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/007.jpg",
+            "evidence/20261214T0333Z/AF3-268/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0333Z",
+      "started_at": "2026-12-14T03:35:12.173Z",
+      "ended_at": "2026-12-14T03:36:26.562Z",
+      "environment_id": "20261214T0333Z",
+      "fixture_bindings": {
+        "authorization": 40,
+        "claim_inspected": 100
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0333Z/AF3-268/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/001.jpg",
+          "kind": "screenshot",
+          "sha256": "fab7db221030e88dd3d57c9a35dc629702cfa5cf4bc4adf322f47cdea582b53b"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/002.jpg",
+          "kind": "screenshot",
+          "sha256": "1cfb3d418c4db9535b54ac7ee511e2b2b8c8cb2deac1b0cd6745478aae94011c"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/003.jpg",
+          "kind": "screenshot",
+          "sha256": "70fa3cec54a68d070d77379d479f0483520bc64557eeb355cfddeca587a2c919"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/004.jpg",
+          "kind": "screenshot",
+          "sha256": "8e438383c296e029dc318a5a99d483c0222d3cb619f237960a5b50423d9f7c2b"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/005.jpg",
+          "kind": "screenshot",
+          "sha256": "891b073097dfec796295dc2e899712ab106acaaefc730b56f558d586eaa639f8"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/006.jpg",
+          "kind": "screenshot",
+          "sha256": "a42c71744bc4fda4bfb10f0bf5f4ffc4eefc72e9ae80db29b7f51d33f15e4413"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/007.jpg",
+          "kind": "screenshot",
+          "sha256": "10b5b8cec5eb410a82ebb1945dbed7e936308076ca5b7b1a6edc811f4b5f41da"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-268/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "e101db593d2ee54567e9ff093a51167977a5e780eac3194d53f9352fcf02bdbe"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-269",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "FIXTURE_UNAVAILABLE: claim100 shows readable member-format and eligibility errors but No validation warnings. Claim139 also has no warnings. No documented deterministic fixture producing both an error and warning was bound; empty-warning rendering is not a substitute.",
+      "observed_result": "FIXTURE_UNAVAILABLE: claim100 shows readable member-format and eligibility errors but No validation warnings. Claim139 also has no warnings. No documented deterministic fixture producing both an error and warning was bound; empty-warning rendering is not a substitute.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Both populated classifications required; warning fixture absent.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-269/attempt-01/008.jpg",
+            "evidence/20261214T0333Z/AF3-269/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Observed no raw syntax for sampled errors/empty warning, but required combined fixture unavailable.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-269/attempt-01/008.jpg",
+            "evidence/20261214T0333Z/AF3-269/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0333Z",
+      "started_at": "2026-12-14T03:36:26.562Z",
+      "ended_at": "2026-12-14T03:36:37.292Z",
+      "environment_id": "20261214T0333Z",
+      "fixture_bindings": {
+        "claim_inspected": 100
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0333Z/AF3-269/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0333Z/AF3-269/attempt-01/008.jpg",
+          "kind": "screenshot",
+          "sha256": "542b7ae85adfd7fdc2f2c5cd720dd0bd71ea64d137b10596a7ff11ddd261738d"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-269/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "b7305f268e9451e751df64d1b806934f94a13a610ca9c9593f61ec503122fb34"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-270",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "EXECUTION_PATH_UNAVAILABLE: claim139 has known member-format blocking error and only Validate action; no exposed Submit action or previously observed claim139 submit page was available for the required attempt. UI hiding alone does not establish server-side rejection.",
+      "observed_result": "EXECUTION_PATH_UNAVAILABLE: claim139 has known member-format blocking error and only Validate action; no exposed Submit action or previously observed claim139 submit page was available for the required attempt. UI hiding alone does not establish server-side rejection.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No Submit attempt could be performed through observed UI; no new Submitted state was seen.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-270/attempt-01/009.jpg",
+            "evidence/20261214T0333Z/AF3-270/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Member ID must contain two uppercase letters and 6–12 digits remains visible.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-270/attempt-01/009.jpg",
+            "evidence/20261214T0333Z/AF3-270/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0333Z",
+      "started_at": "2026-12-14T03:36:37.293Z",
+      "ended_at": "2026-12-14T03:36:47.676Z",
+      "environment_id": "20261214T0333Z",
+      "fixture_bindings": {
+        "claim": 139,
+        "state": "Validation Failed",
+        "submitted": false
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "DATA",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0333Z/AF3-270/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0333Z/AF3-270/attempt-01/009.jpg",
+          "kind": "screenshot",
+          "sha256": "1cfb3d418c4db9535b54ac7ee511e2b2b8c8cb2deac1b0cd6745478aae94011c"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-270/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "4e5b0acf01e072ef2f989e1767b342f4390744e856fed757653341b3c7157258"
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-271",
+      "status": "FAIL",
+      "reason_code": "OBSERVED_CRITERION_VIOLATION",
+      "reason": "Observed violation before submission: after insurance160 member ID changed NS100059 → INVALID271 and saved, claim140 still displayed Validated, No validation errors and Submit. Submit click opened native confirm; acceptance timed out and post-submit state is unknown. Do not repeat Submit until recovery inspects claim140.",
+      "observed_result": "Observed violation before submission: after insurance160 member ID changed NS100059 → INVALID271 and saved, claim140 still displayed Validated, No validation errors and Submit. Submit click opened native confirm; acceptance timed out and post-submit state is unknown. Do not repeat Submit until recovery inspects claim140.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Old clean validation remained displayed after saving a validation-affecting invalid member ID and reopening claim140.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-271/attempt-01/010.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/011.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/012.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/013.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/014.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/015.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/016.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/017.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/018.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/019.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Submit was attempted once; native confirm acceptance timed out. Revalidation/submission result remains unknown.",
+          "evidence_paths": [
+            "evidence/20261214T0333Z/AF3-271/attempt-01/010.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/011.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/012.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/013.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/014.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/015.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/016.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/017.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/018.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/019.jpg",
+            "evidence/20261214T0333Z/AF3-271/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "attempt_number": 1,
+      "run_id": "20261214T0333Z",
+      "started_at": "2026-12-14T03:36:47.676Z",
+      "ended_at": "2026-12-14T03:41:48.887Z",
+      "environment_id": "20261214T0333Z",
+      "fixture_bindings": {
+        "claim": 140,
+        "insurance": 160,
+        "original_member_id": "NS100059",
+        "member_id": "INVALID271",
+        "pending_action": "Submit native confirmation; outcome unknown"
+      },
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "action_log_type": "Authored timestamped summary of actual Browser tool calls; not a native trace export",
+      "action_log_path": "evidence/20261214T0333Z/AF3-271/attempt-01/actions.jsonl",
+      "evidence": [
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/010.jpg",
+          "kind": "screenshot",
+          "sha256": "99262feb9ba86d58e7cf58d3d327cc29179e689c0f134137c9695bc00c23f768"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/011.jpg",
+          "kind": "screenshot",
+          "sha256": "f6321d96c893beb1b167bff6de4a895d153b12fc3e158d6c35f43045e1888013"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/012.jpg",
+          "kind": "screenshot",
+          "sha256": "c82b3ac266f3b2c7b6d0f6e192cfb6a975ea49d3a155ab00d2b991ec2c1dd22c"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/013.jpg",
+          "kind": "screenshot",
+          "sha256": "c148eaf750e98ce90289f3191ae6732addd10e40f63ae66597da0eb78c16f848"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/014.jpg",
+          "kind": "screenshot",
+          "sha256": "25c96aba1622b4b0f2eae3f22ac87a667388628837daed772fcec26f6453bf76"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/015.jpg",
+          "kind": "screenshot",
+          "sha256": "52138e95104e129d592a697842499269cca2adaad67261ed7bf29530d19ac68a"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/016.jpg",
+          "kind": "screenshot",
+          "sha256": "d27684097a875115f9efeb991331e4bc19bf4ef5c4b21638060b1661c98dcb7f"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/017.jpg",
+          "kind": "screenshot",
+          "sha256": "bb59f6389a3df05dd3ba32be33101b5bea9b3d947821ed0aa22fe670da0bc523"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/018.jpg",
+          "kind": "screenshot",
+          "sha256": "0f4d2ba316960f776d7449ca86f6cfb3246c4e74447d0ae02205c69fb70cdbaf"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/019.jpg",
+          "kind": "screenshot",
+          "sha256": "99262feb9ba86d58e7cf58d3d327cc29179e689c0f134137c9695bc00c23f768"
+        },
+        {
+          "path": "evidence/20261214T0333Z/AF3-271/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "7768e5e971886b4dcad09c9b14ab368f6f53b4ba8ae29e9c01894f66e7133a02"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "PASS": 185,
+    "BLOCKED": 59,
+    "FAIL": 30,
+    "NOT_RUN": 198
+  },
+  "next_test_id": "AF3-272",
+  "recovery_first": {
+    "case_id": "AF3-271",
+    "claim": 140,
+    "type": "native confirm",
+    "acceptance": "Timed out waiting for JavaScript dialog to close",
+    "post_action_state": "UNKNOWN",
+    "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
+    "recorded_at": "2026-12-14T03:41:48.888Z"
+  }
+}

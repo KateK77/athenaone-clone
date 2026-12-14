@@ -2527,5 +2527,26 @@
     "Charges163/164 created and approved through UI; claim100 later observed total605, Validation Failed.",
     "Claim139 reused only after explicit state checks: Review test, then missing-policy fixture, then invalid-member fixture.",
     "Insurance159 member changed NS100058 to INVALID264; kept as recorded test fixture. Unfinished new insurance form canceled unsaved."
-  ]
+  ],
+  "batch_015_partial": {
+    "AF3-268": {
+      "authorization": 40,
+      "claim_inspected": 100
+    },
+    "AF3-269": {
+      "claim_inspected": 100
+    },
+    "AF3-270": {
+      "claim": 139,
+      "state": "Validation Failed",
+      "submitted": false
+    },
+    "AF3-271": {
+      "claim": 140,
+      "insurance": 160,
+      "original_member_id": "NS100059",
+      "member_id": "INVALID271",
+      "pending_action": "Submit native confirmation; outcome unknown"
+    }
+  }
 }

@@ -1,0 +1,9 @@
+{
+  "case_id": "AF3-271",
+  "claim": 140,
+  "type": "native confirm",
+  "acceptance": "Timed out waiting for JavaScript dialog to close",
+  "post_action_state": "UNKNOWN",
+  "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
+  "recorded_at": "2026-12-14T03:41:48.888Z"
+}

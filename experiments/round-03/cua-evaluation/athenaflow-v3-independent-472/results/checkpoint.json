@@ -270,14 +270,14 @@
     "AF3-264",
     "AF3-265",
     "AF3-266",
-    "AF3-267"
-  ],
-  "next_test_id": "AF3-268",
-  "pending_ids": [
+    "AF3-267",
     "AF3-268",
     "AF3-269",
     "AF3-270",
-    "AF3-271",
+    "AF3-271"
+  ],
+  "next_test_id": "AF3-272",
+  "pending_ids": [
     "AF3-272",
     "AF3-273",
     "AF3-274",
@@ -477,19 +477,35 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261214T0308Z",
+  "run_id": "20261214T0333Z",
   "last_remote_commit": "c7c58d47a593ea232028af8312cd986748e01612",
   "last_uploaded_batch": "batch-014",
-  "status": "IN_PROGRESS",
-  "resume_instruction": "Verify batch-014 remote payload before proceeding with AF3-268 in original frozen order. Skip pilot-completed IDs. Preserve historical evidence gaps. Inspect live state before every mutation.",
-  "last_observed_state": "billing.demo patient159 Aria Cedar summary. Claim139 Validation Failed: invalid member ID; insurance159 member INVALID264 (original NS100058), policy restored. Claim140 Validated. Charges163 and164 approved on ENC120. Claim100 observed Validation Failed, total605 after new charges; do not assume old Draft/180 state. No pending form/dialog. Viewport override1440x900 remains for continuation.",
+  "status": "PAUSED_BROWSER_CONFIRMATION",
+  "resume_instruction": "First recover native confirm and inspect claim140 without replaying Submit. Preserve AF3-271 C1 FAIL and C2 UNOBSERVED unless recovery evidence resolves C2. Then continue AF3-272; complete remaining16 cases of batch-015 before normal batch upload. Do not repeat original270 or AF3-268..271.",
+  "last_observed_state": "Claim140 remained Validated after insurance160 member changed to INVALID271. Submit clicked once; confirm accept timed out. Post-submit state UNKNOWN. Chrome tab432239016. No repeated Submit. Insurance159 remains INVALID264; claim139 Validation Failed.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-14T03:34:41.983Z",
-  "pending_write": null,
+  "updated_at": "2026-12-14T03:41:49.180790+00:00",
+  "pending_write": {
+    "case_id": "AF3-271",
+    "claim": 140,
+    "type": "native confirm",
+    "acceptance": "Timed out waiting for JavaScript dialog to close",
+    "post_action_state": "UNKNOWN",
+    "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
+    "recorded_at": "2026-12-14T03:41:48.888Z"
+  },
   "completed_batch": "batch-014",
-  "upload_status": "UPLOADED_VERIFIED",
+  "upload_status": "PARTIAL_UPLOAD_PENDING",
   "active_batch": "batch-015",
-  "pending_native_confirmation": null,
+  "pending_native_confirmation": {
+    "case_id": "AF3-271",
+    "claim": 140,
+    "type": "native confirm",
+    "acceptance": "Timed out waiting for JavaScript dialog to close",
+    "post_action_state": "UNKNOWN",
+    "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
+    "recorded_at": "2026-12-14T03:41:48.888Z"
+  },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
   "last_verified_commit": "c7c58d47a593ea232028af8312cd986748e01612",
@@ -511,12 +527,8 @@
       "appointment310": "Scheduled after fresh login; cancellation not completed"
     }
   ],
-  "resume_blocked_test_id": null,
+  "resume_blocked_test_id": "AF3-271",
   "next_batch_ids": [
-    "AF3-268",
-    "AF3-269",
-    "AF3-270",
-    "AF3-271",
     "AF3-272",
     "AF3-273",
     "AF3-274",
@@ -534,6 +546,11 @@
     "AF3-286",
     "AF3-287"
   ],
-  "partial_batch": null,
-  "partial_batch_ids": []
+  "partial_batch": "batch-015",
+  "partial_batch_ids": [
+    "AF3-268",
+    "AF3-269",
+    "AF3-270",
+    "AF3-271"
+  ]
 }
