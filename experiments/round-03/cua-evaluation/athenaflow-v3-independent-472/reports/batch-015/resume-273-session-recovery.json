@@ -1,0 +1,107 @@
+{
+  "run_id": "20261214T043517Z",
+  "test_id": "AF3-273",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "user_report": "Clicked OK on prior prompt",
+  "observed_recovery": "Old tab absent; new page required login. Restored billing.demo through public demo UI. Claim139 remained Validated, Submitted At empty, no Submit history. Previous attempt did not persist submission.",
+  "retry_basis": "Inspected current state and history before repeating interrupted action; no completed test repeated.",
+  "pending": "New Submit clicked once after reauthentication. Native confirm detected. Automatic accept not retried because prior accepts repeatedly timed out. User handoff required.",
+  "tab_id": "432239018",
+  "observed_at": "2026-12-14T04:36:57.990082+00:00",
+  "actions": [
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:35:25.012Z",
+      "ended_at": "2026-12-14T04:35:32.184Z",
+      "code": "var afResume = await browser.tabs.new(); await afResume.goto('http://127.0.0.1:18310/records/claims/139/')",
+      "title": "\u91cd\u65b0\u6253\u5f00\u7533\u62a5\u5e76\u53ea\u8bfb\u6838\u9a8c\u63d0\u4ea4\u7ed3\u679c",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/1.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:35:42.064Z",
+      "ended_at": "2026-12-14T04:35:43.676Z",
+      "code": "await (await browser.capabilities.get('viewport')).set({width:1440,height:900})",
+      "title": "\u6062\u590d\u539f\u6d4b\u8bd5\u89c4\u5b9a\u7684\u89c6\u53e3",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/2.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:35:49.262Z",
+      "ended_at": "2026-12-14T04:35:51.168Z",
+      "code": "await afResume.cua.click({x:890,y:722})",
+      "title": "\u9009\u62e9\u516c\u5f00\u6f14\u793a Billing \u8d26\u53f7",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/3.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:35:55.201Z",
+      "ended_at": "2026-12-14T04:35:57.197Z",
+      "code": "await afResume.cua.click({x:1080,y:432})",
+      "title": "\u6062\u590d Billing \u6f14\u793a\u4f1a\u8bdd",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/4.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:36:02.161Z",
+      "ended_at": "2026-12-14T04:36:03.972Z",
+      "code": "await afResume.goto('http://127.0.0.1:18310/records/claims/139/')",
+      "title": "\u68c0\u67e5\u7533\u62a5\u63d0\u4ea4\u540e\u7684\u771f\u5b9e\u72b6\u6001",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/5.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:36:08.852Z",
+      "ended_at": "2026-12-14T04:36:11.164Z",
+      "code": "await afResume.cua.keypress({keys:['Control','End']})",
+      "title": "\u67e5\u770b\u63d0\u4ea4\u65f6\u95f4\u548c\u5b8c\u6574\u5386\u53f2",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/6.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:36:20.757Z",
+      "ended_at": "2026-12-14T04:36:22.433Z",
+      "code": "await afResume.cua.keypress({keys:['Control','Home']})",
+      "title": "\u8fd4\u56de\u672a\u63d0\u4ea4\u7533\u62a5\u7684\u64cd\u4f5c\u533a",
+      "screenshot_paths": [
+        "evidence/20261214T043517Z/AF3-273/7.jpg"
+      ],
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-273",
+      "started_at": "2026-12-14T04:36:29.958Z",
+      "ended_at": "2026-12-14T04:36:34.372Z",
+      "code": "await afResume.cua.click({x:830,y:394})",
+      "title": "\u5728\u6062\u590d\u767b\u5f55\u540e\u53d1\u8d77\u6a21\u62df\u63d0\u4ea4",
+      "screenshot_paths": [],
+      "is_error": true,
+      "tool_text": "Error: Timed out after 2993ms waiting for CDP command Input.dispatchMouseEvent."
+    }
+  ],
+  "counts_unchanged": {
+    "PASS": 186,
+    "FAIL": 30,
+    "BLOCKED": 59,
+    "NOT_RUN": 197
+  }
+}
