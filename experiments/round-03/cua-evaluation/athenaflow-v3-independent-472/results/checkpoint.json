@@ -478,11 +478,11 @@
     "AF3-447"
   ],
   "run_id": "20261214T044647Z",
-  "last_remote_commit": "5cda540aa0d44f9ce08df01c796c0b7e848b0eef",
+  "last_remote_commit": "516ee74ec3861641ac2d2bace8c784798f8133a3",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "AF3-273 and274 PASS completed. Recover275 native confirmation on claim144, inspect state first. Finish275..287 to complete Batch015. No repeated completed cases.",
-  "last_observed_state": "Claim139 Accepted, Pay scenario, balance180. Claim144 Olivia Dale, policyNorthstar, scenario changed Pay→Reject, Review and Validate successful. Submit clicked once; native confirm pending.",
+  "last_observed_state": "Claim139 Accepted, Pay scenario, balance180. Claim144 Olivia Dale, policyNorthstar, scenario changed Pay\u2192Reject, Review and Validate successful. Submit clicked once; native confirm pending.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
   "updated_at": "2026-12-14T04:50:11.748455+00:00",
   "pending_write": {
@@ -497,7 +497,7 @@
     "acceptance": "Not attempted; earlier automatic dialog acceptance repeatedly timed out."
   },
   "completed_batch": "batch-014",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
     "case_id": "AF3-275",
@@ -512,7 +512,7 @@
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
-  "last_verified_commit": "5cda540aa0d44f9ce08df01c796c0b7e848b0eef",
+  "last_verified_commit": "516ee74ec3861641ac2d2bace8c784798f8133a3",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
