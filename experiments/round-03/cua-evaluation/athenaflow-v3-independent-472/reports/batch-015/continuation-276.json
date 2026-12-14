@@ -1,0 +1,113 @@
+{
+  "run_id": "20261214T061505Z",
+  "completed": 279,
+  "counts": {
+    "PASS": 189,
+    "BLOCKED": 59,
+    "FAIL": 31,
+    "NOT_RUN": 193
+  },
+  "results": [
+    {
+      "test_id": "AF3-276",
+      "status": "PASS",
+      "reason": "Verified claim143 Submitted/Deny after manual setup confirmation. Payer response Accepted then documented Adjudicate produced Denied; reload persisted and Denials queue/detail contained linked Open authorization-documentation denial.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Claim143 persisted Denied after local Payer response and Adjudicate.",
+          "evidence_paths": [
+            "evidence/20261214T061031Z/AF3-276/attempt-01/7.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/5.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/8.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/6.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/3.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/1.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/4.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/2.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/13.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/15.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/16.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/18.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/12.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/17.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/10.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/9.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/14.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/11.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/5.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/6.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/3.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/1.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/4.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "New Open denial linked CLM-00143; reason Simulated authorization documentation missing; category Authorization; due2027-01-13.",
+          "evidence_paths": [
+            "evidence/20261214T061031Z/AF3-276/attempt-01/7.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/5.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/8.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/6.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/3.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/1.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/4.jpg",
+            "evidence/20261214T061031Z/AF3-276/attempt-01/2.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/13.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/15.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/16.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/18.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/12.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/17.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/10.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/9.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/14.jpg",
+            "evidence/20261214T050503Z/AF3-276/attempt-01/11.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/5.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/6.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/3.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/1.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/4.jpg",
+            "evidence/20261214T061505Z/AF3-276/attempt-01/2.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 143,
+        "encounter": 163,
+        "patient": "Noah Dale",
+        "scenario": "Deny",
+        "state": "Denied",
+        "total": 210
+      },
+      "manual_assistance": "Native Submit confirmation handled outside automated tool; resulting Submitted state verified on resume."
+    }
+  ],
+  "pending": {
+    "case_id": "AF3-277",
+    "claim": 142,
+    "scenario": "Partial",
+    "type": "confirm",
+    "tab_id": "432239018",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-14T06:18:52.112160+00:00",
+    "recovery": "User confirm native Submit dialog for CLM-00142, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
+    "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out."
+  },
+  "limitations": [
+    "Native submit confirmation for setup required manual assistance; no autonomous acceptance success claimed.",
+    "Pending case remains NOT_RUN interrupted.",
+    "Served commit UNVERIFIED; historical evidence gaps unchanged.",
+    "No app or frozen suite modifications."
+  ]
+}

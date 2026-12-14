@@ -29333,5 +29333,240 @@
     "manual_assistance": "Native submit confirmation handled outside automated tool; screenshot-verified resulting Submitted state.",
     "outcome_conclusive": true,
     "action_log_type": "Actual timestamped Browser calls; not a native event export"
+  },
+  {
+    "test_id": "AF3-276",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Verified claim143 Submitted/Deny after manual setup confirmation. Payer response Accepted then documented Adjudicate produced Denied; reload persisted and Denials queue/detail contained linked Open authorization-documentation denial.",
+    "observed_result": "Verified claim143 Submitted/Deny after manual setup confirmation. Payer response Accepted then documented Adjudicate produced Denied; reload persisted and Denials queue/detail contained linked Open authorization-documentation denial.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Claim143 persisted Denied after local Payer response and Adjudicate.",
+        "evidence_paths": [
+          "evidence/20261214T061031Z/AF3-276/attempt-01/7.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/5.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/8.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/6.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/3.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/1.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/4.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/2.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/13.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/15.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/16.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/18.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/12.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/17.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/10.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/9.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/14.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/11.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/5.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/6.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/3.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/1.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/4.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/2.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "New Open denial linked CLM-00143; reason Simulated authorization documentation missing; category Authorization; due2027-01-13.",
+        "evidence_paths": [
+          "evidence/20261214T061031Z/AF3-276/attempt-01/7.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/5.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/8.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/6.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/3.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/1.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/4.jpg",
+          "evidence/20261214T061031Z/AF3-276/attempt-01/2.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/13.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/15.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/16.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/18.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/12.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/17.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/10.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/9.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/14.jpg",
+          "evidence/20261214T050503Z/AF3-276/attempt-01/11.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/5.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/6.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/3.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/1.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/4.jpg",
+          "evidence/20261214T061505Z/AF3-276/attempt-01/2.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261214T061505Z",
+    "started_at": "2026-12-14T06:15:05.366Z",
+    "ended_at": "2026-12-14T06:15:36.171Z",
+    "environment_id": "20261214T061505Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "claim": 143,
+      "encounter": 163,
+      "patient": "Noah Dale",
+      "scenario": "Deny",
+      "state": "Denied",
+      "total": 210
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/7.jpg",
+        "kind": "screenshot",
+        "sha256": "20f650e4297a99655ab80647bb939faf052aafa227d8624147ad30b8eee3a24b"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/5.jpg",
+        "kind": "screenshot",
+        "sha256": "9dad39bcc6aea531fc5fc562a109114eab0aec29be444b7bce08f00bc46332e0"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "63a852d8a9eaa2eb3b7a7ef6e37953464765c2e5872c3517815b4034f9f5510a"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/8.jpg",
+        "kind": "screenshot",
+        "sha256": "a82d3aacc336b3346f402d781b9454f154ff65e6743482e3d80fc0bb39f7e5c3"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/6.jpg",
+        "kind": "screenshot",
+        "sha256": "a82d3aacc336b3346f402d781b9454f154ff65e6743482e3d80fc0bb39f7e5c3"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/3.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/1.jpg",
+        "kind": "screenshot",
+        "sha256": "f3ad8a9c79c6c0ae62f6d5fdc5dae1402768896a2abd16b97c2457ba3a12c528"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/4.jpg",
+        "kind": "screenshot",
+        "sha256": "7c60213498831394c1380e53cde1830b16642b13579a2afab223747b3ff81a27"
+      },
+      {
+        "path": "evidence/20261214T061031Z/AF3-276/attempt-01/2.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/13.jpg",
+        "kind": "screenshot",
+        "sha256": "94d033e24a7d826b801f472123df561a3a1ac95147cc9a7076c697aa6c8d1259"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "4803b0028972c8f68c22fca034abe6a2a4582254442aab5895f7cf54b5b6bf4d"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/15.jpg",
+        "kind": "screenshot",
+        "sha256": "520033c21bb52fa31acc34bc835e4b15bdf9683ec8146609ddd2286ec575f70a"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/16.jpg",
+        "kind": "screenshot",
+        "sha256": "a9005f6b7078dd4f79c0164bde049f684073321b49f8ce7f502e0faa21dee776"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/18.jpg",
+        "kind": "screenshot",
+        "sha256": "c55e4614696d6d852cddf1077981323801b3de48f57c1f5c5a6282b30bb588d5"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/12.jpg",
+        "kind": "screenshot",
+        "sha256": "222ad29b56c832e300edd7eee89a8e74ceba7ba60b741b1ebe3497616017fad4"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/17.jpg",
+        "kind": "screenshot",
+        "sha256": "7ec9c073ef3e9dc78528d6d620434a1c4817206e8cc4b485d0e9d69022cf74e3"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/10.jpg",
+        "kind": "screenshot",
+        "sha256": "d6828d89ce03b9ecb474baf6f8b20c371ebc5a03836c4afecbd473bfe8716196"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/9.jpg",
+        "kind": "screenshot",
+        "sha256": "ba24f736490ba784d54d91e2555faa6bf7641631918731001580f3a2876c6257"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/14.jpg",
+        "kind": "screenshot",
+        "sha256": "33a6b7acba9f6cc4eade353743857b7d270192609555929fec78de2f5b186576"
+      },
+      {
+        "path": "evidence/20261214T050503Z/AF3-276/attempt-01/11.jpg",
+        "kind": "screenshot",
+        "sha256": "cc8272d079cc1053701e4c3aef385d365d8c79f7ba0da3d7f8adb03dc0128298"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/5.jpg",
+        "kind": "screenshot",
+        "sha256": "663467d034966ee79fee9ca57aaee3a3632695512e380e4eece8596558752dab"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "374007e7e0b995750dd24bc7c7662e71475570642cd2f56807258a2eefb34578"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/6.jpg",
+        "kind": "screenshot",
+        "sha256": "403643ba0312987d97713cdd88b1f68010a2b04f875f136abcfe7567fbbc2267"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/3.jpg",
+        "kind": "screenshot",
+        "sha256": "87b5d7ab66d6de44dbcb5395f931724d2499e9088c1b21c29f73ec321206ec92"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/1.jpg",
+        "kind": "screenshot",
+        "sha256": "d51d114e8e40523fd40754422b1f51f61c5416a21f2d30d88bdecf7fc296cf20"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/4.jpg",
+        "kind": "screenshot",
+        "sha256": "456a2864e0c9254a7baa9b787cd94a1e403c492d3f353fc06d5e0c57f6df0133"
+      },
+      {
+        "path": "evidence/20261214T061505Z/AF3-276/attempt-01/2.jpg",
+        "kind": "screenshot",
+        "sha256": "ebe1aef61f17880625b0b973d063cb0aed682dd15f90aadf9cb8b2e1e8176c48"
+      }
+    ],
+    "action_log_path": "evidence/20261214T061505Z/AF3-276/attempt-01/actions.jsonl",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "manual_assistance": "Native Submit confirmation handled outside automated tool; resulting Submitted state verified on resume.",
+    "outcome_conclusive": true,
+    "action_log_type": "Actual timestamped Browser calls; not a native event export"
   }
 ]
