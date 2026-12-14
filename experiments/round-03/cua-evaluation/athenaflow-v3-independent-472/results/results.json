@@ -27880,23 +27880,144 @@
   },
   {
     "test_id": "AF3-272",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Insurance159 member INVALID264 corrected via UI to NS100058. Claim139 remained Validation Failed until fresh Validate; then Validated with no validation errors. Reuse of prior synthetic fixture verified before mutation.",
+    "observed_result": "Insurance159 member INVALID264 corrected via UI to NS100058. Claim139 remained Validation Failed until fresh Validate; then Validated with no validation errors. Reuse of prior synthetic fixture verified before mutation.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Member ID blocking issue cleared after fresh validation.",
+        "evidence_paths": [
+          "evidence/20261214T0355Z/AF3-272/recovery-2.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-3.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-4.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-5.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-6.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-7.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-8.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-9.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-10.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-11.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-12.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-13.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-14.jpg",
+          "evidence/20261214T0355Z/AF3-272/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Before Validate state remained Validation Failed; after fresh Validate state Validated with timestamped transition.",
+        "evidence_paths": [
+          "evidence/20261214T0355Z/AF3-272/recovery-2.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-3.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-4.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-5.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-6.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-7.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-8.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-9.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-10.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-11.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-12.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-13.jpg",
+          "evidence/20261214T0355Z/AF3-272/recovery-14.jpg",
+          "evidence/20261214T0355Z/AF3-272/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261214T0355Z",
+    "started_at": "2026-12-14T04:03:43.444Z",
+    "ended_at": "2026-12-14T04:04:59.736Z",
+    "environment_id": "20261214T0355Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 139,
+      "insurance": 159,
+      "member_id": "NS100058",
+      "scenario": "Pay"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-2.jpg",
+        "kind": "screenshot",
+        "sha256": "1cfb3d418c4db9535b54ac7ee511e2b2b8c8cb2deac1b0cd6745478aae94011c"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-3.jpg",
+        "kind": "screenshot",
+        "sha256": "cfce7a7ad64b374209ff6ce0994ff96ae225c1d67e416f3d1efe235ac27096cd"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-4.jpg",
+        "kind": "screenshot",
+        "sha256": "ffabcd6f5e387cad14efd45928232130dc644c4b53b1d344eefbce5e5e3ed88a"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-5.jpg",
+        "kind": "screenshot",
+        "sha256": "37a9176dc64c6562f7264015ddd86aeda8d24cf1f6d5fddaa25242809653d34c"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-6.jpg",
+        "kind": "screenshot",
+        "sha256": "02e94cdd20ba9d7e8e1879e5e4334564298e2859eaeec6de02376bbc58c813c2"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-7.jpg",
+        "kind": "screenshot",
+        "sha256": "d61338fab6ad3cdda9ab5072db3cf1561a7262dc2a73947829c6cc0ea52dee23"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-8.jpg",
+        "kind": "screenshot",
+        "sha256": "e3a55b580b6ad22f605ba0ce7f71e154d4a2110a98b284c0bdfc722eaa18c792"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-9.jpg",
+        "kind": "screenshot",
+        "sha256": "9716423b53baa97e5a41c98bd4841c696f211be82520ad69614fd3fc408b1264"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-10.jpg",
+        "kind": "screenshot",
+        "sha256": "d5045fe5b61e1633ef859353d7d6091311662f27d7bc9f305e88014468391160"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-11.jpg",
+        "kind": "screenshot",
+        "sha256": "98bf8db1ba295d1feb0246773d30f14e3f7fd40c1f214f1f2e8ee509b6b5e5d9"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-12.jpg",
+        "kind": "screenshot",
+        "sha256": "1cfb3d418c4db9535b54ac7ee511e2b2b8c8cb2deac1b0cd6745478aae94011c"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-13.jpg",
+        "kind": "screenshot",
+        "sha256": "a3c9a66334951e1b59ed76f1c6cadcaf7640cdbb2a21ebabdb2e3eea6aa1466b"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/recovery-14.jpg",
+        "kind": "screenshot",
+        "sha256": "551790c8bc580c4e7c57b5b25dc01c53c1137d2d4789c79ddac02167ca11e81c"
+      },
+      {
+        "path": "evidence/20261214T0355Z/AF3-272/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "7852a1687555a05251faf56396bf9aafe1028a114af9540dd1820d0634a754c1"
+      }
+    ],
+    "action_log_path": "evidence/20261214T0355Z/AF3-272/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "action_log_type": "Timestamped actual Browser calls; not native trace export"
   },
   {
     "test_id": "AF3-273",

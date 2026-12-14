@@ -2548,5 +2548,24 @@
       "member_id": "INVALID271",
       "pending_action": "Submit native confirmation; outcome unknown"
     }
+  },
+  "batch_015_resume": {
+    "AF3-272": {
+      "claim": 139,
+      "insurance": 159,
+      "member_id": "NS100058",
+      "scenario": "Pay"
+    },
+    "AF3-273_pending": {
+      "case_id": "AF3-273",
+      "claim": 139,
+      "type": "confirm",
+      "post_action_state": "UNKNOWN",
+      "submission_clicked_once": true,
+      "acceptance": "Timed out waiting for JavaScript dialog to close.",
+      "takeover": "requestUserTakeover called; stalled, outer call terminated.",
+      "recovery": "User may confirm this synthetic Submit prompt. Then inspect claim139 and history without repeating Submit. Manual assistance must be disclosed.",
+      "recorded_at": "2026-12-14T04:07:44.325457+00:00"
+    }
   }
 }

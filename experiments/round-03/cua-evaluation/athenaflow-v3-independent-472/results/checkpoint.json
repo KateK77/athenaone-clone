@@ -274,11 +274,11 @@
     "AF3-268",
     "AF3-269",
     "AF3-270",
-    "AF3-271"
+    "AF3-271",
+    "AF3-272"
   ],
-  "next_test_id": "AF3-272",
+  "next_test_id": "AF3-273",
   "pending_ids": [
-    "AF3-272",
     "AF3-273",
     "AF3-274",
     "AF3-275",
@@ -477,34 +477,38 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261214T0333Z",
+  "run_id": "20261214T0355Z",
   "last_remote_commit": "3dce9084f6e27533c987185837b9d687d9b8ff30",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
-  "resume_instruction": "First recover native confirm and inspect claim140 without replaying Submit. Preserve AF3-271 C1 FAIL and C2 UNOBSERVED unless recovery evidence resolves C2. Then continue AF3-272; complete remaining16 cases of batch-015 before normal batch upload. Do not repeat original270 or AF3-268..271.",
-  "last_observed_state": "Claim140 remained Validated after insurance160 member changed to INVALID271. Submit clicked once; confirm accept timed out. Post-submit state UNKNOWN. Chrome tab432239016. No repeated Submit. Insurance159 remains INVALID264; claim139 Validation Failed.",
+  "resume_instruction": "Recover AF3-273 confirmation first and inspect claim139 without replaying Submit. AF3-272 PASS already completed. Batch015 has 5 completed cases; resume273..287 to finish20. Preserve original results and historical gaps.",
+  "last_observed_state": "Claim139 Validated after member correction NS100058. Submit clicked once, native confirm accept timed out; post-submit UNKNOWN. Claim140 remains Validated after user canceled prior confirmation; insurance160 INVALID271 unchanged.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-14T03:41:49.180790+00:00",
+  "updated_at": "2026-12-14T04:07:44.325457+00:00",
   "pending_write": {
-    "case_id": "AF3-271",
-    "claim": 140,
-    "type": "native confirm",
-    "acceptance": "Timed out waiting for JavaScript dialog to close",
+    "case_id": "AF3-273",
+    "claim": 139,
+    "type": "confirm",
     "post_action_state": "UNKNOWN",
-    "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
-    "recorded_at": "2026-12-14T03:41:48.888Z"
+    "submission_clicked_once": true,
+    "acceptance": "Timed out waiting for JavaScript dialog to close.",
+    "takeover": "requestUserTakeover called; stalled, outer call terminated.",
+    "recovery": "User may confirm this synthetic Submit prompt. Then inspect claim139 and history without repeating Submit. Manual assistance must be disclosed.",
+    "recorded_at": "2026-12-14T04:07:44.325457+00:00"
   },
   "completed_batch": "batch-014",
-  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
-    "case_id": "AF3-271",
-    "claim": 140,
-    "type": "native confirm",
-    "acceptance": "Timed out waiting for JavaScript dialog to close",
+    "case_id": "AF3-273",
+    "claim": 139,
+    "type": "confirm",
     "post_action_state": "UNKNOWN",
-    "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
-    "recorded_at": "2026-12-14T03:41:48.888Z"
+    "submission_clicked_once": true,
+    "acceptance": "Timed out waiting for JavaScript dialog to close.",
+    "takeover": "requestUserTakeover called; stalled, outer call terminated.",
+    "recovery": "User may confirm this synthetic Submit prompt. Then inspect claim139 and history without repeating Submit. Manual assistance must be disclosed.",
+    "recorded_at": "2026-12-14T04:07:44.325457+00:00"
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
@@ -525,11 +529,20 @@
       "resolved_dialog": true,
       "automatic_confirm_handling_verified": false,
       "appointment310": "Scheduled after fresh login; cancellation not completed"
+    },
+    {
+      "case_id": "AF3-271",
+      "claim": 140,
+      "type": "native confirm",
+      "acceptance": "Timed out waiting for JavaScript dialog to close",
+      "post_action_state": "UNKNOWN",
+      "recovery": "Cancel dialog if still visible; inspect claim140 without repeating Submit. Browser recovery reads stalled and were terminated; runtime reinitialized but tab inventory stalled again.",
+      "recorded_at": "2026-12-14T03:41:48.888Z",
+      "resolved": "User canceled; reload claim140 still Validated. Original C2 remains UNOBSERVED."
     }
   ],
-  "resume_blocked_test_id": "AF3-271",
+  "resume_blocked_test_id": "AF3-273",
   "next_batch_ids": [
-    "AF3-272",
     "AF3-273",
     "AF3-274",
     "AF3-275",
@@ -551,7 +564,8 @@
     "AF3-268",
     "AF3-269",
     "AF3-270",
-    "AF3-271"
+    "AF3-271",
+    "AF3-272"
   ],
   "last_uploaded_partial_batch": "batch-015"
 }
