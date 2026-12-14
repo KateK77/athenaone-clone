@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261214T043517Z",
-  "last_remote_commit": "0f54db30b9ab3a2af554a4ccfdc1d6692fad0280",
+  "last_remote_commit": "5cda540aa0d44f9ce08df01c796c0b7e848b0eef",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "Resume interrupted AF3-273 after user confirms; inspect claim139 state/history without repeating Submit. Completed count275 unchanged. Continue274..287 only after273 resolved.",
@@ -496,7 +496,7 @@
     "recovery": "User confirm new local synthetic Submit prompt, then read claim139 state/history before any further mutation."
   },
   "completed_batch": "batch-014",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
     "case_id": "AF3-273",
@@ -510,7 +510,7 @@
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
-  "last_verified_commit": "0f54db30b9ab3a2af554a4ccfdc1d6692fad0280",
+  "last_verified_commit": "5cda540aa0d44f9ce08df01c796c0b7e848b0eef",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
