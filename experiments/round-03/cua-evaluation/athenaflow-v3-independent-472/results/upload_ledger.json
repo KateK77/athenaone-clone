@@ -403,8 +403,10 @@
   {
     "batch": "batch-015",
     "segment": "20261215T201932Z",
-    "status": "UPLOAD_PENDING",
+    "status": "PARTIAL_UPLOADED_VERIFIED",
     "pending_test": "AF3-277",
-    "completed": 279
+    "completed": 279,
+    "commit": "e10805f7291e96641c3fd08619ea778773f8d5a5",
+    "verified_files": 6
   }
 ]
