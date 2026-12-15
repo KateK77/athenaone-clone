@@ -14108,5 +14108,25 @@
     "path": "evidence/20261215T204028Z/AF3-287/attempt-01/actions.jsonl",
     "bytes": 678,
     "sha256": "a4c48c77f4b086bb2da03eaed67750da2d48bad024b9ebbcded381e777fddf56"
+  },
+  {
+    "path": "evidence/20261215T215908Z/AF3-288/attempt-01/actions.jsonl",
+    "bytes": 1809,
+    "sha256": "fabd90985c5fae3ef2f9eecdda0ba1f4adbe62382b6c65a51d89ecfe2dfea55b"
+  },
+  {
+    "path": "evidence/20261215T215908Z/AF3-288/attempt-01/1.jpg",
+    "bytes": 101443,
+    "sha256": "09238bfec493469d94f3b63e0f83393decc048c22b0dcf72ec9c33387cf8b529"
+  },
+  {
+    "path": "evidence/20261215T215908Z/AF3-288/attempt-01/3.jpg",
+    "bytes": 101443,
+    "sha256": "09238bfec493469d94f3b63e0f83393decc048c22b0dcf72ec9c33387cf8b529"
+  },
+  {
+    "path": "evidence/20261215T215908Z/AF3-288/attempt-01/2.jpg",
+    "bytes": 78436,
+    "sha256": "055c2535ac7391df737ef8e8916973cb994efba35384fa9a549b029ef074c0cf"
   }
 ]
