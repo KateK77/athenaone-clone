@@ -1,0 +1,1 @@
+{"case_id": "AF3-288", "started_at": "2026-12-15T21:30:16.870Z", "code": "await afResume.reload()", "title": "\u5237\u65b0\u6838\u9a8c\u63d0\u4ea4\u662f\u5426\u6301\u4e45\u751f\u6548", "screenshot_paths": ["evidence/20261215T213016Z/AF3-288/attempt-01/1.jpg"], "ended_at": "2026-12-15T21:30:20.188Z", "is_error": false}
