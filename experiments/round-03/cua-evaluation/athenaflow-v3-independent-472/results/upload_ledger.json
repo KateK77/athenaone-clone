@@ -399,5 +399,12 @@
     "recorded_at": "2026-12-14T06:18:52.112160+00:00",
     "commit": "0398442c3b18468a1e013be9330df177c7d40531",
     "verified_files": 28
+  },
+  {
+    "batch": "batch-015",
+    "segment": "20261215T201932Z",
+    "status": "UPLOAD_PENDING",
+    "pending_test": "AF3-277",
+    "completed": 279
   }
 ]
