@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261215T204732Z",
-  "last_remote_commit": "8b24343e6928f932883f65aa941054cebbc223db",
+  "last_remote_commit": "b62ddb90ddb34b1a8b3520659eb933b65e5efcd5",
   "last_uploaded_batch": "batch-015",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "User confirm native Submit once; inspect claim143 state/history before any repeat. Original Submit Dec14 00:13 and Denial00:15; Correct/Review Dec15 14:48, Validate14:49. Reuse denial41; no completed case rerun.",
@@ -496,7 +496,7 @@
     "acceptance": "Not attempted due repeated historical native dialog accept timeouts."
   },
   "completed_batch": "batch-015",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-016",
   "pending_native_confirmation": {
     "case_id": "AF3-288",
@@ -510,7 +510,7 @@
   },
   "current_batch": "batch-016",
   "last_completed_batch": "batch-015",
-  "last_verified_commit": "8b24343e6928f932883f65aa941054cebbc223db",
+  "last_verified_commit": "b62ddb90ddb34b1a8b3520659eb933b65e5efcd5",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
