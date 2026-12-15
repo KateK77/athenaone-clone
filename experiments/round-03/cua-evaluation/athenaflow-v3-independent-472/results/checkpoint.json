@@ -477,19 +477,37 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261215T204028Z",
+  "run_id": "20261215T204732Z",
   "last_remote_commit": "8b24343e6928f932883f65aa941054cebbc223db",
   "last_uploaded_batch": "batch-015",
-  "status": "BATCH_COMPLETE",
-  "resume_instruction": "Verify Batch015 upload then continue AF3-288 without replaying completed cases.",
-  "last_observed_state": "AF3-287 missing member-ID denial fixture; 286 note persisted in Appeal with actor/time. Batch015 complete.",
+  "status": "PAUSED_BROWSER_CONFIRMATION",
+  "resume_instruction": "User confirm native Submit once; inspect claim143 state/history before any repeat. Original Submit Dec14 00:13 and Denial00:15; Correct/Review Dec15 14:48, Validate14:49. Reuse denial41; no completed case rerun.",
+  "last_observed_state": "Claim143 Correct changed Denied to Draft and scenario Deny to Pay; Reviewed and Validated. Resubmit clicked once, confirm pending; original Submit/denial history preserved.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
   "updated_at": "2026-12-15T20:46:05.786389+00:00",
-  "pending_write": null,
+  "pending_write": {
+    "case_id": "AF3-288",
+    "claim": 143,
+    "type": "confirm",
+    "tab_id": "432239018",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-15T20:49:44.621Z",
+    "recovery": "User confirm native Submit once; inspect claim143 state/history before any repeat. Original Submit Dec14 00:13 and Denial00:15; Correct/Review Dec15 14:48, Validate14:49. Reuse denial41; no completed case rerun.",
+    "acceptance": "Not attempted due repeated historical native dialog accept timeouts."
+  },
   "completed_batch": "batch-015",
-  "upload_status": "UPLOADED_VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-016",
-  "pending_native_confirmation": null,
+  "pending_native_confirmation": {
+    "case_id": "AF3-288",
+    "claim": 143,
+    "type": "confirm",
+    "tab_id": "432239018",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-15T20:49:44.621Z",
+    "recovery": "User confirm native Submit once; inspect claim143 state/history before any repeat. Original Submit Dec14 00:13 and Denial00:15; Correct/Review Dec15 14:48, Validate14:49. Reuse denial41; no completed case rerun.",
+    "acceptance": "Not attempted due repeated historical native dialog accept timeouts."
+  },
   "current_batch": "batch-016",
   "last_completed_batch": "batch-015",
   "last_verified_commit": "8b24343e6928f932883f65aa941054cebbc223db",
@@ -628,7 +646,7 @@
       "resolved": "Duplicate Submit rejected; claim141 remains Submitted with exactly one Submit event."
     }
   ],
-  "resume_blocked_test_id": null,
+  "resume_blocked_test_id": "AF3-288",
   "next_batch_ids": [
     "AF3-288",
     "AF3-289",
