@@ -2670,15 +2670,34 @@
       "state": "Draft"
     }
   },
-  "AF3-282_pending": {
-    "case_id": "AF3-282",
-    "claim": 141,
-    "type": "confirm",
-    "tab_id": "432239018",
-    "stale_tab_id": "432239037",
-    "post_action_state": "UNKNOWN",
-    "recorded_at": "2026-12-15T20:34:03.597Z",
-    "recovery": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
-    "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
+  "20261215T204028Z": {
+    "AF3-282": {
+      "claim": 141,
+      "encounter": 161,
+      "patient": "Jamie Dale",
+      "first_tab": "432239018",
+      "stale_tab": "432239037"
+    },
+    "AF3-283": {
+      "known_denied_claim": 143,
+      "denial_count": 21
+    },
+    "AF3-284": {
+      "denial": 41,
+      "claim": 143,
+      "encounter": 163
+    },
+    "AF3-285": {
+      "denial_count": 21
+    },
+    "AF3-286": {
+      "denial": 41,
+      "claim": 143,
+      "note": "AF3_20261215T204028Z_AF3-286 Investigation: reviewed authorization documentation denial. Supporting authorization record requires follow-up; original denial reason preserved. Synthetic test note only."
+    },
+    "AF3-287": {
+      "denial_count": 21,
+      "linked_evidence_case": "AF3-285"
+    }
   }
 }

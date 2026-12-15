@@ -438,5 +438,25 @@
     "completed": 284,
     "commit": "7a98245ef96460944021e9b47f4ef32c03932a78",
     "verified_files": 6
+  },
+  {
+    "batch": "batch-015",
+    "segment": "20261215T204028Z",
+    "status": "UPLOAD_PENDING",
+    "test_ids": [
+      "AF3-282",
+      "AF3-283",
+      "AF3-284",
+      "AF3-285",
+      "AF3-286",
+      "AF3-287"
+    ],
+    "pending_test": "AF3-288",
+    "cumulative_counts": {
+      "PASS": 196,
+      "BLOCKED": 62,
+      "FAIL": 32,
+      "NOT_RUN": 182
+    }
   }
 ]

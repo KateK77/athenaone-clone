@@ -1,0 +1,219 @@
+{
+  "run_id": "20261215T204028Z",
+  "counts": {
+    "PASS": 196,
+    "BLOCKED": 62,
+    "FAIL": 32,
+    "NOT_RUN": 182
+  },
+  "outcomes": [
+    {
+      "test_id": "AF3-282",
+      "status": "PASS",
+      "reason": "Stale-tab duplicate Submit returned Access is restricted. Original claim141 stayed Submitted with one Submit event; list contains one Jamie Dale ENC161 claim, balance125 unchanged.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Second tab posted stale Submit and received Access is restricted.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-282/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/1.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/3.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/4.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/5.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Reloaded history still has one Submit at14:37; one Jamie Dale ENC161 row; no extra payment or payer event visible.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-282/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/1.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/3.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/4.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/5.jpg",
+            "evidence/20261215T204028Z/AF3-282/attempt-01/2.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 141,
+        "encounter": 161,
+        "patient": "Jamie Dale",
+        "first_tab": "432239018",
+        "stale_tab": "432239037"
+      },
+      "manual_assistance": "Both native Submit dialogs required user confirmation.",
+      "limitations": [
+        "UI evidence establishes visible records and history, not unseen backend transactions."
+      ]
+    },
+    {
+      "test_id": "AF3-283",
+      "status": "FAIL",
+      "reason": "Denial management has21 rows but lacks outstanding amount, payer/reason group totals and denial aging; alternate Reports has general AR aging and denial rate, not requested denial scope reconciliation.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Required denial-specific amount/payer/reason/aging dashboard absent at Denials and Reports.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-283/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/7.jpg",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/11.jpg",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/6.jpg",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/8.jpg",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/10.jpg",
+            "evidence/20261215T204028Z/AF3-283/attempt-01/9.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "known_denied_claim": 143,
+        "denial_count": 21
+      },
+      "reason_code": "MISSING_REQUIRED_FEATURE"
+    },
+    {
+      "test_id": "AF3-284",
+      "status": "PASS",
+      "reason": "Denial41 detail and edit both expose Back to related claim and each navigated to CLM00143.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Both explicit links opened correct Denied claim143 Noah Dale ENC163.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-284/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-284/attempt-01/13.jpg",
+            "evidence/20261215T204028Z/AF3-284/attempt-01/16.jpg",
+            "evidence/20261215T204028Z/AF3-284/attempt-01/14.jpg",
+            "evidence/20261215T204028Z/AF3-284/attempt-01/12.jpg",
+            "evidence/20261215T204028Z/AF3-284/attempt-01/15.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial": 41,
+        "claim": 143,
+        "encounter": 163
+      }
+    },
+    {
+      "test_id": "AF3-285",
+      "status": "BLOCKED",
+      "reason_code": "MISSING_TEST_FIXTURE",
+      "reason": "All21 visible denials across two pages are Authorization documentation missing; required inactive coverage,coding mismatch,duplicate,filing,documentation and demographics representative fixtures unavailable. Cannot infer generic collapse without source fixtures.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required distinct reason fixtures missing.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-285/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/18.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/17.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/19.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/20.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No basis to compare distinct recorded reasons.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-285/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/18.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/17.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/19.jpg",
+            "evidence/20261215T204028Z/AF3-285/attempt-01/20.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial_count": 21
+      }
+    },
+    {
+      "test_id": "AF3-286",
+      "status": "PASS",
+      "reason": "Unique investigation note saved in existing Appeal text field; reload retains complete text and billing.demo Record updated Dec15 2:44PM. Original authorization documentation reason unchanged.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Persisted note and record update actor billing.demo/time Dec15 2:44PM visible after reload.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-286/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/21.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/25.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/23.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/22.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/24.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Original reason Simulated authorization documentation missing remains.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-286/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/21.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/25.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/23.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/22.jpg",
+            "evidence/20261215T204028Z/AF3-286/attempt-01/24.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial": 41,
+        "claim": 143,
+        "note": "AF3_20261215T204028Z_AF3-286 Investigation: reviewed authorization documentation denial. Supporting authorization record requires follow-up; original denial reason preserved. Synthetic test note only."
+      },
+      "limitations": [
+        "Existing Appeal field stores the investigation note; there is no separate note field. Activity association is record-level."
+      ]
+    },
+    {
+      "test_id": "AF3-287",
+      "status": "BLOCKED",
+      "reason_code": "MISSING_TEST_FIXTURE",
+      "reason": "No documented member-ID denial fixture: all21 inspected records show authorization documentation reasons; member search returns0. No unrelated claim was edited.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required member-ID issue fixture unavailable.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-287/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-287/attempt-01/26.jpg",
+            "evidence/20261215T204028Z/AF3-287/attempt-01/27.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Correction flow not attempted without required fixture.",
+          "evidence_paths": [
+            "evidence/20261215T204028Z/AF3-287/attempt-01/actions.jsonl",
+            "evidence/20261215T204028Z/AF3-287/attempt-01/26.jpg",
+            "evidence/20261215T204028Z/AF3-287/attempt-01/27.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial_count": 21,
+        "linked_evidence_case": "AF3-285"
+      }
+    }
+  ],
+  "batch_complete": true,
+  "limitations": [
+    "Served app SHA UNVERIFIED; historical evidence gaps unchanged.",
+    "AF3-282 both native Submit dialogs required user confirmation. AF3-286 used existing Appeal field for investigation note."
+  ]
+}
