@@ -442,7 +442,7 @@
   {
     "batch": "batch-015",
     "segment": "20261215T204028Z",
-    "status": "UPLOAD_PENDING",
+    "status": "UPLOADED_VERIFIED",
     "test_ids": [
       "AF3-282",
       "AF3-283",
@@ -457,6 +457,8 @@
       "BLOCKED": 62,
       "FAIL": 32,
       "NOT_RUN": 182
-    }
+    },
+    "commit": "8b24343e6928f932883f65aa941054cebbc223db",
+    "verified_files": 40
   }
 ]
