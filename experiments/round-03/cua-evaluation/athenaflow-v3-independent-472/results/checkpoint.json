@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261215T202936Z",
-  "last_remote_commit": "e10805f7291e96641c3fd08619ea778773f8d5a5",
+  "last_remote_commit": "4ce4edc3a077bb11ae3be79f836a36f519c99f61",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
@@ -497,7 +497,7 @@
     "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
   },
   "completed_batch": "batch-014",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
     "case_id": "AF3-282",
@@ -512,7 +512,7 @@
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
-  "last_verified_commit": "e10805f7291e96641c3fd08619ea778773f8d5a5",
+  "last_verified_commit": "4ce4edc3a077bb11ae3be79f836a36f519c99f61",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
