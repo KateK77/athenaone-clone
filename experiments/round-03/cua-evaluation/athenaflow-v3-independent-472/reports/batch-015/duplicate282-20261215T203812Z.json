@@ -1,0 +1,62 @@
+{
+  "run_id": "20261215T203812Z",
+  "test_id": "AF3-282",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "pending": {
+    "case_id": "AF3-282",
+    "claim": 141,
+    "type": "confirm",
+    "tab_id": "432239037",
+    "first_tab_id": "432239018",
+    "stage": "STALE_TAB_DUPLICATE_SUBMIT_CONFIRMATION",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-15T20:38:55.625Z",
+    "recovery": "Confirm duplicate Submit in stale tab432239037 only; then inspect rejection/idempotency and history in both tabs. First Submit persisted Dec15 14:37; exactly one Submit event before duplicate attempt. Do not repeat either Submit.",
+    "acceptance": "Not attempted; repeated prior automatic accept failures."
+  },
+  "actions": [
+    {
+      "case_id": "AF3-282",
+      "started_at": "2026-12-15T20:38:12.680Z",
+      "code": "await afResume.reload();await afResume.cua.keypress({keys:['Control','End']})",
+      "title": "核对首次提交时间和历史",
+      "screenshot_paths": [
+        "evidence/20261215T203812Z/AF3-282/attempt-01/1.jpg"
+      ],
+      "ended_at": "2026-12-15T20:38:15.424Z",
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-282",
+      "started_at": "2026-12-15T20:38:17.318Z",
+      "code": "await staleAf.markHandoff();await afResume.markHandoff()",
+      "title": "保存未刷新的第二标签页",
+      "screenshot_paths": [
+        "evidence/20261215T203812Z/AF3-282/attempt-01/2.jpg"
+      ],
+      "ended_at": "2026-12-15T20:38:19.458Z",
+      "is_error": false
+    },
+    {
+      "case_id": "AF3-282",
+      "started_at": "2026-12-15T20:38:27.102Z",
+      "code": "await staleAf.cua.click({x:750,y:394})",
+      "title": "从旧标签页发起重复提交",
+      "screenshot_paths": [],
+      "ended_at": "2026-12-15T20:38:31.578Z",
+      "is_error": true,
+      "tool_text": "Error: Timed out after 2995ms waiting for CDP command Input.dispatchMouseEvent."
+    }
+  ],
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED"
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "UNOBSERVED"
+    }
+  ]
+}
