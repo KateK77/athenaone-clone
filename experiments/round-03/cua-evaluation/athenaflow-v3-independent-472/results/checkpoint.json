@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261215T213016Z",
-  "last_remote_commit": "b62ddb90ddb34b1a8b3520659eb933b65e5efcd5",
+  "last_remote_commit": "ea68182566985bfebe3bb9e453d32bba47c9550c",
   "last_uploaded_batch": "batch-015",
   "status": "PAUSED_AUTHENTICATION",
   "resume_instruction": "User sign in as Billing Specialist. Then inspect claim143 and submission history before any repeat Submit. Do not infer outcome from expired session.",
@@ -497,12 +497,12 @@
     "dialog_observed_on_resume": false
   },
   "completed_batch": "batch-015",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-016",
   "pending_native_confirmation": null,
   "current_batch": "batch-016",
   "last_completed_batch": "batch-015",
-  "last_verified_commit": "b62ddb90ddb34b1a8b3520659eb933b65e5efcd5",
+  "last_verified_commit": "ea68182566985bfebe3bb9e453d32bba47c9550c",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
