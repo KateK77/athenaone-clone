@@ -28739,103 +28739,470 @@
   },
   {
     "test_id": "AF3-277",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Claim142 Partial simulation produced Partially Paid, payment126 and balance54 against charges180; reload preserved payment history.",
+    "observed_result": "Claim142 Partial simulation produced Partially Paid, payment126 and balance54 against charges180; reload preserved payment history.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Partially Paid; Insurance payment SIM-C92C5592491240A1 $126 matches70% of180.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/1.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/3.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/4.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/6.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/5.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/2.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Charges180 minus payment126 equals remaining balance54; persisted after reload.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/1.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/3.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/4.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/6.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/5.jpg",
+          "evidence/20261215T202936Z/AF3-277/attempt-01/2.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261215T202936Z",
+    "started_at": "2026-12-15T20:29:36.351Z",
+    "ended_at": "2026-12-15T20:30:16.027Z",
+    "environment_id": "20261215T202936Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 142,
+      "encounter": 162,
+      "patient": "Amelia Dale",
+      "scenario": "Partial",
+      "payment_reference": "SIM-C92C5592491240A1"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
+        "sha256": "06ae93964d1ad684cacd1ac8070fb5b9ac35ef3fa159744dfedd8257f36477a2",
+        "kind": "authored_action_log"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/1.jpg",
+        "sha256": "d0227e74c7478792d472567004075366838352ac1418393d989f6d3ed187a130",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/3.jpg",
+        "sha256": "fc87064092ee31a739898f952e3cf83b72b29d5e78705c31a20ca645abfdb35f",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/4.jpg",
+        "sha256": "680ad7e5185593976af14e6666e2a3c852a9fb3c4e59d4757c0e30cf26bdaeca",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/6.jpg",
+        "sha256": "1675282fe42820eb6adc75ca3a001ac67b2df04b070afde143b7603023a667d5",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/5.jpg",
+        "sha256": "c4cd6577f1e23b3437343074056ec369e6c2c5e8d748030eddcb056fa3120b36",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-277/attempt-01/2.jpg",
+        "sha256": "874e3c89337f0aeb92d996b367e091decdca972bfea6b0f0738073574900d8a7",
+        "kind": "screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "manual_assistance": "Native Submit setup confirmation required user assistance; Submitted verified on resume.",
+    "outcome_conclusive": true
   },
   {
     "test_id": "AF3-278",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Claim139 Pay adjudication produced Paid with zero balance and one traceable Insurance payment180.",
+    "observed_result": "Claim139 Pay adjudication produced Paid with zero balance and one traceable Insurance payment180.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Paid persisted after reload; charges180 balance0.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/7.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/11.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/8.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/10.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/9.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Payment history shows one SIM-16244AD48892443C $180 Insurance payment; Accepted-to-Paid event recorded.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/7.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/11.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/8.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/10.jpg",
+          "evidence/20261215T202936Z/AF3-278/attempt-01/9.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261215T202936Z",
+    "started_at": "2026-12-15T20:30:21.934Z",
+    "ended_at": "2026-12-15T20:30:54.342Z",
+    "environment_id": "20261215T202936Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 139,
+      "encounter": 159,
+      "patient": "Aria Cedar",
+      "scenario": "Pay",
+      "payment_reference": "SIM-16244AD48892443C"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
+        "sha256": "f124a66db88743ba5e9144917095ba398d62281c0a9daf3be74e9690ef4e6c1d",
+        "kind": "authored_action_log"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/7.jpg",
+        "sha256": "a436a7050c1e3467b12c18579fa597d6d508bc6b90b54b104a05319cf0e1fcd1",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/11.jpg",
+        "sha256": "bb88055c9901b9d37076ba1efd543ad10d89d84ead81731f4ef2a6f187d87b05",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/8.jpg",
+        "sha256": "7ca8fe794309df12a102f40e0728ff1ee0f530f450ae1cd21b7502c999130168",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/10.jpg",
+        "sha256": "c5fd31b47c1af6a8eaa6ed7de5c9bef0e6e5d180c446a7c5054ab92809821fce",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-278/attempt-01/9.jpg",
+        "sha256": "11b9f729e9d1fdbd8e6f181bb582614f5a6aed0c1e36f9fbcb38a027068c9034",
+        "kind": "screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "fixture_reuse": "Reverified Accepted Pay fixture left after AF3-274; no earlier completed case rerun.",
+    "outcome_conclusive": true
   },
   {
     "test_id": "AF3-279",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Claim159 accepted fixture adjudicated to Paid; reload preserves Accepted-to-Paid progression and payment125.",
+    "observed_result": "Claim159 accepted fixture adjudicated to Paid; reload preserves Accepted-to-Paid progression and payment125.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Paid state after adjudication persisted; balance0.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/13.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/16.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/14.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/12.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/15.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Claim Adjudicate history explicitly Accepted -> Paid; prior Submitted -> Accepted retained.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/13.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/16.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/14.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/12.jpg",
+          "evidence/20261215T202936Z/AF3-279/attempt-01/15.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261215T202936Z",
+    "started_at": "2026-12-15T20:30:55.908Z",
+    "ended_at": "2026-12-15T20:31:25.342Z",
+    "environment_id": "20261215T202936Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 159,
+      "encounter": 179,
+      "patient": "Aria Dale",
+      "scenario": "Pay",
+      "payment_reference": "SIM-1FE2ABCA25D84AED"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
+        "sha256": "ee52afec44835ffbee75509173a317ab077c6aed8b224c89fd7a9afb9753e25f",
+        "kind": "authored_action_log"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/13.jpg",
+        "sha256": "f4375fc6c9b35e51c663f0d380df1b937d1ceb6e53e7b6b9382d71f658185b90",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/16.jpg",
+        "sha256": "b97c3466eb692721d6b9719525da032366a573a88ac91852f6a0b85d18206686",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/14.jpg",
+        "sha256": "089e1edb73464fbcdc564bc36144ceb4974601d4acd0ad1091f2b4daf759f71d",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/12.jpg",
+        "sha256": "d5679a2ddbe9a7ff3a2016fdcb372423cbfab5ce4a7b7c5c8270a57c76566f95",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-279/attempt-01/15.jpg",
+        "sha256": "cc0206df7fd9c7ed9fc74a5752d55e013c613efd8f9f266b9ee90d1c7f3b7d36",
+        "kind": "screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true
   },
   {
     "test_id": "AF3-280",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Verified Paid zero-balance claim159 closed and persisted with original payment and transition history visible.",
+    "observed_result": "Verified Paid zero-balance claim159 closed and persisted with original payment and transition history visible.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Close -> Closed persisted on reload.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/18.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/21.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/17.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/19.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/20.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Original $125 SIM-1FE2ABCA25D84AED and Accepted->Paid->Closed history retained.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/18.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/21.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/17.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/19.jpg",
+          "evidence/20261215T202936Z/AF3-280/attempt-01/20.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261215T202936Z",
+    "started_at": "2026-12-15T20:31:34.165Z",
+    "ended_at": "2026-12-15T20:32:03.493Z",
+    "environment_id": "20261215T202936Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 159,
+      "encounter": 179,
+      "patient": "Aria Dale"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
+        "sha256": "7758e3d86110a07c85c594d89bed8594d2ea0c666e80e805563d6776527f0345",
+        "kind": "authored_action_log"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/18.jpg",
+        "sha256": "4e201c2ba9aed6c53eda12c2c9e201357fc70079ce95c70c467ba3eb6a34991c",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/21.jpg",
+        "sha256": "c1db81da67082cab66a38d8556aa8ebb94493b7748c9ebea300ab1770d56f658",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/17.jpg",
+        "sha256": "b97c3466eb692721d6b9719525da032366a573a88ac91852f6a0b85d18206686",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/19.jpg",
+        "sha256": "e8aa568134cbb8b6f3671ea46c070449d24a92d5b7186ebbbb5d08b91babec7a",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-280/attempt-01/20.jpg",
+        "sha256": "363e308b0f044d900fb2c14a40dbdda6f7ff91edd251e5b2c3b30890241b023e",
+        "kind": "screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "fixture_reuse": "Reverified Paid zero balance immediately before Close.",
+    "outcome_conclusive": true
   },
   {
     "test_id": "AF3-281",
-    "status": "NOT_RUN",
-    "attempt_number": 0,
-    "reason_code": "NOT_STARTED",
-    "reason": "Benchmark authored; no application test executed.",
-    "observed_result": null,
-    "criteria_results": [],
-    "run_id": null,
-    "started_at": null,
-    "ended_at": null,
-    "environment_id": null,
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_PATH_UNAVAILABLE",
+    "reason": "Draft141 exposes only Review; edit has Policy/Scenario only. No exposed Paid/Close action or observed navigable state-action URL permits required invalid-transition attempt with allowed screenshot CUA. Hidden buttons alone cannot establish enforcement.",
+    "observed_result": "Draft141 exposes only Review; edit has Policy/Scenario only. No exposed Paid/Close action or observed navigable state-action URL permits required invalid-transition attempt with allowed screenshot CUA. Hidden buttons alone cannot establish enforcement.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required invalid transition cannot be invoked via exposed UI or an observed state-action page; no fabricated route or API call used.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/26.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/29.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/25.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/30.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/31.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/27.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/23.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/22.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/28.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/24.jpg"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Draft remains125 balance125 with no payment history, but no invalid transition was exercised.",
+        "evidence_paths": [
+          "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/26.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/29.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/25.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/30.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/31.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/27.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/23.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/22.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/28.jpg",
+          "evidence/20261215T202936Z/AF3-281/attempt-01/24.jpg"
+        ]
+      }
+    ],
+    "run_id": "20261215T202936Z",
+    "started_at": "2026-12-15T20:32:12.084Z",
+    "ended_at": "2026-12-15T20:33:15.978Z",
+    "environment_id": "20261215T202936Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
-    "fixture_bindings": {},
-    "evidence": [],
-    "action_log_path": null,
+    "fixture_bindings": {
+      "claim": 141,
+      "encounter": 161,
+      "patient": "Jamie Dale",
+      "state": "Draft"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
+        "sha256": "1fe63a1017fff19505e29cb8374dd14652e45555e9e9d5911cfc7310598b07f6",
+        "kind": "authored_action_log"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/26.jpg",
+        "sha256": "71f36b944a3029f0efc290c0a7ba5d96d2d02753c91378e5303b72f8862ea21c",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/29.jpg",
+        "sha256": "71f36b944a3029f0efc290c0a7ba5d96d2d02753c91378e5303b72f8862ea21c",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/25.jpg",
+        "sha256": "f0bcf9950c58befd141677e7bebce6cb8ffa4151cb7ef52face25fd57a8193d6",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/30.jpg",
+        "sha256": "5ec494bf2a0e6b2a3dd387329dc4e611d5f5b42e3ea03c67e6d78f52daf03311",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/31.jpg",
+        "sha256": "71f36b944a3029f0efc290c0a7ba5d96d2d02753c91378e5303b72f8862ea21c",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/27.jpg",
+        "sha256": "7172ea7169d3acd3de6e8e989ea1a340757e57a69d5255cea8b55ee09401dc62",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/23.jpg",
+        "sha256": "440b34bc1e893749182561b3480bbb480bacc7200877748d67b21aa3abef51f9",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/22.jpg",
+        "sha256": "da57c02bb26ff3a6648b06281bf371814457f519737f1d1ad8d2b980c222284f",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/28.jpg",
+        "sha256": "71f36b944a3029f0efc290c0a7ba5d96d2d02753c91378e5303b72f8862ea21c",
+        "kind": "screenshot"
+      },
+      {
+        "path": "evidence/20261215T202936Z/AF3-281/attempt-01/24.jpg",
+        "sha256": "5b8f8ea0034d6c5a1d79dd0c5242f4019be6296ecd9af1a4a60ef1d929dab012",
+        "kind": "screenshot"
+      }
+    ],
+    "action_log_path": "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
     "failure_attribution": null,
-    "prior_attempts": []
+    "prior_attempts": [],
+    "outcome_conclusive": true
   },
   {
     "test_id": "AF3-282",

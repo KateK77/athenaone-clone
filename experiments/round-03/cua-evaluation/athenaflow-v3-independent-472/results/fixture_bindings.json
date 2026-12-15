@@ -2635,5 +2635,50 @@
     "recorded_at": "2026-12-14T06:18:52.112160+00:00",
     "recovery": "User confirm native Submit dialog for CLM-00142, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
     "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out."
+  },
+  "20261215T202936Z": {
+    "AF3-277": {
+      "claim": 142,
+      "encounter": 162,
+      "patient": "Amelia Dale",
+      "scenario": "Partial",
+      "payment_reference": "SIM-C92C5592491240A1"
+    },
+    "AF3-278": {
+      "claim": 139,
+      "encounter": 159,
+      "patient": "Aria Cedar",
+      "scenario": "Pay",
+      "payment_reference": "SIM-16244AD48892443C"
+    },
+    "AF3-279": {
+      "claim": 159,
+      "encounter": 179,
+      "patient": "Aria Dale",
+      "scenario": "Pay",
+      "payment_reference": "SIM-1FE2ABCA25D84AED"
+    },
+    "AF3-280": {
+      "claim": 159,
+      "encounter": 179,
+      "patient": "Aria Dale"
+    },
+    "AF3-281": {
+      "claim": 141,
+      "encounter": 161,
+      "patient": "Jamie Dale",
+      "state": "Draft"
+    }
+  },
+  "AF3-282_pending": {
+    "case_id": "AF3-282",
+    "claim": 141,
+    "type": "confirm",
+    "tab_id": "432239018",
+    "stale_tab_id": "432239037",
+    "post_action_state": "UNKNOWN",
+    "recorded_at": "2026-12-15T20:34:03.597Z",
+    "recovery": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
+    "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
   }
 }

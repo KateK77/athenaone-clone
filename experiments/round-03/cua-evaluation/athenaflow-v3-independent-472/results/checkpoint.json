@@ -279,15 +279,15 @@
     "AF3-273",
     "AF3-274",
     "AF3-275",
-    "AF3-276"
-  ],
-  "next_test_id": "AF3-277",
-  "pending_ids": [
+    "AF3-276",
     "AF3-277",
     "AF3-278",
     "AF3-279",
     "AF3-280",
-    "AF3-281",
+    "AF3-281"
+  ],
+  "next_test_id": "AF3-282",
+  "pending_ids": [
     "AF3-282",
     "AF3-283",
     "AF3-284",
@@ -477,38 +477,38 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261215T201932Z",
+  "run_id": "20261215T202936Z",
   "last_remote_commit": "e10805f7291e96641c3fd08619ea778773f8d5a5",
   "last_uploaded_batch": "batch-014",
   "status": "PAUSED_BROWSER_CONFIRMATION",
-  "resume_instruction": "Recover AF3-277 native confirmation on claim142; read state first. Completed 279; finish remaining through287 to complete Batch015. Do not repeat finalized cases.",
-  "last_observed_state": "Claim142 Validated, Partial, charges180, balance180, Submitted At empty before single Submit click. Native confirm acceptance timed out.",
+  "resume_instruction": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
+  "last_observed_state": "Claim141 Validated in two tabs. First tab Submit clicked once, native confirm pending. Stale second tab must not reload.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-14T06:18:52.112160+00:00",
+  "updated_at": "2026-12-15T20:34:49.307262+00:00",
   "pending_write": {
-    "case_id": "AF3-277",
-    "claim": 142,
-    "scenario": "Partial",
+    "case_id": "AF3-282",
+    "claim": 141,
     "type": "confirm",
+    "tab_id": "432239018",
+    "stale_tab_id": "432239037",
     "post_action_state": "UNKNOWN",
-    "recorded_at": "2026-12-15T20:22:15.682Z",
-    "acceptance": "Automatic accept timed out waiting for dialog to close.",
-    "takeover": "Requested user takeover; did not return, outer call terminated.",
-    "recovery": "Inspect claim142 state/history before any repeat Submit; native confirm may remain open."
+    "recorded_at": "2026-12-15T20:34:03.597Z",
+    "recovery": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
+    "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
   },
   "completed_batch": "batch-014",
-  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-015",
   "pending_native_confirmation": {
-    "case_id": "AF3-277",
-    "claim": 142,
-    "scenario": "Partial",
+    "case_id": "AF3-282",
+    "claim": 141,
     "type": "confirm",
+    "tab_id": "432239018",
+    "stale_tab_id": "432239037",
     "post_action_state": "UNKNOWN",
-    "recorded_at": "2026-12-15T20:22:15.682Z",
-    "acceptance": "Automatic accept timed out waiting for dialog to close.",
-    "takeover": "Requested user takeover; did not return, outer call terminated.",
-    "recovery": "Inspect claim142 state/history before any repeat Submit; native confirm may remain open."
+    "recorded_at": "2026-12-15T20:34:03.597Z",
+    "recovery": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
+    "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
   },
   "current_batch": "batch-015",
   "last_completed_batch": "batch-014",
@@ -609,15 +609,22 @@
       "recovery": "User confirm native Submit dialog for CLM-00142, then inspect state/history without repeating Submit. Continue payer response only once Submitted verified.",
       "acceptance": "Not attempted; earlier automated native-dialog acceptance repeatedly timed out.",
       "resolved": "After user login on Dec15, claim142 remains Validated, Submitted At empty; prior Submit did not persist. Screenshot evidence retained."
+    },
+    {
+      "case_id": "AF3-277",
+      "claim": 142,
+      "scenario": "Partial",
+      "type": "confirm",
+      "post_action_state": "UNKNOWN",
+      "recorded_at": "2026-12-15T20:22:15.682Z",
+      "acceptance": "Automatic accept timed out waiting for dialog to close.",
+      "takeover": "Requested user takeover; did not return, outer call terminated.",
+      "recovery": "Inspect claim142 state/history before any repeat Submit; native confirm may remain open.",
+      "resolved": "Submitted claim142 verified on reload at resume; AF3-277 completed with manually assisted Submit setup."
     }
   ],
-  "resume_blocked_test_id": "AF3-277",
+  "resume_blocked_test_id": "AF3-282",
   "next_batch_ids": [
-    "AF3-277",
-    "AF3-278",
-    "AF3-279",
-    "AF3-280",
-    "AF3-281",
     "AF3-282",
     "AF3-283",
     "AF3-284",
@@ -635,7 +642,12 @@
     "AF3-273",
     "AF3-274",
     "AF3-275",
-    "AF3-276"
+    "AF3-276",
+    "AF3-277",
+    "AF3-278",
+    "AF3-279",
+    "AF3-280",
+    "AF3-281"
   ],
   "last_uploaded_partial_batch": "batch-015"
 }

@@ -1,0 +1,261 @@
+{
+  "run_id": "20261215T202936Z",
+  "counts": {
+    "PASS": 193,
+    "BLOCKED": 60,
+    "FAIL": 31,
+    "NOT_RUN": 188
+  },
+  "outcomes": [
+    {
+      "test_id": "AF3-277",
+      "status": "PASS",
+      "reason": "Claim142 Partial simulation produced Partially Paid, payment126 and balance54 against charges180; reload preserved payment history.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Partially Paid; Insurance payment SIM-C92C5592491240A1 $126 matches70% of180.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/1.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/3.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/4.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/6.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/5.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Charges180 minus payment126 equals remaining balance54; persisted after reload.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-277/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/1.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/3.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/4.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/6.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/5.jpg",
+            "evidence/20261215T202936Z/AF3-277/attempt-01/2.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 142,
+        "encounter": 162,
+        "patient": "Amelia Dale",
+        "scenario": "Partial",
+        "payment_reference": "SIM-C92C5592491240A1"
+      },
+      "manual_assistance": "Native Submit setup confirmation required user assistance; Submitted verified on resume."
+    },
+    {
+      "test_id": "AF3-278",
+      "status": "PASS",
+      "reason": "Claim139 Pay adjudication produced Paid with zero balance and one traceable Insurance payment180.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Paid persisted after reload; charges180 balance0.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/7.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/11.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/8.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/10.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/9.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Payment history shows one SIM-16244AD48892443C $180 Insurance payment; Accepted-to-Paid event recorded.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-278/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/7.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/11.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/8.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/10.jpg",
+            "evidence/20261215T202936Z/AF3-278/attempt-01/9.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 139,
+        "encounter": 159,
+        "patient": "Aria Cedar",
+        "scenario": "Pay",
+        "payment_reference": "SIM-16244AD48892443C"
+      },
+      "fixture_reuse": "Reverified Accepted Pay fixture left after AF3-274; no earlier completed case rerun."
+    },
+    {
+      "test_id": "AF3-279",
+      "status": "PASS",
+      "reason": "Claim159 accepted fixture adjudicated to Paid; reload preserves Accepted-to-Paid progression and payment125.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Paid state after adjudication persisted; balance0.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/13.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/16.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/14.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/12.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/15.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Claim Adjudicate history explicitly Accepted -> Paid; prior Submitted -> Accepted retained.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-279/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/13.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/16.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/14.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/12.jpg",
+            "evidence/20261215T202936Z/AF3-279/attempt-01/15.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 159,
+        "encounter": 179,
+        "patient": "Aria Dale",
+        "scenario": "Pay",
+        "payment_reference": "SIM-1FE2ABCA25D84AED"
+      }
+    },
+    {
+      "test_id": "AF3-280",
+      "status": "PASS",
+      "reason": "Verified Paid zero-balance claim159 closed and persisted with original payment and transition history visible.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Close -> Closed persisted on reload.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/18.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/21.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/17.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/19.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/20.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Original $125 SIM-1FE2ABCA25D84AED and Accepted->Paid->Closed history retained.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-280/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/18.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/21.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/17.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/19.jpg",
+            "evidence/20261215T202936Z/AF3-280/attempt-01/20.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 159,
+        "encounter": 179,
+        "patient": "Aria Dale"
+      },
+      "fixture_reuse": "Reverified Paid zero balance immediately before Close."
+    },
+    {
+      "test_id": "AF3-281",
+      "status": "BLOCKED",
+      "reason": "Draft141 exposes only Review; edit has Policy/Scenario only. No exposed Paid/Close action or observed navigable state-action URL permits required invalid-transition attempt with allowed screenshot CUA. Hidden buttons alone cannot establish enforcement.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required invalid transition cannot be invoked via exposed UI or an observed state-action page; no fabricated route or API call used.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/26.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/29.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/25.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/30.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/31.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/27.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/23.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/22.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/28.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/24.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Draft remains125 balance125 with no payment history, but no invalid transition was exercised.",
+          "evidence_paths": [
+            "evidence/20261215T202936Z/AF3-281/attempt-01/actions.jsonl",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/26.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/29.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/25.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/30.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/31.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/27.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/23.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/22.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/28.jpg",
+            "evidence/20261215T202936Z/AF3-281/attempt-01/24.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 141,
+        "encounter": 161,
+        "patient": "Jamie Dale",
+        "state": "Draft"
+      },
+      "reason_code": "TOOL_PATH_UNAVAILABLE"
+    }
+  ],
+  "interrupted": {
+    "test_id": "AF3-282",
+    "run_id": "20261215T202936Z",
+    "status": "NOT_RUN",
+    "reason_code": "INTERRUPTED",
+    "started_at": "2026-12-15T20:33:22.463Z",
+    "ended_at": "2026-12-15T20:34:49.307262+00:00",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED"
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED"
+      }
+    ],
+    "pending_write": {
+      "case_id": "AF3-282",
+      "claim": 141,
+      "type": "confirm",
+      "tab_id": "432239018",
+      "stale_tab_id": "432239037",
+      "post_action_state": "UNKNOWN",
+      "recorded_at": "2026-12-15T20:34:03.597Z",
+      "recovery": "Confirm first-tab Submit only. Inspect first tab for Submitted without resubmitting. Do NOT reload stale tab432239037 before the duplicate Submit step.",
+      "acceptance": "Not attempted; prior automatic native dialog acceptance consistently hangs."
+    },
+    "action_log_path": "evidence/20261215T202936Z/AF3-282/attempt-01/actions.jsonl",
+    "limitations": [
+      "Second-tab screenshot export overwritten by same-call primary screenshot; original second-tab image remains in conversation. Primary image preserved. No image reconstruction."
+    ]
+  },
+  "limitations": [
+    "Served app SHA UNVERIFIED; historical evidence gaps unchanged.",
+    "AF3-277 setup confirmation required manual assistance."
+  ]
+}
