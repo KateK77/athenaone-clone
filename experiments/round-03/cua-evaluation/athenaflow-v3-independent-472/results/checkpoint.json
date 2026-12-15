@@ -478,13 +478,13 @@
     "AF3-447"
   ],
   "run_id": "20261215T215908Z",
-  "last_remote_commit": "ea68182566985bfebe3bb9e453d32bba47c9550c",
+  "last_remote_commit": "940f64acbb66fed60efb4870462fd4a824318e0d",
   "last_uploaded_batch": "batch-015",
   "status": "PAUSED_BROWSER_CONFIRMATION",
   "resume_instruction": "User confirm current native Submit once if present. Then inspect claim143/history without repeating Submit. Before new Submit, authenticated page was Validated and history only had original Submit Dec14 00:13. Current submission outcome UNKNOWN.",
-  "last_observed_state": "Claim143 Correct changed Denied to Draft and scenario Deny to Pay; Reviewed and Validated. Resubmit clicked once, confirm pending; original Submit/denial history preserved.",
+  "last_observed_state": "Authenticated claim143 Validated before new Submit; original Submit history only. Native confirmation automatic accept timed out; new outcome UNKNOWN.",
   "browser_recovery": "Chrome extension0 tab432239016; screenshots only/CUA. Some scrolling commands timed out; read live state before repeating. Historical native-confirm handling remains unverified.",
-  "updated_at": "2026-12-15T21:30:51.782655+00:00",
+  "updated_at": "2026-12-15T22:01:59.322999+00:00",
   "pending_write": {
     "case_id": "AF3-288",
     "claim": 143,
@@ -496,7 +496,7 @@
     "recovery": "User confirm current native Submit once if present. Then inspect claim143/history without repeating Submit. Before new Submit, authenticated page was Validated and history only had original Submit Dec14 00:13. Current submission outcome UNKNOWN."
   },
   "completed_batch": "batch-015",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "PARTIAL_UPLOADED_VERIFIED",
   "active_batch": "batch-016",
   "pending_native_confirmation": {
     "case_id": "AF3-288",
@@ -510,7 +510,7 @@
   },
   "current_batch": "batch-016",
   "last_completed_batch": "batch-015",
-  "last_verified_commit": "ea68182566985bfebe3bb9e453d32bba47c9550c",
+  "last_verified_commit": "940f64acbb66fed60efb4870462fd4a824318e0d",
   "historical_browser_interruptions": [
     {
       "type": "confirm",

@@ -482,8 +482,10 @@
   {
     "batch": "batch-016",
     "segment": "20261215T215908Z",
-    "status": "UPLOAD_PENDING",
+    "status": "PARTIAL_UPLOADED_VERIFIED",
     "pending_test": "AF3-288",
-    "completed": 290
+    "completed": 290,
+    "commit": "940f64acbb66fed60efb4870462fd4a824318e0d",
+    "verified_files": 9
   }
 ]
