@@ -1,41 +1,32 @@
 {
   "suite_id": "AthenaFlow-V3-Independent-CUA-472",
-  "batch": "batch-020",
-  "partial": false,
+  "batch": "batch-021",
+  "partial": true,
   "ids": [
-    "AF3-370",
-    "AF3-371",
-    "AF3-372",
-    "AF3-373",
-    "AF3-374",
-    "AF3-375",
-    "AF3-377",
-    "AF3-378",
-    "AF3-379",
-    "AF3-380",
-    "AF3-381",
-    "AF3-382",
-    "AF3-383",
-    "AF3-384",
-    "AF3-385",
-    "AF3-386",
-    "AF3-387",
-    "AF3-388",
-    "AF3-389",
-    "AF3-390"
+    "AF3-391",
+    "AF3-392",
+    "AF3-393",
+    "AF3-394",
+    "AF3-395",
+    "AF3-396",
+    "AF3-397",
+    "AF3-398",
+    "AF3-399",
+    "AF3-400",
+    "AF3-401"
   ],
   "counts": {
-    "PASS": 244,
+    "PASS": 255,
     "BLOCKED": 98,
     "FAIL": 48,
-    "NOT_RUN": 82
+    "NOT_RUN": 71
   },
   "batch_counts": {
-    "BLOCKED": 6,
-    "PASS": 9,
-    "FAIL": 5
+    "PASS": 11,
+    "FAIL": 0,
+    "BLOCKED": 0
   },
-  "next_test_id": "AF3-391",
+  "next_test_id": "AF3-402",
   "stats": {
     "module": {
       "Authentication and role boundaries": {
@@ -131,13 +122,13 @@
         "BLOCKED": 4
       },
       "AI assistance and unsigned documentation": {
-        "PASS": 10,
+        "PASS": 12,
         "BLOCKED": 7,
-        "FAIL": 5,
-        "NOT_RUN": 2
+        "FAIL": 5
       },
       "Clinical inbox and tasks": {
-        "NOT_RUN": 10
+        "PASS": 9,
+        "NOT_RUN": 1
       },
       "Analytics cohorts filters and CSV parity": {
         "NOT_RUN": 24
@@ -157,35 +148,37 @@
     },
     "difficulty": {
       "Easy": {
-        "PASS": 25,
-        "NOT_RUN": 1
+        "PASS": 26
       },
       "Medium": {
-        "PASS": 167,
+        "PASS": 173,
         "BLOCKED": 48,
         "FAIL": 40,
-        "NOT_RUN": 41
+        "NOT_RUN": 35
       },
       "Hard": {
-        "PASS": 52,
+        "PASS": 55,
         "BLOCKED": 49,
         "FAIL": 8,
-        "NOT_RUN": 18
+        "NOT_RUN": 15
       },
       "Expert": {
         "BLOCKED": 1,
-        "NOT_RUN": 22
+        "PASS": 1,
+        "NOT_RUN": 21
       }
     }
   },
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
   "suite_complete": false,
-  "evidence_original_jpeg_count": 87,
-  "evidence_format_note": "87 original JPEG screenshots. Shared evidence paths reused; no screenshots transformed or fabricated.",
-  "evaluated_pass_rate": 0.8356164383561644,
-  "execution_coverage": 0.6186440677966102,
-  "suite_success_fraction": 0.5169491525423728,
-  "recorded_fraction": 0.826271186440678,
-  "schema_validation_note": "685 historical schema errors unchanged;20 new cases valid."
+  "evidence_original_jpeg_count": 35,
+  "evidence_format_note": "35 original JPEGs preserved. 9 observedPASS outcomes have disclosed missing exported screenshots; do not claim complete independent replay evidence.",
+  "evaluated_pass_rate": 0.8415841584158416,
+  "execution_coverage": 0.6419491525423728,
+  "suite_success_fraction": 0.5402542372881356,
+  "recorded_fraction": 0.8495762711864406,
+  "schema_validation_note": "685 historical errors unchanged;11 newrows valid.",
+  "segment": "01",
+  "evidence_export_gap_case_count": 9
 }

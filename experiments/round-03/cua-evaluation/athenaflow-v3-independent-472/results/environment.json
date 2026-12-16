@@ -369,6 +369,28 @@
         "91 timestamped actual invocation summaries and87 original JPEG captures; no native browser trace export.",
         "Historical schema errors preserved: 685 across earlier records; new20 rows validate; no new errors."
       ]
+    },
+    {
+      "run_id": "20261216T230919Z",
+      "batch": "batch-021",
+      "segment": "01",
+      "recorded_at": "2026-12-16T23:41:21.715560Z",
+      "started_at": "2026-12-16T23:09:19.321Z",
+      "browser": "Connected Chrome",
+      "tab": "432239043",
+      "model": "UNKNOWN_UNEXPOSED",
+      "reasoning_effort": "UNKNOWN_UNEXPOSED",
+      "served_commit": null,
+      "source_changes": false,
+      "limitations": [
+        "b21-46 through b21-197: screenshot bytes and transient invocation timestamp store were lost before filesystem export; some calls had no screenshot by design.",
+        "35 originalJPEGs and46externally timestamped calls retained.9cases393-401 have explicit screenshot-export gaps and null exact case times; actual observations recovered from conversation, not invented.",
+        "AF3-398 inspected20rendered firstpage rows of67results; otherpages not inspected. AF3-399 fullpatientname search returnednone; permitted tasktext succeeded.",
+        "Task255Completedadmin;249Completed;256OpenUrgentphysician; enc203draft8unapplied. No pendingwrite.",
+        "Application source/DB not modified. ServedSHAunverified. Chrome screenshot-only CUA. No native browser eventexport.",
+        "Task-opening mouse clicks failed but keyboardTab/Enter worked; provisional missing-feature impressions corrected before publishing.",
+        "Historical schema errors unchanged: 685.11newrowsvalidate."
+      ]
     }
   ]
 }

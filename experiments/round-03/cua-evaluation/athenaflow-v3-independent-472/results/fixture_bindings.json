@@ -3350,5 +3350,91 @@
       "transcript": "empty",
       "note_version": 4
     }
+  },
+  "batch_021_segment_01": {
+    "AF3-391": {
+      "unsigned_encounter": 206,
+      "unsigned_version": 4,
+      "signed_encounter": 101,
+      "signed_version": 1
+    },
+    "AF3-392": {
+      "patient": 202,
+      "encounter": 203,
+      "draft": 8,
+      "chart_vitals_present": true,
+      "transcript_measurements": false
+    },
+    "AF3-393": {
+      "tasks": [
+        249,
+        255
+      ],
+      "patient": 101
+    },
+    "AF3-394": {
+      "task": 256,
+      "patient": 101,
+      "from_assignee": null,
+      "to_assignee": "physician.demo"
+    },
+    "AF3-395": {
+      "task": 255,
+      "patient": 101,
+      "from_assignee": "physician.demo",
+      "to_assignee": "admin.demo",
+      "role_change": "physician to admin",
+      "rejected_mismatched_role": true
+    },
+    "AF3-396": {
+      "task": 255,
+      "assignee": "admin.demo",
+      "before": "Open",
+      "after": "Completed"
+    },
+    "AF3-397": {
+      "task": 256,
+      "before": "Routine",
+      "after": "Urgent",
+      "filter_mechanism": "general search"
+    },
+    "AF3-398": {
+      "role": "admin.demo",
+      "status": "Open",
+      "category_search": "Result",
+      "total": 67,
+      "inspected_pages": [
+        1
+      ],
+      "not_inspected_pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    "AF3-399": {
+      "task": 256,
+      "patient": 101,
+      "search": "AF3-394",
+      "comparison_patients_observed": [
+        "Aria Elm",
+        "James Elm"
+      ]
+    },
+    "AF3-400": {
+      "task": 249,
+      "patient": 101,
+      "result": 207,
+      "order": 211,
+      "unrelated_task": 256,
+      "prior_fixture_test": "AF3-220"
+    },
+    "AF3-401": {
+      "task": 256,
+      "unauthorized": "frontdesk.demo",
+      "authorized": "physician.demo",
+      "edit_url": "/records/tasks/256/edit/",
+      "detail_url": "/records/tasks/256/"
+    }
   }
 }

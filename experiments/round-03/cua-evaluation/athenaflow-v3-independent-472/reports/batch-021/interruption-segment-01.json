@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-12-16T23:39:47.672398Z",
+  "kind": "environment_restart_and_browser_origin_context_loss",
+  "last_successful_browser_call": "b21-197",
+  "failed_call": "b21-198",
+  "error": "Browser access requires the originating browser context. Open ChatGPT in the browser with the connected extension and try again.",
+  "original_images_retained": 35,
+  "retained_call_keys": "b21-00 through b21-45 (46 externally timestamped invocation records)",
+  "missing_raw_capture_range": "b21-46 through b21-197: screenshot bytes and transient invocation timestamp store were lost before filesystem export; some calls had no screenshot by design.",
+  "reconstruction_basis": "Actual browser tool calls and screenshot observations visible in this conversation; case summaries are authored recovery notes, not recreated screenshots or native trace exports.",
+  "affected_case_ids": [
+    "AF3-393",
+    "AF3-394",
+    "AF3-395",
+    "AF3-396",
+    "AF3-397",
+    "AF3-398",
+    "AF3-399",
+    "AF3-400",
+    "AF3-401"
+  ],
+  "outcome_policy": "Preserve genuinely observed outcomes with explicit evidence-export limitation. Do not fabricate image bytes, exact per-case timestamps, or native response IDs. AF3-402 through AF3-410 remain NOT_RUN.",
+  "last_state": "Chrome tab432239043, physician.demo, /records/tasks/256/. Task256 Open assignedphysician.demo Urgent; task255 Completed assignedadmin.demo; task249 Completed; generated draft8 onenc203 remainsunapplied. No pending mutation.",
+  "resume": "AF3-402: independently recheck dashboard count and task256 before Complete. Do not replay prior mutations."
+}

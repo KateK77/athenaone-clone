@@ -753,5 +753,47 @@
     "screenshots": 87,
     "completed": 390,
     "verification": "Remote branch and recursive tree: all120 blob SHAs and sizes match local manifest."
+  },
+  {
+    "batch": "batch-021",
+    "segment": "01",
+    "partial": true,
+    "status": "UPLOAD_PENDING",
+    "run_id": "20261216T230919Z",
+    "test_ids": [
+      "AF3-391",
+      "AF3-392",
+      "AF3-393",
+      "AF3-394",
+      "AF3-395",
+      "AF3-396",
+      "AF3-397",
+      "AF3-398",
+      "AF3-399",
+      "AF3-400",
+      "AF3-401"
+    ],
+    "batch_counts": {
+      "PASS": 11
+    },
+    "cumulative_counts": {
+      "PASS": 255,
+      "BLOCKED": 98,
+      "FAIL": 48,
+      "NOT_RUN": 71
+    },
+    "next_test_id": "AF3-402",
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "evidence_export_gap_case_ids": [
+      "AF3-393",
+      "AF3-394",
+      "AF3-395",
+      "AF3-396",
+      "AF3-397",
+      "AF3-398",
+      "AF3-399",
+      "AF3-400",
+      "AF3-401"
+    ]
   }
 ]

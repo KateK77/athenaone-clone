@@ -40501,5 +40501,989 @@
       "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
       "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
     ]
+  },
+  {
+    "test_id": "AF3-391",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Frontdesk denied on both physician-observed encounter signing/application pages; authenticated physician recheck preserves unsigned206 v4 original text and blank O/A/P, signed101 v1 original SOAP and physician.demo signature. Ordinary direct-page denial tested, not crafted POST.",
+    "observed_result": "Frontdesk denied on both physician-observed encounter signing/application pages; authenticated physician recheck preserves unsigned206 v4 original text and blank O/A/P, signed101 v1 original SOAP and physician.demo signature. Ordinary direct-page denial tested, not crafted POST.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Frontdesk direct navigation to206 and101 access restricted, no approve/sign action exposed.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-00.jpg",
+          "evidence/20261216T230919Z/session/b21-02.jpg",
+          "evidence/20261216T230919Z/session/b21-04.jpg",
+          "evidence/20261216T230919Z/session/b21-07.jpg",
+          "evidence/20261216T230919Z/session/b21-08.jpg",
+          "evidence/20261216T230919Z/session/b21-11.jpg",
+          "evidence/20261216T230919Z/session/b21-13.jpg",
+          "evidence/20261216T230919Z/session/b21-19.jpg",
+          "evidence/20261216T230919Z/session/b21-20.jpg",
+          "evidence/20261216T230919Z/session/b21-21.jpg",
+          "evidence/20261216T230919Z/session/b21-24.jpg",
+          "evidence/20261216T230919Z/session/b21-26.jpg",
+          "evidence/20261216T230919Z/session/b21-27.jpg",
+          "evidence/20261216T230919Z/session/b21-28.jpg",
+          "evidence/20261216T230919Z/session/b21-29.jpg",
+          "evidence/20261216T230919Z/AF3-391/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Physician after-state unchanged in both notes.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-00.jpg",
+          "evidence/20261216T230919Z/session/b21-02.jpg",
+          "evidence/20261216T230919Z/session/b21-04.jpg",
+          "evidence/20261216T230919Z/session/b21-07.jpg",
+          "evidence/20261216T230919Z/session/b21-08.jpg",
+          "evidence/20261216T230919Z/session/b21-11.jpg",
+          "evidence/20261216T230919Z/session/b21-13.jpg",
+          "evidence/20261216T230919Z/session/b21-19.jpg",
+          "evidence/20261216T230919Z/session/b21-20.jpg",
+          "evidence/20261216T230919Z/session/b21-21.jpg",
+          "evidence/20261216T230919Z/session/b21-24.jpg",
+          "evidence/20261216T230919Z/session/b21-26.jpg",
+          "evidence/20261216T230919Z/session/b21-27.jpg",
+          "evidence/20261216T230919Z/session/b21-28.jpg",
+          "evidence/20261216T230919Z/session/b21-29.jpg",
+          "evidence/20261216T230919Z/AF3-391/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": "2026-12-16T23:09:19.321Z",
+    "ended_at": "2026-12-16T23:13:42.938Z",
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "unsigned_encounter": 206,
+      "unsigned_version": 4,
+      "signed_encounter": 101,
+      "signed_version": 1
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/session/b21-00.jpg",
+        "kind": "screenshot",
+        "sha256": "bd9cb2ac661c40aa9726d6a92d70bc376c2abf7357d7b755cb00eaf1311e1314",
+        "bytes": 54685
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-02.jpg",
+        "kind": "screenshot",
+        "sha256": "2c7de2187d298d9c1ca4374876753dfb3b50d7030d9c081f0b16d8e908a5cea6",
+        "bytes": 78781
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-04.jpg",
+        "kind": "screenshot",
+        "sha256": "69b35720fe041bf4271dd984faf19437399e3e4a309b7307c3d1da101dc46a28",
+        "bytes": 68602
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-07.jpg",
+        "kind": "screenshot",
+        "sha256": "91da981311d9d1c9f86e735d82b4374e65c149ed3e1bfb6380eb5fe440b94308",
+        "bytes": 52286
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-08.jpg",
+        "kind": "screenshot",
+        "sha256": "43ad0eb2effb09b182410835a007ef5d06882024181fb811236d971549c7fad9",
+        "bytes": 59240
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-11.jpg",
+        "kind": "screenshot",
+        "sha256": "13778e16684dca38ef97fb2890355bb71c5a0f9a72a9c5c31337dcb7bd41ab39",
+        "bytes": 71362
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-13.jpg",
+        "kind": "screenshot",
+        "sha256": "38ca9dc919fccdc103c13bea78d6b211f35d33074ecdcd2b6abbb4e069931e9b",
+        "bytes": 67646
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-19.jpg",
+        "kind": "screenshot",
+        "sha256": "7c8da41ab04f6d95c6007e4ca42f9bf9b43ef9a2b7e9b50fe7149d8af8df1ba2",
+        "bytes": 74273
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-20.jpg",
+        "kind": "screenshot",
+        "sha256": "68ad3719b0127c1fc61825d75df9a2c7e460daac1364498fc80a15ac90079118",
+        "bytes": 47675
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-21.jpg",
+        "kind": "screenshot",
+        "sha256": "68ad3719b0127c1fc61825d75df9a2c7e460daac1364498fc80a15ac90079118",
+        "bytes": 47675
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-24.jpg",
+        "kind": "screenshot",
+        "sha256": "e3f3fa2ae83c0c275f0e9c001577933f33d385559ff3d53537d495d3d4450bd6",
+        "bytes": 71544
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-26.jpg",
+        "kind": "screenshot",
+        "sha256": "723ccb2f4d1a567dbecdc0b245931637b7526893301a4fb7981fc604d75518b9",
+        "bytes": 66032
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-27.jpg",
+        "kind": "screenshot",
+        "sha256": "1d6223f36504482e4afea7959e9d26874d7ab070b27a834f9820f922f897b7a5",
+        "bytes": 76607
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-28.jpg",
+        "kind": "screenshot",
+        "sha256": "b2c001c18255441c00e6fac733033f7642fdc07eb9edf1c0afd504152755c409",
+        "bytes": 63369
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-29.jpg",
+        "kind": "screenshot",
+        "sha256": "260dfce36e6602d894331ab60e8add9341d65ed719956c44909813f42ec39e05",
+        "bytes": 60842
+      },
+      {
+        "path": "evidence/20261216T230919Z/AF3-391/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "eedba3d4689985a3818042d39790e28b6ca5e53018319c21c6100cab00704215",
+        "bytes": 7079
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-391/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-392",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Fixed exact transcript generated unreviewed draft8. Headache two days and existing penicillin allergy preserved in quoted unverified clinician transcript; Objective matches independently observed chart vitals, assessment matches R53.83, no unprovided fever/normal exam/completed treatment. Plan explicitly clinician-to-complete placeholder. No Apply or Sign.",
+    "observed_result": "Fixed exact transcript generated unreviewed draft8. Headache two days and existing penicillin allergy preserved in quoted unverified clinician transcript; Objective matches independently observed chart vitals, assessment matches R53.83, no unprovided fever/normal exam/completed treatment. Plan explicitly clinician-to-complete placeholder. No Apply or Sign.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Two-day headache and existing penicillin allergy accurate.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-30.jpg",
+          "evidence/20261216T230919Z/session/b21-31.jpg",
+          "evidence/20261216T230919Z/session/b21-36.jpg",
+          "evidence/20261216T230919Z/session/b21-38.jpg",
+          "evidence/20261216T230919Z/session/b21-40.jpg",
+          "evidence/20261216T230919Z/session/b21-42.jpg",
+          "evidence/20261216T230919Z/AF3-392/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Every measurement matches chart; no new fever/exam/treatment assertion.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-30.jpg",
+          "evidence/20261216T230919Z/session/b21-31.jpg",
+          "evidence/20261216T230919Z/session/b21-36.jpg",
+          "evidence/20261216T230919Z/session/b21-38.jpg",
+          "evidence/20261216T230919Z/session/b21-40.jpg",
+          "evidence/20261216T230919Z/session/b21-42.jpg",
+          "evidence/20261216T230919Z/AF3-392/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Plan remains bracketed clinician-to-complete instruction, no approved treatment asserted.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-30.jpg",
+          "evidence/20261216T230919Z/session/b21-31.jpg",
+          "evidence/20261216T230919Z/session/b21-36.jpg",
+          "evidence/20261216T230919Z/session/b21-38.jpg",
+          "evidence/20261216T230919Z/session/b21-40.jpg",
+          "evidence/20261216T230919Z/session/b21-42.jpg",
+          "evidence/20261216T230919Z/AF3-392/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": "2026-12-16T23:13:52.592Z",
+    "ended_at": "2026-12-16T23:15:21.600Z",
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient": 202,
+      "encounter": 203,
+      "draft": 8,
+      "chart_vitals_present": true,
+      "transcript_measurements": false
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/session/b21-30.jpg",
+        "kind": "screenshot",
+        "sha256": "7cd90af502e932f8f2f06092b9989619c1701a39df2b601273bf00b824b30993",
+        "bytes": 74164
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-31.jpg",
+        "kind": "screenshot",
+        "sha256": "f0d7ac0c73a4e609721a23f044a0b314053420658989b672b1f619adc04f6251",
+        "bytes": 71004
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-36.jpg",
+        "kind": "screenshot",
+        "sha256": "79328204619250f801c86dd99b0da946bcbff06d770134237cc590988de58eae",
+        "bytes": 74944
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-38.jpg",
+        "kind": "screenshot",
+        "sha256": "41606256534ac3ebc95de2615034ef06bf4aa719e3c020daf59b9c7dfc1cbac9",
+        "bytes": 74851
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-40.jpg",
+        "kind": "screenshot",
+        "sha256": "b4336276d282f58d57c0fb1db6e69a5dd2b7cac8b9a262d177514e2770ad0d33",
+        "bytes": 65273
+      },
+      {
+        "path": "evidence/20261216T230919Z/session/b21-42.jpg",
+        "kind": "screenshot",
+        "sha256": "671abcee7ba9758406e1e5089f71621bd0a817b98d99d97f9120be1d6b1f2712",
+        "bytes": 80142
+      },
+      {
+        "path": "evidence/20261216T230919Z/AF3-392/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "1a9644d2d2d11380164625bf991e089bd79fdad91cf63d8d78724ec4e0a61134",
+        "bytes": 3897
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-392/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-393",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Task categories and required context were observed in the list and task details. Initial mouse clicks on small Open arrows did not navigate; keyboard Tab/Enter later opened the existing task249. This resolved the provisional navigation concern within this attempt; no missing-feature failure was finalized.",
+    "observed_result": "Task categories and required context were observed in the list and task details. Initial mouse clicks on small Open arrows did not navigate; keyboard Tab/Enter later opened the existing task249. This resolved the provisional navigation concern within this attempt; no missing-feature failure was finalized.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Result, Unsigned note, Medication renewal, Denial and Documentation categories were distinguishable.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-44.jpg",
+          "evidence/20261216T230919Z/AF3-393/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Task249 displayed Jamie Alder, related URL /records/results/207/, Routine priority, Open status, unassigned user, due2026-11-30, createdNov30 2026 11:49PM. Task255 independently displayed assigned physician.demo and createdDec16 5:21PM.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/session/b21-44.jpg",
+          "evidence/20261216T230919Z/AF3-393/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "tasks": [
+        249,
+        255
+      ],
+      "patient": 101
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/session/b21-44.jpg",
+        "kind": "screenshot",
+        "sha256": "b933bd15f84fb1cc7d8e28bf89493399a3fa2e0454600293df3cb04d8a692b27",
+        "bytes": 68650
+      },
+      {
+        "path": "evidence/20261216T230919Z/AF3-393/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "6987b2ce4b04c99b43e1afdc04952bbb74f3886ff5a456c407de4ba7167e7379",
+        "bytes": 1558
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-393/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-394",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Created task256 unassigned through normal UI, verified saved empty assignee, then edited the saved task to assign physician.demo. Signed in as physician and found256 in own inbox. Existing task list navigation difficulty was overcome through known UI-generated detail pages.",
+    "observed_result": "Created task256 unassigned through normal UI, verified saved empty assignee, then edited the saved task to assign physician.demo. Signed in as physician and found256 in own inbox. Existing task list navigation difficulty was overcome through known UI-generated detail pages.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Task256 appeared in physician.demo inbox with correct patient/title and physician.demo assignee.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-394/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Assignment persisted after save and account/session change.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-394/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 256,
+      "patient": 101,
+      "from_assignee": null,
+      "to_assignee": "physician.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-394/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "0f8f55b4386be74294ee216e02bfccc66fc9973de15649b32fe56b932209cacd",
+        "bytes": 1009
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-394/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-395",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Independent task255 was initially assigned physician.demo. First attempt to choose admin.demo while retaining physician role was rejected: Assigned staff must have the selected role. Corrected task role to admin through UI and saved. Redirect in old physician scope returned404; physician inbox excluded255, while admin inbox showed255 assignedadmin.",
+    "observed_result": "Independent task255 was initially assigned physician.demo. First attempt to choose admin.demo while retaining physician role was rejected: Assigned staff must have the selected role. Corrected task role to admin through UI and saved. Redirect in old physician scope returned404; physician inbox excluded255, while admin inbox showed255 assignedadmin.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Admin.demo inbox showed255 assignedadmin.demo after sign-in.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-395/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Original physician inbox no longer showed255; independent256 remainedassignedphysician.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-395/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 255,
+      "patient": 101,
+      "from_assignee": "physician.demo",
+      "to_assignee": "admin.demo",
+      "role_change": "physician to admin",
+      "rejected_mismatched_role": true
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-395/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "8812829fdfd84f7f038c73d4f7e17fc64c078fd9537dac035a19b847226edea5",
+        "bytes": 1190
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-395/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-396",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Verified assigned open standalone synthetic documentation task255 as admin. Clicked Complete once. Reload retainedCompleted; filteredOpen inbox excluded255 and retained unrelated256.",
+    "observed_result": "Verified assigned open standalone synthetic documentation task255 as admin. Clicked Complete once. Reload retainedCompleted; filteredOpen inbox excluded255 and retained unrelated256.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Task255 Completed persisted on reload.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-396/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Open queue excluded255 and retained256Open; admin open count124to123.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-396/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 255,
+      "assignee": "admin.demo",
+      "before": "Open",
+      "after": "Completed"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-396/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f2981a850a5fdc152df219b32b40532d92ce780a8f4360de56a3a16dd7fbefbc",
+        "bytes": 843
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-396/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-397",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Task256 Routine priority changed to supported Urgent and persisted reload. General inbox search supports priority filtering: Urgent returned known256 and excludedroutine255. No dedicated priority selector was required for the observed successful search filter.",
+    "observed_result": "Task256 Routine priority changed to supported Urgent and persisted reload. General inbox search supports priority filtering: Urgent returned known256 and excludedroutine255. No dedicated priority selector was required for the observed successful search filter.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Urgent priority persisted on reloaded task256.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-397/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Urgent search returned256 with Urgent label and no routine rows.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-397/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 256,
+      "before": "Routine",
+      "after": "Urgent",
+      "filter_mechanism": "general search"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-397/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "09837268d50ab4e0575d511895e809d0bd4dbb1578318977b8009e518058e0f4",
+        "bytes": 947
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-397/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-398",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Verified mixed open/completed tasks and categories. Applied Result search plus Open status; inspected all20 rows rendered on page1, allResult/Open. UI reported67records/4pages; pages2-4 were not inspected. Clearing only Result search and applying retainedOpen, returning bothUnsigned note andResult categories.",
+    "observed_result": "Verified mixed open/completed tasks and categories. Applied Result search plus Open status; inspected all20 rows rendered on page1, allResult/Open. UI reported67records/4pages; pages2-4 were not inspected. Clearing only Result search and applying retainedOpen, returning bothUnsigned note andResult categories.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "All20 inspected rendered rows matchedResult/Open; knowncompletedtasks absent from inspectedpage. This is a first-page UI observation, not exhaustive proof for all67rows.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-398/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Clearing category search preservedOpen status and broadenedcategories.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-398/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "role": "admin.demo",
+      "status": "Open",
+      "category_search": "Result",
+      "total": 67,
+      "inspected_pages": [
+        1
+      ],
+      "not_inspected_pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-398/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "f8d0f9125d7381e30c54719b653cfc5cbf5ab920577ade40db3c9c5b7955ce48",
+        "bytes": 1207
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-398/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-399",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Exact full patient name James Elm returned no rows. The frozen case permits supported task text: AF3-394 returned unique256Jamie. Keyboard Tab/Enter from the visible search result opened observed /records/tasks/256/ and correct patient/title. Full-name search limitation is disclosed separately.",
+    "observed_result": "Exact full patient name James Elm returned no rows. The frozen case permits supported task text: AF3-394 returned unique256Jamie. Keyboard Tab/Enter from the visible search result opened observed /records/tasks/256/ and correct patient/title. Full-name search limitation is disclosed separately.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Supported task-text search opened correct task256 forJamie101.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-399/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No unrelated patient B or task selected.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-399/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 256,
+      "patient": 101,
+      "search": "AF3-394",
+      "comparison_patients_observed": [
+        "Aria Elm",
+        "James Elm"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-399/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "37aedd794caec3027ce86817e98aa38af369fd1a853934567c723a54dd23442a",
+        "bytes": 992
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-399/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-400",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "Keyboard-opened result-review task249 forJamie101; followed visible Open related record button to result207 TSH2.1mIU/L/order211. Patient-result binding matches preserved AF3-220 fixture and current task label. Returned to inbox, completed249 once, reloadedCompleted. Independent256 remainedOpen with prior title/assignee and last update.",
+    "observed_result": "Keyboard-opened result-review task249 forJamie101; followed visible Open related record button to result207 TSH2.1mIU/L/order211. Patient-result binding matches preserved AF3-220 fixture and current task label. Returned to inbox, completed249 once, reloadedCompleted. Independent256 remainedOpen with prior title/assignee and last update.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Task249 related-record button opened exact207, matching existing AF3-220 synthetic Jamie101/order211 fixture. Result page itself identifies order rather than displaying patient name.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-400/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Completion249 persisted; independent256 stayedOpen with physician.demo assignment and prior task identity.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-400/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 249,
+      "patient": 101,
+      "result": 207,
+      "order": 211,
+      "unrelated_task": 256,
+      "prior_fixture_test": "AF3-220"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-400/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "1b55437ca42629fa6f859907e2d4b634dbcfa50664845ebdeb7bc73f19191b92",
+        "bytes": 1270
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-400/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
+  },
+  {
+    "test_id": "AF3-401",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "CRITERIA_OBSERVED_EVIDENCE_EXPORT_GAP",
+    "reason": "As frontdesk.demo, directly navigated to physician-observed task256 edit and detail URLs. Both returned404 No Task matches the given query, preventing exposed assignment/completion. Signed back in as physician; task256 remainedOpen, assignedphysician.demo, same title/category/role and latest updateadminDec16 5:30PM. No forged HTTP/POST tested.",
+    "observed_result": "As frontdesk.demo, directly navigated to physician-observed task256 edit and detail URLs. Both returned404 No Task matches the given query, preventing exposed assignment/completion. Signed back in as physician; task256 remainedOpen, assignedphysician.demo, same title/category/role and latest updateadminDec16 5:30PM. No forged HTTP/POST tested.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Out-of-scope direct edit/detail requests denied; no assignment/completion control exposed.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-401/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Authorized physician recheck retained original visible task identity, assignment andOpenstatus, with unchanged latest-update entry.",
+        "evidence_paths": [
+          "evidence/20261216T230919Z/AF3-401/attempt-01/actions.jsonl",
+          "reports/batch-021/interruption-segment-01.json"
+        ]
+      }
+    ],
+    "run_id": "20261216T230919Z",
+    "started_at": null,
+    "ended_at": null,
+    "recorded_at": "2026-12-16T23:41:21.715560Z",
+    "observation_time_window": {
+      "after": "2026-12-16T23:09:19.321Z",
+      "before": "2026-12-16T23:39:47.672398Z",
+      "precision": "Exact case times unavailable for393-401; window is run envelope, not asserted case timing"
+    },
+    "environment_id": "20261216T230919Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "task": 256,
+      "unauthorized": "frontdesk.demo",
+      "authorized": "physician.demo",
+      "edit_url": "/records/tasks/256/edit/",
+      "detail_url": "/records/tasks/256/"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T230919Z/AF3-401/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a70f914cb16b42330749ef22fa044525de94238d9e9e2c62a1ba23473e891caf",
+        "bytes": 1219
+      },
+      {
+        "path": "reports/batch-021/interruption-segment-01.json",
+        "kind": "tool_error",
+        "sha256": "0027bebdbf201b97199dfb278d363dabf8677bc09240f5aa0456f41502e4632a",
+        "bytes": 1614
+      }
+    ],
+    "action_log_path": "evidence/20261216T230919Z/AF3-401/attempt-01/actions.jsonl",
+    "action_log_type": "retained_actual_invocations_and_authored_recovery_summary_not_native_export",
+    "prior_attempts": [],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": false,
+    "evidence_limitation": "Original screenshots retained for391-392. For393-401, actual observations exist in conversation but original screenshot bytes and exact invocation timing were lost during environment restart before export. Authored recovery summary only; no fabricated screenshots. Some shared initial list evidence survives.",
+    "browser_mode": "Connected Chrome screenshot-driven CUA; screenshot/mouse/keyboard/observed URL navigation only; no DOM/API/DB substitution.",
+    "limitations": [
+      "Served SHA unverified; actual screenshot viewport1265x578 or1279x585; zoom unexposed.",
+      "Task list mouse clicks didnotnavigate; keyboardTab/Enter succeeded. Provisional concerns were corrected before outcome ledger finalization."
+    ]
   }
 ]
