@@ -2810,5 +2810,125 @@
         "AF3-306"
       ]
     }
+  },
+  "batch_017": {
+    "AF3-308": {
+      "inspected_authorization": 38
+    },
+    "AF3-309": {
+      "claim": 98,
+      "patient": "James Alder",
+      "initial_balance": 200,
+      "setup_payment": 10,
+      "setup_receipt": "SIM-5909456BF37A477D8ED3269ED680AB9E",
+      "measured_payment": 50,
+      "receipt": "SIM-CCBCA5D0585E4593962DDF3678B58DA5"
+    },
+    "AF3-310": {
+      "patient": "Jamie Alder",
+      "claim": 81,
+      "balance": 0,
+      "related_historical_case": "AF3-314"
+    },
+    "AF3-311": {
+      "patient": "Jamie Alder",
+      "claim": 81,
+      "balance": 0
+    },
+    "AF3-312": {
+      "claim": 98,
+      "balance": 50,
+      "attempted_payment": 50.01,
+      "baseline_payment_count": 3,
+      "setup_payment": 100,
+      "setup_receipt": "SIM-48D83451F27142EF894B60FE4CA4F84E"
+    },
+    "AF3-313": {
+      "patient": "Jamie Alder",
+      "claim": 81,
+      "balance": 0
+    },
+    "AF3-315": {
+      "portal_claim": 81,
+      "denied_candidate": 99
+    },
+    "AF3-316": {
+      "claim": 95,
+      "patient": "Charlotte Alder",
+      "balance": 200,
+      "responsibility": 75,
+      "setup_payment": 10,
+      "setup_receipt": "SIM-9726E5B69A184D7D850E3D08D6FCE60E"
+    },
+    "AF3-317": {
+      "claim": 95,
+      "balance": 200,
+      "prior_responsibility": 75,
+      "attempted_responsibility": 200.01
+    },
+    "AF3-318": {
+      "claim": 135,
+      "state": "Draft"
+    },
+    "AF3-319": {
+      "claim": 81,
+      "patient": "Jamie Alder",
+      "state": "Paid"
+    },
+    "AF3-320": {
+      "claim": 135,
+      "state": "Draft",
+      "balance": 125
+    },
+    "AF3-321": {
+      "paid_claim": 81,
+      "closed_claim": 159,
+      "balance": 0
+    },
+    "AF3-322": {
+      "claim": 98,
+      "balance": 50,
+      "amounts": [
+        0,
+        -1
+      ]
+    },
+    "AF3-323": {
+      "claim": 98,
+      "receipt": 74,
+      "initial_balance": 50,
+      "final_balance": 25
+    },
+    "AF3-324": {
+      "claim": 98,
+      "receipt": 75,
+      "amount": 5,
+      "initial_balance": 25,
+      "final_balance": 20
+    },
+    "AF3-325": {
+      "claim": 121,
+      "patient": "Jamie Cedar",
+      "initial_balance": 50,
+      "initial_responsibility": 50,
+      "setup_payment": 4,
+      "measured_receipt": 77,
+      "receipt_reference": "SIM-59A8C81660D64301A765C7D03918CFE8"
+    },
+    "AF3-326": {
+      "claim": 98,
+      "receipt": 75,
+      "balance": 20
+    },
+    "AF3-327": {
+      "portal_claim": 81,
+      "existing_source": "Insurance",
+      "unlinked_candidate_claim": 121
+    },
+    "AF3-328": {
+      "claim": 98,
+      "receipt": 75,
+      "balance": 20
+    }
   }
 }

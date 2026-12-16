@@ -503,5 +503,17 @@
     "commit": "bd302ed4ee1f718dbd80bb57e02d53c3a8d13797",
     "verified_files": 155,
     "verified_at": "2026-12-16T02:15:50.053699+00:00"
+  },
+  {
+    "batch": "batch-017",
+    "segment": "20261216T021622Z",
+    "status": "UPLOAD_PENDING",
+    "completed": 330,
+    "new_results": 20,
+    "batch_counts": {
+      "BLOCKED": 12,
+      "PASS": 8
+    },
+    "next_test": "AF3-329"
   }
 ]

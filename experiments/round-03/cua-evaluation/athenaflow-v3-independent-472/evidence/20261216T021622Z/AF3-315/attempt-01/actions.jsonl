@@ -1,0 +1,1 @@
+{"case_id": "AF3-315", "started_at": "2026-12-16T02:22:55.824Z", "code": "await afResume.reload();await afResume.cua.keypress({keys:['CTRL','END']})", "title": "检查拒付账单是否绑定患者", "screenshot_paths": ["evidence/20261216T021622Z/AF3-315/attempt-01/44.jpg"], "ended_at": "2026-12-16T02:22:58.427Z", "is_error": false}

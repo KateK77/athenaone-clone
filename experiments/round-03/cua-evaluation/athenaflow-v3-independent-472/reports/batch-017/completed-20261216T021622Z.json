@@ -1,0 +1,903 @@
+{
+  "batch": "batch-017",
+  "run_id": "20261216T021622Z",
+  "base_commit": "f0b07d9cf7c72e9a0781bc870965683adb9c346f",
+  "completed": 20,
+  "batch_counts": {
+    "BLOCKED": 12,
+    "PASS": 8
+  },
+  "cumulative_counts": {
+    "PASS": 211,
+    "BLOCKED": 80,
+    "FAIL": 39,
+    "NOT_RUN": 142
+  },
+  "next_test_id": "AF3-329",
+  "tests": [
+    {
+      "test_id": "AF3-308",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Inspected authorization request form (all fields) has no Authorization required checkbox; no applicable request/service checkbox fixture bound. Did not substitute an unrelated Boolean field.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "False/error/save sequence cannot be executed without the specified checkbox form.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-308/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/1.jpg",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/2.jpg",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/3.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Checkbox meaning/restoration cannot be evaluated.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-308/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/1.jpg",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/2.jpg",
+            "evidence/20261216T021622Z/AF3-308/attempt-01/3.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "inspected_authorization": 38
+      }
+    },
+    {
+      "test_id": "AF3-309",
+      "status": "PASS",
+      "reason": "Posted one Insurance50 payment on verified Partially Paid claim98 with balance200; receipt/history show balance150 and one50 entry.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Exactly one50 insurance payment SIM-CCBCA5D0585E4593962DDF3678B58DA5 appears.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-309/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/4.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/5.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/6.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/7.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/8.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/9.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/10.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/11.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/12.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/13.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/14.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/15.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/16.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Receipt and claim history show outstanding150.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-309/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/4.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/5.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/6.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/7.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/8.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/9.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/10.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/11.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/12.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/13.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/14.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/15.jpg",
+            "evidence/20261216T021622Z/AF3-309/attempt-01/16.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "patient": "James Alder",
+        "initial_balance": 200,
+        "setup_payment": 10,
+        "setup_receipt": "SIM-5909456BF37A477D8ED3269ED680AB9E",
+        "measured_payment": 50,
+        "receipt": "SIM-CCBCA5D0585E4593962DDF3678B58DA5"
+      },
+      "limitations": [
+        "Initial210 reduced to200 by separately documented10 insurance setup payment; measured result counts only50 transaction."
+      ]
+    },
+    {
+      "test_id": "AF3-310",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Public patient.demo remains Jamie Alder with only Paid claim81 balance0. No linked-patient adjudicated balance200/responsibility80 fixture available; prior pilot AF314 documented same portal-binding gap.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No confirmed80 payable patient responsibility.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-310/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/17.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/18.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/19.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/20.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/21.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/22.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/23.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No patient-linked200 claim for30 payment.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-310/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/17.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/18.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/19.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/20.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/21.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/22.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/23.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "UNOBSERVED",
+          "observation": "No30 patient payment attempted or receipt generated.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-310/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/17.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/18.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/19.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/20.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/21.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/22.jpg",
+            "evidence/20261216T021622Z/AF3-310/attempt-01/23.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "balance": 0,
+        "related_historical_case": "AF3-314"
+      }
+    },
+    {
+      "test_id": "AF3-311",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Fresh patient bills reload still shows only Paid claim81 balance0; required200 claim with80 confirmed responsibility unavailable.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No80 responsibility payment can be made as linked patient.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-311/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-311/attempt-01/24.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No120 residual claim balance resulting from required payment.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-311/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-311/attempt-01/24.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "balance": 0
+      }
+    },
+    {
+      "test_id": "AF3-312",
+      "status": "PASS",
+      "reason": "Claim98 balance50 rejected50.01 Insurance payment with readable amount/balance validation. Balance50 and3 original payments unchanged.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Payment must be positive, at most two decimals, and no greater than the balance.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-312/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/25.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/26.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/27.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/28.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/29.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/30.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/31.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/32.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/33.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/34.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/35.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/36.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/37.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/38.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "History retains only10,50,100 setup/measured prior payments; balance50.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-312/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/25.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/26.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/27.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/28.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/29.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/30.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/31.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/32.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/33.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/34.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/35.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/36.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/37.jpg",
+            "evidence/20261216T021622Z/AF3-312/attempt-01/38.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "balance": 50,
+        "attempted_payment": 50.01,
+        "baseline_payment_count": 3,
+        "setup_payment": 100,
+        "setup_receipt": "SIM-48D83451F27142EF894B60FE4CA4F84E"
+      }
+    },
+    {
+      "test_id": "AF3-313",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Patient.demo Jamie Alder has only Paid claim81 balance0; required balance200 responsibility40 linked patient fixture is unavailable. No40.01 payment attempted.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No specified payable responsibility40 fixture.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-313/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/39.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/40.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/41.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/42.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/43.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No payment attempted; unchanged zero-balance fixture cannot establish required assertion.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-313/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/39.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/40.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/41.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/42.jpg",
+            "evidence/20261216T021622Z/AF3-313/attempt-01/43.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "balance": 0
+      }
+    },
+    {
+      "test_id": "AF3-315",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Patient portal only has Paid claim81 balance0. Known Denied claim99 Aria balance125 is not linked to available patient.demo; no linked denied positive-balance portal fixture.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Paid zero-balance bill cannot establish denied-debt labeling.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-315/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-315/attempt-01/44.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Cannot evaluate withheld payment for specified denied bill.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-315/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-315/attempt-01/44.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "portal_claim": 81,
+        "denied_candidate": 99
+      }
+    },
+    {
+      "test_id": "AF3-316",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Staff-side confirmation75 succeeded on adjudicated claim95 balance200 with billing.demo timestamp audit. Linked Charlotte patient portal session unavailable; public patient.demo is Jamie.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Staff shows75 responsibility, but linked-patient portal assertion cannot be completed.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-316/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/45.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/46.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/47.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/48.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/49.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/50.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/51.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/52.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/53.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/54.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/55.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/56.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/57.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/58.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/59.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/60.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/61.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Activity history shows billing.demo confirmation75 and timestamp separately from outstanding200.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-316/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/45.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/46.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/47.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/48.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/49.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/50.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/51.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/52.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/53.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/54.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/55.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/56.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/57.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/58.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/59.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/60.jpg",
+            "evidence/20261216T021622Z/AF3-316/attempt-01/61.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 95,
+        "patient": "Charlotte Alder",
+        "balance": 200,
+        "responsibility": 75,
+        "setup_payment": 10,
+        "setup_receipt": "SIM-9726E5B69A184D7D850E3D08D6FCE60E"
+      }
+    },
+    {
+      "test_id": "AF3-317",
+      "status": "PASS",
+      "reason": "Native validation rejects200.01 exceeding outstanding200; fresh reload preserves75 responsibility and original confirmation audit.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Value must be less than or equal to200.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-317/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/62.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/63.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/64.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/65.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Reload shows75.00 responsibility,200 balance and original75 audit only.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-317/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/62.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/63.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/64.jpg",
+            "evidence/20261216T021622Z/AF3-317/attempt-01/65.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 95,
+        "balance": 200,
+        "prior_responsibility": 75,
+        "attempted_responsibility": 200.01
+      }
+    },
+    {
+      "test_id": "AF3-318",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Draft claim135 Charlotte Cedar has no responsibility confirmation action, responsibility blank, no activity; linked-patient portal unavailable for required secondary assertion.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Draft withholds confirmation control.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-318/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/66.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/67.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/68.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/69.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No linked Charlotte Cedar patient portal session.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-318/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/66.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/67.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/68.jpg",
+            "evidence/20261216T021622Z/AF3-318/attempt-01/69.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 135,
+        "state": "Draft"
+      }
+    },
+    {
+      "test_id": "AF3-319",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Patient.demo own claim81 is Paid with zero balance and no staff responsibility confirmation control/URL. Required observed own-claim confirmation URL unavailable; did not invent route.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No own-claim confirmation URL to exercise patient rejection.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-319/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-319/attempt-01/70.jpg",
+            "evidence/20261216T021622Z/AF3-319/attempt-01/71.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No unauthorized confirmation attempted.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-319/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-319/attempt-01/70.jpg",
+            "evidence/20261216T021622Z/AF3-319/attempt-01/71.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 81,
+        "patient": "Jamie Alder",
+        "state": "Paid"
+      }
+    },
+    {
+      "test_id": "AF3-320",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Draft claim135 with125 charges has no payment action or observed payment URL. UI withholds payment; required payment-page state rejection cannot be exercised without inventing URL.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Payment control absent; no direct payment-page submission observed.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-320/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/72.jpg",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/73.jpg",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/74.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No receipt or payment history; balance125 and no recorded changes.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-320/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/72.jpg",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/73.jpg",
+            "evidence/20261216T021622Z/AF3-320/attempt-01/74.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 135,
+        "state": "Draft",
+        "balance": 125
+      }
+    },
+    {
+      "test_id": "AF3-321",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Paid81 and Closed159 verified zero balance; neither exposes payment. No prior payment URL for either fixture was observed, so direct-navigation assertion remains unverified.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Both staff detail pages withhold payment controls.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-321/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/75.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/76.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/77.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/78.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/79.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/80.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/81.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/82.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/83.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/84.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Prior payment URL unavailable; did not invent URL.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-321/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/75.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/76.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/77.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/78.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/79.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/80.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/81.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/82.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/83.jpg",
+            "evidence/20261216T021622Z/AF3-321/attempt-01/84.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "paid_claim": 81,
+        "closed_claim": 159,
+        "balance": 0
+      }
+    },
+    {
+      "test_id": "AF3-322",
+      "status": "PASS",
+      "reason": "Zero and-1 Insurance payments rejected by native minimum0.01 validation; claim98 history remains10,50,100 andbalance50.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "No new payments; unchanged3entry history.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-322/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/85.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/86.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/87.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/88.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/89.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/90.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/91.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/92.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Both show Value must be greater than or equal to0.01.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-322/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/85.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/86.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/87.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/88.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/89.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/90.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/91.jpg",
+            "evidence/20261216T021622Z/AF3-322/attempt-01/92.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "balance": 50,
+        "amounts": [
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "test_id": "AF3-323",
+      "status": "PASS",
+      "reason": "New25 Insurance receipt refreshed twice; history contains exactly one25 entry and balance50->25 once.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Only one25 receipt SIM-AE7695CFF00D4FF3AE7F0E09FBE40900 in4entry history.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-323/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/93.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/94.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/95.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/96.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/97.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/98.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Balance25 after both reloads and history navigation.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-323/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/93.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/94.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/95.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/96.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/97.jpg",
+            "evidence/20261216T021622Z/AF3-323/attempt-01/98.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "receipt": 74,
+        "initial_balance": 50,
+        "final_balance": 25
+      }
+    },
+    {
+      "test_id": "AF3-324",
+      "status": "PASS",
+      "reason": "After new5 Insurance payment, Back returns to claim detail rather than completed form; history contains one5 and balance20.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Back shows claim detail, no ready-to-submit stale form.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-324/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/99.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/100.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/101.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/102.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/103.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/104.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "One5 entry SIM-4E7CD3372E6841189349FD0D4042095A, balance25->20 once.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-324/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/99.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/100.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/101.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/102.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/103.jpg",
+            "evidence/20261216T021622Z/AF3-324/attempt-01/104.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "receipt": 75,
+        "amount": 5,
+        "initial_balance": 25,
+        "final_balance": 20
+      }
+    },
+    {
+      "test_id": "AF3-325",
+      "status": "PASS",
+      "reason": "Verified claim121 balance50 and responsibility50; same form opened in two tabs. First staff-posted Patient50 succeeds; stale second50 rejected Access is restricted. Historyone50,balance0,responsibility0.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Stale form retaining50 rejected, no second receipt.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-325/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/105.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/106.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/107.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/108.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/109.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/110.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/111.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/112.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/113.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/114.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/115.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/116.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/117.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Fresh history126seed+4setup+50 measured, zero balance.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-325/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/105.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/106.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/107.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/108.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/109.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/110.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/111.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/112.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/113.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/114.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/115.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/116.jpg",
+            "evidence/20261216T021622Z/AF3-325/attempt-01/117.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 121,
+        "patient": "Jamie Cedar",
+        "initial_balance": 50,
+        "initial_responsibility": 50,
+        "setup_payment": 4,
+        "measured_receipt": 77,
+        "receipt_reference": "SIM-59A8C81660D64301A765C7D03918CFE8"
+      },
+      "limitations": [
+        "Actor billing.demo; source Patient. Two browser tabs had different actual viewport sizes, raw screenshots preserved."
+      ]
+    },
+    {
+      "test_id": "AF3-326",
+      "status": "PASS",
+      "reason": "Staff receipt75 related claim link opens98; Back and prominent View payment history work; receipt/history show20 balance.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Related claim98 and payment history links navigate correctly.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-326/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/118.jpg",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/119.jpg",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/120.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Authorized billing sees current20 balance in receipt and history.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-326/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/118.jpg",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/119.jpg",
+            "evidence/20261216T021622Z/AF3-326/attempt-01/120.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "receipt": 75,
+        "balance": 20
+      }
+    },
+    {
+      "test_id": "AF3-327",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Available patient.demo Jamie Alder owns only claim81 Paid0 with Insurance125 receipt, not successful patient payment. New Patient-source payment77 belongs Jamie Cedar with no available linked patient login. Required successful patient-payment fixture unavailable.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No specified patient-payment receipt session.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-327/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/121.jpg",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/122.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Role scope not asserted from staff session.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-327/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/121.jpg",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/122.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "UNOBSERVED",
+          "observation": "No specified patient-payment receipt to evaluate.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-327/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/121.jpg",
+            "evidence/20261216T021622Z/AF3-327/attempt-01/122.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "portal_claim": 81,
+        "existing_source": "Insurance",
+        "unlinked_candidate_claim": 121
+      }
+    },
+    {
+      "test_id": "AF3-328",
+      "status": "BLOCKED",
+      "reason_code": "TOOL_LIMITATION",
+      "reason": "Print activation returned Input.dispatchMouseEvent timeout; screenshot API only showed web receipt, not native print preview. Escape completed, subsequent navigation worked. Preview contents/cancellation not independently observable; no payment added.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Native print preview unavailable to screenshot; no fabricated preview evidence.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-328/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/123.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/125.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/126.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/127.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/128.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Fresh claim98 history retains5entries10,50,100,25,5 withbalance20.",
+          "evidence_paths": [
+            "evidence/20261216T021622Z/AF3-328/attempt-01/actions.jsonl",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/123.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/125.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/126.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/127.jpg",
+            "evidence/20261216T021622Z/AF3-328/attempt-01/128.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 98,
+        "receipt": 75,
+        "balance": 20
+      }
+    }
+  ],
+  "application_commit": "UNVERIFIED",
+  "original_suite_modified": false,
+  "frozen_verified_sha256": {
+    "frozen/all_tests.json": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "frozen/execution_order.json": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4"
+  },
+  "historical_evidence_gaps": "Preserved exactly; only current segment raw screenshots decoded and hashed. No historic images re-created.",
+  "tool_limitations": "AF328 Print activation timed out; web screenshot could not observe native preview. Escape and subsequent navigation succeeded; no extra payment. Historical native-confirm gaps preserved.",
+  "timestamp": "2026-12-16T02:32:02.779490+00:00"
+}
