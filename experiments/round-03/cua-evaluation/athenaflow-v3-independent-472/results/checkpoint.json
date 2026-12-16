@@ -478,21 +478,21 @@
     "AF3-447"
   ],
   "run_id": "20261216T210052Z",
-  "last_remote_commit": "74adeafe761cef1c2d541d42940118415a4bbef4",
+  "last_remote_commit": "33dc7b0f86878be19456be218eeb8849d42e4f1d",
   "last_uploaded_batch": "batch-017",
   "status": "READY_TO_RESUME",
   "resume_instruction": "Partial batch018 recovery: resume AF3-336 in frozen order; preserve prior synthetic AF3-333 appointment; existing AF3-335 request verified without duplicate submission. Skip all conclusive IDs. Screen-only CUA.",
   "last_observed_state": "Frontdesk Requests shows Jamie Alder synthetic AF3-335 request Dec18 Requested (not Booked). Dec17 Jamie appointment remains Scheduled; prior effective writes recovered.",
   "browser_recovery": "Connected Chrome extension ID0 tab432239018. Browser screenshot CUA only; current frontdesk appointment requests. No native dialog pending.",
-  "updated_at": "2026-12-16T21:02:27.006Z",
+  "updated_at": "2026-12-16T21:04:49.438Z",
   "pending_write": null,
   "completed_batch": "batch-017",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "VERIFIED",
   "active_batch": "batch-018",
   "pending_native_confirmation": null,
   "current_batch": "batch-018",
   "last_completed_batch": "batch-017",
-  "last_verified_commit": "74adeafe761cef1c2d541d42940118415a4bbef4",
+  "last_verified_commit": "33dc7b0f86878be19456be218eeb8849d42e4f1d",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -665,7 +665,7 @@
     "AF3-334",
     "AF3-335"
   ],
-  "last_uploaded_partial_batch": "batch-015",
+  "last_uploaded_partial_batch": "batch-018",
   "counts": {
     "PASS": 213,
     "FAIL": 40,
