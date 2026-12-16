@@ -507,13 +507,16 @@
   {
     "batch": "batch-017",
     "segment": "20261216T021622Z",
-    "status": "UPLOAD_PENDING",
+    "status": "UPLOADED_VERIFIED",
     "completed": 330,
     "new_results": 20,
     "batch_counts": {
       "BLOCKED": 12,
       "PASS": 8
     },
-    "next_test": "AF3-329"
+    "next_test": "AF3-329",
+    "commit": "74adeafe761cef1c2d541d42940118415a4bbef4",
+    "verified_files": 154,
+    "verified_at": "2026-12-16T02:35:19.831988+00:00"
   }
 ]
