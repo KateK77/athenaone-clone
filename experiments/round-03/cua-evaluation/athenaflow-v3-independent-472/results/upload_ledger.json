@@ -709,7 +709,7 @@
   {
     "batch": "batch-020",
     "partial": false,
-    "status": "UPLOAD_PENDING",
+    "status": "UPLOADED_VERIFIED",
     "run_id": "20261216T222435Z",
     "test_ids": [
       "AF3-370",
@@ -745,6 +745,13 @@
       "NOT_RUN": 82
     },
     "next_test_id": "AF3-391",
-    "recorded_at": "2026-12-16T22:46:29.371155Z"
+    "recorded_at": "2026-12-16T22:46:29.371155Z",
+    "commit_sha": "cd13e079b8f07b83233d11b6149c163b67ce89e1",
+    "tree_sha": "a6c68729653b198d5bafb68a44da8a697b864d6e",
+    "verified_at": "2026-12-16T22:49:03.712Z",
+    "files": 120,
+    "screenshots": 87,
+    "completed": 390,
+    "verification": "Remote branch and recursive tree: all120 blob SHAs and sizes match local manifest."
   }
 ]
