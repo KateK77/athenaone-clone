@@ -273,6 +273,19 @@
       "model": "UNKNOWN_UNEXPOSED",
       "native_confirm": "UNVERIFIED; none attempted",
       "server": "User reported Django5.2.19 running port18310 with project work/venv; no code/package changes by evaluator."
+    },
+    {
+      "run_id": "20261216T210052Z",
+      "recorded_at": "2026-12-16T21:02:27.006Z",
+      "browser": "Chrome extension ID0",
+      "tool": "connected browser screenshot-driven coordinate CUA; visible direct navigation to observed URLs only",
+      "viewport": "1265x578 screenshot viewport (observed); fullPage capture sizes vary; not same as requested default 1440x900. No override performed.",
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "execution_timestamps": "UTC; exact individual prior action timestamps unavailable; record packaging time retained",
+      "application_timezone": "America/Chicago",
+      "model": "UNKNOWN_UNEXPOSED",
+      "notes": "Recovered live test browser in new conversation. No app code changes, no new financial writes, no redo of 330 previously uploaded cases."
     }
   ]
 }

@@ -2930,5 +2930,55 @@
       "receipt": 75,
       "balance": 20
     }
+  },
+  "batch_018_partial": {
+    "run_id": "20261216T210052Z",
+    "bindings": {
+      "AF3-329": {
+        "claims_visible": 81,
+        "claim_98": 98,
+        "receipt": 70,
+        "claim_81": 81
+      },
+      "AF3-330": {
+        "claims_visible": 81,
+        "Charlotte_Alder_balance": 200
+      },
+      "AF3-331": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "charge": 125,
+        "payment": 125,
+        "balance": 0,
+        "patient_responsibility": "unconfirmed"
+      },
+      "AF3-332": {
+        "patient_A": "Jamie Alder",
+        "patient_B": "James Alder",
+        "claim_B": 98,
+        "receipt_B": 70,
+        "observed_url": "http://127.0.0.1:18310/payments/70/receipt/"
+      },
+      "AF3-333": {
+        "patient": "Jamie Alder",
+        "upcoming": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17",
+        "provider": "Dr. Alex Morgan"
+      },
+      "AF3-334": {
+        "patient": "Jamie Alder",
+        "appointment_reference": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17 09:00",
+        "provider": "Dr. Alex Morgan",
+        "staff_type": "Follow-up"
+      },
+      "AF3-335": {
+        "patient": "Jamie Alder",
+        "request_reference": "AF3_20261216T023543Z_AF3-335 synthetic follow-up; preferred provider Dr. Alex Morgan.",
+        "date": "2026-12-18",
+        "status": "Requested"
+      }
+    },
+    "prior_write_recovery": "AF3-335 unique existing request retained; no duplicate submission."
   }
 }

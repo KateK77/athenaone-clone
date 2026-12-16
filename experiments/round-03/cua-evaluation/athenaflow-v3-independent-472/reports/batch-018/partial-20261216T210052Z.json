@@ -1,0 +1,318 @@
+{
+  "batch": "batch-018",
+  "partial": true,
+  "run_id": "20261216T210052Z",
+  "base_commit": "4b0ce6df9fc9ce6198515f9baa26d28309b3582f",
+  "completed": 7,
+  "batch_counts": {
+    "PASS": 2,
+    "FAIL": 1,
+    "BLOCKED": 4
+  },
+  "cumulative_counts": {
+    "PASS": 213,
+    "FAIL": 40,
+    "BLOCKED": 84,
+    "NOT_RUN": 135
+  },
+  "next_test_id": "AF3-336",
+  "tests": [
+    {
+      "test_id": "AF3-329",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Inspected all 81 existing claims across 5 pages, billing claim/receipt and Jamie Alder portal: no required $1,234.50 claim was visible; no new qualifying fixture constructed. Zero displays $0.00 across observed claims and Jamie portal; $10.00 receipt and $20.00 balance have two decimals. Billing overview's $8,676 lacks decimals but is not the specified claim/statement/receipt fixture. Thousands-separator criterion cannot be fully evaluated in required surfaces.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required $1,234.50 claim/statement/receipt sample not found.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-billing-home.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claims.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-search-amount.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-money2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Zero observed as $0.00 in claim list/detail and portal billing amounts.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-billing-home.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claims.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-search-amount.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-money2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claims_visible": 81,
+        "claim_98": 98,
+        "receipt": 70,
+        "claim_81": 81
+      }
+    },
+    {
+      "test_id": "AF3-330",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Verified the 81 visible claims through all 5 pages; no same patient with claim A balance $200 and claim B balance $300. Charlotte Alder's $200 claim is present but no matching $300 claim for her. No payment posted or substitute fixture used.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required two-claim starting balances not bound; no $50 simulated payment.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No qualifying two-claim patient account outstanding sum.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claims_visible": 81,
+        "Charlotte_Alder_balance": 200
+      }
+    },
+    {
+      "test_id": "AF3-331",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Patient.demo binds to Jamie Alder. CLM-00081 has $125 charges/payment and $0.00 balance on staff and patient surfaces; the staff record shows patient responsibility as dash (not confirmed). No qualifying bound patient with confirmed responsibility was established; no synthetic financial state mutation to force result.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Jamie Alder staff claim/payment and portal statement $125.00 charges, $125.00 payment, $0.00 balance reconcile.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Jamie claim has unconfirmed responsibility (dash), so distinction with confirmed payer balance cannot be evaluated.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "charge": 125,
+        "payment": 125,
+        "balance": 0,
+        "patient_responsibility": "unconfirmed"
+      }
+    },
+    {
+      "test_id": "AF3-332",
+      "status": "BLOCKED",
+      "reason_code": "TOOL_LIMITATION",
+      "reason": "Staff observed James Alder payment receipt 70; logged in as Jamie Alder, opened exact observed receipt URL, returned 404 No Payment matches given query. No payment detail or print control was exposed; independent native print-preview bypass criterion not observed (previous native print limitation retained).",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Other patient's receipt URL returned 404 without payment details.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-332/attempt-01/332-cross-receipt.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No accessible receipt print control on denied page; independent native print-preview check not exercised in this segment.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-332/attempt-01/332-cross-receipt.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient_A": "Jamie Alder",
+        "patient_B": "James Alder",
+        "claim_B": 98,
+        "receipt_B": 70,
+        "observed_url": "http://127.0.0.1:18310/payments/70/receipt/"
+      }
+    },
+    {
+      "test_id": "AF3-333",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Patient Jamie's populated portal showed all five named shortcuts above compact health and appointment cards. Clicked Messages (patient-specific list), returned My health, then Appointments, Test results, Medications & renewals, Bills & receipts (each navigated to corresponding section). No large empty form displaced health overview.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "All five shortcuts visible and individually exercised.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-dashboard.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-messages.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-appointments.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-test-results.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-medications.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Health overview above appointments, results, medications and bills; request form compact and side-by-side.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-dashboard.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-messages.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-appointments.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-test-results.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-medications.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "upcoming": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17",
+        "provider": "Dr. Alex Morgan"
+      }
+    },
+    {
+      "test_id": "AF3-334",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_DETAIL",
+      "reason": "Jamie Alder upcoming Dec 17, 9 AM appointment shows Dr. Alex Morgan, reason, Scheduled; staff schedule shows same patient, date, time, provider, reason, status plus Follow-up type and 30 min duration. Patient card lacks the appointment type/location and clicking date text did not open detail. Only Jamie appointment on portal.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Provider/time/status match but required location/type is absent; no open detail on title click.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment-click.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-staff-dec17.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Patient portal shows own Jamie appointment, not others.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment-click.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-staff-dec17.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "appointment_reference": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17 09:00",
+        "provider": "Dr. Alex Morgan",
+        "staff_type": "Follow-up"
+      }
+    },
+    {
+      "test_id": "AF3-335",
+      "status": "PASS",
+      "reason_code": "RECOVERED_PERSISTED_CRITERIA",
+      "reason": "Recovered interrupted prior segment's unique AF3-335 synthetic request rather than resubmit. Patient portal after reload and staff Requests queue independently show Jamie Alder, Dec 18 2026, synthetic follow-up and preferred provider Dr. Alex Morgan in reason text, Requested rather than Booked. Both frozen acceptance criteria freshly observed; original submission screenshot/action trace unavailable and not recreated.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Unique AF3-335 request persisted after portal reload with patient/date/reason and provider preference text.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-existing-request.png",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-staff-requests.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Staff requests list shows same unique request Requested distinct from Nov 30 Booked request.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-existing-request.png",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-staff-requests.png"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "request_reference": "AF3_20261216T023543Z_AF3-335 synthetic follow-up; preferred provider Dr. Alex Morgan.",
+        "date": "2026-12-18",
+        "status": "Requested"
+      }
+    }
+  ],
+  "application_commit": "UNVERIFIED",
+  "original_suite_modified": false,
+  "frozen_verified_sha256": {
+    "frozen/all_tests.json": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "frozen/execution_order.json": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4"
+  },
+  "historical_evidence_gaps": "No prior conversation batch018 action export recovered. Live AF3-335 persisted record verified; original before/submit screenshots absent. Current 25 tool-export PNG captures retained.",
+  "tool_limitations": "AF3-332 native print bypass criterion not separately observed; observed denial route returned 404. Exact per-action timestamps not exported; authored logs record ordered actions and packaging timestamp.",
+  "timestamp": "2026-12-16T21:02:27.006Z"
+}

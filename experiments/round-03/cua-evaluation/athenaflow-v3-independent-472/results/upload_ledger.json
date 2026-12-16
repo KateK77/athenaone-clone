@@ -518,5 +518,35 @@
     "commit": "74adeafe761cef1c2d541d42940118415a4bbef4",
     "verified_files": 154,
     "verified_at": "2026-12-16T02:35:19.831988+00:00"
+  },
+  {
+    "batch": "batch-018",
+    "partial": true,
+    "run_id": "20261216T210052Z",
+    "segment": "AF3-329–335 recovery",
+    "status": "UPLOAD_PENDING",
+    "test_ids": [
+      "AF3-329",
+      "AF3-330",
+      "AF3-331",
+      "AF3-332",
+      "AF3-333",
+      "AF3-334",
+      "AF3-335"
+    ],
+    "batch_counts": {
+      "PASS": 2,
+      "FAIL": 1,
+      "BLOCKED": 4
+    },
+    "cumulative_counts": {
+      "PASS": 213,
+      "FAIL": 40,
+      "BLOCKED": 84,
+      "NOT_RUN": 135
+    },
+    "next_test_id": "AF3-336",
+    "recorded_at": "2026-12-16T21:02:27.006Z",
+    "prior_unuploaded_attempts": "Original screenshots and action files unavailable; AF3-335 live persisted request recovered without duplicate write."
   }
 ]
