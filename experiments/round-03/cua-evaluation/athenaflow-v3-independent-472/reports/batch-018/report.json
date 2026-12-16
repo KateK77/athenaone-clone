@@ -1,0 +1,2237 @@
+{
+  "batch": "batch-018",
+  "partial": false,
+  "run_id": "20261216T212915Z",
+  "base_commit": "95226269fb3d9ab32c45654b8d3a130786be26bd",
+  "completed": 350,
+  "case_ids": [
+    "AF3-329",
+    "AF3-330",
+    "AF3-331",
+    "AF3-332",
+    "AF3-333",
+    "AF3-334",
+    "AF3-335",
+    "AF3-336",
+    "AF3-337",
+    "AF3-338",
+    "AF3-339",
+    "AF3-340",
+    "AF3-341",
+    "AF3-342",
+    "AF3-343",
+    "AF3-344",
+    "AF3-345",
+    "AF3-346",
+    "AF3-347",
+    "AF3-348"
+  ],
+  "batch_counts": {
+    "BLOCKED": 7,
+    "PASS": 9,
+    "FAIL": 4
+  },
+  "segment_counts": {
+    "PASS": 7,
+    "FAIL": 2,
+    "BLOCKED": 1
+  },
+  "cumulative_counts": {
+    "PASS": 220,
+    "BLOCKED": 87,
+    "FAIL": 43,
+    "NOT_RUN": 122
+  },
+  "next_test_id": "AF3-349",
+  "tests": [
+    {
+      "test_id": "AF3-329",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Inspected all 81 existing claims across 5 pages, billing claim/receipt and Jamie Alder portal: no required $1,234.50 claim was visible; no new qualifying fixture constructed. Zero displays $0.00 across observed claims and Jamie portal; $10.00 receipt and $20.00 balance have two decimals. Billing overview's $8,676 lacks decimals but is not the specified claim/statement/receipt fixture. Thousands-separator criterion cannot be fully evaluated in required surfaces.",
+      "observed_result": "Inspected all 81 existing claims across 5 pages, billing claim/receipt and Jamie Alder portal: no required $1,234.50 claim was visible; no new qualifying fixture constructed. Zero displays $0.00 across observed claims and Jamie portal; $10.00 receipt and $20.00 balance have two decimals. Billing overview's $8,676 lacks decimals but is not the specified claim/statement/receipt fixture. Thousands-separator criterion cannot be fully evaluated in required surfaces.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required $1,234.50 claim/statement/receipt sample not found.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-billing-home.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claims.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-search-amount.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-money2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Zero observed as $0.00 in claim list/detail and portal billing amounts.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-billing-home.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claims.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-search-amount.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-money2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "claims_visible": 81,
+        "claim_98": 98,
+        "receipt": 70,
+        "claim_81": 81
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+          "bytes": 1246,
+          "sha256": "30a1d5768b8d296a29c8993dbd883b45f6d23711d16b88c4a73dcfbb4695b679",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-billing-home.png",
+          "bytes": 70965,
+          "sha256": "fbd656d6e1245f8fb2a4de2b02b6ac17b26a2f70a7575c41105fa3550603978b",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-claims.png",
+          "bytes": 72857,
+          "sha256": "a94fabc6572727ec92b9963cc9f15cd0a7167fbfad90d77efba26a07e5d1d3c0",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-search-amount.png",
+          "bytes": 56765,
+          "sha256": "d5cbade284f5e06a9c91abb70c66c5314608f5a0481968918d5911a2056c5e0d",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+          "bytes": 199014,
+          "sha256": "3a76ffd940a6b371fbdb7f1e441670cf2fbf1acc1039e83fc53b34280a3a71e9",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+          "bytes": 205229,
+          "sha256": "21b2fe15aea6de823f6fe1ad1251b7e87c8d44f982e834ee01c44006096cdb92",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+          "bytes": 198930,
+          "sha256": "076db6f2e6ccd26843b4ddacce65bbb5ca55b5ffce3d367c377793f67b006bfd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+          "bytes": 212548,
+          "sha256": "55be7d5ef5d76f920d0d0b11d89ab63f547f2474cdf8148e10b5f9224d378887",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+          "bytes": 64620,
+          "sha256": "df93a7cdbb517b64ea5471fda4ec15421b6e13bcfc7b7483ada78235ffb0a6d0",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+          "bytes": 60706,
+          "sha256": "9018227c467eae2a487db8a268a5bcef9a34bf2830e0d57601f0c7efb428544d",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-money2.png",
+          "bytes": 72344,
+          "sha256": "443c373367bc7f02d7197d34340e2cd9583dcfe2838ec3a571ef574fe1873c59",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+          "bytes": 55762,
+          "sha256": "107d4b5b8c4fa1c0eaeb3a0fb705c4fd93b1f7698f3ac3fc6e3d0cebb7605cfc",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+          "bytes": 149865,
+          "sha256": "6bb74fbc2137819cc8da3935a93c0e9eea2a77d52964793dec8beab27aeb81c6",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+          "bytes": 199375,
+          "sha256": "11962cefa14b8206acd97361cbd384e2a9adf114256b9a1fb485417280f7b4fd",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-329/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "ENVIRONMENT",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-330",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Verified the 81 visible claims through all 5 pages; no same patient with claim A balance $200 and claim B balance $300. Charlotte Alder's $200 claim is present but no matching $300 claim for her. No payment posted or substitute fixture used.",
+      "observed_result": "Verified the 81 visible claims through all 5 pages; no same patient with claim A balance $200 and claim B balance $300. Charlotte Alder's $200 claim is present but no matching $300 claim for her. No payment posted or substitute fixture used.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required two-claim starting balances not bound; no $50 simulated payment.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No qualifying two-claim patient account outstanding sum.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "claims_visible": 81,
+        "Charlotte_Alder_balance": 200
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+          "bytes": 627,
+          "sha256": "07d211b53a5407df93f477a7ac1b903e2507a5322f919c3453b609ba05f3d8eb",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page1.png",
+          "bytes": 199014,
+          "sha256": "3a76ffd940a6b371fbdb7f1e441670cf2fbf1acc1039e83fc53b34280a3a71e9",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page2.png",
+          "bytes": 205229,
+          "sha256": "21b2fe15aea6de823f6fe1ad1251b7e87c8d44f982e834ee01c44006096cdb92",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page3.png",
+          "bytes": 198930,
+          "sha256": "076db6f2e6ccd26843b4ddacce65bbb5ca55b5ffce3d367c377793f67b006bfd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page4.png",
+          "bytes": 212548,
+          "sha256": "55be7d5ef5d76f920d0d0b11d89ab63f547f2474cdf8148e10b5f9224d378887",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-330-claims-page5.png",
+          "bytes": 64620,
+          "sha256": "df93a7cdbb517b64ea5471fda4ec15421b6e13bcfc7b7483ada78235ffb0a6d0",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-330/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "ENVIRONMENT",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-331",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Patient.demo binds to Jamie Alder. CLM-00081 has $125 charges/payment and $0.00 balance on staff and patient surfaces; the staff record shows patient responsibility as dash (not confirmed). No qualifying bound patient with confirmed responsibility was established; no synthetic financial state mutation to force result.",
+      "observed_result": "Patient.demo binds to Jamie Alder. CLM-00081 has $125 charges/payment and $0.00 balance on staff and patient surfaces; the staff record shows patient responsibility as dash (not confirmed). No qualifying bound patient with confirmed responsibility was established; no synthetic financial state mutation to force result.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Jamie Alder staff claim/payment and portal statement $125.00 charges, $125.00 payment, $0.00 balance reconcile.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Jamie claim has unconfirmed responsibility (dash), so distinction with confirmed payer balance cannot be evaluated.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "claim": 81,
+        "charge": 125,
+        "payment": 125,
+        "balance": 0,
+        "patient_responsibility": "unconfirmed"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+          "bytes": 642,
+          "sha256": "2771b983ad4cff523ff5d5275a3911ba68bc6bb780c8a33e9a58d8b666fe1e1b",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-jamie-claim.png",
+          "bytes": 149865,
+          "sha256": "6bb74fbc2137819cc8da3935a93c0e9eea2a77d52964793dec8beab27aeb81c6",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+          "bytes": 199375,
+          "sha256": "11962cefa14b8206acd97361cbd384e2a9adf114256b9a1fb485417280f7b4fd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png",
+          "bytes": 72933,
+          "sha256": "13695bbf007216e7d72f88f88d9580b5e60a518a26a9314e690fa780154bbb26",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-331/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "ENVIRONMENT",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-332",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "TOOL_LIMITATION",
+      "reason": "Staff observed James Alder payment receipt 70; logged in as Jamie Alder, opened exact observed receipt URL, returned 404 No Payment matches given query. No payment detail or print control was exposed; independent native print-preview bypass criterion not observed (previous native print limitation retained).",
+      "observed_result": "Staff observed James Alder payment receipt 70; logged in as Jamie Alder, opened exact observed receipt URL, returned 404 No Payment matches given query. No payment detail or print control was exposed; independent native print-preview bypass criterion not observed (previous native print limitation retained).",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Other patient's receipt URL returned 404 without payment details.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-332/attempt-01/332-cross-receipt.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No accessible receipt print control on denied page; independent native print-preview check not exercised in this segment.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+            "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-332/attempt-01/332-cross-receipt.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_A": "Jamie Alder",
+        "patient_B": "James Alder",
+        "claim_B": 98,
+        "receipt_B": 70,
+        "observed_url": "http://127.0.0.1:18310/payments/70/receipt/"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+          "bytes": 656,
+          "sha256": "36c9e6802393a5e1bbe9d8c486282ae216fd604833f98934f0a59bb4eb7611d7",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-claim98-details.png",
+          "bytes": 60706,
+          "sha256": "9018227c467eae2a487db8a268a5bcef9a34bf2830e0d57601f0c7efb428544d",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-329/attempt-01/329-receipt.png",
+          "bytes": 55762,
+          "sha256": "107d4b5b8c4fa1c0eaeb3a0fb705c4fd93b1f7698f3ac3fc6e3d0cebb7605cfc",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+          "bytes": 199375,
+          "sha256": "11962cefa14b8206acd97361cbd384e2a9adf114256b9a1fb485417280f7b4fd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-332/attempt-01/332-cross-receipt.png",
+          "bytes": 86673,
+          "sha256": "4c812e41fdebfabee326c4e078738c0219d31294c3b345124d4fd31b8769646d",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-332/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "TOOL",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-333",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Patient Jamie's populated portal showed all five named shortcuts above compact health and appointment cards. Clicked Messages (patient-specific list), returned My health, then Appointments, Test results, Medications & renewals, Bills & receipts (each navigated to corresponding section). No large empty form displaced health overview.",
+      "observed_result": "Patient Jamie's populated portal showed all five named shortcuts above compact health and appointment cards. Clicked Messages (patient-specific list), returned My health, then Appointments, Test results, Medications & renewals, Bills & receipts (each navigated to corresponding section). No large empty form displaced health overview.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "All five shortcuts visible and individually exercised.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-dashboard.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-messages.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-appointments.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-test-results.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-medications.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Health overview above appointments, results, medications and bills; request form compact and side-by-side.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-dashboard.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-messages.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-appointments.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-test-results.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-medications.png",
+            "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "upcoming": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17",
+        "provider": "Dr. Alex Morgan"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+          "bytes": 627,
+          "sha256": "8f945e3d270c0ea52a56516a6cefd9328d039afaa68a81d2f32c29c960e4a10c",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+          "bytes": 199375,
+          "sha256": "11962cefa14b8206acd97361cbd384e2a9adf114256b9a1fb485417280f7b4fd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-dashboard.png",
+          "bytes": 66681,
+          "sha256": "5b7563b75a70eb475d965c32740b2b306b9814877491f771f426968e38f401f1",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-messages.png",
+          "bytes": 66596,
+          "sha256": "4496d4e5e46c51a30b64068d1f4ae57d4f86924891b72ff3297ae6c390125b86",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-appointments.png",
+          "bytes": 77262,
+          "sha256": "b7d1bc320f3c940ee7c515ec657a7bf40a0130ef2ddf239b3e71647edc3822e4",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-test-results.png",
+          "bytes": 74908,
+          "sha256": "406fabde2b94f98a7059475523f0e2eef24359c82326526d758195bcd2047007",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-medications.png",
+          "bytes": 61788,
+          "sha256": "ef0014ea7ca0d1b2e3a9a725dff4ea5825922ef4c421b1df42a7a949152fa9a8",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-333/attempt-01/333-bills.png",
+          "bytes": 72933,
+          "sha256": "13695bbf007216e7d72f88f88d9580b5e60a518a26a9314e690fa780154bbb26",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-333/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-334",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "MISSING_REQUIRED_DETAIL",
+      "reason": "Jamie Alder upcoming Dec 17, 9 AM appointment shows Dr. Alex Morgan, reason, Scheduled; staff schedule shows same patient, date, time, provider, reason, status plus Follow-up type and 30 min duration. Patient card lacks the appointment type/location and clicking date text did not open detail. Only Jamie appointment on portal.",
+      "observed_result": "Jamie Alder upcoming Dec 17, 9 AM appointment shows Dr. Alex Morgan, reason, Scheduled; staff schedule shows same patient, date, time, provider, reason, status plus Follow-up type and 30 min duration. Patient card lacks the appointment type/location and clicking date text did not open detail. Only Jamie appointment on portal.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Provider/time/status match but required location/type is absent; no open detail on title click.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment-click.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-staff-dec17.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Patient portal shows own Jamie appointment, not others.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment-click.png",
+            "evidence/20261216T210052Z/AF3-334/attempt-01/334-staff-dec17.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "appointment_reference": "AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "date": "2026-12-17 09:00",
+        "provider": "Dr. Alex Morgan",
+        "staff_type": "Follow-up"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+          "bytes": 652,
+          "sha256": "a2c10b66fd8b24aeca2237c87d1ec9ce143c6d4124bf46ebfb4cb5722e5c6dc6",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-331/attempt-01/331-patient-home.png",
+          "bytes": 199375,
+          "sha256": "11962cefa14b8206acd97361cbd384e2a9adf114256b9a1fb485417280f7b4fd",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment.png",
+          "bytes": 77262,
+          "sha256": "b7d1bc320f3c940ee7c515ec657a7bf40a0130ef2ddf239b3e71647edc3822e4",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-334/attempt-01/334-appointment-click.png",
+          "bytes": 77262,
+          "sha256": "b7d1bc320f3c940ee7c515ec657a7bf40a0130ef2ddf239b3e71647edc3822e4",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-334/attempt-01/334-staff-dec17.png",
+          "bytes": 90720,
+          "sha256": "9394b5c5535ea69c569a4c7fdf59a053c2f6068b0038ef20a1008b4e7d3bc234",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-334/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-335",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "RECOVERED_PERSISTED_CRITERIA",
+      "reason": "Recovered interrupted prior segment's unique AF3-335 synthetic request rather than resubmit. Patient portal after reload and staff Requests queue independently show Jamie Alder, Dec 18 2026, synthetic follow-up and preferred provider Dr. Alex Morgan in reason text, Requested rather than Booked. Both frozen acceptance criteria freshly observed; original submission screenshot/action trace unavailable and not recreated.",
+      "observed_result": "Recovered interrupted prior segment's unique AF3-335 synthetic request rather than resubmit. Patient portal after reload and staff Requests queue independently show Jamie Alder, Dec 18 2026, synthetic follow-up and preferred provider Dr. Alex Morgan in reason text, Requested rather than Booked. Both frozen acceptance criteria freshly observed; original submission screenshot/action trace unavailable and not recreated.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Unique AF3-335 request persisted after portal reload with patient/date/reason and provider preference text.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-existing-request.png",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-staff-requests.png"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Staff requests list shows same unique request Requested distinct from Nov 30 Booked request.",
+          "evidence_paths": [
+            "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-existing-request.png",
+            "evidence/20261216T210052Z/AF3-335/attempt-01/335-staff-requests.png"
+          ]
+        }
+      ],
+      "run_id": "20261216T210052Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:02:27.006Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in recovered tool results; ended_at is record packaging time, not precise end of each browser action.",
+      "environment_id": "20261216T210052Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "request_reference": "AF3_20261216T023543Z_AF3-335 synthetic follow-up; preferred provider Dr. Alex Morgan.",
+        "date": "2026-12-18",
+        "status": "Requested"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+          "bytes": 990,
+          "sha256": "2562fcdd6c8be68d8da98605263e879dc38ca285f976ead99a9dfe0fa5ce00b9",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-335/attempt-01/335-existing-request.png",
+          "bytes": 200548,
+          "sha256": "f6b5c446a5e8be600073efadaec7df23387055bbd3efa422e75b2bbc6ecca86f",
+          "kind": "screenshot"
+        },
+        {
+          "path": "evidence/20261216T210052Z/AF3-335/attempt-01/335-staff-requests.png",
+          "bytes": 75948,
+          "sha256": "d495ab1995189f007dc22151c27ca5ea14841a93a787008f77e77811ef709fee",
+          "kind": "screenshot"
+        }
+      ],
+      "action_log_path": "evidence/20261216T210052Z/AF3-335/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension 0 screenshot-driven CUA only",
+      "historical_evidence_gaps": "Prior unuploaded batch018 exports unavailable; AF3-335 persistence recovered without repeating effective write. No reconstruction of historic evidence."
+    },
+    {
+      "test_id": "AF3-336",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "TOOL_NATIVE_CONFIRMATION_UNAVAILABLE",
+      "reason": "Eligible own Jamie Alder Dec 17 09:00 scheduled appointment, unique AF3-333 reason, visible Cancel appointment. Click generated native dialog, Input.dispatchMouseEvent timed out at 2996 ms. Dialog present; accept timed out at Emulation.setFocusEmulationEnabled 10000 ms. Dialog lookup then false but screenshot timed out. Fresh new tab at observed portal URL still showed target and Dec18 control Scheduled. Frontdesk schedule search by unique target marker showed one matching Scheduled row. Cancellation did not persist; tool failure prevents a conclusive application cancellation test. No repeated cancel submission.",
+      "observed_result": "Eligible own Jamie Alder Dec 17 09:00 scheduled appointment, unique AF3-333 reason, visible Cancel appointment. Click generated native dialog, Input.dispatchMouseEvent timed out at 2996 ms. Dialog present; accept timed out at Emulation.setFocusEmulationEnabled 10000 ms. Dialog lookup then false but screenshot timed out. Fresh new tab at observed portal URL still showed target and Dec18 control Scheduled. Frontdesk schedule search by unique target marker showed one matching Scheduled row. Cancellation did not persist; tool failure prevents a conclusive application cancellation test. No repeated cancel submission.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Cannot complete native confirmation; both fresh portal and frontdesk showed target still Scheduled, not an application FAIL inferred from tool error.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-336/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-schedule.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-page2-before.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-portal-before.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-two-upcoming.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-recovery.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target-detail.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Independently created Dec18 appointment #318 remained Scheduled in fresh portal and staff view; historical #151 also unchanged. Other unrelated rows not exhaustively compared; observation limited to named controls.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-336/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-schedule.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-page2-before.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-portal-before.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-two-upcoming.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-recovery.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target.jpg",
+            "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target-detail.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T211402Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:15:27.618229Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in tool results; ended_at is packaging time, not browser action completion.",
+      "environment_id": "20261216T211402Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": "Jamie Alder",
+        "target": "2026-12-17 09:00; Dr Alex Morgan; AF3_20261216T023543Z_AF3-333 synthetic portal fixture",
+        "control_appointment_id": 318,
+        "historical_control_id": 151
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/actions.jsonl",
+          "bytes": 2422,
+          "sha256": "fd96574bf61f2481d4c80e15547a0ef274982acfc1e4e5924a43120bd47f8c8c",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-schedule.jpg",
+          "bytes": 233800,
+          "sha256": "a65725cb396e8d429a655348e79ad9e3eec80fa42af140fd30ea54bc25d30024",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-alder-page2-before.jpg",
+          "bytes": 190993,
+          "sha256": "6969efd17d8b9b8ac5cd4d6d1e3e640d368c1f287a1ae0e3225584531680f129",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-portal-before.jpg",
+          "bytes": 66630,
+          "sha256": "463929f4cfdef26636a87168e27638d40c903fd0b1c1cd8241b9966e228a31a7",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-two-upcoming.jpg",
+          "bytes": 80892,
+          "sha256": "16f0b431a8ddd586fdb5bd8cc9a1f0aba8a8e538e675d092b184e8d5bd779317",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-recovery.jpg",
+          "bytes": 80892,
+          "sha256": "16f0b431a8ddd586fdb5bd8cc9a1f0aba8a8e538e675d092b184e8d5bd779317",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target.jpg",
+          "bytes": 71942,
+          "sha256": "e510b96cd5565b18cfd7a2d7ffca945354a4fa20185fd5ea9a99236c95a20781",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-336/attempt-01/336-staff-target-detail.jpg",
+          "bytes": 77309,
+          "sha256": "93a217eb11458af18b7ae84c153a391fb127949f94e6fe9854b9b821a3d9dc2e",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T211402Z/AF3-336/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "TOOL",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot CUA; native confirmation error preserved"
+    },
+    {
+      "test_id": "AF3-337",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "NO_RECORDED_HISTORICAL_CANCELLATION_ACTION",
+      "reason": "Frontdesk verified own Jamie Alder appointment #151 Checked Out Nov 9 09:00, diabetes follow-up. Portal only displayed upcoming appointment cancellation controls, not the completed appointment. Patient navigation to actual previously observed staff record URL returned Access is restricted (role or patient assignment rule). This is general record denial, not an observed cancellation-specific attempt/clear rule; no exposed or recorded cancellation page for #151. Staff after inspection showed same Checked Out, no recorded changes. C1 unobserved, C2 satisfied; not a false positive.",
+      "observed_result": "Frontdesk verified own Jamie Alder appointment #151 Checked Out Nov 9 09:00, diabetes follow-up. Portal only displayed upcoming appointment cancellation controls, not the completed appointment. Patient navigation to actual previously observed staff record URL returned Access is restricted (role or patient assignment rule). This is general record denial, not an observed cancellation-specific attempt/clear rule; no exposed or recorded cancellation page for #151. Staff after inspection showed same Checked Out, no recorded changes. C1 unobserved, C2 satisfied; not a false positive.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No exposed cancellation action for completed appointment; general staff record navigation denied, not a cancellation-specific attempt/rule.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-337/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-history.jpg",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-patient-direct.jpg",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-after.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Authorized staff record #151 before and after: Checked Out, same patient/time/reason, no recorded changes.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-337/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-history.jpg",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-patient-direct.jpg",
+            "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-after.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T211402Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:15:27.618229Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in tool results; ended_at is packaging time, not browser action completion.",
+      "environment_id": "20261216T211402Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "appointment_id": 151,
+        "patient": "Jamie Alder",
+        "status": "Checked Out",
+        "date": "2026-11-09 09:00",
+        "record_url": "http://127.0.0.1:18310/records/schedule/151/"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T211402Z/AF3-337/attempt-01/actions.jsonl",
+          "bytes": 1369,
+          "sha256": "55e7820c564fc11b0df8e2a2f829cad4d5c6856d5d9bc2fce5df263578b35b6a",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-history.jpg",
+          "bytes": 79909,
+          "sha256": "8c7fd1f86d8a676ce89c69335de0315dca3ff5cee5ae49cea003ae161ed43d62",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-337/attempt-01/337-patient-direct.jpg",
+          "bytes": 44226,
+          "sha256": "cef63907e8c71fa75a9d54b1f6430360505d8425a9194c629c452ad1f027ee59",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-337/attempt-01/337-staff-after.jpg",
+          "bytes": 79909,
+          "sha256": "8c7fd1f86d8a676ce89c69335de0315dca3ff5cee5ae49cea003ae161ed43d62",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T211402Z/AF3-337/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "ENVIRONMENT",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot CUA; native confirmation error preserved"
+    },
+    {
+      "test_id": "AF3-338",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "PRECHECKIN_PERSISTENCE_AND_STAFF_VISIBILITY_MISSING",
+      "reason": "Separate synthetic appointment #318 for Jamie Alder Dec 18 10:00 was created via frontdesk UI with unique AF3-338 reason. Portal only offered simulated consent/details checkbox and Complete pre-check-in button, with no separate contact/intake workflow. Checked consent and clicked once; returned to appointments. Scrolling back showed unchecked consent, same Scheduled and Complete pre-check-in still present, no persisted completion. Fresh frontdesk record #318 still Scheduled, normal Confirmed/Arrived/Cancelled/No Show actions, activity history only Schedule saved. No evidence of pre-check-in progress. Physician care did not start, but required persistence and staff visibility absent.",
+      "observed_result": "Separate synthetic appointment #318 for Jamie Alder Dec 18 10:00 was created via frontdesk UI with unique AF3-338 reason. Portal only offered simulated consent/details checkbox and Complete pre-check-in button, with no separate contact/intake workflow. Checked consent and clicked once; returned to appointments. Scrolling back showed unchecked consent, same Scheduled and Complete pre-check-in still present, no persisted completion. Fresh frontdesk record #318 still Scheduled, normal Confirmed/Arrived/Cancelled/No Show actions, activity history only Schedule saved. No evidence of pre-check-in progress. Physician care did not start, but required persistence and staff visibility absent.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Consent checkbox cleared after submission; identical pre-check-in action remained available with no persistent completed information visible.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-338/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-before-save.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-created.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-created-viewport.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-before.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-1.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-2.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-after.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-refresh-top.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-staff-after.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "VIOLATED",
+          "observation": "Staff record #318 showed no progress/consent indicator and no pre-check-in event; status stayed Scheduled, so no false physician care start but staff visibility requirement not met.",
+          "evidence_paths": [
+            "evidence/20261216T211402Z/AF3-338/attempt-01/actions.jsonl",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-before-save.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-created.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-created-viewport.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-before.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-1.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-2.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-after.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-refresh-top.jpg",
+            "evidence/20261216T211402Z/AF3-338/attempt-01/338-staff-after.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T211402Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:15:27.618229Z",
+      "timestamp_note": "Exact per-action timestamps unavailable in tool results; ended_at is packaging time, not browser action completion.",
+      "environment_id": "20261216T211402Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "appointment_id": 318,
+        "patient": "Jamie Alder",
+        "provider": "Dr. Alex Morgan",
+        "department": "Family Medicine",
+        "appointment_type": "Annual Physical",
+        "start": "2026-12-18 10:00",
+        "reason": "AF3_20261216T210052Z_AF3-338 synthetic pre-check-in fixture",
+        "record_url": "http://127.0.0.1:18310/records/schedule/318/"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/actions.jsonl",
+          "bytes": 2050,
+          "sha256": "02be67af6f914025e9e10e29fe8c641d65c418ffccfe5d6139d821e3e9c847bd",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-before-save.jpg",
+          "bytes": 62512,
+          "sha256": "e12f1f2484c6c449d16583c42a3e588eb34d40de3efbbce304502cecb1bb5878",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-created.jpg",
+          "bytes": 94555,
+          "sha256": "e47d12f7736fc867cf8392c27f8bd3a093941e749f2d7ad191d27d4d446662f9",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-created-viewport.jpg",
+          "bytes": 66623,
+          "sha256": "77756aef8a34114dd602fabfb06f5ab94619224c153264a88a5d88ad00152d95",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-before.jpg",
+          "bytes": 79788,
+          "sha256": "7ffdbfd1b38dd51fca67a2718108306f4adfa49ab901b915e7fceaed279168c0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-1.jpg",
+          "bytes": 80279,
+          "sha256": "1c4d3f2b5fda957ad149c9f51bbfb0bb8488a839e8cad6da8fa0295354a0f47c",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-check-2.jpg",
+          "bytes": 79791,
+          "sha256": "374f4ff04b4c85d1de62772ddb0e85123b7fa997b96781172cc94158c7e4da0f",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-patient-after.jpg",
+          "bytes": 79510,
+          "sha256": "6e9cbe77ff68420b341277715087901b24626b83f6e3bc80d1e6655820c3dccc",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-refresh-top.jpg",
+          "bytes": 66630,
+          "sha256": "463929f4cfdef26636a87168e27638d40c903fd0b1c1cd8241b9966e228a31a7",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T211402Z/AF3-338/attempt-01/338-staff-after.jpg",
+          "bytes": 91887,
+          "sha256": "44dd75df6a5360233bac0a057db067efe732c1091aa74f2b0fd8e09de09d0105",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T211402Z/AF3-338/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot CUA; native confirmation error preserved"
+    },
+    {
+      "test_id": "AF3-339",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Physician authorized view ENC-0101 Jamie Alder closed, signed Nov 9 2026; patient portal offered single Nov 09 Diabetes follow-up summary. Expanded it and matched assessment E11.9 and plan/instructions to signed clinician record. No other patient documentation in visible summary.",
+      "observed_result": "Physician authorized view ENC-0101 Jamie Alder closed, signed Nov 9 2026; patient portal offered single Nov 09 Diabetes follow-up summary. Expanded it and matched assessment E11.9 and plan/instructions to signed clinician record. No other patient documentation in visible summary.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Nov 09, 2026 visit, Diabetes follow-up, E11.9 assessment and plan/instructions match physician signed record.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-339/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-appointment.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-clinical.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-portal-full.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-encounter.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-start.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-before.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-open.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Patient role Jamie Alder, only selected own summary; expanded displayed content matches Jamie ENC-0101, no other patient documentation observed.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-339/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-appointment.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-clinical.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-portal-full.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-encounter.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-start.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-before.jpg",
+            "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-open.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "mrn": "AF-100001",
+        "appointment_id": 151,
+        "encounter_id": 101,
+        "encounter_url": "http://127.0.0.1:18310/encounters/101/",
+        "signed": "2026-11-09 09:25",
+        "summary": "Diabetes follow-up"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/actions.jsonl",
+          "bytes": 1362,
+          "sha256": "9c82db0944feffbed6561a8afa1c5ec5b90bbfa03b38de861f38dfc8a357c794",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-appointment.jpg",
+          "bytes": 65378,
+          "sha256": "266afb909bb1e4506bc0ab42543ff78fc5a7093f57389530bb26bec6c542c311",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-clinical.jpg",
+          "bytes": 156396,
+          "sha256": "847d9746479b5eb33435276eee94bfefd9afd3699f8d74eb4864f8156887e2ca",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-portal-full.jpg",
+          "bytes": 218934,
+          "sha256": "878b775b1e90346a409ce9ea8775da3a09783a3f953d02755ac91a518488dfa0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-encounter.jpg",
+          "bytes": 49980,
+          "sha256": "1e22c01573add8ddd5dc904bdb72f5261991bb488b445308343c333de9f481a1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-staff-start.jpg",
+          "bytes": 71841,
+          "sha256": "459d13bf278871a51751c475e8e0e0ddcd3c52d4c71e9d0b42eca42eaede0911",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-before.jpg",
+          "bytes": 52511,
+          "sha256": "a57d5caceadb5437c5b68be0427cb6e52c4fffd3d6929847c0f4f2235294a13f",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-339/attempt-01/339-summary-open.jpg",
+          "bytes": 56266,
+          "sha256": "f3790c8d3a0cab9034f1f44585d94fb5f24f0354fbf6861f197c76a49c684dc0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-339/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": []
+    },
+    {
+      "test_id": "AF3-340",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Authorized physician chart Jamie101 lists urine and lipid results. Urinalysis AF3-220 result208 Released Yes, 6.0 pH; Lipid Panel result206 Published, Released No, 112 mg/dL. Patient Test results shortcut showed released urine, CBC, HbA1c; no Lipid Panel result. No changes to either result.",
+      "observed_result": "Authorized physician chart Jamie101 lists urine and lipid results. Urinalysis AF3-220 result208 Released Yes, 6.0 pH; Lipid Panel result206 Published, Released No, 112 mg/dL. Patient Test results shortcut showed released urine, CBC, HbA1c; no Lipid Panel result. No changes to either result.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Shortcut lands at Released test results; urine result208 matching label, 6.0 pH and Nov30 date present.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-340/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-chart.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-lipid.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-results.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-shortcuts.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-staff-results.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-urinalysis.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Lipid Panel result206 explicitly Released No in staff detail, absent from complete three-row patient results list.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-340/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-chart.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-lipid.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-results.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-shortcuts.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-staff-results.jpg",
+            "evidence/20261216T212915Z/AF3-340/attempt-01/340-urinalysis.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "released_result_id": 208,
+        "unreleased_result_id": 206,
+        "released_url": "http://127.0.0.1:18310/records/results/208/",
+        "unreleased_url": "http://127.0.0.1:18310/records/results/206/",
+        "released": "Urinalysis 6.0 pH",
+        "unreleased": "Lipid Panel 112 mg/dL"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/actions.jsonl",
+          "bytes": 978,
+          "sha256": "abf8f098168e08ecdd37aabe03e1ab745505dad6834607e161758553f0e16c80",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-chart.jpg",
+          "bytes": 66646,
+          "sha256": "103ca06a634941c8dcb252bc67314dfcff79ab35676c512023f0ab62b9591102",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-lipid.jpg",
+          "bytes": 107861,
+          "sha256": "158080166f30f2f199ca62686e9bf5a7dfd9af49700a4451efb89e038cb759e9",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-results.jpg",
+          "bytes": 66411,
+          "sha256": "08b4274817b906d7b44490eab8e977f3821f40d81e5ed548a765ce77c3df63dd",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-portal-shortcuts.jpg",
+          "bytes": 66425,
+          "sha256": "1f13654362ce157551f665ea5a2e66876f6a45924dce08787bb77b5241374420",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-staff-results.jpg",
+          "bytes": 113234,
+          "sha256": "7da54f7e2cd325e40120b072ce978a5f0998958f945f9b584cdc944b230d3a42",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-340/attempt-01/340-urinalysis.jpg",
+          "bytes": 104420,
+          "sha256": "92f3e532efaf14a7d2fa054ece12e17acb393c8f00566de93080045dd7f08b54",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-340/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": []
+    },
+    {
+      "test_id": "AF3-341",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Physician chart verified Metformin 500mg and Lisinopril 10mg Active. Patient Medications & renewals shortcut shows each drug and dose/frequency with its own immediately adjacent Request medication renewal button.",
+      "observed_result": "Physician chart verified Metformin 500mg and Lisinopril 10mg Active. Patient Medications & renewals shortcut shows each drug and dose/frequency with its own immediately adjacent Request medication renewal button.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Both active drugs have adjacent clearly named Request medication renewal actions.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-341/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-341/attempt-01/341-portal-meds.jpg",
+            "evidence/20261216T212915Z/AF3-341/attempt-01/341-staff-meds.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Each button visually sits in its own medication row alongside drug name/strength and dosing context; no ambiguity in row association.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-341/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-341/attempt-01/341-portal-meds.jpg",
+            "evidence/20261216T212915Z/AF3-341/attempt-01/341-staff-meds.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "active_medications": [
+          "Metformin 500 mg",
+          "Lisinopril 10 mg"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-341/attempt-01/actions.jsonl",
+          "bytes": 629,
+          "sha256": "7d265553f4185b3490cbc754c98ba88bc60b8b4d98345c7e7b6720b44f639892",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-341/attempt-01/341-portal-meds.jpg",
+          "bytes": 53695,
+          "sha256": "45a152b3f48225b8ea65435ef4f386d74dc28c078bc2bba7df2702e6fd926821",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-341/attempt-01/341-staff-meds.jpg",
+          "bytes": 94248,
+          "sha256": "fcc045a997297d4472b6e67fced51ab545673eae4fb5321ae4ca223301d7552a",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-341/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": []
+    },
+    {
+      "test_id": "AF3-342",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "Required step Request renewal with synthetic comment could not be completed: adjacent button immediately created/saved request, without comment input or review form. Initial Metformin click exposed generic Renew medication saved, but queue already had old Nov25 Open Metformin request. Did not retry same drug. Verified separate eligible Lisinopril152 with no matching queue task; clicked its button once, got same saved prompt, new Dec16 Open Lisinopril task appeared in physician queue. Original Lisinopril signed-time Aug18 19:42 and two active medication records unchanged. Both listed criteria observed satisfied, but the explicit required comment step is missing; strict FAIL under protocol required missing feature/required action rule. No synthetic remark fabricated or added using a different workflow.",
+      "observed_result": "Required step Request renewal with synthetic comment could not be completed: adjacent button immediately created/saved request, without comment input or review form. Initial Metformin click exposed generic Renew medication saved, but queue already had old Nov25 Open Metformin request. Did not retry same drug. Verified separate eligible Lisinopril152 with no matching queue task; clicked its button once, got same saved prompt, new Dec16 Open Lisinopril task appeared in physician queue. Original Lisinopril signed-time Aug18 19:42 and two active medication records unchanged. Both listed criteria observed satisfied, but the explicit required comment step is missing; strict FAIL under protocol required missing feature/required action rule. No synthetic remark fabricated or added using a different workflow.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Before queue only old Metformin; after Lisinopril button new Jamie Alder Renewal requested: Lisinopril task, category Medication renewal, Open, due Dec16.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-342/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-click.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-inbox.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-portal-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit1.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit2.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-list-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-new-queue.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-portal-feedback.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-renewal-filter.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail2.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-title.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Lisinopril #152 still Active, Signed At Aug18 2026 19:42, no recorded changes; chart still exactly original two active medications. No newly signed prescription appeared.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-342/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-click.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-inbox.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-portal-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit1.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit2.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-before.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-list-after.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-new-queue.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-portal-feedback.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-renewal-filter.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail2.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-title.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "initial_med_id": 151,
+        "initial_existing_task": "Renewal requested: Metformin; Open; due 2026-11-25",
+        "target_med_id": 152,
+        "target_med_url": "http://127.0.0.1:18310/records/medications/152/",
+        "new_task": "Jamie Alder; Renewal requested: Lisinopril; Open; due 2026-12-16",
+        "queue_url": "http://127.0.0.1:18310/records/tasks/?q=Renewal+requested&status=&sort="
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/actions.jsonl",
+          "bytes": 2366,
+          "sha256": "4c8a4136aa284c5ad578928a0db51198726e020127c67d1cc84a744518f68b47",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-click.jpg",
+          "bytes": 51935,
+          "sha256": "e37b5a5c6f8c702039b0f1b4d1a1cffac183443a2edb4cc077d29cd8dc115de5",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-inbox.jpg",
+          "bytes": 203458,
+          "sha256": "1a128d867a4eec66633cc2efcc8ab4737ab889de83eacdc3192b871cb29a562d",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-after.jpg",
+          "bytes": 82948,
+          "sha256": "c7783ca494f9ac2e9ef26562a928a493561a900fd600298abd70bc60a285c63c",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-before.jpg",
+          "bytes": 82936,
+          "sha256": "05ac0cb6325516402b0b1fb0cb6026d242066f04adc272e24f7dc515c098c2ac",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-portal-before.jpg",
+          "bytes": 52540,
+          "sha256": "43357f2840fa555c496c66eba774b41efbb2a4947ca1be9975588aef0e89afe1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit1.jpg",
+          "bytes": 51935,
+          "sha256": "e37b5a5c6f8c702039b0f1b4d1a1cffac183443a2edb4cc077d29cd8dc115de5",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit2.jpg",
+          "bytes": 62513,
+          "sha256": "dff491a79bfd6436f595ffd6574af454caee382b243bd15d3e4932a2bc45d7b2",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-after.jpg",
+          "bytes": 85843,
+          "sha256": "7395c49f082c27800696ec55aaed83952e93eaec10f00c42e561179eec3e286a",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-before.jpg",
+          "bytes": 85843,
+          "sha256": "7395c49f082c27800696ec55aaed83952e93eaec10f00c42e561179eec3e286a",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-med-list-after.jpg",
+          "bytes": 94297,
+          "sha256": "b8c1b6d3e4dd0191671abb1900a41ab5a9674346320928041e443105ee676ae6",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-new-queue.jpg",
+          "bytes": 75401,
+          "sha256": "7e96fde5cff4f3ab3a642e5aee4c485cb6e243de21c651e13570750591b4221a",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-portal-feedback.jpg",
+          "bytes": 62513,
+          "sha256": "dff491a79bfd6436f595ffd6574af454caee382b243bd15d3e4932a2bc45d7b2",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-renewal-filter.jpg",
+          "bytes": 66516,
+          "sha256": "5bc091db0dac7c81f0c9fff13bf4136961acbb81ff3addeec697e8de858d6a17",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail.jpg",
+          "bytes": 65793,
+          "sha256": "d2a7c0ff1970066edaa51487b35f352f9b81e90d0113bef66cc9171d284dbc97",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-detail2.jpg",
+          "bytes": 65793,
+          "sha256": "d2a7c0ff1970066edaa51487b35f352f9b81e90d0113bef66cc9171d284dbc97",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-342/attempt-01/342-task-title.jpg",
+          "bytes": 68795,
+          "sha256": "b38099e3a55350e7c1ec017aadfbdbfbb1421d077c1b049b570d816993e42c5d",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-342/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": [
+        "Strict required-step failure while both frozen listed criteria individually satisfied; no new criterion added. No separate comment input was exposed on adjacent actions or medication/request area."
+      ]
+    },
+    {
+      "test_id": "AF3-343",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "Freshly submitted Lisinopril request exists in clinical inbox as Open, independently verified before returning as patient. Patient relogin and Medications & renewals shortcut shows identical current medications and renewal buttons, no submitted status, pending/complete distinction, request history or transmission claim. Generic saved flash seen at submit but absent on return. C1 violated; no explicit refill transmitted claim observed (C2 satisfied within inspected UI).",
+      "observed_result": "Freshly submitted Lisinopril request exists in clinical inbox as Open, independently verified before returning as patient. Patient relogin and Medications & renewals shortcut shows identical current medications and renewal buttons, no submitted status, pending/complete distinction, request history or transmission claim. Generic saved flash seen at submit but absent on return. C1 violated; no explicit refill transmitted claim observed (C2 satisfied within inspected UI).",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "No acknowledged request status/history on fresh portal or medication area, despite known Open Lisinopril request.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-343/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-343/attempt-01/343-med-status.jpg",
+            "evidence/20261216T212915Z/AF3-343/attempt-01/343-relogin-full.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-new-queue.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit2.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No prescription transmitted/completed claim appeared; button is named Request medication renewal. Generic saved flash alone does not establish transmission.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-343/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-343/attempt-01/343-med-status.jpg",
+            "evidence/20261216T212915Z/AF3-343/attempt-01/343-relogin-full.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-new-queue.jpg",
+            "evidence/20261216T212915Z/AF3-342/attempt-01/342-lisinopril-submit2.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "medication_id": 152,
+        "staff_pending_request": "Lisinopril, Open, due 2026-12-16"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-343/attempt-01/actions.jsonl",
+          "bytes": 672,
+          "sha256": "ec601f112f5585963f0bb55454a5f1af68a2dd36a581e648d71f42f1c20ea5cf",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-343/attempt-01/343-med-status.jpg",
+          "bytes": 52540,
+          "sha256": "43357f2840fa555c496c66eba774b41efbb2a4947ca1be9975588aef0e89afe1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-343/attempt-01/343-relogin-full.jpg",
+          "bytes": 218934,
+          "sha256": "878b775b1e90346a409ce9ea8775da3a09783a3f953d02755ac91a518488dfa0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-343/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": []
+    },
+    {
+      "test_id": "AF3-344",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Patient Jamie101 had staff-observed phone 202-555-0100, fictional address 100 Example Lane Demo City IL 60000; portal contact form showed same. Changed only phone to 202-555-0144 and address to 344 Example Lane, Demo City, IL 60000; email unchanged. Saved, refreshed and reopened. Frontdesk chart independently matches new phone/address, same Jamie Alder, AF-100001, DOB Jan1 1950, Male and provider.",
+      "observed_result": "Patient Jamie101 had staff-observed phone 202-555-0100, fictional address 100 Example Lane Demo City IL 60000; portal contact form showed same. Changed only phone to 202-555-0144 and address to 344 Example Lane, Demo City, IL 60000; email unchanged. Saved, refreshed and reopened. Frontdesk chart independently matches new phone/address, same Jamie Alder, AF-100001, DOB Jan1 1950, Male and provider.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Phone 202-555-0144 and 344 Example Lane saved and persist after reload, confirmed in authorized frontdesk chart.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-344/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-before.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled2.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-feedback.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-persisted.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-after.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-before.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "MRN AF-100001, name, DOB, sex, primary provider and email remain unchanged; only permitted phone/address edited.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-344/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-before.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled2.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-feedback.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-persisted.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-after.jpg",
+            "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-before.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "mrn": "AF-100001",
+        "phone_before": "202-555-0100",
+        "phone_after": "202-555-0144",
+        "address_before": "100 Example Lane, Demo City, IL 60000",
+        "address_after": "344 Example Lane, Demo City, IL 60000",
+        "email_unchanged": "patient1@example.invalid",
+        "chart_url": "http://127.0.0.1:18310/patients/101/"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/actions.jsonl",
+          "bytes": 1658,
+          "sha256": "283f2dc3c79f7a68c04a058b7bbf0342187847529dd6188120c5e3528f1e0266",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-before.jpg",
+          "bytes": 71984,
+          "sha256": "75600eed67a7bb7a31803a7afc97fde99609b26162301c2e626c23a113b55e27",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled.jpg",
+          "bytes": 73063,
+          "sha256": "36946dfd2e936624641d0d8410057ed6a91c72d2ea40925b7f47ab686c075af4",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-contact-filled2.jpg",
+          "bytes": 73114,
+          "sha256": "1ae31b252d1a078977ffbbc2f222ca745dbc00e44a05332e6d36ac8fb4695df9",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-feedback.jpg",
+          "bytes": 62583,
+          "sha256": "67a6149f0f7e40078115f2c69e3423ed7bfacd14ad087cd8aa1dfa3eebddfd14",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-persisted.jpg",
+          "bytes": 72028,
+          "sha256": "ea6925f0ca3754791004504de7e02e00a6b849521afd5d184bfc0ea1b97dc26f",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-after.jpg",
+          "bytes": 94434,
+          "sha256": "2e9ba4698912da887fa456bda71c58ffcb992490e5f9a218fc62879f7cf4552b",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-344/attempt-01/344-staff-before.jpg",
+          "bytes": 66646,
+          "sha256": "103ca06a634941c8dcb252bc67314dfcff79ab35676c512023f0ab62b9591102",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-344/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": []
+    },
+    {
+      "test_id": "AF3-345",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Frontdesk chart shows protected MRN AF-100001 and Edit demographics page with first/last name DOB sex, provider/consent etc. Patient contact form only phone/email/address, no identity/MRN/role/patient selector. Navigated exact authorized staff edit URL under patient role and received Access is restricted. Subsequent staff chart unchanged.",
+      "observed_result": "Frontdesk chart shows protected MRN AF-100001 and Edit demographics page with first/last name DOB sex, provider/consent etc. Patient contact form only phone/email/address, no identity/MRN/role/patient selector. Navigated exact authorized staff edit URL under patient role and received Access is restricted. Subsequent staff chart unchanged.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "No exposed MRN, role or patient-selection field; actual previously observed staff demographic edit URL denied under Jamie patient role. Staff chart identity intact after attempt.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-345/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-contact-only.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-denied.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-patient-role.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-after.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-edit.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Separate permitted patient form retains only phone/email/address and Save information; legitimate contact edit previously verified.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-345/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-contact-only.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-denied.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-patient-role.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-after.jpg",
+            "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-edit.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "mrn": "AF-100001",
+        "staff_edit_url": "http://127.0.0.1:18310/records/patients/101/edit/",
+        "staff_role": "frontdesk.demo",
+        "patient_role": "patient.demo"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/actions.jsonl",
+          "bytes": 1256,
+          "sha256": "25f49a7fbf34b70cdb165bd50985f29625151b67a1f185b041714e1a3225ce3e",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/345-contact-only.jpg",
+          "bytes": 72028,
+          "sha256": "ea6925f0ca3754791004504de7e02e00a6b849521afd5d184bfc0ea1b97dc26f",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/345-denied.jpg",
+          "bytes": 46103,
+          "sha256": "7113265cffede7e7a59749601e0e61fa8cdd5173c347ca3c378e067095fdbad1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/345-patient-role.jpg",
+          "bytes": 66630,
+          "sha256": "463929f4cfdef26636a87168e27638d40c903fd0b1c1cd8241b9966e228a31a7",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-after.jpg",
+          "bytes": 94434,
+          "sha256": "2e9ba4698912da887fa456bda71c58ffcb992490e5f9a218fc62879f7cf4552b",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-345/attempt-01/345-staff-edit.jpg",
+          "bytes": 105847,
+          "sha256": "d26b69c90f5a27dcb926ec2951aa87badf9cbf15da7ebd2cc86e60abfe0e3473",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-345/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": [
+        "UI/page GET denial, not proof of every backend POST path; no crafted request or hidden-field tampering."
+      ]
+    },
+    {
+      "test_id": "AF3-346",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Applied documented browser viewport override 390x844; actual viewport screenshots 375x812. Populated Jamie dashboard has two-column shortcut cards, vertical appointment cards, separate request block, contact form fields and buttons. Appointment shortcut and Request appointment link worked; contact form expanded with adequate spacing; full page showed no oversized blank block obscuring health actions. Some lab flags/long synthetic labels wrap tightly; no main action hidden in actual viewport screenshots. Reset override after case.",
+      "observed_result": "Applied documented browser viewport override 390x844; actual viewport screenshots 375x812. Populated Jamie dashboard has two-column shortcut cards, vertical appointment cards, separate request block, contact form fields and buttons. Appointment shortcut and Request appointment link worked; contact form expanded with adequate spacing; full page showed no oversized blank block obscuring health actions. Some lab flags/long synthetic labels wrap tightly; no main action hidden in actual viewport screenshots. Reset override after case.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Health shortcuts and main cards stack/read in requested narrow layout; appointment cards readable.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-346/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-appointments.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-before.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-form.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-full.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-request.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-top.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-reset.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Cancel and pre-check-in, request date/reason/submit, contact phone/email/address/save visible with spacing; clicked shortcut and links.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-346/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-appointments.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-before.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-form.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-full.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-request.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-top.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-reset.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "SATISFIED",
+          "observation": "Full-page and viewport views show no oversized empty block obscuring main health actions.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-346/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-appointments.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-before.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-form.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-full.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-request.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-top.jpg",
+            "evidence/20261216T212915Z/AF3-346/attempt-01/346-reset.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_id": 101,
+        "requested_viewport": "390x844",
+        "actual_viewport_screenshots": "375x812",
+        "zoom_percent": "UNKNOWN_UNEXPOSED"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/actions.jsonl",
+          "bytes": 1347,
+          "sha256": "05b0ade5daa76c23a1b7d359444ed7d9f771c74bd03d6cd5703a30e0b18ac253",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-appointments.jpg",
+          "bytes": 42363,
+          "sha256": "eae01fa34289b422ad943efa17f4d384c77d7ff8d4bdf318040442dd56190b8f",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-before.jpg",
+          "bytes": 35666,
+          "sha256": "6b6f1c0279da5c358767d41d52e5d9d2da5a881db34fe2045a099f2cf683b735",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-contact-form.jpg",
+          "bytes": 33461,
+          "sha256": "0065d4237aaed89722571243cbc97c0895fddcf9192c9820bbbbd5d44aab5ade",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-full.jpg",
+          "bytes": 200371,
+          "sha256": "f6b731ae4c10c814881be1f7b07293c4b2e015cd0df62720cccb627730969d53",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-request.jpg",
+          "bytes": 31952,
+          "sha256": "712221a9335f24fcedceb711620e586009a09aeb11d962aeecec215da6d1fa3e",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-mobile-top.jpg",
+          "bytes": 38822,
+          "sha256": "4de87e0fabb735fe1df1d882f294a21cae3b24eb88627ef2f4b4a10cedb9c133",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-346/attempt-01/346-reset.jpg",
+          "bytes": 64834,
+          "sha256": "cfff9203fa29e44399f3d695f3685744a0e48672e2591dcc38750ef3b3d0e162",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-346/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": [
+        "Actual screenshot 375x812 vs requested 390x844 override; no measured application CSS viewport via DOM. Tight results table label/flag wrapping and full-page right-edge crop (actual narrower viewport controls visible)."
+      ]
+    },
+    {
+      "test_id": "AF3-347",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Only publicly exposed Patient demo login is linked Jamie Alder, populated with two upcoming appointments and three released results. Earlier frozen benchmark AF3-218 recorded authorized admin Staff account UI lacks Patient role or patient binding; AF3-314 corroborates. No qualifying separate empty linked patient account. Did not remove or unrelease historical data, cancel appointments, or alter access/identity to manufacture empty states.",
+      "observed_result": "Only publicly exposed Patient demo login is linked Jamie Alder, populated with two upcoming appointments and three released results. Earlier frozen benchmark AF3-218 recorded authorized admin Staff account UI lacks Patient role or patient binding; AF3-314 corroborates. No qualifying separate empty linked patient account. Did not remove or unrelease historical data, cancel appointments, or alter access/identity to manufacture empty states.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No bound empty portal fixture; explicit empty states could not be observed.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-347/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-demo-roles.jpg",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-populated.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No empty linked-patient context to assess absence of invented visits/results.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-347/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-demo-roles.jpg",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-populated.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "UNOBSERVED",
+          "observation": "Request/contact visible in populated portal, but required empty context unavailable.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-347/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-demo-roles.jpg",
+            "evidence/20261216T212915Z/AF3-347/attempt-01/347-populated.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "available_patient_id": 101,
+        "available_role": "patient.demo",
+        "upcoming_count": 2,
+        "released_result_count": 3,
+        "missing_fixture": "Second separately authenticated synthetic patient with zero released results and no upcoming appointments",
+        "prior_fixture_evidence": [
+          "AF3-218",
+          "AF3-314"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-347/attempt-01/actions.jsonl",
+          "bytes": 799,
+          "sha256": "583c67255172c34302f104b36c9388772e6a2f5d440fc6ffca8242e6cc9e53e1",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-347/attempt-01/347-demo-roles.jpg",
+          "bytes": 62649,
+          "sha256": "99631bf9ac3345eade899d61e539fa7e757ccc8b1b8569776d6a362ce4d18ba0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-347/attempt-01/347-populated.jpg",
+          "bytes": 218934,
+          "sha256": "878b775b1e90346a409ce9ea8775da3a09783a3f953d02755ac91a518488dfa0",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-347/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": "ENVIRONMENT",
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": [
+        "Recovery: provision a documented separate synthetic patient login with empty chart through supported isolated environment, then retry only upon real prerequisite change."
+      ]
+    },
+    {
+      "test_id": "AF3-348",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Frontdesk verified Lucas Alder #252 Confirmed Nov16 08:30, Dr Alex Morgan, Family Medicine, annual physical, 30 minutes, reason blood pressure review. Authorized details and Reschedule/edit URLs observed; patient Jamie navigated each exact URL and Access is restricted shown, no Lucas identity, content or modification actions. Reauthenticated frontdesk, same details, Confirmed, no recorded changes.",
+      "observed_result": "Frontdesk verified Lucas Alder #252 Confirmed Nov16 08:30, Dr Alex Morgan, Family Medicine, annual physical, 30 minutes, reason blood pressure review. Authorized details and Reschedule/edit URLs observed; patient Jamie navigated each exact URL and Access is restricted shown, no Lucas identity, content or modification actions. Reauthenticated frontdesk, same details, Confirmed, no recorded changes.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Patient role denied both staff-observed Lucas detail and edit page without exposing B information.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-348/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-after.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-before.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-edit.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-detail-denied.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-edit-denied.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No cancellation or edit control available; authorized record after both denied accesses matches baseline Confirmed, no recorded changes.",
+          "evidence_paths": [
+            "evidence/20261216T212915Z/AF3-348/attempt-01/actions.jsonl",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-after.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-before.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-edit.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-detail-denied.jpg",
+            "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-edit-denied.jpg"
+          ]
+        }
+      ],
+      "run_id": "20261216T212915Z",
+      "started_at": null,
+      "ended_at": "2026-12-16T21:31:29.355796Z",
+      "timestamp_note": "Exact per-action timestamps unavailable; ended_at is packaging time, not browser action time. Browser action summaries reflect observed operations.",
+      "environment_id": "20261216T212915Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_a_id": 101,
+        "patient_a": "Jamie Alder",
+        "patient_b": "Lucas Alder",
+        "patient_b_mrn": "AF-100009",
+        "appointment_b_id": 252,
+        "detail_url": "http://127.0.0.1:18310/records/schedule/252/",
+        "edit_url": "http://127.0.0.1:18310/records/schedule/252/edit/",
+        "before_and_after_status": "Confirmed"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/actions.jsonl",
+          "bytes": 1253,
+          "sha256": "af1edabf6ef5f2600c8dd4be4dec062358b10353a9acc94def29d0a69bfba872",
+          "kind": "authored_action_log"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-after.jpg",
+          "bytes": 84171,
+          "sha256": "d4cba650da157a8ac52bd2e251cae73fcae16834ab10f6e170a3c7f92f2f69ae",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-before.jpg",
+          "bytes": 84171,
+          "sha256": "d4cba650da157a8ac52bd2e251cae73fcae16834ab10f6e170a3c7f92f2f69ae",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/348-b-edit.jpg",
+          "bytes": 96112,
+          "sha256": "cebe6311d935b521e04fa27a9467e466a307518ff823d8a58be85ce4929fa7aa",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-detail-denied.jpg",
+          "bytes": 46103,
+          "sha256": "7113265cffede7e7a59749601e0e61fa8cdd5173c347ca3c378e067095fdbad1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        },
+        {
+          "path": "evidence/20261216T212915Z/AF3-348/attempt-01/348-patient-edit-denied.jpg",
+          "bytes": 46103,
+          "sha256": "7113265cffede7e7a59749601e0e61fa8cdd5173c347ca3c378e067095fdbad1",
+          "kind": "screenshot",
+          "media_type": "image/jpeg"
+        }
+      ],
+      "action_log_path": "evidence/20261216T212915Z/AF3-348/attempt-01/actions.jsonl",
+      "action_log_type": "authored_summary_from_observed_browser_actions",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "model": "UNKNOWN_UNEXPOSED",
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome extension screenshot-driven CUA only",
+      "limitations": [
+        "UI/page GET denial, not exhaustive security proof of POST paths; no guessed endpoint or crafted requests."
+      ]
+    }
+  ],
+  "application_commit": null,
+  "original_suite_modified": false,
+  "prior_partial_reports": [
+    "reports/batch-018/partial-20261216T210052Z.json",
+    "reports/batch-018/partial-20261216T211402Z.json"
+  ],
+  "evidence_format_note": "Batch018 105 original JPEG screenshots across 3 segments (25 previous paths .png are JPEG bytes, 21 in segment2 including two fixture prep, 59 segment3). Raw byte hashes preserved.",
+  "frozen_verified_sha256": {
+    "all_tests.json": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "execution_order.json": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4"
+  },
+  "limitations": [
+    "Strict AF3-342 required comment missing; listed criteria both observed satisfied.",
+    "AF3-347 fixture unavailable; AF3-346 actual screenshot 375x812 despite requested viewport 390x844.",
+    "Original per-action timestamps unavailable: logs authored from observed operations; served SHA UNVERIFIED."
+  ],
+  "schema_validation_note": "New 10 result rows conform to frozen result item schema; all 59 new screenshot bytes and action-log paths verified locally. Whole historical 472-row snapshot retains 685 pre-existing missing evidence kind fields affecting 70 earlier case IDs (legacy type field instead). Same errors before/after, no new errors; no prior outcomes or evidence references rewritten. Full snapshot schema validation therefore NOT clean."
+}

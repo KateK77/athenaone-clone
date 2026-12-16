@@ -3030,5 +3030,91 @@
       ],
       "note": "Staff read-only setup, no patient boundary test yet. Recheck state before measured attempt."
     }
+  },
+  "batch_018_final_segment": {
+    "run_id": "20261216T212915Z",
+    "AF3-339": {
+      "patient_id": 101,
+      "mrn": "AF-100001",
+      "appointment_id": 151,
+      "encounter_id": 101,
+      "encounter_url": "http://127.0.0.1:18310/encounters/101/",
+      "signed": "2026-11-09 09:25",
+      "summary": "Diabetes follow-up"
+    },
+    "AF3-340": {
+      "patient_id": 101,
+      "released_result_id": 208,
+      "unreleased_result_id": 206,
+      "released_url": "http://127.0.0.1:18310/records/results/208/",
+      "unreleased_url": "http://127.0.0.1:18310/records/results/206/",
+      "released": "Urinalysis 6.0 pH",
+      "unreleased": "Lipid Panel 112 mg/dL"
+    },
+    "AF3-341": {
+      "patient_id": 101,
+      "active_medications": [
+        "Metformin 500 mg",
+        "Lisinopril 10 mg"
+      ]
+    },
+    "AF3-342": {
+      "patient_id": 101,
+      "initial_med_id": 151,
+      "initial_existing_task": "Renewal requested: Metformin; Open; due 2026-11-25",
+      "target_med_id": 152,
+      "target_med_url": "http://127.0.0.1:18310/records/medications/152/",
+      "new_task": "Jamie Alder; Renewal requested: Lisinopril; Open; due 2026-12-16",
+      "queue_url": "http://127.0.0.1:18310/records/tasks/?q=Renewal+requested&status=&sort="
+    },
+    "AF3-343": {
+      "patient_id": 101,
+      "medication_id": 152,
+      "staff_pending_request": "Lisinopril, Open, due 2026-12-16"
+    },
+    "AF3-344": {
+      "patient_id": 101,
+      "mrn": "AF-100001",
+      "phone_before": "202-555-0100",
+      "phone_after": "202-555-0144",
+      "address_before": "100 Example Lane, Demo City, IL 60000",
+      "address_after": "344 Example Lane, Demo City, IL 60000",
+      "email_unchanged": "patient1@example.invalid",
+      "chart_url": "http://127.0.0.1:18310/patients/101/"
+    },
+    "AF3-345": {
+      "patient_id": 101,
+      "mrn": "AF-100001",
+      "staff_edit_url": "http://127.0.0.1:18310/records/patients/101/edit/",
+      "staff_role": "frontdesk.demo",
+      "patient_role": "patient.demo"
+    },
+    "AF3-346": {
+      "patient_id": 101,
+      "requested_viewport": "390x844",
+      "actual_viewport_screenshots": "375x812",
+      "zoom_percent": "UNKNOWN_UNEXPOSED"
+    },
+    "AF3-347": {
+      "available_patient_id": 101,
+      "available_role": "patient.demo",
+      "upcoming_count": 2,
+      "released_result_count": 3,
+      "missing_fixture": "Second separately authenticated synthetic patient with zero released results and no upcoming appointments",
+      "prior_fixture_evidence": [
+        "AF3-218",
+        "AF3-314"
+      ]
+    },
+    "AF3-348": {
+      "patient_a_id": 101,
+      "patient_a": "Jamie Alder",
+      "patient_b": "Lucas Alder",
+      "patient_b_mrn": "AF-100009",
+      "appointment_b_id": 252,
+      "detail_url": "http://127.0.0.1:18310/records/schedule/252/",
+      "edit_url": "http://127.0.0.1:18310/records/schedule/252/edit/",
+      "before_and_after_status": "Confirmed"
+    }
   }
 }

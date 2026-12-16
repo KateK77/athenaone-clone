@@ -300,6 +300,31 @@
       "commit_verification": "UNVERIFIED",
       "paid_api_calls": 0,
       "artifact_format_correction": "Previous 25 raw screenshots at AF3-329–335 paths labeled .png actually contain original JFIF JPEG bytes; verified local signatures. Preserve existing files/paths/hashes without re-encoding, new files use .jpg."
+    },
+    {
+      "run_id": "20261216T212915Z",
+      "batch": "batch-018",
+      "recorded_at": "2026-12-16T21:31:29.355796Z",
+      "browser": "Connected Chrome extension screenshot-driven CUA",
+      "scope": "AF3-339–348",
+      "actual_roles": [
+        "physician.demo",
+        "patient.demo",
+        "frontdesk.demo"
+      ],
+      "viewports": "Desktop screenshots 1265x578 or 1280x585 with full-page dimensions varying. AF3-346 requested 390x844 via viewport capability; actual viewport captures 375x812, override reset. Browser zoom unexposed.",
+      "limitations": [
+        "No exact per-action timestamps exposed; authored action summaries, not native logs.",
+        "AF3-342 mandatory comment step absent: both listed criteria satisfied, strict required-action FAIL.",
+        "AF3-347 missing second linked empty patient; prior admin UI limitation in AF3-218.",
+        "Application served SHA not verified.",
+        "GET UI permission checks not exhaustive server-side POST authorization tests."
+      ],
+      "source_changes": false,
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "paid_api_calls": 0,
+      "schema_validation_note": "New 10 result rows conform to frozen result item schema; all 59 new screenshot bytes and action-log paths verified locally. Whole historical 472-row snapshot retains 685 pre-existing missing evidence kind fields affecting 70 earlier case IDs (legacy type field instead). Same errors before/after, no new errors; no prior outcomes or evidence references rewritten. Full snapshot schema validation therefore NOT clean."
     }
   ]
 }

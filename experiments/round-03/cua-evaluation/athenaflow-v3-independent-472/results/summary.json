@@ -1,7 +1,7 @@
 {
   "suite_id": "AthenaFlow-V3-Independent-CUA-472",
   "batch": "batch-018",
-  "partial": true,
+  "partial": false,
   "ids": [
     "AF3-329",
     "AF3-330",
@@ -12,20 +12,30 @@
     "AF3-335",
     "AF3-336",
     "AF3-337",
-    "AF3-338"
+    "AF3-338",
+    "AF3-339",
+    "AF3-340",
+    "AF3-341",
+    "AF3-342",
+    "AF3-343",
+    "AF3-344",
+    "AF3-345",
+    "AF3-346",
+    "AF3-347",
+    "AF3-348"
   ],
   "counts": {
-    "PASS": 213,
-    "BLOCKED": 86,
-    "FAIL": 41,
-    "NOT_RUN": 132
+    "PASS": 220,
+    "BLOCKED": 87,
+    "FAIL": 43,
+    "NOT_RUN": 122
   },
   "batch_counts": {
-    "BLOCKED": 6,
-    "PASS": 2,
-    "FAIL": 2
+    "BLOCKED": 7,
+    "PASS": 9,
+    "FAIL": 4
   },
-  "next_test_id": "AF3-339",
+  "next_test_id": "AF3-349",
   "stats": {
     "module": {
       "Authentication and role boundaries": {
@@ -112,10 +122,10 @@
         "BLOCKED": 16
       },
       "Patient portal workflows": {
-        "PASS": 2,
-        "FAIL": 2,
-        "BLOCKED": 2,
-        "NOT_RUN": 12
+        "PASS": 9,
+        "FAIL": 4,
+        "BLOCKED": 3,
+        "NOT_RUN": 2
       },
       "Messaging unread state and privacy": {
         "PASS": 1,
@@ -146,20 +156,20 @@
     },
     "difficulty": {
       "Easy": {
-        "PASS": 22,
-        "NOT_RUN": 4
+        "PASS": 24,
+        "NOT_RUN": 2
       },
       "Medium": {
-        "PASS": 151,
-        "BLOCKED": 44,
-        "FAIL": 35,
-        "NOT_RUN": 66
+        "PASS": 154,
+        "BLOCKED": 45,
+        "FAIL": 37,
+        "NOT_RUN": 60
       },
       "Hard": {
-        "PASS": 40,
+        "PASS": 42,
         "BLOCKED": 42,
         "FAIL": 6,
-        "NOT_RUN": 39
+        "NOT_RUN": 37
       },
       "Expert": {
         "NOT_RUN": 23
@@ -169,6 +179,11 @@
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
   "suite_complete": false,
-  "evidence_original_jpeg_count": 46,
-  "evidence_format_note": "25 prior .png paths actual JPEG; 21 new original JPEG screenshots (2 fixture-preparation only). Raw byte hashes preserved."
+  "evidence_original_jpeg_count": 105,
+  "evidence_format_note": "Batch018 105 original JPEG screenshots across 3 segments (25 previous paths .png are JPEG bytes, 21 in segment2 including two fixture prep, 59 segment3). Raw byte hashes preserved.",
+  "evaluated_pass_rate": 0.8365019011406845,
+  "execution_coverage": 0.5572033898305084,
+  "suite_success_fraction": 0.4661016949152542,
+  "recorded_fraction": 0.7415254237288136,
+  "schema_validation_note": "New 10 result rows conform to frozen result item schema; all 59 new screenshot bytes and action-log paths verified locally. Whole historical 472-row snapshot retains 685 pre-existing missing evidence kind fields affecting 70 earlier case IDs (legacy type field instead). Same errors before/after, no new errors; no prior outcomes or evidence references rewritten. Full snapshot schema validation therefore NOT clean."
 }
