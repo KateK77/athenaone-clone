@@ -9,20 +9,23 @@
     "AF3-332",
     "AF3-333",
     "AF3-334",
-    "AF3-335"
+    "AF3-335",
+    "AF3-336",
+    "AF3-337",
+    "AF3-338"
   ],
   "counts": {
     "PASS": 213,
-    "FAIL": 40,
-    "BLOCKED": 84,
-    "NOT_RUN": 135
+    "BLOCKED": 86,
+    "FAIL": 41,
+    "NOT_RUN": 132
   },
   "batch_counts": {
+    "BLOCKED": 6,
     "PASS": 2,
-    "FAIL": 1,
-    "BLOCKED": 4
+    "FAIL": 2
   },
-  "next_test_id": "AF3-336",
+  "next_test_id": "AF3-339",
   "stats": {
     "module": {
       "Authentication and role boundaries": {
@@ -110,8 +113,9 @@
       },
       "Patient portal workflows": {
         "PASS": 2,
-        "FAIL": 1,
-        "NOT_RUN": 15
+        "FAIL": 2,
+        "BLOCKED": 2,
+        "NOT_RUN": 12
       },
       "Messaging unread state and privacy": {
         "PASS": 1,
@@ -147,23 +151,24 @@
       },
       "Medium": {
         "PASS": 151,
-        "BLOCKED": 43,
-        "FAIL": 34,
-        "NOT_RUN": 68
+        "BLOCKED": 44,
+        "FAIL": 35,
+        "NOT_RUN": 66
       },
       "Hard": {
         "PASS": 40,
-        "BLOCKED": 41,
+        "BLOCKED": 42,
         "FAIL": 6,
-        "NOT_RUN": 40
+        "NOT_RUN": 39
       },
       "Expert": {
         "NOT_RUN": 23
       }
     }
   },
-  "evidence_original_png_count": 25,
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
-  "suite_complete": false
+  "suite_complete": false,
+  "evidence_original_jpeg_count": 46,
+  "evidence_format_note": "25 prior .png paths actual JPEG; 21 new original JPEG screenshots (2 fixture-preparation only). Raw byte hashes preserved."
 }

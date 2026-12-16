@@ -286,6 +286,20 @@
       "application_timezone": "America/Chicago",
       "model": "UNKNOWN_UNEXPOSED",
       "notes": "Recovered live test browser in new conversation. No app code changes, no new financial writes, no redo of 330 previously uploaded cases."
+    },
+    {
+      "run_id": "20261216T211402Z",
+      "batch": "batch-018",
+      "recorded_at": "2026-12-16T21:15:27.618229Z",
+      "browser": "Connected Chrome extension, screenshot-driven CUA",
+      "viewports": "Actual 1265x578 or 1279x585; full page heights vary; requested 1440x900 not set. Exact original image bytes retained.",
+      "scope": "AF3-336–338; prep only 348",
+      "native_confirmation": "AF336 automatic cancel acceptance timed out; new tab recovery target unchanged; no repeat write.",
+      "source_changes": false,
+      "served_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "paid_api_calls": 0,
+      "artifact_format_correction": "Previous 25 raw screenshots at AF3-329–335 paths labeled .png actually contain original JFIF JPEG bytes; verified local signatures. Preserve existing files/paths/hashes without re-encoding, new files use .jpg."
     }
   ]
 }

@@ -563,5 +563,30 @@
     "verification": "Remote branch head and all 43 recursive Git tree blob SHAs and sizes matched locally hashed evidence and result files.",
     "completed": 337,
     "next_test_id": "AF3-336"
+  },
+  {
+    "batch": "batch-018",
+    "partial": true,
+    "run_id": "20261216T211402Z",
+    "segment": "AF3-336–338",
+    "status": "UPLOAD_PENDING",
+    "test_ids": [
+      "AF3-336",
+      "AF3-337",
+      "AF3-338"
+    ],
+    "batch_counts": {
+      "BLOCKED": 6,
+      "PASS": 2,
+      "FAIL": 2
+    },
+    "cumulative_counts": {
+      "PASS": 213,
+      "BLOCKED": 86,
+      "FAIL": 41,
+      "NOT_RUN": 132
+    },
+    "next_test_id": "AF3-339",
+    "recorded_at": "2026-12-16T21:15:27.618229Z"
   }
 ]
