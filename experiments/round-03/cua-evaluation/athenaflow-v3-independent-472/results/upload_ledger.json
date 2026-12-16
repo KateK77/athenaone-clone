@@ -662,7 +662,7 @@
   {
     "batch": "batch-019",
     "partial": false,
-    "status": "UPLOAD_PENDING",
+    "status": "UPLOADED_VERIFIED",
     "run_id": "20261216T213600Z",
     "test_ids": [
       "AF3-349",
@@ -697,6 +697,13 @@
       "NOT_RUN": 102
     },
     "next_test_id": "AF3-370",
-    "recorded_at": "2026-12-16T21:51:31.272057Z"
+    "recorded_at": "2026-12-16T21:51:31.272057Z",
+    "commit_sha": "1044682f37122f268bf607b363b973d79191905b",
+    "tree_sha": "50c38ce9f3ff6f2fee93b5614e374777cb5e28b6",
+    "verified_at": "2026-12-16T21:53:25.159920+00:00",
+    "verified_files": 74,
+    "original_screenshots": 43,
+    "completed": 370,
+    "verification": "Remote branch head plus all74 Git blob SHAs and sizes matched local manifest."
   }
 ]
