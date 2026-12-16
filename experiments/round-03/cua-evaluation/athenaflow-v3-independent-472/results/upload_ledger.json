@@ -609,7 +609,7 @@
     "partial": false,
     "run_id": "20261216T212915Z",
     "segment": "AF3-339–348, completes AF3-329–348",
-    "status": "UPLOAD_PENDING",
+    "status": "UPLOADED_VERIFIED",
     "test_ids": [
       "AF3-329",
       "AF3-330",
@@ -649,6 +649,14 @@
       "NOT_RUN": 122
     },
     "next_test_id": "AF3-349",
-    "recorded_at": "2026-12-16T21:31:29.355796Z"
+    "recorded_at": "2026-12-16T21:31:29.355796Z",
+    "commit_sha": "8b32851216e517938f94d564940d793f1a591ec2",
+    "tree_sha": "65f5980ca4f76246531884e7d6fcec63ce466209",
+    "verified_at": "2026-12-16T21:34:47.710556Z",
+    "verified_files": 80,
+    "original_screenshots": 59,
+    "batch_original_screenshots": 105,
+    "verification": "Remote branch head and all 80 recursive Git tree SHAs and sizes matched local hashes. Prior two partial segments previously individually verified.",
+    "completed": 350
   }
 ]
