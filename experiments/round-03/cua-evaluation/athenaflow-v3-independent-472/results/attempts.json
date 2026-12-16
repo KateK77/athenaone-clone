@@ -37195,5 +37195,1481 @@
     "limitations": [
       "UI/page GET denial, not exhaustive security proof of POST paths; no guessed endpoint or crafted requests."
     ]
+  },
+  {
+    "test_id": "AF3-349",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Patient Jamie denied access to staff-observed Lucas medication163; no renewal action exposed; staff recheck unchanged Active and no activity history.",
+    "observed_result": "Patient Jamie denied access to staff-observed Lucas medication163; no renewal action exposed; staff recheck unchanged Active and no activity history.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Lucas medication data withheld by Access is restricted.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-349/attempt-01/before.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/deny.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/after.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No renewal action available on denied page; staff record unchanged. GET/UI scope only, no crafted POST.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-349/attempt-01/before.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/deny.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/after.jpg",
+          "evidence/20261216T213600Z/AF3-349/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_A": 101,
+      "patient_B": "Lucas Alder AF-100009",
+      "medication": 163
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/before.jpg",
+        "kind": "screenshot",
+        "sha256": "ec5f90255238241ffe3437589e323eaea136116eb900018c6d42e6c488b4d37a",
+        "bytes": 61347
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+        "kind": "screenshot",
+        "sha256": "463929f4cfdef26636a87168e27638d40c903fd0b1c1cd8241b9966e228a31a7",
+        "bytes": 66630
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/deny.jpg",
+        "kind": "screenshot",
+        "sha256": "cef63907e8c71fa75a9d54b1f6430360505d8425a9194c629c452ad1f027ee59",
+        "bytes": 44226
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/after.jpg",
+        "kind": "screenshot",
+        "sha256": "ec5f90255238241ffe3437589e323eaea136116eb900018c6d42e6c488b4d37a",
+        "bytes": 61347
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c2355f36422990513d71c2763f919144456e9211eeb82450aa9419325fb6dc54",
+        "bytes": 499
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-349/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace.",
+      "Access tests verify rendered GET/UI paths only; no crafted POST."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-350",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "Required bound patient claim balance200, confirmed responsibility50/payer150 unavailable. Fresh Jamie portal only paid claim81 balance0. Prior AF3-314/331 documented missing linked positive-balance patient fixture and admin UI lacking patient binding. No qualifying fixture created.",
+    "observed_result": "Required bound patient claim balance200, confirmed responsibility50/payer150 unavailable. Fresh Jamie portal only paid claim81 balance0. Prior AF3-314/331 documented missing linked positive-balance patient fixture and admin UI lacking patient binding. No qualifying fixture created.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required payable50 fixture unavailable.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+          "evidence/20261216T213600Z/AF3-350/attempt-01/bills.jpg",
+          "evidence/20261216T213600Z/AF3-350/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Required balance200/responsibility50 comparison unobserved.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+          "evidence/20261216T213600Z/AF3-350/attempt-01/bills.jpg",
+          "evidence/20261216T213600Z/AF3-350/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "claim": 81,
+      "balance": 0,
+      "prior_fixture_checks": [
+        "AF3-314",
+        "AF3-331"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-349/attempt-01/patient.jpg",
+        "kind": "screenshot",
+        "sha256": "463929f4cfdef26636a87168e27638d40c903fd0b1c1cd8241b9966e228a31a7",
+        "bytes": 66630
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-350/attempt-01/bills.jpg",
+        "kind": "screenshot",
+        "sha256": "e911f31cfd85362c1e6e89a2c6fbe509e264122433abf52ee753bff543965637",
+        "bytes": 67197
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-350/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "68120942639cdddf538460a66876302f8d474e2b79c622507dba570a2a845d3b",
+        "bytes": 632
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-350/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-352",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Blank body submit showed native Please fill out this field while retaining unique subject. Filled body and sent once; thread65 contains both; list gained exactly one unique complete thread.",
+    "observed_result": "Blank body submit showed native Please fill out this field while retaining unique subject. Filled body and sent once; thread65 contains both; list gained exactly one unique complete thread.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Subject AF3_20261216_B19_AF3-352 validation survived blank body validation.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-352/attempt-01/messages.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/compose.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/validation.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/sent.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/list-after.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Complete thread65 created with first body; list shows one corresponding row and no orphan.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-352/attempt-01/messages.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/compose.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/validation.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/sent.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/list-after.jpg",
+          "evidence/20261216T213600Z/AF3-352/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "patient": 101
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/messages.jpg",
+        "kind": "screenshot",
+        "sha256": "4496d4e5e46c51a30b64068d1f4ae57d4f86924891b72ff3297ae6c390125b86",
+        "bytes": 66596
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/compose.jpg",
+        "kind": "screenshot",
+        "sha256": "38fc56b798013c273d504318f737f4d835f540cc7510ee72320ebab36699a173",
+        "bytes": 47310
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/validation.jpg",
+        "kind": "screenshot",
+        "sha256": "d3ee2f7bdaf4744116ae12a40fa773f82517a2988a7f73c1016d1d76f21d43ad",
+        "bytes": 53534
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/sent.jpg",
+        "kind": "screenshot",
+        "sha256": "a09e490af9e3299df8545b0edbf3c74a3bc08ee2d28682630c77680703586f10",
+        "bytes": 56572
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/list-after.jpg",
+        "kind": "screenshot",
+        "sha256": "5ab387ab044be2e4d6368e5a3222a8e5a520fa47347935f08129a7015af0d728",
+        "bytes": 68097
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-352/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "a81ec1af5c0fa847e813d23cf26e61ab3c274fcd32640702c0e7cc7757522966",
+        "bytes": 494
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-352/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-353",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Verified existing thread65 as physician, sent synthetic AF3-353 reply and reopened as patient. Original subject and patient scope preserved; same thread contains both messages.",
+    "observed_result": "Verified existing thread65 as physician, sent synthetic AF3-353 reply and reopened as patient. Original subject and patient scope preserved; same thread contains both messages.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Physician reply appears in thread65 for Jamie.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-353/attempt-01/stafflist.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/staffthread.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/replyform.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/replied.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/incoming.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/patientreplylist.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/conversation.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Patient list contains one original thread; no separate reply thread.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-353/attempt-01/stafflist.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/staffthread.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/replyform.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/replied.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/incoming.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/patientreplylist.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/conversation.jpg",
+          "evidence/20261216T213600Z/AF3-353/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "patient": 101
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/stafflist.jpg",
+        "kind": "screenshot",
+        "sha256": "a7c3a94b5fc0e78873fcc72767972c6e9788cea01ee0eca43b1fbc88403af7fc",
+        "bytes": 72149
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/staffthread.jpg",
+        "kind": "screenshot",
+        "sha256": "25b63b459f6860a437b649fb69bbac3736c2cc0a8e3223b213c4ddb88910a771",
+        "bytes": 57188
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/replyform.jpg",
+        "kind": "screenshot",
+        "sha256": "6627e97809eeb51049fa26dfeb651a837a18f4ffa741b3be127df7c7cc8fce80",
+        "bytes": 55678
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/replied.jpg",
+        "kind": "screenshot",
+        "sha256": "91f90953239cc8b33eaacda2c3be761971af7b6beffb38abc22f88ea2cae3536",
+        "bytes": 61486
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/incoming.jpg",
+        "kind": "screenshot",
+        "sha256": "6a9f88d794bbfb81e3cd8a72af65c4fa29559ac53a4a57326d37ed9d64eb352b",
+        "bytes": 66692
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/patientreplylist.jpg",
+        "kind": "screenshot",
+        "sha256": "4bded51521d9ce7aafd748b75552af77cccee77d21d20c2232894a7f9dbf4dfc",
+        "bytes": 68986
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/conversation.jpg",
+        "kind": "screenshot",
+        "sha256": "11bb57bc8b874f874a4d6e91cebde58f50ec427f3c07c13121f23e6c44aa320c",
+        "bytes": 74473
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "83e259d4b45b8adfbb94e0671b8b9b63d9a491e14b7e1554d52a4a28028bcae4",
+        "bytes": 481
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-353/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-354",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Opened conversation65 with patient and physician messages. Both have readable author, timestamp and Read receipt.",
+    "observed_result": "Opened conversation65 with patient and physician messages. Both have readable author, timestamp and Read receipt.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Jamie Dec16 15:40 and Alex Dec16 15:41 distinguish messages; Read labels visible.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-353/attempt-01/conversation.jpg",
+          "evidence/20261216T213600Z/AF3-354/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-353/attempt-01/conversation.jpg",
+        "kind": "screenshot",
+        "sha256": "11bb57bc8b874f874a4d6e91cebde58f50ec427f3c07c13121f23e6c44aa320c",
+        "bytes": 74473
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-354/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "c88ac02d3fd99ff5f37051ba7c4df9060587f899e1abacae1bb021cc46ea8130",
+        "bytes": 402
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-354/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-355",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_SESSION_ISOLATION_UNAVAILABLE",
+    "reason": "Incoming badge observation requires staff active while patient separately authenticated. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "observed_result": "Incoming badge observation requires staff active while patient separately authenticated. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Incoming badge observation requires staff active while patient separately authenticated.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-355/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Incoming badge observation requires staff active while patient separately authenticated.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-355/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-355/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "20a3e4a53a36c3cab554ccf99d3269683ea29ef95c10f1734f0abdea164fc116",
+        "bytes": 697
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-355/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-356",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Doctor list contains regular read subject65 and highlighted bold Unread threads63/64.",
+    "observed_result": "Doctor list contains regular read subject65 and highlighted bold Unread threads63/64.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Unread rows explicitly labeled Unread and bold subject.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+          "evidence/20261216T213600Z/AF3-356/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Read thread65 regular text and no Unread label.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+          "evidence/20261216T213600Z/AF3-356/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "read_thread": 65,
+      "unread_threads": [
+        63,
+        64
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+        "kind": "screenshot",
+        "sha256": "b42ebf642c25b0684c23220b4eceb36be972a644f24a6336a622de0eba7fd671",
+        "bytes": 71661
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-356/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "53838f3469a74bc8d97f2d4b857faa4a732a62490f5bcd2e6e4cbe2225d267f5",
+        "bytes": 407
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-356/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-357",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Doctor opened known unread thread63; one incoming message rendered Read; navigation count7 to6; returned list no Unread label on63.",
+    "observed_result": "Doctor opened known unread thread63; one incoming message rendered Read; navigation count7 to6; returned list no Unread label on63.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Rendered incoming message becomes Read.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/357-open.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/357-after.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Count7 to6 and thread63 marker clears.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/357-open.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/357-after.jpg",
+          "evidence/20261216T213600Z/AF3-357/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 63,
+      "before_count": 7,
+      "after_count": 6
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-356/attempt-01/356.jpg",
+        "kind": "screenshot",
+        "sha256": "b42ebf642c25b0684c23220b4eceb36be972a644f24a6336a622de0eba7fd671",
+        "bytes": 71661
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-357/attempt-01/357-open.jpg",
+        "kind": "screenshot",
+        "sha256": "851c33627f47b945a6ea9c95d8e655cb623c0ea510c10246a3616d66ff763cc9",
+        "bytes": 69367
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-357/attempt-01/357-after.jpg",
+        "kind": "screenshot",
+        "sha256": "7c878f4d052e7edc78a3161a9c1060bb1878facadf5a77b81bd8dd653db4e1ad",
+        "bytes": 70432
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-357/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "ae77a1c4fa578dc0170567a07baf9a6603a08117e6964ee0559a6627a3d396b5",
+        "bytes": 457
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-357/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-358",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_SESSION_ISOLATION_UNAVAILABLE",
+    "reason": "Both staff must begin unread in separate sessions; simultaneous independent sessions unavailable. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "observed_result": "Both staff must begin unread in separate sessions; simultaneous independent sessions unavailable. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Both staff must begin unread in separate sessions; simultaneous independent sessions unavailable.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-358/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Both staff must begin unread in separate sessions; simultaneous independent sessions unavailable.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-358/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "Both staff must begin unread in separate sessions; simultaneous independent sessions unavailable.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-358/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-358/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d79fd74d05d7153391b3a98714b819342169257cb84b52ec547fc9f7fd56e643",
+        "bytes": 706
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-358/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-359",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Doctor count6 baseline, sent AF3-359 reply in already-read thread65; count remains6 while own outgoing message shows recipient Unread.",
+    "observed_result": "Doctor count6 baseline, sent AF3-359 reply in already-read thread65; count remains6 while own outgoing message shows recipient Unread.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Own outgoing message does not increase sender count, 6 before/after.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-357/attempt-01/357-after.jpg",
+          "evidence/20261216T213600Z/AF3-359/attempt-01/359-before.jpg",
+          "evidence/20261216T213600Z/AF3-359/attempt-01/359-after.jpg",
+          "evidence/20261216T213600Z/AF3-359/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "sender": "physician.demo",
+      "before_count": 6,
+      "after_count": 6
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-357/attempt-01/357-after.jpg",
+        "kind": "screenshot",
+        "sha256": "7c878f4d052e7edc78a3161a9c1060bb1878facadf5a77b81bd8dd653db4e1ad",
+        "bytes": 70432
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-359/attempt-01/359-before.jpg",
+        "kind": "screenshot",
+        "sha256": "4a4e2cd8557639048b965472914bd854f5afe51010137aeabae8cd0cb7aa307e",
+        "bytes": 46497
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-359/attempt-01/359-after.jpg",
+        "kind": "screenshot",
+        "sha256": "7009690d3a44806337d020de813e0fbf3e951514596b1074a87d9523eff721eb",
+        "bytes": 88982
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-359/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "737a8b8b5f547458e4217406b5eec8175d5759dec93f7fbc4d5f790bc3ac9762",
+        "bytes": 488
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-359/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-360",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_SESSION_ISOLATION_UNAVAILABLE",
+    "reason": "Requires observing active staff page when patient sends reply; available single session cannot maintain both roles. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "observed_result": "Requires observing active staff page when patient sends reply; available single session cannot maintain both roles. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Requires observing active staff page when patient sends reply; available single session cannot maintain both roles.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-360/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Requires observing active staff page when patient sends reply; available single session cannot maintain both roles.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-360/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-360/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d57cf14fce5874bda58081df3862dc7bc8431a8975722e441e71ecd7272a2c28",
+        "bytes": 724
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-360/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-361",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "TOOL_SESSION_ISOLATION_UNAVAILABLE",
+    "reason": "Requires active non-message staff page without reload during patient send; no second independent session exposed. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "observed_result": "Requires active non-message staff page without reload during patient send; no second independent session exposed. Browser inventory returns one connected Chrome extension only; capabilities viewport/management, no independent profile/session API. Did not substitute relogin for active refresh or isolated-reader assertion.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Requires active non-message staff page without reload during patient send; no second independent session exposed.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-361/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Requires active non-message staff page without reload during patient send; no second independent session exposed.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-361/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-361/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "bacb980895dec5f9c468694abd5c007007d21c62872bfe1249334cd4c02fabb1",
+        "bytes": 722
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-361/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-362",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Patient Jamie baseline2 unread. Physician sent AF3-362 reply only to Avery thread64. Fresh Jamie session still2 and all5 listed threads belong to Jamie; no Avery metadata. Sequential role switching used; no claim of active polling.",
+    "observed_result": "Patient Jamie baseline2 unread. Physician sent AF3-362 reply only to Avery thread64. Fresh Jamie session still2 and all5 listed threads belong to Jamie; no Avery metadata. Sequential role switching used; no claim of active polling.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Jamie count2 before/after B-only reply.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-before.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-before.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-after.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-list.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Full one-page list contains only Jamie, no Avery thread.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-before.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-before.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-after.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/362-list.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "A": 101,
+      "B": "Avery AF3 20261128 AF3-039",
+      "B_thread": 64,
+      "baseline": 2,
+      "after": 2
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/362-before.jpg",
+        "kind": "screenshot",
+        "sha256": "7c878f4d052e7edc78a3161a9c1060bb1878facadf5a77b81bd8dd653db4e1ad",
+        "bytes": 70432
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-before.jpg",
+        "kind": "screenshot",
+        "sha256": "6a9f88d794bbfb81e3cd8a72af65c4fa29559ac53a4a57326d37ed9d64eb352b",
+        "bytes": 66692
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+        "kind": "screenshot",
+        "sha256": "1bf40aa159ea7f16f478eb1408704581af5590836a1439bfbaecb7c532f10c02",
+        "bytes": 76467
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+        "kind": "screenshot",
+        "sha256": "9d50c266cc1fc5904b7969dad750a8df78ac353b479deb0aba273e3e5d2d3f6e",
+        "bytes": 89877
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/362-A-after.jpg",
+        "kind": "screenshot",
+        "sha256": "6a9f88d794bbfb81e3cd8a72af65c4fa29559ac53a4a57326d37ed9d64eb352b",
+        "bytes": 66692
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/362-list.jpg",
+        "kind": "screenshot",
+        "sha256": "c68220736b0a75a31b4f893cf283841deeb979b778c623a59c0ce5ac5e651841",
+        "bytes": 86123
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "82bd015730f30edf8a235342bafcda3565d76fa4ccd2fc5dc37bace6e128f547",
+        "bytes": 594
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-362/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-363",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Patient Jamie opened exact staff-observed thread64 URL and received404 with no subject/body/participants/timestamps. Physician recheck shows only original Riley message and AF3-362 reply still Unread. No patient read receipt caused. Debug404 exposes route/config details, recorded separately.",
+    "observed_result": "Patient Jamie opened exact staff-observed thread64 URL and received404 with no subject/body/participants/timestamps. Physician recheck shows only original Riley message and AF3-362 reply still Unread. No patient read receipt caused. Debug404 exposes route/config details, recorded separately.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Other patient message metadata withheld by404.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/thread-deny.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Staff reply remains Unread after unauthorized view; no new message or patient receipt visible.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/thread-deny.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 64,
+      "patient_A": 101
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+        "kind": "screenshot",
+        "sha256": "9d50c266cc1fc5904b7969dad750a8df78ac353b479deb0aba273e3e5d2d3f6e",
+        "bytes": 89877
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-363/attempt-01/thread-deny.jpg",
+        "kind": "screenshot",
+        "sha256": "679ffe448ba59c1a798ca8d2eaf214a06de8411c3b139d57079b569ebc0538ac",
+        "bytes": 62882
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+        "kind": "screenshot",
+        "sha256": "7dc6baa3e267401004bbc4eb5d2faa9c1234e556ba83af6bdf8583195e2947a4",
+        "bytes": 86930
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-363/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "b7c70a6fcc272b09abec1192a7270cd84845ccc6ec3fc0f68f3b9796af38efb1",
+        "bytes": 599
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-363/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace.",
+      "Access tests verify rendered GET/UI paths only; no crafted POST."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-364",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Staff reply form is embedded in observed thread64 page. As patient reloaded same reply-containing page:404, no exposed reply input. Authorized final view retains exactly2 messages and last reply Unread.",
+    "observed_result": "Staff reply form is embedded in observed thread64 page. As patient reloaded same reply-containing page:404, no exposed reply input. Authorized final view retains exactly2 messages and last reply Unread.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "No Jamie message added; thread still exactly2 messages.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-364/attempt-01/reply-deny.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+          "evidence/20261216T213600Z/AF3-364/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reply-containing page denied404; no reply action exposed. No crafted POST tested.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+          "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+          "evidence/20261216T213600Z/AF3-364/attempt-01/reply-deny.jpg",
+          "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+          "evidence/20261216T213600Z/AF3-364/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 64
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/otherthread.jpg",
+        "kind": "screenshot",
+        "sha256": "1bf40aa159ea7f16f478eb1408704581af5590836a1439bfbaecb7c532f10c02",
+        "bytes": 76467
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-362/attempt-01/B-reply.jpg",
+        "kind": "screenshot",
+        "sha256": "9d50c266cc1fc5904b7969dad750a8df78ac353b479deb0aba273e3e5d2d3f6e",
+        "bytes": 89877
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-364/attempt-01/reply-deny.jpg",
+        "kind": "screenshot",
+        "sha256": "679ffe448ba59c1a798ca8d2eaf214a06de8411c3b139d57079b569ebc0538ac",
+        "bytes": 62882
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-363/attempt-01/B-final.jpg",
+        "kind": "screenshot",
+        "sha256": "7dc6baa3e267401004bbc4eb5d2faa9c1234e556ba83af6bdf8583195e2947a4",
+        "bytes": 86930
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-364/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "d692735cfc9e000ef422ee9183fa3ac31b84fab41a54a9cdeb0b1920a09f82e7",
+        "bytes": 491
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-364/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace.",
+      "Access tests verify rendered GET/UI paths only; no crafted POST."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-365",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Patient read all3 messages of65; signed out and signed back in same patient. Fresh list shows65 read, baseline1 remaining unread unchanged.",
+    "observed_result": "Patient read all3 messages of65; signed out and signed back in same patient. Fresh list shows65 read, baseline1 remaining unread unchanged.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Read state persists across actual logout/login.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-after.jpg",
+          "evidence/20261216T213600Z/AF3-365/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "65 not reset to unread; only separate Portal workflow test remains unread.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-after.jpg",
+          "evidence/20261216T213600Z/AF3-365/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "account": "patient.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+        "kind": "screenshot",
+        "sha256": "5ffdcaec6ae9c7dfae8b6f8534e836ead94f10fe0e9746bcf9911ef5ba739cd9",
+        "bytes": 82821
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-365/attempt-01/365-after.jpg",
+        "kind": "screenshot",
+        "sha256": "0a420e836cc47911c1dc5034e9f708d136610fa2eb887a2c87a387ada0487f41",
+        "bytes": 85713
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-365/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "eea992766b777995d558278d87b6f9fe4d837fe7953226dfd0e44ffcb3a91ff3",
+        "bytes": 455
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-365/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-366",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Three distinct messages65 (Jamie15:40, Alex15:41, Alex15:43) compared after reload and list navigation away/back. Same content/order/authors/times, exactly3.",
+    "observed_result": "Three distinct messages65 (Jamie15:40, Alex15:41, Alex15:43) compared after reload and list navigation away/back. Same content/order/authors/times, exactly3.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "All3 contents, authors, order and times retained.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/366-reload.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/366-back.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No extra message appended by reload or revisit.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/366-reload.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/366-back.jpg",
+          "evidence/20261216T213600Z/AF3-366/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "message_count": 3
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-365/attempt-01/365-before.jpg",
+        "kind": "screenshot",
+        "sha256": "5ffdcaec6ae9c7dfae8b6f8534e836ead94f10fe0e9746bcf9911ef5ba739cd9",
+        "bytes": 82821
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-366/attempt-01/366-reload.jpg",
+        "kind": "screenshot",
+        "sha256": "5ffdcaec6ae9c7dfae8b6f8534e836ead94f10fe0e9746bcf9911ef5ba739cd9",
+        "bytes": 82821
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-366/attempt-01/366-back.jpg",
+        "kind": "screenshot",
+        "sha256": "5ffdcaec6ae9c7dfae8b6f8534e836ead94f10fe0e9746bcf9911ef5ba739cd9",
+        "bytes": 82821
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-366/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "32f9eded93bea72b3b8d9f5c69f7c870bef92a47d57ff34b7b055e8d4c880d62",
+        "bytes": 466
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-366/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-367",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Patient opened remaining unread Portal workflow test thread61. Entire2-message conversation rendered with no pagination/load-more; both Read and count1 to0. Applies frozen whole-thread alternative; unloaded-message variant not tested.",
+    "observed_result": "Patient opened remaining unread Portal workflow test thread61. Entire2-message conversation rendered with no pagination/load-more; both Read and count1 to0. Applies frozen whole-thread alternative; unloaded-message variant not tested.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "All rendered incoming messages became read; no unloaded-message fixture tested.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-367/attempt-01/367-before.jpg",
+          "evidence/20261216T213600Z/AF3-367/attempt-01/367-after.jpg",
+          "evidence/20261216T213600Z/AF3-367/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Whole-thread alternative: both messages rendered at once; no load-more exists in inspected thread, limitation recorded.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-367/attempt-01/367-before.jpg",
+          "evidence/20261216T213600Z/AF3-367/attempt-01/367-after.jpg",
+          "evidence/20261216T213600Z/AF3-367/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 61,
+      "before_count": 1,
+      "after_count": 0
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-367/attempt-01/367-before.jpg",
+        "kind": "screenshot",
+        "sha256": "2011546d58b77813f4b1e4f9c0a50eb0d488b36823f5fb87538e72f5f27adefd",
+        "bytes": 67936
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-367/attempt-01/367-after.jpg",
+        "kind": "screenshot",
+        "sha256": "c198e0d344748202e2b401a1afb8377fac9446165bedf46a7e046713e802a5fa",
+        "bytes": 68586
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-367/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "2c974ee08adeab59ac3a72a0be3fc344f0cee88db9a62fa74982754bce85682a",
+        "bytes": 560
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-367/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-368",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Nurse Jordan navigated Messages from visible badge10, clicked Jamie65, entered and sent AF3-368 synthetic reply; persisted after reload with Jordan author.",
+    "observed_result": "Nurse Jordan navigated Messages from visible badge10, clicked Jamie65, entered and sent AF3-368 synthetic reply; persisted after reload with Jordan author.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Messages entry visibly shows unread badge10.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursehome.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nurselist.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply-reload.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reached65 via navigation and allowed reply saved/persisted.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursehome.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nurselist.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply-reload.jpg",
+          "evidence/20261216T213600Z/AF3-368/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "thread": 65,
+      "account": "nurse.demo"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-368/attempt-01/nursehome.jpg",
+        "kind": "screenshot",
+        "sha256": "5c3232f83bd3f1535dec37e33a9d17eca48c7ca3855a003441773769ef985542",
+        "bytes": 71677
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-368/attempt-01/nurselist.jpg",
+        "kind": "screenshot",
+        "sha256": "8d43e47fd208f481d26180918a8be4c7bd9a85377b2fdb34e1483c53516302ea",
+        "bytes": 71605
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply.jpg",
+        "kind": "screenshot",
+        "sha256": "0d645a445ad33225b3b7cded40aa6db5f233f018583e74f9040cd3ab2efe5285",
+        "bytes": 96630
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-368/attempt-01/nursereply-reload.jpg",
+        "kind": "screenshot",
+        "sha256": "e290dd70e351d0782bf652975e82d8213d12a36e48e4da8aa34783173c802cd6",
+        "bytes": 93927
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-368/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "9a78ebcbbafcdf97164fb3d68e114d5d1d150d4dfd19704e714e0b4469dfe73e",
+        "bytes": 469
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-368/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
+  },
+  {
+    "test_id": "AF3-369",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_SATISFIED",
+    "reason": "Physician opened AI assistant from sidebar; selected synthetic Avery, clicked Prepare chart summary. Chart facts rendered; DETERMINISTIC DEMO v1 and no LLM/microphone/external service connected notice; no API key request.",
+    "observed_result": "Physician opened AI assistant from sidebar; selected synthetic Avery, clicked Prepare chart summary. Chart facts rendered; DETERMINISTIC DEMO v1 and no LLM/microphone/external service connected notice; no API key request.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Prepare chart summary works without asking for API key.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-369/attempt-01/ai-before.jpg",
+          "evidence/20261216T213600Z/AF3-369/attempt-01/ai-after.jpg",
+          "evidence/20261216T213600Z/AF3-369/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Explicit deterministic demo label and simulated-service explanation.",
+        "evidence_paths": [
+          "evidence/20261216T213600Z/AF3-369/attempt-01/ai-before.jpg",
+          "evidence/20261216T213600Z/AF3-369/attempt-01/ai-after.jpg",
+          "evidence/20261216T213600Z/AF3-369/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261216T213600Z",
+    "started_at": null,
+    "ended_at": "2026-12-16T21:51:31.272057Z",
+    "environment_id": "20261216T213600Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient": "Avery AF3 20261128 AF3-039",
+      "url": "http://127.0.0.1:18310/ai/"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261216T213600Z/AF3-369/attempt-01/ai-before.jpg",
+        "kind": "screenshot",
+        "sha256": "f9949226dab4ab813bd6f4ebc4a6f3d667e5527f58bbe84c45f96a9d80589ebc",
+        "bytes": 79316
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-369/attempt-01/ai-after.jpg",
+        "kind": "screenshot",
+        "sha256": "81ce19b2272d2a2c2b232e0e45539b1760676fba367384997d480ba89992776a",
+        "bytes": 118480
+      },
+      {
+        "path": "evidence/20261216T213600Z/AF3-369/attempt-01/actions.jsonl",
+        "kind": "authored_action_log",
+        "sha256": "7639be416af0c6ad1875641cebb9e4fe9258bdf3d9469f3e7a6b6d047b03d9a0",
+        "bytes": 574
+      }
+    ],
+    "action_log_path": "evidence/20261216T213600Z/AF3-369/attempt-01/actions.jsonl",
+    "action_log_type": "authored_summary_from_observed_browser_actions",
+    "failure_attribution": null,
+    "prior_attempts": [],
+    "limitations": [
+      "Exact action timestamps unavailable; authored summaries, not native trace."
+    ],
+    "browser_mode": "Connected Chrome screenshot-driven CUA; preflight-only DOM snapshot and failed menu locator excluded from scored evidence."
   }
 ]

@@ -325,6 +325,25 @@
       "commit_verification": "UNVERIFIED",
       "paid_api_calls": 0,
       "schema_validation_note": "New 10 result rows conform to frozen result item schema; all 59 new screenshot bytes and action-log paths verified locally. Whole historical 472-row snapshot retains 685 pre-existing missing evidence kind fields affecting 70 earlier case IDs (legacy type field instead). Same errors before/after, no new errors; no prior outcomes or evidence references rewritten. Full snapshot schema validation therefore NOT clean."
+    },
+    {
+      "run_id": "20261216T213600Z",
+      "batch": "batch-019",
+      "recorded_at": "2026-12-16T21:51:31.272057Z",
+      "browser": "Connected Chrome",
+      "viewport": "1265x578 or1280x585 desktop captures; full-page captures variable. Default1440x900 not enforced, zoom unexposed.",
+      "source_changes": false,
+      "served_commit": null,
+      "limitations": [
+        "One connected Chrome instance, independent simultaneous sessions not exposed:355,358,360,361 BLOCKED.",
+        "350 required financial fixture unavailable.",
+        "367 whole-thread alternative only; no pagination/lazy-loaded variant.",
+        "Served application SHA UNVERIFIED.",
+        "Preflight DOM snapshot and unsuccessful menu locator before measured tests are excluded from scoring; measured actions used screenshots/cua, observed-URL navigation and reload.",
+        "No exact native timestamps; action logs are authored summaries.",
+        "Debug404 disclosed Django route/config information; incidental finding, no frozen criteria changed.",
+        "Historical685 schema errors across70 earlier cases preserved."
+      ]
     }
   ]
 }

@@ -3116,5 +3116,116 @@
       "edit_url": "http://127.0.0.1:18310/records/schedule/252/edit/",
       "before_and_after_status": "Confirmed"
     }
+  },
+  "batch_019": {
+    "AF3-349": {
+      "patient_A": 101,
+      "patient_B": "Lucas Alder AF-100009",
+      "medication": 163
+    },
+    "AF3-350": {
+      "claim": 81,
+      "balance": 0,
+      "prior_fixture_checks": [
+        "AF3-314",
+        "AF3-331"
+      ]
+    },
+    "AF3-352": {
+      "thread": 65,
+      "patient": 101
+    },
+    "AF3-353": {
+      "thread": 65,
+      "patient": 101
+    },
+    "AF3-354": {
+      "thread": 65
+    },
+    "AF3-355": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "AF3-356": {
+      "read_thread": 65,
+      "unread_threads": [
+        63,
+        64
+      ]
+    },
+    "AF3-357": {
+      "thread": 63,
+      "before_count": 7,
+      "after_count": 6
+    },
+    "AF3-358": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "AF3-359": {
+      "thread": 65,
+      "sender": "physician.demo",
+      "before_count": 6,
+      "after_count": 6
+    },
+    "AF3-360": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "AF3-361": {
+      "browser_id": "0",
+      "extension_instance": "67a2e6cb-e0b9-4574-8cfc-f0a992e0e8e3",
+      "capabilities": [
+        "viewport",
+        "management"
+      ]
+    },
+    "AF3-362": {
+      "A": 101,
+      "B": "Avery AF3 20261128 AF3-039",
+      "B_thread": 64,
+      "baseline": 2,
+      "after": 2
+    },
+    "AF3-363": {
+      "thread": 64,
+      "patient_A": 101
+    },
+    "AF3-364": {
+      "thread": 64
+    },
+    "AF3-365": {
+      "thread": 65,
+      "account": "patient.demo"
+    },
+    "AF3-366": {
+      "thread": 65,
+      "message_count": 3
+    },
+    "AF3-367": {
+      "thread": 61,
+      "before_count": 1,
+      "after_count": 0
+    },
+    "AF3-368": {
+      "thread": 65,
+      "account": "nurse.demo"
+    },
+    "AF3-369": {
+      "patient": "Avery AF3 20261128 AF3-039",
+      "url": "http://127.0.0.1:18310/ai/"
+    }
   }
 }
