@@ -1,0 +1,3 @@
+{"case_id": "AF3-299", "started_at": "2026-12-16T02:06:39.518Z", "code": "", "title": "验证待审核流转前的已提交状态", "screenshot_paths": ["evidence/20261216T015441Z/AF3-299/attempt-01/85.jpg"], "ended_at": "2026-12-16T02:06:40.937Z", "is_error": false}
+{"case_id": "AF3-299", "started_at": "2026-12-16T02:06:41.123Z", "code": "await afResume.cua.click({x:1180,y:323})", "title": "转入待审核状态", "screenshot_paths": ["evidence/20261216T015441Z/AF3-299/attempt-01/86.jpg"], "ended_at": "2026-12-16T02:06:42.914Z", "is_error": false}
+{"case_id": "AF3-299", "started_at": "2026-12-16T02:06:43.119Z", "code": "await afResume.reload()", "title": "核验待审核状态及历史", "screenshot_paths": ["evidence/20261216T015441Z/AF3-299/attempt-01/87.jpg"], "ended_at": "2026-12-16T02:06:45.205Z", "is_error": false}

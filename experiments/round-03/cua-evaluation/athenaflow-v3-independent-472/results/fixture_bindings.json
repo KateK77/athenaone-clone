@@ -2699,5 +2699,116 @@
       "denial_count": 21,
       "linked_evidence_case": "AF3-285"
     }
+  },
+  "batch_016": {
+    "AF3-288": {
+      "claim": 143,
+      "denial": 41,
+      "encounter": 163
+    },
+    "AF3-289": {
+      "denial": 39,
+      "claim": 99,
+      "encounter": 119,
+      "patient": "Aria Alder",
+      "appeal": "AF3_20261216T015441Z_AF3-289 Draft appeal: Please review the simulated authorization documentation denial for CLM-00099. Synthetic supporting explanation for evaluation only; retain as draft. No external transmission requested."
+    },
+    "AF3-290": {
+      "denial": 39,
+      "claim": 99
+    },
+    "AF3-291": {
+      "claim": 81,
+      "encounter": 101,
+      "patient": "Jamie Alder"
+    },
+    "AF3-292": {
+      "candidate_claim": 81,
+      "related_evidence_cases": [
+        "AF3-291"
+      ]
+    },
+    "AF3-293": {
+      "denial_count": 21
+    },
+    "AF3-294": {
+      "denial": 39,
+      "claim": 99,
+      "unauthorized_role": "frontdesk.demo",
+      "verification_role": "billing.demo"
+    },
+    "AF3-295": {
+      "authorization": 41,
+      "patient": "Aria Alder",
+      "service": "AF3-20261216T015441Z-295 synthetic imaging referral",
+      "expiration": "2027-02-14"
+    },
+    "AF3-296": {
+      "patient": "Aria Alder",
+      "unsaved_service": "AF3-20261216T015441Z-296 incomplete request"
+    },
+    "AF3-297": {
+      "authorization": 41,
+      "patient_A": "Aria Alder",
+      "patient_B_policy": "James Alder · Community Demo Plan"
+    },
+    "AF3-298": {
+      "authorization": 41,
+      "verified_reuse": "AF295 complete Draft rechecked before submission"
+    },
+    "AF3-299": {
+      "authorization": 41,
+      "verified_reuse": "Submitted status/date rechecked before transition"
+    },
+    "AF3-300": {
+      "authorization": 41,
+      "verified_reuse": "Pending Review and explicit Request information scenario verified"
+    },
+    "AF3-301": {
+      "authorization": 41,
+      "verified_reuse": "Additional Information Requested state verified separately",
+      "intended_text": "AF3_20261216T015441Z_AF3-301 Synthetic additional supporting information (not entered: no control)"
+    },
+    "AF3-302": {
+      "authorization": 39,
+      "patient": "Aria Alder",
+      "provider": "Dr Owen Vale",
+      "expiration": "2027-02-14"
+    },
+    "AF3-303": {
+      "authorization": 35,
+      "patient": "Charlotte Alder",
+      "verified_precondition": "Pending Review with explicit Deny authorization action"
+    },
+    "AF3-304": {
+      "candidate_authorization": 38,
+      "patient": "James Alder",
+      "prepared_expiration": "2026-02-14",
+      "resulting_state": "Draft",
+      "approved_inventory": 6
+    },
+    "AF3-305": {
+      "authorization": 39,
+      "candidate_claim": 99,
+      "patient": "Aria Alder",
+      "historical_fixture_gap": "AF3-268"
+    },
+    "AF3-306": {
+      "authorization": 39,
+      "claim": 99,
+      "encounter": 119,
+      "procedure": "99213",
+      "authorization_service": "Synthetic imaging referral"
+    },
+    "AF3-307": {
+      "candidate_authorization": 38,
+      "observed_state": "Draft",
+      "expiration": "2026-02-14",
+      "related_evidence_cases": [
+        "AF3-304",
+        "AF3-305",
+        "AF3-306"
+      ]
+    }
   }
 }

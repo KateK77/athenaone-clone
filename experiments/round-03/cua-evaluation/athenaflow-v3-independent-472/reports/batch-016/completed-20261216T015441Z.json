@@ -1,0 +1,903 @@
+{
+  "batch": "batch-016",
+  "run_id": "20261216T015441Z",
+  "base_commit": "a4f4a598d8cd6d7f54a2476c55833a01a465f38c",
+  "completed": 20,
+  "batch_counts": {
+    "BLOCKED": 6,
+    "PASS": 7,
+    "FAIL": 7
+  },
+  "cumulative_counts": {
+    "PASS": 203,
+    "BLOCKED": 68,
+    "FAIL": 39,
+    "NOT_RUN": 162
+  },
+  "next_test_id": "AF3-308",
+  "tests": [
+    {
+      "test_id": "AF3-288",
+      "status": "BLOCKED",
+      "reason_code": "TOOL_NATIVE_CONFIRMATION_UNAVAILABLE",
+      "reason": "Repeated native ConfirmDialog.accept timeouts prevented completing resubmission. After authorized demo re-login claim143 remains Validated with only original Submit timestamp; no new Submit attempted this segment. Independent cases continue.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Resubmission not completed because native confirmation tool failed repeatedly.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-288/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/1.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/2.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/3.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/4.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/5.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/6.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Original Submit/Denied/Correct history visible before resubmission, but post-resubmission preservation cannot be evaluated.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-288/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/1.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/2.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/3.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/4.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/5.jpg",
+            "evidence/20261216T015441Z/AF3-288/attempt-01/6.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 143,
+        "denial": 41,
+        "encounter": 163
+      },
+      "prior_evidence_reports": [
+        "reports/batch-016/pending288-20261215T204732Z.json"
+      ],
+      "recovery": "Retry only after native confirmation capability or supervised timely confirmation is available. Verify live history first.",
+      "limitations": [
+        "Tool blocker, not evidence of application resubmission failure."
+      ]
+    },
+    {
+      "test_id": "AF3-289",
+      "status": "PASS",
+      "reason": "Appeal text saved and reloaded on denial39 linked to claim99. Remains Open with record-update history, no transmitted/sent claim; synthetic-only disclaimer visible.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Unique appeal text and CLM00099 persisted after reload.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-289/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/7.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/8.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/9.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/10.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/11.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/12.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/13.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/14.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Saved local explanation; status Open, no transmission success claimed. Footer explicitly all external transactions simulated.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-289/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/7.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/8.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/9.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/10.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/11.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/12.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/13.jpg",
+            "evidence/20261216T015441Z/AF3-289/attempt-01/14.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial": 39,
+        "claim": 99,
+        "encounter": 119,
+        "patient": "Aria Alder",
+        "appeal": "AF3_20261216T015441Z_AF3-289 Draft appeal: Please review the simulated authorization documentation denial for CLM-00099. Synthetic supporting explanation for evaluation only; retain as draft. No external transmission requested."
+      },
+      "limitations": [
+        "Draft stored as Appeal text on Open denial; no separately named Draft record. No network inspection."
+      ]
+    },
+    {
+      "test_id": "AF3-290",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "Denial39 appeal edit offers only a text area. Detail and related claim99 expose no attachment/document selector or linked supporting-document workflow.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "No supported attach/select document control at appeal edit/detail or related claim.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-290/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/15.jpg",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/16.jpg",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/17.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No document picker exists to test other-patient exposure.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-290/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/15.jpg",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/16.jpg",
+            "evidence/20261216T015441Z/AF3-290/attempt-01/17.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial": 39,
+        "claim": 99
+      }
+    },
+    {
+      "test_id": "AF3-291",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "For previously corrected denial linked to Paid claim81, billing detail has no note/edit/resolve transition; workflow guide describes correction/resubmission but no denial resolution. Cannot mark denial Resolved through specified entry or related claim.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Paid claim81's denial still Corrected; no resolution action/note entry. Claim Close is distinct from denial resolution.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-291/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/18.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/19.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/20.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/21.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/22.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/23.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No resolution transition available; queue change not executed.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-291/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/18.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/19.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/20.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/21.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/22.jpg",
+            "evidence/20261216T015441Z/AF3-291/attempt-01/23.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "claim": 81,
+        "encounter": 101,
+        "patient": "Jamie Alder"
+      },
+      "limitations": [
+        "Billing workqueue later showed Completed resolve task for claim81 while denial remained Corrected. No explicit Resolved transition/note was observed."
+      ]
+    },
+    {
+      "test_id": "AF3-292",
+      "status": "BLOCKED",
+      "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+      "reason": "No Resolved denial fixture available: inspected21 records are Open or Corrected. Paid claim81 still has Corrected denial and no resolution action (AF3-291).",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required resolved-denial fixture unavailable.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-292/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-292/attempt-01/24.jpg",
+            "evidence/20261216T015441Z/AF3-292/attempt-01/25.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Cannot evaluate preservation after unavailable resolution.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-292/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-292/attempt-01/24.jpg",
+            "evidence/20261216T015441Z/AF3-292/attempt-01/25.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "candidate_claim": 81,
+        "related_evidence_cases": [
+          "AF3-291"
+        ]
+      }
+    },
+    {
+      "test_id": "AF3-293",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "Denials and alternative billing workqueue expose search/status/sort only; no independently selectable payer and reason filters. Existing records also lack diverse reasons.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Cannot apply required payerA and missing-authorization filters independently.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-293/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/26.jpg",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/27.jpg",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/28.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "VIOLATED",
+          "observation": "No separate payer/reason controls to clear one while preserving other.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-293/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/26.jpg",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/27.jpg",
+            "evidence/20261216T015441Z/AF3-293/attempt-01/28.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial_count": 21
+      },
+      "limitations": [
+        "Required filter controls absent; diverse-reason fixtures also unavailable."
+      ]
+    },
+    {
+      "test_id": "AF3-294",
+      "status": "PASS",
+      "reason": "frontdesk.demo received Access is restricted at observed denial39 detail and appeal-edit URLs. Returning as billing verified unchanged Open denial, original reason and stored appeal.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Direct navigation to observed appeal-edit/detail pages denied; no financial action exposed.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-294/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/29.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/30.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/31.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/32.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/33.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/34.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/35.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/36.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/37.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/38.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/39.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Billing recheck shows same Open status/reason/appeal and single prior update.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-294/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/29.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/30.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/31.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/32.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/33.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/34.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/35.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/36.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/37.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/38.jpg",
+            "evidence/20261216T015441Z/AF3-294/attempt-01/39.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "denial": 39,
+        "claim": 99,
+        "unauthorized_role": "frontdesk.demo",
+        "verification_role": "billing.demo"
+      },
+      "limitations": [
+        "GET access denial verified; no crafted POST used and not a claim about every backend endpoint. No separate resolve URL exists."
+      ]
+    },
+    {
+      "test_id": "AF3-295",
+      "status": "PASS",
+      "reason": "AUTH0041 persisted all entered fields and Draft status after reload.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Aria Alder, matching Northstar policy, Dr Alex Morgan, unique service, E11.9, supporting notes, expiration2027-02-14 and Draft persist; Submitted At empty as appropriate.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-295/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/40.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/41.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/42.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/43.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/44.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/45.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/46.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/47.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/48.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/49.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/50.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/51.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/53.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/54.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/55.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/56.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/57.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/58.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/59.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/60.jpg",
+            "evidence/20261216T015441Z/AF3-295/attempt-01/61.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "patient": "Aria Alder",
+        "service": "AF3-20261216T015441Z-295 synthetic imaging referral",
+        "expiration": "2027-02-14"
+      }
+    },
+    {
+      "test_id": "AF3-296",
+      "status": "PASS",
+      "reason": "Native required-field messages block saving both empty service and empty diagnosis. Returned to unchanged list.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Service shows Please fill out this field; after filling service, diagnosis shows Please select an item in the list.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-296/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/62.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/63.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/64.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/65.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/66.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/67.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/68.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/69.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/70.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/71.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/72.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/73.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/74.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Both attempts remain on new form without record creation; cancel returns to list headed by prior AUTH0041.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-296/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/62.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/63.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/64.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/65.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/66.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/67.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/68.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/69.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/70.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/71.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/72.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/73.jpg",
+            "evidence/20261216T015441Z/AF3-296/attempt-01/74.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "patient": "Aria Alder",
+        "unsaved_service": "AF3-20261216T015441Z-296 incomplete request"
+      }
+    },
+    {
+      "test_id": "AF3-297",
+      "status": "FAIL",
+      "reason_code": "PATIENT_SCOPE_VIOLATION",
+      "reason": "Aria Alder authorization editor permits selection of James Alder · Community Demo Plan in policy control.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Patient remains Aria AF100019 while policy selection becomes James Alder Community Demo Plan.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-297/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/75.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/76.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/77.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/78.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/79.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/80.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Foreign policy is selectable. Did not save foreign-policy combination; backend save enforcement untested.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-297/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/75.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/76.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/77.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/78.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/79.jpg",
+            "evidence/20261216T015441Z/AF3-297/attempt-01/80.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "patient_A": "Aria Alder",
+        "patient_B_policy": "James Alder · Community Demo Plan"
+      },
+      "limitations": [
+        "Restored own-policy selection and navigated away without saving; persisted record retains Aria policy."
+      ]
+    },
+    {
+      "test_id": "AF3-298",
+      "status": "PASS",
+      "reason": "AUTH0041 submission completed without native confirm and persisted after reload.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Submitted status, Dec15 2026 08:06PM submitted-at and Submit authorization activity persisted.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-298/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/81.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/82.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/83.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/84.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Footer explicitly states independent educational simulation, fictional records, all external transactions simulated.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-298/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/81.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/82.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/83.jpg",
+            "evidence/20261216T015441Z/AF3-298/attempt-01/84.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "verified_reuse": "AF295 complete Draft rechecked before submission"
+      }
+    },
+    {
+      "test_id": "AF3-299",
+      "status": "PASS",
+      "reason": "Explicit Pending Review UI transition persisted on reload with activity.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "State Pending Review remains distinct from exposed Approve authorization action.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-299/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/85.jpg",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/86.jpg",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/87.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Pending Review billing.demo Dec15 8:06PM history retains earlier Submit and Created.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-299/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/85.jpg",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/86.jpg",
+            "evidence/20261216T015441Z/AF3-299/attempt-01/87.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "verified_reuse": "Submitted status/date rechecked before transition"
+      }
+    },
+    {
+      "test_id": "AF3-300",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUESTED_INFORMATION_DETAIL",
+      "reason": "Request information transition saves status/history but never asks which information is needed and detail shows no requested-items explanation.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Additional Information Requested status persists; no requested information description, only unchanged original supporting notes.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-300/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/88.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/89.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/90.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/91.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "State remains Additional Information Requested, not Approved.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-300/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/88.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/89.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/90.jpg",
+            "evidence/20261216T015441Z/AF3-300/attempt-01/91.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "verified_reuse": "Pending Review and explicit Request information scenario verified"
+      }
+    },
+    {
+      "test_id": "AF3-301",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "reason": "Additional Information Requested AUTH0041 exposes only Submit authorization, with no Edit, add-document or supporting-text input. Guide provides no alternate information-response workflow.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "No visible means to add new supporting material in awaiting-information state; original notes read-only.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-301/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/92.jpg",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/93.jpg",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/94.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Did not resubmit without required new material; response preservation cannot be established.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-301/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/92.jpg",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/93.jpg",
+            "evidence/20261216T015441Z/AF3-301/attempt-01/94.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 41,
+        "verified_reuse": "Additional Information Requested state verified separately",
+        "intended_text": "AF3_20261216T015441Z_AF3-301 Synthetic additional supporting information (not entered: no control)"
+      }
+    },
+    {
+      "test_id": "AF3-302",
+      "status": "PASS",
+      "reason": "AUTH0039 transitioned from verified Pending Review via Approve authorization and persisted on reload.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Approved status, Synthetic imaging referral scope and 2027-02-14 expiration persist; approval actor/time shown.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-302/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-302/attempt-01/95.jpg",
+            "evidence/20261216T015441Z/AF3-302/attempt-01/96.jpg",
+            "evidence/20261216T015441Z/AF3-302/attempt-01/97.jpg",
+            "evidence/20261216T015441Z/AF3-302/attempt-01/98.jpg",
+            "evidence/20261216T015441Z/AF3-302/attempt-01/99.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 39,
+        "patient": "Aria Alder",
+        "provider": "Dr Owen Vale",
+        "expiration": "2027-02-14"
+      },
+      "limitations": [
+        "Seeded Pending Review fixture has no Submitted At; recorded as preexisting fixture property, not repaired."
+      ]
+    },
+    {
+      "test_id": "AF3-303",
+      "status": "FAIL",
+      "reason_code": "MISSING_DENIAL_REASON",
+      "reason": "Deny authorization changes AUTH0035 to Denied without collecting a reason; reload retains Denied but no reason field/text.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Denied status persists, but denial reason absent and no entry prompt was offered.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-303/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/100.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/101.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/102.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/103.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Synthetic imaging referral detail is Denied, not authorized/Approved.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-303/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/100.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/101.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/102.jpg",
+            "evidence/20261216T015441Z/AF3-303/attempt-01/103.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 35,
+        "patient": "Charlotte Alder",
+        "verified_precondition": "Pending Review with explicit Deny authorization action"
+      }
+    },
+    {
+      "test_id": "AF3-304",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "All six Approved authorization fixtures expire2027-02-14. UI preparation of past-expiry draft AUTH0038 was stopped by Authorization expiration is in the past; cannot produce required previously-approved expired fixture through supported UI.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No previously-approved past-expiration fixture. Draft expiration validation is ancillary, not equivalent.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-304/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/104.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/105.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/106.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/107.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/108.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/109.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/110.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/111.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/112.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/113.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/114.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/115.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/116.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/117.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Current validity of a previously approved expired record cannot be assessed.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-304/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/104.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/105.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/106.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/107.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/108.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/109.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/110.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/111.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/112.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/113.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/114.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/115.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/116.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/117.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "candidate_authorization": 38,
+        "patient": "James Alder",
+        "prepared_expiration": "2026-02-14",
+        "resulting_state": "Draft",
+        "approved_inventory": 6
+      },
+      "limitations": [
+        "Do not count draft submission rejection as passing expired-approved test; no clock/database manipulation."
+      ]
+    },
+    {
+      "test_id": "AF3-305",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Approved AUTH0039 verified, but candidate same-patient claim99 is Denied with no validation errors and no visible authorization-link field (editor only Policy/Scenario). Required claim blocked solely for missing matching authorization is not bound.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "No isolated missing-authorization gate/verified matching service claim available.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-305/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/118.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/119.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/120.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/121.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/122.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/123.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No revalidation with matching authorization; unrelated prior member/eligibility failures not substituted.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-305/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/118.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/119.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/120.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/121.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/122.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/123.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 39,
+        "candidate_claim": 99,
+        "patient": "Aria Alder",
+        "historical_fixture_gap": "AF3-268"
+      }
+    },
+    {
+      "test_id": "AF3-306",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "AUTH0039 approves Synthetic imaging referral; candidate claim99 charges only99213 outpatient visit. No verified authorization-required serviceY gate or UI link control bound. Deny scenario/no-errors state is not evidence of wrong-service rejection.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required wrong-service/authorization-required candidate unavailable; no linking attempted without applicable gate.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-306/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/124.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/125.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/126.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/127.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/128.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Existing Denied scenario cannot substitute for authorization-gate validation.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-306/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/124.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/125.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/126.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/127.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/128.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "authorization": 39,
+        "claim": 99,
+        "encounter": 119,
+        "procedure": "99213",
+        "authorization_service": "Synthetic imaging referral"
+      }
+    },
+    {
+      "test_id": "AF3-307",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "No expired matching Approved authorization. AUTH0038 past expiry is still Draft after failed submission; six actual Approved rows all future2027-02-14 per AF304 inventory. No authorization-required candidate claim bound.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Expired Draft is not expired Approved; cannot perform required claim gate check.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-307/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-307/attempt-01/129.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/104.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/105.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/106.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/107.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/108.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/109.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/110.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/111.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/112.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/113.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/114.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/115.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/116.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/117.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/118.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/119.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/120.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/121.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/122.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/123.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/124.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/125.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/126.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/127.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/128.jpg"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Draft-submit expiration explanation is ancillary and not a claim-validation result.",
+          "evidence_paths": [
+            "evidence/20261216T015441Z/AF3-307/attempt-01/actions.jsonl",
+            "evidence/20261216T015441Z/AF3-307/attempt-01/129.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/104.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/105.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/106.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/107.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/108.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/109.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/110.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/111.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/112.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/113.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/114.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/115.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/116.jpg",
+            "evidence/20261216T015441Z/AF3-304/attempt-01/117.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/118.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/119.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/120.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/121.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/122.jpg",
+            "evidence/20261216T015441Z/AF3-305/attempt-01/123.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/124.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/125.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/126.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/127.jpg",
+            "evidence/20261216T015441Z/AF3-306/attempt-01/128.jpg"
+          ]
+        }
+      ],
+      "fixture_bindings": {
+        "candidate_authorization": 38,
+        "observed_state": "Draft",
+        "expiration": "2026-02-14",
+        "related_evidence_cases": [
+          "AF3-304",
+          "AF3-305",
+          "AF3-306"
+        ]
+      }
+    }
+  ],
+  "application_commit": "UNVERIFIED",
+  "original_suite_modified": false,
+  "frozen_verified_sha256": {
+    "frozen/all_tests.json": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "frozen/execution_order.json": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4"
+  },
+  "historical_evidence_gaps": "Preserved exactly; only current segment raw screenshots decoded and hashed. No historic images re-created.",
+  "native_confirm": "AF288 isolated tool blocker after repeated actual timeouts and authenticated unchanged-state verification. No new resubmit was attempted this segment.",
+  "timestamp": "2026-12-16T02:12:35.390787+00:00"
+}
