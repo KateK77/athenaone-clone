@@ -1,40 +1,41 @@
 {
   "suite_id": "AthenaFlow-V3-Independent-CUA-472",
-  "batch": "batch-019",
+  "batch": "batch-020",
   "partial": false,
   "ids": [
-    "AF3-349",
-    "AF3-350",
-    "AF3-352",
-    "AF3-353",
-    "AF3-354",
-    "AF3-355",
-    "AF3-356",
-    "AF3-357",
-    "AF3-358",
-    "AF3-359",
-    "AF3-360",
-    "AF3-361",
-    "AF3-362",
-    "AF3-363",
-    "AF3-364",
-    "AF3-365",
-    "AF3-366",
-    "AF3-367",
-    "AF3-368",
-    "AF3-369"
+    "AF3-370",
+    "AF3-371",
+    "AF3-372",
+    "AF3-373",
+    "AF3-374",
+    "AF3-375",
+    "AF3-377",
+    "AF3-378",
+    "AF3-379",
+    "AF3-380",
+    "AF3-381",
+    "AF3-382",
+    "AF3-383",
+    "AF3-384",
+    "AF3-385",
+    "AF3-386",
+    "AF3-387",
+    "AF3-388",
+    "AF3-389",
+    "AF3-390"
   ],
   "counts": {
-    "PASS": 235,
-    "BLOCKED": 92,
-    "FAIL": 43,
-    "NOT_RUN": 102
+    "PASS": 244,
+    "BLOCKED": 98,
+    "FAIL": 48,
+    "NOT_RUN": 82
   },
   "batch_counts": {
-    "PASS": 15,
-    "BLOCKED": 5
+    "BLOCKED": 6,
+    "PASS": 9,
+    "FAIL": 5
   },
-  "next_test_id": "AF3-370",
+  "next_test_id": "AF3-391",
   "stats": {
     "module": {
       "Authentication and role boundaries": {
@@ -130,9 +131,10 @@
         "BLOCKED": 4
       },
       "AI assistance and unsigned documentation": {
-        "PASS": 1,
-        "NOT_RUN": 22,
-        "BLOCKED": 1
+        "PASS": 10,
+        "BLOCKED": 7,
+        "FAIL": 5,
+        "NOT_RUN": 2
       },
       "Clinical inbox and tasks": {
         "NOT_RUN": 10
@@ -155,20 +157,20 @@
     },
     "difficulty": {
       "Easy": {
-        "PASS": 24,
-        "NOT_RUN": 2
+        "PASS": 25,
+        "NOT_RUN": 1
       },
       "Medium": {
-        "PASS": 163,
-        "BLOCKED": 47,
-        "FAIL": 37,
-        "NOT_RUN": 49
+        "PASS": 167,
+        "BLOCKED": 48,
+        "FAIL": 40,
+        "NOT_RUN": 41
       },
       "Hard": {
-        "PASS": 48,
-        "BLOCKED": 44,
-        "FAIL": 6,
-        "NOT_RUN": 29
+        "PASS": 52,
+        "BLOCKED": 49,
+        "FAIL": 8,
+        "NOT_RUN": 18
       },
       "Expert": {
         "BLOCKED": 1,
@@ -179,11 +181,11 @@
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
   "suite_complete": false,
-  "evidence_original_jpeg_count": 43,
-  "evidence_format_note": "43 original JPEG captures for batch019; shared fixture references not duplicate screenshots.",
-  "evaluated_pass_rate": 0.8453237410071942,
-  "execution_coverage": 0.5889830508474576,
-  "suite_success_fraction": 0.4978813559322034,
-  "recorded_fraction": 0.7838983050847458,
-  "schema_validation_note": "New 10 result rows conform to frozen result item schema; all 59 new screenshot bytes and action-log paths verified locally. Whole historical 472-row snapshot retains 685 pre-existing missing evidence kind fields affecting 70 earlier case IDs (legacy type field instead). Same errors before/after, no new errors; no prior outcomes or evidence references rewritten. Full snapshot schema validation therefore NOT clean."
+  "evidence_original_jpeg_count": 87,
+  "evidence_format_note": "87 original JPEG screenshots. Shared evidence paths reused; no screenshots transformed or fabricated.",
+  "evaluated_pass_rate": 0.8356164383561644,
+  "execution_coverage": 0.6186440677966102,
+  "suite_success_fraction": 0.5169491525423728,
+  "recorded_fraction": 0.826271186440678,
+  "schema_validation_note": "685 historical schema errors unchanged;20 new cases valid."
 }

@@ -705,5 +705,46 @@
     "original_screenshots": 43,
     "completed": 370,
     "verification": "Remote branch head plus all74 Git blob SHAs and sizes matched local manifest."
+  },
+  {
+    "batch": "batch-020",
+    "partial": false,
+    "status": "UPLOAD_PENDING",
+    "run_id": "20261216T222435Z",
+    "test_ids": [
+      "AF3-370",
+      "AF3-371",
+      "AF3-372",
+      "AF3-373",
+      "AF3-374",
+      "AF3-375",
+      "AF3-377",
+      "AF3-378",
+      "AF3-379",
+      "AF3-380",
+      "AF3-381",
+      "AF3-382",
+      "AF3-383",
+      "AF3-384",
+      "AF3-385",
+      "AF3-386",
+      "AF3-387",
+      "AF3-388",
+      "AF3-389",
+      "AF3-390"
+    ],
+    "batch_counts": {
+      "BLOCKED": 6,
+      "PASS": 9,
+      "FAIL": 5
+    },
+    "cumulative_counts": {
+      "PASS": 244,
+      "BLOCKED": 98,
+      "FAIL": 48,
+      "NOT_RUN": 82
+    },
+    "next_test_id": "AF3-391",
+    "recorded_at": "2026-12-16T22:46:29.371155Z"
   }
 ]

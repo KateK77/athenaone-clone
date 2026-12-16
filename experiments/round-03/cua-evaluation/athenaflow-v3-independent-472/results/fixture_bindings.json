@@ -3227,5 +3227,128 @@
       "patient": "Avery AF3 20261128 AF3-039",
       "url": "http://127.0.0.1:18310/ai/"
     }
+  },
+  "batch_020": {
+    "AF3-370": {
+      "patient": 101,
+      "encounter": 207,
+      "attempted_order": "AF3_20261216_B20_AF3-370 pending CBC synthetic",
+      "order_created": false
+    },
+    "AF3-371": {
+      "patient": 205,
+      "name": "Minimal AF3 20261129 AF3-040"
+    },
+    "AF3-372": {
+      "patient": 101,
+      "appointment": 317,
+      "appointment_date": "2026-12-17 09:00",
+      "pending_tasks": "Published result review and unsigned documentation"
+    },
+    "AF3-373": {
+      "patient": 202,
+      "encounter": 203,
+      "draft": 3,
+      "version": 3
+    },
+    "AF3-374": {
+      "encounter": 203,
+      "draft": 3
+    },
+    "AF3-375": {
+      "encounter": 203,
+      "draft": 3
+    },
+    "AF3-377": {
+      "encounter": 203,
+      "draft": 3,
+      "version": 3,
+      "applied": false,
+      "tool_error": "Emulation.setFocusEmulationEnabled timeout10000ms"
+    },
+    "AF3-378": {
+      "encounter": 203,
+      "draft": 3,
+      "version": 3,
+      "applied": false,
+      "tool_error": "Emulation.setFocusEmulationEnabled timeout10000ms"
+    },
+    "AF3-379": {
+      "encounter": 101,
+      "signed_version": 1,
+      "generated_alternative": false
+    },
+    "AF3-380": {
+      "encounter": 203,
+      "draft": 4,
+      "vitals": "120/80,72,16,36.8,98,65in,150lb,25.0,2/10"
+    },
+    "AF3-381": {
+      "encounter": 206,
+      "draft": 5,
+      "partial_fixture_attempt_encounter": 203,
+      "missing": "all vitals on206; required RR prevents partial fixture"
+    },
+    "AF3-382": {
+      "encounter": 203,
+      "draft": 6,
+      "height": "65.37in",
+      "weight": "147.29lb"
+    },
+    "AF3-383": {
+      "encounter": 203,
+      "draft": 7,
+      "provider": "deterministic demo"
+    },
+    "AF3-384": {
+      "encounter": 203,
+      "patient": 202,
+      "before_diagnoses": [
+        "R53.83"
+      ],
+      "after_diagnoses": [
+        "R53.83"
+      ],
+      "scope": "Summary-only auxiliary observation; required preparation unavailable"
+    },
+    "AF3-385": {
+      "encounter": 203,
+      "before_orders": 0,
+      "after_orders": 0,
+      "scope": "Summary-only auxiliary observation; required preparation unavailable"
+    },
+    "AF3-386": {
+      "encounter": 206,
+      "patient": 206,
+      "plan": "blank",
+      "note_version": 4
+    },
+    "AF3-387": {
+      "patient": 206,
+      "encounter": 206
+    },
+    "AF3-388": {
+      "patient_A": 202,
+      "patient_B": 101,
+      "A_allergy_marker": "Rash - AF3-067 synthetic",
+      "B_allergy_marker": "Reported rash",
+      "B_medications": [
+        "Metformin 500mg",
+        "Lisinopril 10mg"
+      ]
+    },
+    "AF3-389": {
+      "encounter": 203,
+      "draft": 7,
+      "applied": false,
+      "note_version": 3
+    },
+    "AF3-390": {
+      "encounter": 206,
+      "before_draft": 5,
+      "after_draft": 5,
+      "transcript": "empty",
+      "note_version": 4
+    }
   }
 }

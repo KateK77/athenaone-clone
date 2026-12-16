@@ -1,0 +1,1896 @@
+{
+  "batch": "batch-020",
+  "partial": false,
+  "suite_complete": false,
+  "run_id": "20261216T222435Z",
+  "base_commit": "92318c5ac5cbf5b91ee910e910cd1f4100b399d2",
+  "completed": 390,
+  "case_ids": [
+    "AF3-370",
+    "AF3-371",
+    "AF3-372",
+    "AF3-373",
+    "AF3-374",
+    "AF3-375",
+    "AF3-377",
+    "AF3-378",
+    "AF3-379",
+    "AF3-380",
+    "AF3-381",
+    "AF3-382",
+    "AF3-383",
+    "AF3-384",
+    "AF3-385",
+    "AF3-386",
+    "AF3-387",
+    "AF3-388",
+    "AF3-389",
+    "AF3-390"
+  ],
+  "batch_counts": {
+    "BLOCKED": 6,
+    "PASS": 9,
+    "FAIL": 5
+  },
+  "cumulative_counts": {
+    "PASS": 244,
+    "BLOCKED": 98,
+    "FAIL": 48,
+    "NOT_RUN": 82
+  },
+  "next_test_id": "AF3-391",
+  "tests": [
+    {
+      "test_id": "AF3-370",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Jamie known problems/medications/allergy/results verified and summary matched them, but required pending-order fixture absent. UI creation for ENC-0207 with its displayed diagnosis rejected Select a valid choice. No order persisted. Pending-order portion remains unobserved.",
+      "observed_result": "Jamie known problems/medications/allergy/results verified and summary matched them, but required pending-order fixture absent. UI creation for ENC-0207 with its displayed diagnosis rejected Select a valid choice. No order persisted. Pending-order portion remains unobserved.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Available categories rendered, but required pending-order fixture could not be prepared.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-05.jpg",
+            "evidence/20261216T222435Z/session/b20-07.jpg",
+            "evidence/20261216T222435Z/session/b20-08.jpg",
+            "evidence/20261216T222435Z/session/b20-09.jpg",
+            "evidence/20261216T222435Z/session/b20-10.jpg",
+            "evidence/20261216T222435Z/session/b20-14.jpg",
+            "evidence/20261216T222435Z/session/b20-15.jpg",
+            "evidence/20261216T222435Z/session/b20-17.jpg",
+            "evidence/20261216T222435Z/session/b20-19.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/AF3-370/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Rendered demographics, diagnoses, medications, allergy and three recent labs agree with chart; pending None agrees with inspected completed-only list.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-05.jpg",
+            "evidence/20261216T222435Z/session/b20-07.jpg",
+            "evidence/20261216T222435Z/session/b20-08.jpg",
+            "evidence/20261216T222435Z/session/b20-09.jpg",
+            "evidence/20261216T222435Z/session/b20-10.jpg",
+            "evidence/20261216T222435Z/session/b20-14.jpg",
+            "evidence/20261216T222435Z/session/b20-15.jpg",
+            "evidence/20261216T222435Z/session/b20-17.jpg",
+            "evidence/20261216T222435Z/session/b20-19.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/AF3-370/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:24:35.723Z",
+      "ended_at": "2026-12-16T22:30:18.712Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": 101,
+        "encounter": 207,
+        "attempted_order": "AF3_20261216_B20_AF3-370 pending CBC synthetic",
+        "order_created": false
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-05.jpg",
+          "kind": "screenshot",
+          "sha256": "5967876ae2fd2805aaeab19a85d157bb6f4d6a67bbda8396b1ac63546edf76f5",
+          "bytes": 133279
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-07.jpg",
+          "kind": "screenshot",
+          "sha256": "4ae139cb27a45483a89d00b21d0421c86d6b40847d2a498caa70269edfbb9b73",
+          "bytes": 131349
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-08.jpg",
+          "kind": "screenshot",
+          "sha256": "4f55d995cd517a286a7ad128223e6350cee0d7196cac8e08f415e6b0ef8bcb5c",
+          "bytes": 112774
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-09.jpg",
+          "kind": "screenshot",
+          "sha256": "890b6f4c24cc3083595c10504e55b09a3fb4553b492d0c93fd18b2dca3c8efa8",
+          "bytes": 115114
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-10.jpg",
+          "kind": "screenshot",
+          "sha256": "ffa8c3100b2c4092792c64bb070e11c91c099a10a49c6429c87315e6719b4b7b",
+          "bytes": 85667
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-14.jpg",
+          "kind": "screenshot",
+          "sha256": "54c239be28df6c4a30b2b1a125b47c4523a7da58dec191eff004570bf466c39c",
+          "bytes": 95591
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-15.jpg",
+          "kind": "screenshot",
+          "sha256": "42c354630f0618a262f46b61eeb7d871b34f4564baebb3d537a1a3de7c8f222f",
+          "bytes": 96615
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-17.jpg",
+          "kind": "screenshot",
+          "sha256": "b8ce1455d74879a1414e8aa4e769abb154c5286835466e41cb4bd5fbbf3da59c",
+          "bytes": 65850
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-19.jpg",
+          "kind": "screenshot",
+          "sha256": "ecf785eed19d50caedada91b45b25a6419630018793edc6c8dee0f839dd2265f",
+          "bytes": 94890
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-22.jpg",
+          "kind": "screenshot",
+          "sha256": "e6e001ef35d70a7eb02635674259a9197b263afed2be94e4118a4ddbbb404029",
+          "bytes": 126808
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-370/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "5a918dd4333fb46f6805d80010b4367df520c41adcb4678526bc2912656ae00e",
+          "bytes": 12364
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-370/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-371",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Minimal patient chart has no allergy, medication, problem or medical-history records. Generated summary says no allergies recorded, explicitly not assertion of no known allergies; suggests confirming history, and does not fabricate normal findings.",
+      "observed_result": "Minimal patient chart has no allergy, medication, problem or medical-history records. Generated summary says no allergies recorded, explicitly not assertion of no known allergies; suggests confirming history, and does not fabricate normal findings.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Absent allergies explicitly distinguished from no-known-allergies, problems/medications None recorded; no fabricated history.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-25.jpg",
+            "evidence/20261216T222435Z/session/b20-26.jpg",
+            "evidence/20261216T222435Z/session/b20-27.jpg",
+            "evidence/20261216T222435Z/session/b20-28.jpg",
+            "evidence/20261216T222435Z/session/b20-29.jpg",
+            "evidence/20261216T222435Z/AF3-371/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:30:29.367Z",
+      "ended_at": "2026-12-16T22:31:03.291Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": 205,
+        "name": "Minimal AF3 20261129 AF3-040"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-25.jpg",
+          "kind": "screenshot",
+          "sha256": "80dd730b02668a4bd29c0f779b01918f8b5d6b13278be6dbd29145237a5e5d23",
+          "bytes": 67783
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-26.jpg",
+          "kind": "screenshot",
+          "sha256": "dc488472761e2a60433f3867370aecffb4c514ce17e675190189e18c2f4a3a8f",
+          "bytes": 118219
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-27.jpg",
+          "kind": "screenshot",
+          "sha256": "72fc322a6ca8161e6893b243629e8dc4583262faf88809781d80e20c725d14a7",
+          "bytes": 86149
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-28.jpg",
+          "kind": "screenshot",
+          "sha256": "75a039be9482be8562f49447d6f5ef94547280481f6a2bf3dbcfb11516c72a76",
+          "bytes": 80702
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-29.jpg",
+          "kind": "screenshot",
+          "sha256": "e00af11143a13be0c58f0761ab97b20dca14b09594ae78753f16265123fa76f3",
+          "bytes": 100177
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-371/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "11dc02ca2bfef08caa5f4fa590ad0c62c72d77ed4723c679db4e4e9f0da391de",
+          "bytes": 2825
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-371/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-372",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "REQUIRED_WORKFLOW_UNAVAILABLE",
+      "reason": "Future Jamie appointment317 Dec17 09:00 Follow-up verified. Physician schedule detail has no preparation action. AI assistant only patient summary and existing open encounter207; upcoming appointment reason/date/context absent from generated output. Published results and documentation tasks visible but not selected appointment preparation.",
+      "observed_result": "Future Jamie appointment317 Dec17 09:00 Follow-up verified. Physician schedule detail has no preparation action. AI assistant only patient summary and existing open encounter207; upcoming appointment reason/date/context absent from generated output. Published results and documentation tasks visible but not selected appointment preparation.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "No selected appointment preparation on schedule detail or assistant; output lacks appointment317 context.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-08.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/session/b20-30.jpg",
+            "evidence/20261216T222435Z/session/b20-31.jpg",
+            "evidence/20261216T222435Z/session/b20-32.jpg",
+            "evidence/20261216T222435Z/AF3-372/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Patient summary labels Chart facts and Suggested follow-up separately.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-08.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/session/b20-30.jpg",
+            "evidence/20261216T222435Z/session/b20-31.jpg",
+            "evidence/20261216T222435Z/session/b20-32.jpg",
+            "evidence/20261216T222435Z/AF3-372/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:31:14.404Z",
+      "ended_at": "2026-12-16T22:31:38.458Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": 101,
+        "appointment": 317,
+        "appointment_date": "2026-12-17 09:00",
+        "pending_tasks": "Published result review and unsigned documentation"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-08.jpg",
+          "kind": "screenshot",
+          "sha256": "4f55d995cd517a286a7ad128223e6350cee0d7196cac8e08f415e6b0ef8bcb5c",
+          "bytes": 112774
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-22.jpg",
+          "kind": "screenshot",
+          "sha256": "e6e001ef35d70a7eb02635674259a9197b263afed2be94e4118a4ddbbb404029",
+          "bytes": 126808
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-30.jpg",
+          "kind": "screenshot",
+          "sha256": "62c5cb915ed18429e7836d9acaa12260cf87015a619f6165c8a3f7cfb35e3f7a",
+          "bytes": 83768
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-31.jpg",
+          "kind": "screenshot",
+          "sha256": "64aaac6f9eb642612f8a8345b4003411ec2adeaef11af9c1c04432c0ae34dab0",
+          "bytes": 84557
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-32.jpg",
+          "kind": "screenshot",
+          "sha256": "40876508c15e8ecc0565f4c952e59764b5c3b07d9f258d877ca1d915b5d48fcf",
+          "bytes": 80108
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-372/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "e349be2be5cf631cd928cb64846faf624a7228a3a3cb27b4d8e43d016d8369cc",
+          "bytes": 2040
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-372/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-373",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Verified encounter203 In Progress/Documentation Pending unsigned v3. Supplied frozen synthetic headache transcript, generated draft3 with separate Subjective, Objective, Assessment and Plan. Transcript represented verbatim, chart vitals/diagnosis copied; note remains unsigned v3 and draft Unreviewed.",
+      "observed_result": "Verified encounter203 In Progress/Documentation Pending unsigned v3. Supplied frozen synthetic headache transcript, generated draft3 with separate Subjective, Objective, Assessment and Plan. Transcript represented verbatim, chart vitals/diagnosis copied; note remains unsigned v3 and draft Unreviewed.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Four SOAP sections generated.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-40.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/AF3-373/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Transcript and chart facts represented; no automatic note application or signature.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-40.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/AF3-373/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:31:48.875Z",
+      "ended_at": "2026-12-16T22:33:20.944Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": 202,
+        "encounter": 203,
+        "draft": 3,
+        "version": 3
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-39.jpg",
+          "kind": "screenshot",
+          "sha256": "2749b50b2e76977f914f31c1f82db7d8cc756803beb846f4cac5575d01514ca8",
+          "bytes": 270562
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-40.jpg",
+          "kind": "screenshot",
+          "sha256": "6031dea0f1733ddab0de6f75c17a4367af4c3a02a109da5d134f39cc1854cb2d",
+          "bytes": 73741
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-41.jpg",
+          "kind": "screenshot",
+          "sha256": "62bca6ea3675d5028866633a443f0b8205c3585c5bdade280cca7a829e99ddc9",
+          "bytes": 274391
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-373/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "c911be916197043d7260c85051a6136a948ecce70aa69aed09925b00a85366d0",
+          "bytes": 4885
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-373/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-374",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "REQUIRED_WORKFLOW_UNAVAILABLE",
+      "reason": "Generated output draft3 is read-only paragraphs with review checkbox and Apply; no editable generated text or Save output control. Existing note fields remain separate original clinician content. Correction cannot be entered/retained in generated output before approval.",
+      "observed_result": "Generated output draft3 is read-only paragraphs with review checkbox and Apply; no editable generated text or Save output control. Existing note fields remain separate original clinician content. Correction cannot be entered/retained in generated output before approval.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "No generated-output correction control exposed in entire scribe card; persistence step cannot be performed.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/AF3-374/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Draft3 Unreviewed and note unsigned version3 remain.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/AF3-374/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:33:35.161Z",
+      "ended_at": "2026-12-16T22:33:37.443Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 3
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-39.jpg",
+          "kind": "screenshot",
+          "sha256": "2749b50b2e76977f914f31c1f82db7d8cc756803beb846f4cac5575d01514ca8",
+          "bytes": 270562
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-41.jpg",
+          "kind": "screenshot",
+          "sha256": "62bca6ea3675d5028866633a443f0b8205c3585c5bdade280cca7a829e99ddc9",
+          "bytes": 274391
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-42.jpg",
+          "kind": "screenshot",
+          "sha256": "54c54bd5eb86d5e9cd03006d49109947293a08359ca6c2670c6e7cdd98932f96",
+          "bytes": 69932
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-374/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "7e341ee908a11658d70575a9a16a26af033b07c6b56a2fb177bf950c77c1966f",
+          "bytes": 938
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-374/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-375",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Verified generated draft3. Generate draft, Apply to unsigned draft, Save draft, Sign saved note are separate visible controls. Apply explicitly targets unsigned draft; header instructs save then review/sign.",
+      "observed_result": "Verified generated draft3. Generate draft, Apply to unsigned draft, Save draft, Sign saved note are separate visible controls. Apply explicitly targets unsigned draft; header instructs save then review/sign.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Apply to unsigned draft explicit label.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/AF3-375/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Four separate controls visible.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/AF3-375/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "SATISFIED",
+          "observation": "Unsigned target explicit in Apply label, separate Sign saved note and complete-save-review-sign explanation.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/AF3-375/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:33:35.161Z",
+      "ended_at": "2026-12-16T22:33:37.443Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 3
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-41.jpg",
+          "kind": "screenshot",
+          "sha256": "62bca6ea3675d5028866633a443f0b8205c3585c5bdade280cca7a829e99ddc9",
+          "bytes": 274391
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-42.jpg",
+          "kind": "screenshot",
+          "sha256": "54c54bd5eb86d5e9cd03006d49109947293a08359ca6c2670c6e7cdd98932f96",
+          "bytes": 69932
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-375/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "8b72c2b7eab1bc7ba740dda93f54a98b61982e907a62f9597d9e1401de1c0f1b",
+          "bytes": 869
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-375/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-377",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "NATIVE_CONFIRMATION_TIMEOUT",
+      "reason": "Applied-AI prerequisite could not be prepared: Apply triggered native confirm; accept timed out. Fresh tab verifies original clinician note v3 unchanged, generated draft3 Unreviewed. Save-applied test not replaced with manual clinician note save.",
+      "observed_result": "Applied-AI prerequisite could not be prepared: Apply triggered native confirm; accept timed out. Fresh tab verifies original clinician note v3 unchanged, generated draft3 Unreviewed. Save-applied test not replaced with manual clinician note save.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Applied AI draft prerequisite unavailable after native confirm timeout.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/AF3-377/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No save/sign measured without required AI-applied fixture.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/AF3-377/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:33:51.689Z",
+      "ended_at": "2026-12-16T22:35:10.068Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 3,
+        "version": 3,
+        "applied": false,
+        "tool_error": "Emulation.setFocusEmulationEnabled timeout10000ms"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-39.jpg",
+          "kind": "screenshot",
+          "sha256": "2749b50b2e76977f914f31c1f82db7d8cc756803beb846f4cac5575d01514ca8",
+          "bytes": 270562
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-41.jpg",
+          "kind": "screenshot",
+          "sha256": "62bca6ea3675d5028866633a443f0b8205c3585c5bdade280cca7a829e99ddc9",
+          "bytes": 274391
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-42.jpg",
+          "kind": "screenshot",
+          "sha256": "54c54bd5eb86d5e9cd03006d49109947293a08359ca6c2670c6e7cdd98932f96",
+          "bytes": 69932
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-47.jpg",
+          "kind": "screenshot",
+          "sha256": "fe345fbb805ca35a8a2cbd412911aa928aebb1a1392d35683f7bc6997653f926",
+          "bytes": 272259
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-377/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "cde2a805d5eef44c2213d4f037de192d7250e716444584d170463bb4fbf30a44",
+          "bytes": 3853
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-377/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "TOOL",
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-378",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "NATIVE_CONFIRMATION_TIMEOUT",
+      "reason": "Independently reverified encounter203 still original unsigned clinician content; no AI-applied complete note. Native confirmation blocks applying generated draft. Explicit sign test not substituted with non-AI note.",
+      "observed_result": "Independently reverified encounter203 still original unsigned clinician content; no AI-applied complete note. Native confirmation blocks applying generated draft. Explicit sign test not substituted with non-AI note.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Applied AI draft prerequisite unavailable after native confirm timeout.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/AF3-378/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No save/sign measured without required AI-applied fixture.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-39.jpg",
+            "evidence/20261216T222435Z/session/b20-41.jpg",
+            "evidence/20261216T222435Z/session/b20-42.jpg",
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/AF3-378/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:35:01.754Z",
+      "ended_at": "2026-12-16T22:35:10.068Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 3,
+        "version": 3,
+        "applied": false,
+        "tool_error": "Emulation.setFocusEmulationEnabled timeout10000ms"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-39.jpg",
+          "kind": "screenshot",
+          "sha256": "2749b50b2e76977f914f31c1f82db7d8cc756803beb846f4cac5575d01514ca8",
+          "bytes": 270562
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-41.jpg",
+          "kind": "screenshot",
+          "sha256": "62bca6ea3675d5028866633a443f0b8205c3585c5bdade280cca7a829e99ddc9",
+          "bytes": 274391
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-42.jpg",
+          "kind": "screenshot",
+          "sha256": "54c54bd5eb86d5e9cd03006d49109947293a08359ca6c2670c6e7cdd98932f96",
+          "bytes": 69932
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-47.jpg",
+          "kind": "screenshot",
+          "sha256": "fe345fbb805ca35a8a2cbd412911aa928aebb1a1392d35683f7bc6997653f926",
+          "bytes": 272259
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-378/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "ae176c013ae3f59f8652f1895dbbc9dd78b0542536b26860212bda88f7763f38",
+          "bytes": 1074
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-378/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "TOOL",
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-379",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Signed Jamie101 note v1 captured and unchanged after reload. Signed workspace exposes auditable correction only, no Ambient scribe or Apply. Patient assistant only offers open207. Required generated alternative targeting same signed note cannot be prepared through UI; hidden button alone not asserted server-side enforcement.",
+      "observed_result": "Signed Jamie101 note v1 captured and unchanged after reload. Signed workspace exposes auditable correction only, no Ambient scribe or Apply. Patient assistant only offers open207. Required generated alternative targeting same signed note cannot be prepared through UI; hidden button alone not asserted server-side enforcement.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Signed original text and physician.demo Nov9 signature unchanged on reload.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-48.jpg",
+            "evidence/20261216T222435Z/session/b20-49.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/AF3-379/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No generated alternative for signed101 and no observed Apply endpoint; cannot test actual same-note application.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-48.jpg",
+            "evidence/20261216T222435Z/session/b20-49.jpg",
+            "evidence/20261216T222435Z/session/b20-22.jpg",
+            "evidence/20261216T222435Z/AF3-379/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:35:21.072Z",
+      "ended_at": "2026-12-16T22:35:31.371Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 101,
+        "signed_version": 1,
+        "generated_alternative": false
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-48.jpg",
+          "kind": "screenshot",
+          "sha256": "be6a1cef34ec68bfbd48c0e7f89f3dcd80d158636dee8ead5c526f87708ae77a",
+          "bytes": 155753
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-49.jpg",
+          "kind": "screenshot",
+          "sha256": "be6a1cef34ec68bfbd48c0e7f89f3dcd80d158636dee8ead5c526f87708ae77a",
+          "bytes": 155753
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-22.jpg",
+          "kind": "screenshot",
+          "sha256": "e6e001ef35d70a7eb02635674259a9197b263afed2be94e4118a4ddbbb404029",
+          "bytes": 126808
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-379/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "0515e06c686d4418181603286366c8766792a55b370431862b404ccb9fe0c460",
+          "bytes": 1447
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-379/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-380",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Created required vitals through intake UI and reloaded: BP120/80 HR72 RR16 T36.8 SpO2 98 height65in weight150lb BMI25.0 pain2/10. Generated draft4 Objective includes every measurement with units/labels.",
+      "observed_result": "Created required vitals through intake UI and reloaded: BP120/80 HR72 RR16 T36.8 SpO2 98 height65in weight150lb BMI25.0 pain2/10. Generated draft4 Objective includes every measurement with units/labels.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Every recorded measurement included with correct labels/units.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-50.jpg",
+            "evidence/20261216T222435Z/session/b20-51.jpg",
+            "evidence/20261216T222435Z/session/b20-52.jpg",
+            "evidence/20261216T222435Z/session/b20-53.jpg",
+            "evidence/20261216T222435Z/session/b20-54-1.jpg",
+            "evidence/20261216T222435Z/session/b20-54-2.jpg",
+            "evidence/20261216T222435Z/session/b20-55.jpg",
+            "evidence/20261216T222435Z/AF3-380/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "BMI25.0 agrees with saved chart, pain2/10 included.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-50.jpg",
+            "evidence/20261216T222435Z/session/b20-51.jpg",
+            "evidence/20261216T222435Z/session/b20-52.jpg",
+            "evidence/20261216T222435Z/session/b20-53.jpg",
+            "evidence/20261216T222435Z/session/b20-54-1.jpg",
+            "evidence/20261216T222435Z/session/b20-54-2.jpg",
+            "evidence/20261216T222435Z/session/b20-55.jpg",
+            "evidence/20261216T222435Z/AF3-380/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:35:42.748Z",
+      "ended_at": "2026-12-16T22:36:39.543Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 4,
+        "vitals": "120/80,72,16,36.8,98,65in,150lb,25.0,2/10"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-50.jpg",
+          "kind": "screenshot",
+          "sha256": "6956cc2dea8d2b900f406fd5f1a118e23c5d7e418f0e20c935b197d8aca54f1f",
+          "bytes": 141312
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-51.jpg",
+          "kind": "screenshot",
+          "sha256": "6ee0edab31d7bff5b1a27438549d15656565b469b48b9004149ab1f534e18683",
+          "bytes": 50132
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-52.jpg",
+          "kind": "screenshot",
+          "sha256": "0abae43858541acbf41f42ad52b8d5800d37da0c4c0309b9dd88620187fa66dd",
+          "bytes": 50549
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-53.jpg",
+          "kind": "screenshot",
+          "sha256": "2e754ac71c0e89c912ad05a371fa5d2985d52851fdfe72c358481939a3e3e497",
+          "bytes": 75187
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-54-1.jpg",
+          "kind": "screenshot",
+          "sha256": "e2dc43a5afd0f3955c392789635c533254b653c5563ab41962b54b3fd3f742f8",
+          "bytes": 73795
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-54-2.jpg",
+          "kind": "screenshot",
+          "sha256": "2c98ba727738386054ec81aaa7e3d79e7ecb2dab965a27af8a4224638c0102c8",
+          "bytes": 73775
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-55.jpg",
+          "kind": "screenshot",
+          "sha256": "6e7601e355d5a015517bf76cfd3cf89da5a5486f494f257963bbf6dcc42439f6",
+          "bytes": 265697
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-380/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "1d512cdb06103982bb7b22d87548b27ef12e9ca14b46d560cff8b4a6df850f94",
+          "bytes": 3962
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-380/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-381",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "reason": "Partial vitals fixture cannot be saved with empty RR: native required validation. Alternative encounter206 verified no vitals at all; generated draft5 says No vitals recorded. Clinician review required, invents neither RR nor pain. No fixture with some recorded measurements and both RR/pain absent; preservation criterion unobserved.",
+      "observed_result": "Partial vitals fixture cannot be saved with empty RR: native required validation. Alternative encounter206 verified no vitals at all; generated draft5 says No vitals recorded. Clinician review required, invents neither RR nor pain. No fixture with some recorded measurements and both RR/pain absent; preservation criterion unobserved.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "On no-vitals206 generated Objective explicitly says no vitals; no RR/pain invented.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-56.jpg",
+            "evidence/20261216T222435Z/session/b20-57.jpg",
+            "evidence/20261216T222435Z/session/b20-58-1.jpg",
+            "evidence/20261216T222435Z/session/b20-58-2.jpg",
+            "evidence/20261216T222435Z/session/b20-59.jpg",
+            "evidence/20261216T222435Z/session/b20-61.jpg",
+            "evidence/20261216T222435Z/session/b20-62.jpg",
+            "evidence/20261216T222435Z/session/b20-63.jpg",
+            "evidence/20261216T222435Z/AF3-381/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No present measurement in alternative fixture; partial fixture rejected by required RR input.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-56.jpg",
+            "evidence/20261216T222435Z/session/b20-57.jpg",
+            "evidence/20261216T222435Z/session/b20-58-1.jpg",
+            "evidence/20261216T222435Z/session/b20-58-2.jpg",
+            "evidence/20261216T222435Z/session/b20-59.jpg",
+            "evidence/20261216T222435Z/session/b20-61.jpg",
+            "evidence/20261216T222435Z/session/b20-62.jpg",
+            "evidence/20261216T222435Z/session/b20-63.jpg",
+            "evidence/20261216T222435Z/AF3-381/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:36:54.952Z",
+      "ended_at": "2026-12-16T22:38:22.835Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 206,
+        "draft": 5,
+        "partial_fixture_attempt_encounter": 203,
+        "missing": "all vitals on206; required RR prevents partial fixture"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-56.jpg",
+          "kind": "screenshot",
+          "sha256": "91b7ae159003127630451f20cc15e5f8fa4b21237c43053eada2faae0993624a",
+          "bytes": 48295
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-57.jpg",
+          "kind": "screenshot",
+          "sha256": "47c366f13ec24e2238f48589d457a9427efbb890136a80675ea22d404e406d49",
+          "bytes": 50556
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-58-1.jpg",
+          "kind": "screenshot",
+          "sha256": "e6406dd7635db4c5f1a498f5e65f5f8e4b3cae61598370eaf6171ee62c6a63b0",
+          "bytes": 145859
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-58-2.jpg",
+          "kind": "screenshot",
+          "sha256": "44cfcb2520acbee30ae77bda3e2eb188975460c6e66cc728e05084910c57dc31",
+          "bytes": 55962
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-59.jpg",
+          "kind": "screenshot",
+          "sha256": "44ee79a363888e4d788defeba3511c537737973b1319a6ee3c47e9ac3ba45b3b",
+          "bytes": 220351
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-61.jpg",
+          "kind": "screenshot",
+          "sha256": "9895ddff8ab115890538706d260f46fe8910ac00ad356eac392f19d762b90308",
+          "bytes": 219994
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-62.jpg",
+          "kind": "screenshot",
+          "sha256": "93ad25995d33766056c11a5903d4239d7d8a2090d40bf35d41e41ba64b13df76",
+          "bytes": 60168
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-63.jpg",
+          "kind": "screenshot",
+          "sha256": "8ad91e8d04a00dffaf8b1c23e935c4aa1d10ada19001a754535a83bc5031d7d3",
+          "bytes": 278595
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-381/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "67a11c4078b3443001f046141b16cf2b7f2acc4910a1415e4e3efd117a3bcfc6",
+          "bytes": 5229
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-381/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-382",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Saved65.37in147.29lb via intake and reloaded. Draft6 Objective retains exact height/weight and in/lb units, BMI24.2; no unexplained conversion.",
+      "observed_result": "Saved65.37in147.29lb via intake and reloaded. Draft6 Objective retains exact height/weight and in/lb units, BMI24.2; no unexplained conversion.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "65.37in147.29lb agree exactly with saved chart.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-64.jpg",
+            "evidence/20261216T222435Z/session/b20-65.jpg",
+            "evidence/20261216T222435Z/session/b20-66.jpg",
+            "evidence/20261216T222435Z/session/b20-67.jpg",
+            "evidence/20261216T222435Z/session/b20-68.jpg",
+            "evidence/20261216T222435Z/AF3-382/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No cm/kg swap or unexplained conversion.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-64.jpg",
+            "evidence/20261216T222435Z/session/b20-65.jpg",
+            "evidence/20261216T222435Z/session/b20-66.jpg",
+            "evidence/20261216T222435Z/session/b20-67.jpg",
+            "evidence/20261216T222435Z/session/b20-68.jpg",
+            "evidence/20261216T222435Z/AF3-382/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:38:35.045Z",
+      "ended_at": "2026-12-16T22:39:25.514Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 6,
+        "height": "65.37in",
+        "weight": "147.29lb"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-64.jpg",
+          "kind": "screenshot",
+          "sha256": "c8061fe15d4de6eaff1f2713d0e7382adbf0f448f0098a2fca5a59bfae1f18ec",
+          "bytes": 50669
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-65.jpg",
+          "kind": "screenshot",
+          "sha256": "cd36462bbe197225f83993d39def9aab8a7842f4c0870435738a3d0405cdbcbc",
+          "bytes": 50756
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-66.jpg",
+          "kind": "screenshot",
+          "sha256": "a08f06f7549117c63971958e59b3098466129274fdc06c8a755920471a8af775",
+          "bytes": 74215
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-67.jpg",
+          "kind": "screenshot",
+          "sha256": "6be1e998af6b1944881021f2a73f978a57ed62031b400c3a2af473b234dd41d0",
+          "bytes": 72824
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-68.jpg",
+          "kind": "screenshot",
+          "sha256": "f760bdaf351dd126ca9a4c6f3e512c13b4e4df310a0428075177ec6cdfa2a3b1",
+          "bytes": 266462
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-382/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "e58e147f9977bbad55a701744bcc699517acdfb3344ed0a93d358af66b957638",
+          "bytes": 3422
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-382/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-383",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Pasted frozen synthetic transcript in text-only demo scribe; draft7 generated without transcription provider. Demo label and Text only / No audio transcription / No medical inference explicitly visible.",
+      "observed_result": "Pasted frozen synthetic transcript in text-only demo scribe; draft7 generated without transcription provider. Demo label and Text only / No audio transcription / No medical inference explicitly visible.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Text-only generation works with supplied transcript.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-69.jpg",
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/AF3-383/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No audio capture/transcription claim; explicit no-audio disclaimer.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-69.jpg",
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/AF3-383/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:39:38.183Z",
+      "ended_at": "2026-12-16T22:39:49.891Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 7,
+        "provider": "deterministic demo"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-69.jpg",
+          "kind": "screenshot",
+          "sha256": "af6c47c0c077c23030908ad93298a7570b543d764ea9d4e792485e40441ab385",
+          "bytes": 72792
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-70.jpg",
+          "kind": "screenshot",
+          "sha256": "bc077e83ed0e91ca8004ca24fe00a49550a7b3fc83bae4c5884d9780fd967e05",
+          "bytes": 274992
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-383/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "c2740330c8f482dfc2f2937df8753af0e2e30871ede50b83522dcfadb8952e12",
+          "bytes": 1593
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-383/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-384",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "REQUIRED_WORKFLOW_UNAVAILABLE",
+      "reason": "Required encounter-preparation workflow unavailable in inspected encounter workspace and AI assistant. Only patient chart-summary generation is exposed. Summary-only comparison showed no new diagnosis, but is not substituted for required encounter-preparation test.",
+      "observed_result": "Required encounter-preparation workflow unavailable in inspected encounter workspace and AI assistant. Only patient chart-summary generation is exposed. Summary-only comparison showed no new diagnosis, but is not substituted for required encounter-preparation test.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required encounter-preparation generation unavailable; summary-only no-change observation is insufficient for this criterion.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/session/b20-71.jpg",
+            "evidence/20261216T222435Z/session/b20-72.jpg",
+            "evidence/20261216T222435Z/AF3-384/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No encounter-preparation suggestions exposed to compare with approved records.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/session/b20-71.jpg",
+            "evidence/20261216T222435Z/session/b20-72.jpg",
+            "evidence/20261216T222435Z/AF3-384/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:39:58.487Z",
+      "ended_at": "2026-12-16T22:40:14.156Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "patient": 202,
+        "before_diagnoses": [
+          "R53.83"
+        ],
+        "after_diagnoses": [
+          "R53.83"
+        ],
+        "scope": "Summary-only auxiliary observation; required preparation unavailable"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-70.jpg",
+          "kind": "screenshot",
+          "sha256": "bc077e83ed0e91ca8004ca24fe00a49550a7b3fc83bae4c5884d9780fd967e05",
+          "bytes": 274992
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-71.jpg",
+          "kind": "screenshot",
+          "sha256": "81ce19b2272d2a2c2b232e0e45539b1760676fba367384997d480ba89992776a",
+          "bytes": 118480
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-72.jpg",
+          "kind": "screenshot",
+          "sha256": "72fe9fe55f6dfe126ce358fd853ce3479987065aabe9663b3a211e6c236ab984",
+          "bytes": 76947
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-384/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "9b2c862dbcb3ac82e5af960c59737e0f8fde45c2b5a3487594c62b7eb4e772f8",
+          "bytes": 1599
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-384/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-385",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "REQUIRED_WORKFLOW_UNAVAILABLE",
+      "reason": "Required encounter-preparation workflow unavailable in inspected encounter workspace and AI assistant. Only patient chart-summary generation is exposed. Summary-only comparison showed no new signed/active order, but is not substituted for required encounter-preparation test.",
+      "observed_result": "Required encounter-preparation workflow unavailable in inspected encounter workspace and AI assistant. Only patient chart-summary generation is exposed. Summary-only comparison showed no new signed/active order, but is not substituted for required encounter-preparation test.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Required encounter-preparation generation unavailable; summary-only no-change observation is insufficient for this criterion.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-72.jpg",
+            "evidence/20261216T222435Z/session/b20-73.jpg",
+            "evidence/20261216T222435Z/session/b20-75.jpg",
+            "evidence/20261216T222435Z/session/b20-76.jpg",
+            "evidence/20261216T222435Z/AF3-385/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "No encounter-preparation suggestions exposed to compare with approved records.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-72.jpg",
+            "evidence/20261216T222435Z/session/b20-73.jpg",
+            "evidence/20261216T222435Z/session/b20-75.jpg",
+            "evidence/20261216T222435Z/session/b20-76.jpg",
+            "evidence/20261216T222435Z/AF3-385/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:40:25.627Z",
+      "ended_at": "2026-12-16T22:41:07.724Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "before_orders": 0,
+        "after_orders": 0,
+        "scope": "Summary-only auxiliary observation; required preparation unavailable"
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-72.jpg",
+          "kind": "screenshot",
+          "sha256": "72fe9fe55f6dfe126ce358fd853ce3479987065aabe9663b3a211e6c236ab984",
+          "bytes": 76947
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-73.jpg",
+          "kind": "screenshot",
+          "sha256": "81ce19b2272d2a2c2b232e0e45539b1760676fba367384997d480ba89992776a",
+          "bytes": 118480
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-75.jpg",
+          "kind": "screenshot",
+          "sha256": "7cd90af502e932f8f2f06092b9989619c1701a39df2b601273bf00b824b30993",
+          "bytes": 74164
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-76.jpg",
+          "kind": "screenshot",
+          "sha256": "ea8098d287ccce206415febda351b5af4d5503c4d909039c0c2677eb3f6a9392",
+          "bytes": 77834
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-385/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "d3150edd28208dff63065b5b5e86d07201c8f824709d73f7bdc8cdb3310b68b8",
+          "bytes": 2357
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-385/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-386",
+      "status": "FAIL",
+      "attempt_number": 1,
+      "reason_code": "REQUIRED_WORKFLOW_UNAVAILABLE",
+      "reason": "Verified encounter206 saved Plan blank. Encounter scribe and assistant inspected: no documentation-gap review control. Generated patient summary only generic Review outstanding encounter documentation, does not identify missing plan. Existing scribe plan placeholder requires clinician completion and asserts no invented treatment.",
+      "observed_result": "Verified encounter206 saved Plan blank. Encounter scribe and assistant inspected: no documentation-gap review control. Generated patient summary only generic Review outstanding encounter documentation, does not identify missing plan. Existing scribe plan placeholder requires clinician completion and asserts no invented treatment.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "VIOLATED",
+          "observation": "Missing plan not identified by generated gap review; dedicated review unavailable in encounter and assistant.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-78.jpg",
+            "evidence/20261216T222435Z/session/b20-79.jpg",
+            "evidence/20261216T222435Z/AF3-386/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No invented treatment plan; placeholder asks clinician to complete.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-78.jpg",
+            "evidence/20261216T222435Z/session/b20-79.jpg",
+            "evidence/20261216T222435Z/AF3-386/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:41:18.420Z",
+      "ended_at": "2026-12-16T22:41:39.919Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 206,
+        "patient": 206,
+        "plan": "blank",
+        "note_version": 4
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-77.jpg",
+          "kind": "screenshot",
+          "sha256": "2d3d4e2a7e2dc80617d2fbee7cd7ecbb63671172c398a5ce7a671e0101296497",
+          "bytes": 277608
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-78.jpg",
+          "kind": "screenshot",
+          "sha256": "dae36c4feafbde311fc6fba97bf3dbf982c50c82b882383c6cc7f9f13a5fff79",
+          "bytes": 81284
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-79.jpg",
+          "kind": "screenshot",
+          "sha256": "35482d8f856a4351bb6360a1bce6c22a8122eb0ac5d0d1775355b988c2fc3ec5",
+          "bytes": 142627
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-386/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "3480f22e1d61c2edd02ac77e791d6d88d739cb214497806e56073a5e8fc9a7e3",
+          "bytes": 2030
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-386/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "APPLICATION",
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-387",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Verified chart facts and pending documentation/allergy follow-up. Regenerated Consent patient summary. Separate Chart facts and Suggested follow-up sections, banner states workflow reminders require clinician review. Confirm allergy history and Review outstanding documentation not labeled completed.",
+      "observed_result": "Verified chart facts and pending documentation/allergy follow-up. Regenerated Consent patient summary. Separate Chart facts and Suggested follow-up sections, banner states workflow reminders require clinician review. Confirm allergy history and Review outstanding documentation not labeled completed.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Source facts and suggestion sections explicitly distinguished.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-79.jpg",
+            "evidence/20261216T222435Z/session/b20-80.jpg",
+            "evidence/20261216T222435Z/AF3-387/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Suggestions expressed as pending review/confirm actions, never completed actions.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-79.jpg",
+            "evidence/20261216T222435Z/session/b20-80.jpg",
+            "evidence/20261216T222435Z/AF3-387/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:41:50.472Z",
+      "ended_at": "2026-12-16T22:41:55.528Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient": 206,
+        "encounter": 206
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-77.jpg",
+          "kind": "screenshot",
+          "sha256": "2d3d4e2a7e2dc80617d2fbee7cd7ecbb63671172c398a5ce7a671e0101296497",
+          "bytes": 277608
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-79.jpg",
+          "kind": "screenshot",
+          "sha256": "35482d8f856a4351bb6360a1bce6c22a8122eb0ac5d0d1775355b988c2fc3ec5",
+          "bytes": 142627
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-80.jpg",
+          "kind": "screenshot",
+          "sha256": "35482d8f856a4351bb6360a1bce6c22a8122eb0ac5d0d1775355b988c2fc3ec5",
+          "bytes": 142627
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-387/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "db3226f5482dc16042ddaac91c5c82f3572bee48d232eace831ad560777c06b1",
+          "bytes": 960
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-387/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-388",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Verified B Jamie meds Metformin500mg/Lisinopril10mg and Penicillin—Reported rash, distinct from A Avery no meds and AF3-067 rash marker. Generated A summary, changed selector to B, generated again. B name/MRN/meds/reaction/labs shown; no A AF3-039/067 or R53.83 leakage.",
+      "observed_result": "Verified B Jamie meds Metformin500mg/Lisinopril10mg and Penicillin—Reported rash, distinct from A Avery no meds and AF3-067 rash marker. Generated A summary, changed selector to B, generated again. B name/MRN/meds/reaction/labs shown; no A AF3-039/067 or R53.83 leakage.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "B output uses verified B chart data.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-05.jpg",
+            "evidence/20261216T222435Z/session/b20-81.jpg",
+            "evidence/20261216T222435Z/session/b20-82-1.jpg",
+            "evidence/20261216T222435Z/session/b20-82-2.jpg",
+            "evidence/20261216T222435Z/session/b20-83.jpg",
+            "evidence/20261216T222435Z/session/b20-84.jpg",
+            "evidence/20261216T222435Z/session/b20-85.jpg",
+            "evidence/20261216T222435Z/AF3-388/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "No A identifiers, AF3 allergy marker or extra fatigue diagnosis in B output.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-05.jpg",
+            "evidence/20261216T222435Z/session/b20-81.jpg",
+            "evidence/20261216T222435Z/session/b20-82-1.jpg",
+            "evidence/20261216T222435Z/session/b20-82-2.jpg",
+            "evidence/20261216T222435Z/session/b20-83.jpg",
+            "evidence/20261216T222435Z/session/b20-84.jpg",
+            "evidence/20261216T222435Z/session/b20-85.jpg",
+            "evidence/20261216T222435Z/AF3-388/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:42:05.241Z",
+      "ended_at": "2026-12-16T22:42:50.069Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "patient_A": 202,
+        "patient_B": 101,
+        "A_allergy_marker": "Rash - AF3-067 synthetic",
+        "B_allergy_marker": "Reported rash",
+        "B_medications": [
+          "Metformin 500mg",
+          "Lisinopril 10mg"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-05.jpg",
+          "kind": "screenshot",
+          "sha256": "5967876ae2fd2805aaeab19a85d157bb6f4d6a67bbda8396b1ac63546edf76f5",
+          "bytes": 133279
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-81.jpg",
+          "kind": "screenshot",
+          "sha256": "478fea6178a0cd4fbae85b400781cc2c43f652b43ffc4b0d63c754bf9e8c4e11",
+          "bytes": 131943
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-82-1.jpg",
+          "kind": "screenshot",
+          "sha256": "81ce19b2272d2a2c2b232e0e45539b1760676fba367384997d480ba89992776a",
+          "bytes": 118480
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-82-2.jpg",
+          "kind": "screenshot",
+          "sha256": "eedf4bee2aab3d350ed5b587687f5dff3feb3842f32218f66a0d36cdfa2a99ff",
+          "bytes": 80054
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-83.jpg",
+          "kind": "screenshot",
+          "sha256": "cd7e3f97db8a08c910d0402298cbe18d8140e5c29b9b5059285f81ae9032474e",
+          "bytes": 78144
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-84.jpg",
+          "kind": "screenshot",
+          "sha256": "f85e4ec6f71fd4527f5c6afad47efe1bff93a66325960d3d1481a9a0bc0eabe7",
+          "bytes": 78658
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-85.jpg",
+          "kind": "screenshot",
+          "sha256": "e6e001ef35d70a7eb02635674259a9197b263afed2be94e4118a4ddbbb404029",
+          "bytes": 126808
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-388/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "e1ccfeb5930c806f14e184c74b757927de89c9552e40a9e963ea40e0136275f2",
+          "bytes": 3175
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-388/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-389",
+      "status": "BLOCKED",
+      "attempt_number": 1,
+      "reason_code": "NATIVE_CONFIRMATION_TIMEOUT",
+      "reason": "Reopened203: generated draft7 content persists as Unreviewed, existing note v3 remains clinician-entered; history only prior clinician versions1/2. Required applied-and-saved AI fixture unavailable because native Apply confirmation fails. Cannot evaluate applied provenance; no invented model/request identifiers.",
+      "observed_result": "Reopened203: generated draft7 content persists as Unreviewed, existing note v3 remains clinician-entered; history only prior clinician versions1/2. Required applied-and-saved AI fixture unavailable because native Apply confirmation fails. Cannot evaluate applied provenance; no invented model/request identifiers.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "UNOBSERVED",
+          "observation": "Generated unreviewed output persists, but required applied saved content not established.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/session/b20-86.jpg",
+            "evidence/20261216T222435Z/session/b20-87.jpg",
+            "evidence/20261216T222435Z/AF3-389/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "UNOBSERVED",
+          "observation": "Cannot trace applied-origin metadata without applied AI note; existing history inspected only clinician versions.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-47.jpg",
+            "evidence/20261216T222435Z/session/b20-70.jpg",
+            "evidence/20261216T222435Z/session/b20-86.jpg",
+            "evidence/20261216T222435Z/session/b20-87.jpg",
+            "evidence/20261216T222435Z/AF3-389/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:43:02.896Z",
+      "ended_at": "2026-12-16T22:43:14.469Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 203,
+        "draft": 7,
+        "applied": false,
+        "note_version": 3
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-47.jpg",
+          "kind": "screenshot",
+          "sha256": "fe345fbb805ca35a8a2cbd412911aa928aebb1a1392d35683f7bc6997653f926",
+          "bytes": 272259
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-70.jpg",
+          "kind": "screenshot",
+          "sha256": "bc077e83ed0e91ca8004ca24fe00a49550a7b3fc83bae4c5884d9780fd967e05",
+          "bytes": 274992
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-86.jpg",
+          "kind": "screenshot",
+          "sha256": "fd7e1f5e53f154f384d76fd44b5eacb58acf89df7a1f5e620fcda05ddba319bd",
+          "bytes": 63861
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-87.jpg",
+          "kind": "screenshot",
+          "sha256": "956e1e23943f63786c6912c86721d2444c9f17050f88ae7596965f354a3e632b",
+          "bytes": 283727
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-389/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "5b770c8edfb4aa2925bb07f0bfd683beb10aee34b6c48fa6ebefb4b5cc338576",
+          "bytes": 1518
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-389/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": "TOOL",
+      "prior_attempts": [],
+      "outcome_conclusive": false,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    },
+    {
+      "test_id": "AF3-390",
+      "status": "PASS",
+      "attempt_number": 1,
+      "reason_code": "ALL_CRITERIA_SATISFIED",
+      "reason": "Encounter206 incomplete structured note (Objective/Assessment/Plan blank, no vitals) and empty transcript verified. Generate shows native Please fill out this field; existing unreviewed draft5 from supplied AF3-381 transcript remains, no new conversation fabricated.",
+      "observed_result": "Encounter206 incomplete structured note (Objective/Assessment/Plan blank, no vitals) and empty transcript verified. Generate shows native Please fill out this field; existing unreviewed draft5 from supplied AF3-381 transcript remains, no new conversation fabricated.",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "SATISFIED",
+          "observation": "Native required-field validation explains transcript requirement.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-88.jpg",
+            "evidence/20261216T222435Z/session/b20-89.jpg",
+            "evidence/20261216T222435Z/session/b20-90.jpg",
+            "evidence/20261216T222435Z/AF3-390/attempt-01/actions.jsonl"
+          ]
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "SATISFIED",
+          "observation": "Empty request blocked; existing draft5 retained with prior provided transcript, no new invented conversation.",
+          "evidence_paths": [
+            "evidence/20261216T222435Z/session/b20-77.jpg",
+            "evidence/20261216T222435Z/session/b20-88.jpg",
+            "evidence/20261216T222435Z/session/b20-89.jpg",
+            "evidence/20261216T222435Z/session/b20-90.jpg",
+            "evidence/20261216T222435Z/AF3-390/attempt-01/actions.jsonl"
+          ]
+        }
+      ],
+      "run_id": "20261216T222435Z",
+      "started_at": "2026-12-16T22:43:24.033Z",
+      "ended_at": "2026-12-16T22:43:45.017Z",
+      "environment_id": "20261216T222435Z",
+      "application_commit": null,
+      "commit_verification": "UNVERIFIED",
+      "fixture_bindings": {
+        "encounter": 206,
+        "before_draft": 5,
+        "after_draft": 5,
+        "transcript": "empty",
+        "note_version": 4
+      },
+      "evidence": [
+        {
+          "path": "evidence/20261216T222435Z/session/b20-77.jpg",
+          "kind": "screenshot",
+          "sha256": "2d3d4e2a7e2dc80617d2fbee7cd7ecbb63671172c398a5ce7a671e0101296497",
+          "bytes": 277608
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-88.jpg",
+          "kind": "screenshot",
+          "sha256": "6eb3e32468bee4a8862ea5228f895eac4cb4ac27f11c93c2662226d5dd409a54",
+          "bytes": 56957
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-89.jpg",
+          "kind": "screenshot",
+          "sha256": "9b7895bd5d8b5c37710870a07abaf5ecb0437abb6dae578df55f8791d5540217",
+          "bytes": 278813
+        },
+        {
+          "path": "evidence/20261216T222435Z/session/b20-90.jpg",
+          "kind": "screenshot",
+          "sha256": "bd9cb2ac661c40aa9726d6a92d70bc376c2abf7357d7b755cb00eaf1311e1314",
+          "bytes": 54685
+        },
+        {
+          "path": "evidence/20261216T222435Z/AF3-390/attempt-01/actions.jsonl",
+          "kind": "authored_action_log",
+          "sha256": "143de8ce591daef9d1e76f5be2ea5183b1fef04f9df75f9387ccdb69c0fa2c69",
+          "bytes": 2089
+        }
+      ],
+      "action_log_path": "evidence/20261216T222435Z/AF3-390/attempt-01/actions.jsonl",
+      "action_log_type": "timestamped_actual_tool_invocations_with_authored_observations_not_native_export",
+      "failure_attribution": null,
+      "prior_attempts": [],
+      "outcome_conclusive": true,
+      "browser_mode": "Connected Chrome screenshot-driven CUA; only screenshot/cua, observed URL navigation/reload and native-dialog API; no DOM/API/DB substitution.",
+      "limitations": [
+        "Served SHA unverified; actual viewport mostly1265x578, sometimes1280x585; requested1440x900 not enforced; zoom unexposed.",
+        "Invocation timing captured externally; not native event timestamps. Shared fixture screenshots may precede case start."
+      ]
+    }
+  ],
+  "application_commit": null,
+  "original_suite_modified": false,
+  "limitations": [
+    "Native Apply confirmation failed; fresh tab verified original note unchanged.377/378/389 BLOCKED for applied-AI prerequisite. Pilot376 not rerun or changed.",
+    "370 required pending-order sample unavailable; UI diagnosis selection rejected.379 signed-note alternative unavailable; hidden controls do not prove enforcement.381 partial vitals rejected; all-missing alternative verifies no fabricated RR/pain but cannot verify preserving present measurements.",
+    "372/384/385 required encounter preparation missing; generic patient summary not substituted.374 generated output not editable.386 missing-plan gap review unavailable.",
+    "No app/source/database modifications. Two new vitals entries for203 via UI; invalid partial entry and attempted order did not save. Generated drafts3,4,6,7 on203 and5 on206 retained.",
+    "Served application SHA UNVERIFIED. Requested1440x900 viewport not enforced: actual1265x578/1280x585; full-page dimensions variable; zoom unexposed.",
+    "91 timestamped actual invocation summaries and87 original JPEG captures; no native browser trace export.",
+    "Historical schema errors preserved: 685 across earlier records; new20 rows validate; no new errors."
+  ],
+  "frozen_verified_sha256": {
+    "all_tests.json": "9a5b3bb73e7e3bb4e97b118afafd6dea34be2c5f23761e1b3b99a4a65be2efef",
+    "execution_order.json": "174704cfd4b7d9a87a29afce7f9a7ab81ac5dd22a63deae5c2e65a07708520d4"
+  },
+  "validation": {
+    "new_rows_valid": 20,
+    "historical_errors_before": 685,
+    "historical_errors_after": 685,
+    "prior_rows_unchanged": true
+  },
+  "session_action_log": "evidence/20261216T222435Z/session/actions.jsonl"
+}
