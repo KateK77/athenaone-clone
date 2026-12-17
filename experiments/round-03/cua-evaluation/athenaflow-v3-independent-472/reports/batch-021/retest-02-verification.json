@@ -1,0 +1,11 @@
+{
+  "commit": "12ca82123f249126ccee378f02095051c76d5059",
+  "tree": "6289e9e189afe8763afa02301d2cb6f68af06214",
+  "verified_at": "2026-12-17T00:32:26.409Z",
+  "files": 109,
+  "status": "UPLOADED_VERIFIED",
+  "verification": "Every109 changed/new file matched remote Git blob SHA and byte size; branch ref confirmed",
+  "original_screenshots_recovered": false,
+  "new_original_screenshots": 88,
+  "new_attempts": 9
+}
