@@ -54,5 +54,12 @@
     "New screenshot payloads reported MIME PNG but magic bytes JPEG; saved exact bytes as.jpg.",
     "Historical AF3-393–401 original losses remain; prior retest evidence not altered.",
     "Public demo credentials only; no live medical/financial services."
-  ]
+  ],
+  "remote_verification": {
+    "payload_commit": "3ab45e96ced970405e9c95c12f1492ba65bed7da",
+    "tree": "64c72b5a90df944f7d6a2e62e83aeac6ebc24e01",
+    "verified_files": 213,
+    "all_sha_and_size_match": true,
+    "verified_at": "2026-12-17T04:52:14.769Z"
+  }
 }
