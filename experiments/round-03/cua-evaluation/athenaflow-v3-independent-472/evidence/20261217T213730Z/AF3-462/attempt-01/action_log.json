@@ -1,0 +1,1117 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 32,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:45:45.433Z",
+      "ended_at": "2026-12-17T21:45:46.878Z",
+      "code": "await af.cua.keypress({keys:['Control','Home']});",
+      "title": "准备拒付流程的财务角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 33,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:16.578Z",
+      "ended_at": "2026-12-17T21:46:19.065Z",
+      "code": "await af.cua.click({x:1308,y:43});",
+      "title": "切换拒付测试角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 34,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:34.263Z",
+      "ended_at": "2026-12-17T21:46:36.145Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对退出菜单",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 35,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:39.618Z",
+      "ended_at": "2026-12-17T21:46:41.053Z",
+      "code": "await af.cua.click({x:1258,y:156});",
+      "title": "切换财务测试账户",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 36,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:44.017Z",
+      "ended_at": "2026-12-17T21:46:45.877Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取演示角色登录页",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 37,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:50.581Z",
+      "ended_at": "2026-12-17T21:46:52.300Z",
+      "code": "await af.cua.click({x:890,y:722});",
+      "title": "选择财务演示角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 38,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:46:56.955Z",
+      "ended_at": "2026-12-17T21:46:58.858Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对财务登录身份",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/038-billing-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 39,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:04.319Z",
+      "ended_at": "2026-12-17T21:47:06.197Z",
+      "code": "await af.cua.click({x:1075,y:432});",
+      "title": "登录拒付流程财务账户",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 40,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:08.393Z",
+      "ended_at": "2026-12-17T21:47:10.478Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位理赔工作区",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/040-dashboard-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 41,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:13.056Z",
+      "ended_at": "2026-12-17T21:47:14.555Z",
+      "code": "await af.cua.click({x:78,y:565});",
+      "title": "检查可用拒付模拟理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 42,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:18.803Z",
+      "ended_at": "2026-12-17T21:47:21.838Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取理赔列表和筛选",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/042-claims-list-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 43,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:25.013Z",
+      "ended_at": "2026-12-17T21:47:26.742Z",
+      "code": "await af.cua.click({x:729,y:276});",
+      "title": "查看可用理赔状态筛选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 44,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:29.050Z",
+      "ended_at": "2026-12-17T21:47:31.054Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取状态下拉选项",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/044-status-menu-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 45,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:35.071Z",
+      "ended_at": "2026-12-17T21:47:36.970Z",
+      "code": "await af.cua.keypress({keys:['D']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "筛选Draft理赔候选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 46,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:39.157Z",
+      "ended_at": "2026-12-17T21:47:42.204Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对Draft筛选值",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/046-draft-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 47,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:46.324Z",
+      "ended_at": "2026-12-17T21:47:53.034Z",
+      "code": "await af.cua.keypress({keys:['D']});",
+      "title": "切换同字母状态选项",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 48,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:47:55.132Z",
+      "ended_at": "2026-12-17T21:48:00.015Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认筛选状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/048-draft-filter-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 49,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:02.716Z",
+      "ended_at": "2026-12-17T21:48:04.257Z",
+      "code": "await af.cua.click({x:997,y:277});",
+      "title": "应用Draft筛选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 50,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:06.943Z",
+      "ended_at": "2026-12-17T21:48:09.053Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取未提交理赔候选",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/050-draft-results-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 51,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:15.635Z",
+      "ended_at": "2026-12-17T21:48:17.281Z",
+      "code": "await af.cua.click({x:452,y:403});",
+      "title": "检查独立Draft理赔及场景",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 52,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:19.561Z",
+      "ended_at": "2026-12-17T21:48:21.477Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "绑定拒付测试理赔",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/052-claim-baseline-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 53,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:24.623Z",
+      "ended_at": "2026-12-17T21:48:26.292Z",
+      "code": "await af.cua.click({x:1198,y:574});",
+      "title": "检查原收费记录避免重复创建",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 54,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:28.892Z",
+      "ended_at": "2026-12-17T21:48:30.836Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存收费基线",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/054-charge-baseline-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 55,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:33.716Z",
+      "ended_at": "2026-12-17T21:48:36.329Z",
+      "code": "await af.cua.click({x:389,y:607});",
+      "title": "返回同一理赔设置拒付场景",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 56,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:38.413Z",
+      "ended_at": "2026-12-17T21:48:40.349Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认原理赔未新建收费",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/056-claim-return-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 57,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:44.853Z",
+      "ended_at": "2026-12-17T21:48:46.345Z",
+      "code": "await af.cua.click({x:1325,y:133});",
+      "title": "检查可配置模拟场景",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 58,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:49.011Z",
+      "ended_at": "2026-12-17T21:48:50.906Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取拒付场景编辑表单",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/058-edit-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 59,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:54.320Z",
+      "ended_at": "2026-12-17T21:48:56.637Z",
+      "code": "await af.cua.click({x:1030,y:354}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "查看下一模拟场景",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 60,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:48:59.143Z",
+      "ended_at": "2026-12-17T21:49:01.333Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取所选场景",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/060-scenario-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 61,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:49:04.292Z",
+      "ended_at": "2026-12-17T21:49:05.521Z",
+      "code": "await af.cua.keypress({keys:['ArrowDown']});",
+      "title": "查看拒付模拟选项",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 62,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:49:08.155Z",
+      "ended_at": "2026-12-17T21:49:09.967Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认Deny模拟场景",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/062-deny-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 63,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:49:43.301Z",
+      "ended_at": "2026-12-17T21:49:44.611Z",
+      "code": "await viewport462.set({width:1440,height:900});",
+      "title": "恢复测试集规定的视口尺寸",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 64,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:49:48.033Z",
+      "ended_at": "2026-12-17T21:49:51.125Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对Deny场景及保存按钮",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/064-deny-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 65,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:49:59.768Z",
+      "ended_at": "2026-12-17T21:50:01.303Z",
+      "code": "await af.cua.click({x:1192,y:451});",
+      "title": "保存拒付模拟场景",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 66,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:04.279Z",
+      "ended_at": "2026-12-17T21:50:06.224Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对场景保存及Review入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/066-deny-saved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 67,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:08.782Z",
+      "ended_at": "2026-12-17T21:50:10.323Z",
+      "code": "await af.cua.click({x:830,y:461});",
+      "title": "提交理赔内部审核",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 68,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:13.149Z",
+      "ended_at": "2026-12-17T21:50:15.167Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对审核后验证入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/068-reviewed-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 69,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:17.961Z",
+      "ended_at": "2026-12-17T21:50:19.443Z",
+      "code": "await af.cua.click({x:830,y:461});",
+      "title": "验证拒付模拟理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 70,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:22.688Z",
+      "ended_at": "2026-12-17T21:50:24.713Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对提交前验证结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/070-validated-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 71,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:30.668Z",
+      "ended_at": "2026-12-17T21:50:32.065Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "读取验证阻塞字段",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 72,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:36.702Z",
+      "ended_at": "2026-12-17T21:50:39.813Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存完整验证错误",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/072-validation-errors-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 73,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:44.163Z",
+      "ended_at": "2026-12-17T21:50:45.625Z",
+      "code": "await af.cua.click({x:88,y:469});",
+      "title": "准备本项独立有效保险夹具",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 74,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:47.938Z",
+      "ended_at": "2026-12-17T21:50:50.311Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看保险新增入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/074-insurance-list-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 75,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:50:58.328Z",
+      "ended_at": "2026-12-17T21:50:59.871Z",
+      "code": "await af.cua.click({x:1317,y:134});",
+      "title": "新增独立合成保险记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 76,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:02.185Z",
+      "ended_at": "2026-12-17T21:51:04.141Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取保险录入字段",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/076-insurance-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 77,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:07.051Z",
+      "ended_at": "2026-12-17T21:51:08.871Z",
+      "code": "await af.cua.click({x:522,y:388}); await af.cua.type({text:'James Cedar'});",
+      "title": "定位对应患者保险",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 78,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:11.931Z",
+      "ended_at": "2026-12-17T21:51:14.574Z",
+      "code": "await af.cua.click({x:535,y:444}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "选择搜索到的患者",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 79,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:19.508Z",
+      "ended_at": "2026-12-17T21:51:21.430Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者身份后填写保险",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/079-patient-bound-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 80,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:26.753Z",
+      "ended_at": "2026-12-17T21:51:32.193Z",
+      "code": "await af.cua.click({x:1006,y:351}); await af.cua.type({text:'AF3-462 Synthetic Demo Health'}); await af.cua.click({x:520,y:639}); await af.cua.type({text:'AF3_20261217_AF3-462'}); await af.cua.click({x:1012,y:638}); await af.cua.type({text:'AF261217462'}); await af.cua.click({x:1021,y:747}); await af.cua.type({text:'James Cedar'}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "填写本项合成保险数据",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 81,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:35.241Z",
+      "ended_at": "2026-12-17T21:51:38.646Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取保险日期及模拟资格字段",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/081-insurance-bottom-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 82,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:42.081Z",
+      "ended_at": "2026-12-17T21:51:45.002Z",
+      "code": "await af.cua.click({x:713,y:163}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "滚动到保险有效期",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 83,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:51:49.484Z",
+      "ended_at": "2026-12-17T21:51:51.365Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对日期和模拟状态字段",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/083-insurance-dates-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 84,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:03.137Z",
+      "ended_at": "2026-12-17T21:52:08.388Z",
+      "code": "await af.cua.click({x:817,y:427}); await af.cua.type({text:'12'}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.type({text:'01'}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.type({text:'2026'}); await af.cua.click({x:335,y:539}); await af.cua.type({text:'12'}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.type({text:'31'}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.type({text:'2027'});",
+      "title": "填写合成保险有效期",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 85,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:10.820Z",
+      "ended_at": "2026-12-17T21:52:12.759Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对保险日期填写结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/085-dates-filled-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 86,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:18.166Z",
+      "ended_at": "2026-12-17T21:52:23.603Z",
+      "code": "await af.cua.click({x:817,y:427}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['6']});",
+      "title": "使用日期分段键入有效日期",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 87,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:27.977Z",
+      "ended_at": "2026-12-17T21:52:29.884Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对日期控件接受输入",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/087-effective-check-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 88,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:39.021Z",
+      "ended_at": "2026-12-17T21:52:47.127Z",
+      "code": "await af.cua.click({x:836,y:427}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['1']}); await af.cua.click({x:876,y:427}); await af.cua.keypress({keys:['Backspace']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['6']}); await af.cua.click({x:330,y:538}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['2']}); await af.cua.click({x:361,y:538}); await af.cua.keypress({keys:['3']}); await af.cua.keypress({keys:['1']}); await af.cua.click({x:394,y:538}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['7']});",
+      "title": "完成日期各分段输入",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 89,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:51.224Z",
+      "ended_at": "2026-12-17T21:52:53.274Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "复核保险日期无误",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/089-dates-corrected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 90,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:52:59.577Z",
+      "ended_at": "2026-12-17T21:53:07.869Z",
+      "code": "await af.cua.click({x:812,y:427}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['1']});",
+      "title": "使保险有效期覆盖原就诊日期",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 91,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:10.216Z",
+      "ended_at": "2026-12-17T21:53:12.632Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认完整日期范围",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/091-insurance-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 92,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:15.388Z",
+      "ended_at": "2026-12-17T21:53:16.915Z",
+      "code": "await af.cua.click({x:1181,y:743});",
+      "title": "保存独立保险夹具",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 93,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:19.739Z",
+      "ended_at": "2026-12-17T21:53:22.020Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "读取新保险编号及资格入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/093-insurance-saved-0.jpg"
+      ],
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/insurance/210/"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "seq": 94,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:24.692Z",
+      "ended_at": "2026-12-17T21:53:26.241Z",
+      "code": "await af.cua.click({x:1186,y:415});",
+      "title": "运行模拟保险资格核验",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 95,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:28.861Z",
+      "ended_at": "2026-12-17T21:53:30.861Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取资格核验结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/095-eligibility-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 96,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:35.077Z",
+      "ended_at": "2026-12-17T21:53:36.724Z",
+      "code": "await af.cua.click({x:78,y:563});",
+      "title": "返回理赔列表绑定新保险",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 97,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:39.856Z",
+      "ended_at": "2026-12-17T21:53:41.951Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取理赔检索入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/097-claims-search-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 98,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:45.607Z",
+      "ended_at": "2026-12-17T21:53:47.962Z",
+      "code": "await af.cua.click({x:466,y:276}); await af.cua.type({text:'James Cedar'}); await af.cua.click({x:996,y:276});",
+      "title": "筛选当前测试患者的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 99,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:50.280Z",
+      "ended_at": "2026-12-17T21:53:52.640Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认唯一现有理赔",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/099-claim-filtered-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 100,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:53:56.501Z",
+      "ended_at": "2026-12-17T21:53:59.778Z",
+      "code": "await af.cua.click({x:465,y:279}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'Cedar'}); await af.cua.click({x:1007,y:279});",
+      "title": "改用姓氏定位理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 101,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:04.600Z",
+      "ended_at": "2026-12-17T21:54:06.518Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取匹配的理赔行",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/101-claim-results-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 102,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:09.386Z",
+      "ended_at": "2026-12-17T21:54:10.795Z",
+      "code": "await af.cua.click({x:451,y:519});",
+      "title": "打开原理赔更新保险",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 103,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:13.612Z",
+      "ended_at": "2026-12-17T21:54:15.578Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核对理赔编号及编辑入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/103-claim138-edit-ready-0.jpg"
+      ],
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/claims/138/"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "seq": 104,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:18.681Z",
+      "ended_at": "2026-12-17T21:54:20.177Z",
+      "code": "await af.cua.click({x:1324,y:134});",
+      "title": "修改本项理赔的保险关联",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 105,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:26.002Z",
+      "ended_at": "2026-12-17T21:54:28.013Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取保险选择控件",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/105-policy-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 106,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:34.160Z",
+      "ended_at": "2026-12-17T21:54:36.585Z",
+      "code": "await af.cua.click({x:540,y:353}); await af.cua.keypress({keys:['Home']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "选择新建保险候选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 107,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:39.312Z",
+      "ended_at": "2026-12-17T21:54:42.693Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对理赔关联保险身份",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/107-policy-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 108,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:45.416Z",
+      "ended_at": "2026-12-17T21:54:46.809Z",
+      "code": "await af.cua.keypress({keys:['End']});",
+      "title": "定位最新建立的保险记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 109,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:54:49.588Z",
+      "ended_at": "2026-12-17T21:54:51.533Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认AF3-462保险被选中",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/109-policy-correct-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 110,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:02.396Z",
+      "ended_at": "2026-12-17T21:55:04.334Z",
+      "code": "await af.reload();",
+      "title": "刷新保险选项以包含新记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 111,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:07.081Z",
+      "ended_at": "2026-12-17T21:55:09.043Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对刷新后的编辑状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/111-policy-refreshed-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 112,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:16.577Z",
+      "ended_at": "2026-12-17T21:55:19.133Z",
+      "code": "await af.cua.click({x:540,y:354}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "检查同患者的下一份保险",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 113,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:21.582Z",
+      "ended_at": "2026-12-17T21:55:23.613Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认新合成保险匹配",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/113-policy-match-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 114,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:26.984Z",
+      "ended_at": "2026-12-17T21:55:28.507Z",
+      "code": "await af.cua.click({x:1193,y:451});",
+      "title": "保存同患者的有效保险关联",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 115,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:31.648Z",
+      "ended_at": "2026-12-17T21:55:34.757Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对保存后的理赔待验证状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/115-policy-saved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 116,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:37.576Z",
+      "ended_at": "2026-12-17T21:55:39.299Z",
+      "code": "await af.cua.click({x:829,y:461});",
+      "title": "重新审核具备有效保险的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 117,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:42.114Z",
+      "ended_at": "2026-12-17T21:55:44.254Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对重新审核结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/117-review-new-result-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 118,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:46.927Z",
+      "ended_at": "2026-12-17T21:55:48.655Z",
+      "code": "await af.cua.click({x:829,y:461});",
+      "title": "验证更新后的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 119,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:55:51.499Z",
+      "ended_at": "2026-12-17T21:55:53.558Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对验证通过及待提交状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 120,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:56:02.836Z",
+      "ended_at": "2026-12-17T21:56:05.162Z",
+      "code": "await af.cua.click({x:1064,y:201}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "保存首次提交前的金额和历史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 121,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:56:10.106Z",
+      "ended_at": "2026-12-17T21:56:12.078Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认无既往提交与付款",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 122,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:56:20.289Z",
+      "ended_at": "2026-12-17T21:56:21.691Z",
+      "code": "await af.cua.keypress({keys:['Control','Home']});",
+      "title": "将模拟提交按钮置于当前视野",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 123,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T21:56:27.887Z",
+      "ended_at": "2026-12-17T21:56:29.804Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对手动提交前最终页面",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

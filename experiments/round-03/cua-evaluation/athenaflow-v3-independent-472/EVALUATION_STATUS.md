@@ -1,11 +1,13 @@
 # AthenaFlow V3 independent CUA evaluation
 
-459/472 have final outcomes: 290 PASS, 61 FAIL, 108 BLOCKED, 13 NOT_RUN. Batch024 is partial: AF3-452–460 completed; AF3-461 interrupted at native simulated-claim Submit confirmation. Resume by inspecting claim162 before any repeat submission. The remaining frozen order ends with472 then isolated reset447.
+Frozen suite:472 cases, original version1.0.0. Screenshot-driven CUA; no application changes.
 
-This continuation completed459 and460. AF3-459 required a user click on the native signing confirmation; it is a manually assisted PASS. AF3-460 used screenshot-driven CUA throughout and verified portal absence before release and matching value after release. AF3-461 has two approved charges125+75 and a validated200 claim; no payment or closure is claimed yet.
+Current:291 PASS,61 FAIL,108 BLOCKED,12 NOT_RUN. Batch024(452–471) remains partial:8PASS,2FAIL,1interrupted;462 earliest pending.
 
-72 original screenshot files and146 actual invocation summaries were saved in this continuation. The summaries are authored logs, not native event exports. The original472-case frozen suite passed its15-file hash validation. Current three rows conform to the result schema; preexisting legacy schema differences are unchanged. Served application SHA remains UNVERIFIED.
+461:PASS with manual Submit assistance. Claim162 Closed,$200 insurance payment78,zero balance;encounter208 original signed Version2 unchanged.
 
-[Batch report](reports/batch-024/report.md) · [Current statistics](reports/current/summary.md) · [Attempts](results/attempts.json) · [Checkpoint](results/checkpoint.json) · [Upload ledger](results/upload_ledger.json)
+462:claim138 Validated,Deny,total/balance$125;new policy210 Active. FirstSubmit NOT clicked. Await user Submit/OK,then inspect and continue denial/correction/resubmission,charge/history checks.
 
-Historical393–401 original screenshot losses remain disclosed; subsequent retest evidence is preserved, not described as recovered originals. No application/source/frozen-test changes. All476 prior attempts retained unchanged. Evaluation branch is unmerged.
+Original screenshots and actual invocation summaries retained. Automatic native-confirm handling still unreliable. SourceSHA2723877e8f52afe06c248ce21af5a5dcac4f059e;servedSHAUNVERIFIED. Historical393–401 missing originals remain disclosed;separate retests do not recover originals.
+
+See results/checkpoint.json,results/attempts.json,reports/current/summary.md,and reports/batch-024/.

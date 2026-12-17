@@ -3659,15 +3659,40 @@
       166
     ],
     "claim_id": 162,
+    "payment_id": 78,
+    "receipt": "SIM-F20DD142698F48AF",
     "total": 200,
-    "balance": 200,
+    "payment_total": 200,
+    "balance": 0,
+    "claim_status": "Closed",
     "scenario": "Pay",
     "acting_users": [
       "coder.demo",
+      "billing.demo",
+      "physician.demo"
+    ],
+    "reuse_verified": "Before own charges, encounter208 Closed with signed Version2 and no charges; policy209 Active. Final same signed version and unchanged SOAP verified.",
+    "pending_operation": null
+  },
+  "AF3-462": {
+    "patient_name": "James Cedar",
+    "patient_mrn": "AF-100058",
+    "patient_dob": "1957-10-04",
+    "encounter_id": 158,
+    "claim_id": 138,
+    "claim_url": "http://127.0.0.1:18310/records/claims/138/",
+    "policy_id": 210,
+    "policy_url": "http://127.0.0.1:18310/records/insurance/210/",
+    "payer": "AF3-462 Synthetic Demo Health",
+    "member_id": "AF261217462",
+    "scenario": "Deny",
+    "total": 125,
+    "balance": 125,
+    "baseline_charges": "One approved99213 $125 x1. No charge additions or new claim generation.",
+    "acting_users": [
       "billing.demo"
     ],
-    "pending_operation": "Submit clicked once; native confirm observed. Inspect current claim state before repeating.",
-    "reuse_verified": "Closed encounter208 had no charges. Policy209 Active, effective2026-12-01,expires2027-12-31. Own two charges and claim created for AF3-461.",
-    "manual_confirmation_status": "User reports no visible popup; browser getJsDialog still reports confirm. No confirmation received and no outcome inferred."
+    "reuse_verified": "Initial Draft claim138 had no recorded changes or submission. Original insurance remained unchanged; own new policy210 assigned. Current Validated with no errors/warnings.",
+    "pending_operation": "FIRST Submit not yet clicked. User should click Submit and OK; inspect resulting status and history before any further write."
   }
 }

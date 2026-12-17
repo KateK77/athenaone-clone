@@ -77,6 +77,312 @@
       ],
       "text": [],
       "isError": false
+    },
+    {
+      "seq": 7,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:41:38.796Z",
+      "ended_at": "2026-12-17T21:41:41.859Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对实际提交结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/007-submitted-state-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 8,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:41:45.181Z",
+      "ended_at": "2026-12-17T21:41:47.654Z",
+      "code": "await af.cua.click({x:825,y:461});",
+      "title": "获取模拟付款方响应",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 9,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:41:50.483Z",
+      "ended_at": "2026-12-17T21:41:52.384Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对模拟响应与可用后续操作",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/009-payer-response-state-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 10,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:41:56.326Z",
+      "ended_at": "2026-12-17T21:41:57.820Z",
+      "code": "await af.cua.click({x:831,y:459});",
+      "title": "执行已接受理赔的模拟核赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 11,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:03.372Z",
+      "ended_at": "2026-12-17T21:42:05.321Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对核赔后的付款阶段",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/011-adjudicated-state-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 12,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:09.974Z",
+      "ended_at": "2026-12-17T21:42:12.008Z",
+      "code": "await af.cua.click({x:780,y:563}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "核对自动过账金额与余额",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 13,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:14.795Z",
+      "ended_at": "2026-12-17T21:42:16.837Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证200元理赔是否已全额结清",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/013-paid-balance-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 14,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:22.333Z",
+      "ended_at": "2026-12-17T21:42:23.751Z",
+      "code": "await af.cua.click({x:498,y:764});",
+      "title": "核对模拟付款收据关联",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 15,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:26.877Z",
+      "ended_at": "2026-12-17T21:42:28.900Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "确认全额付款对应同一理赔",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/015-payment-receipt-0.jpg"
+      ],
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/payments/78/receipt/"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "seq": 16,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:32.185Z",
+      "ended_at": "2026-12-17T21:42:33.779Z",
+      "code": "await af.cua.click({x:1296,y:134});",
+      "title": "返回已付款理赔关闭流程",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 17,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:42:37.163Z",
+      "ended_at": "2026-12-17T21:42:43.539Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对关闭按钮与Paid状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/017-close-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 18,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:24.421Z",
+      "ended_at": "2026-12-17T21:44:26.123Z",
+      "code": "await af.cua.click({x:829,y:395});",
+      "title": "关闭已付清模拟理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 19,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:29.136Z",
+      "ended_at": "2026-12-17T21:44:31.183Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对理赔Closed结果",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/019-closed-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 20,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:34.900Z",
+      "ended_at": "2026-12-17T21:44:36.137Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "检查关闭后的付款记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 21,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:39.570Z",
+      "ended_at": "2026-12-17T21:44:41.636Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对结清金额及历史",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/021-closed-money-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 22,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:45.632Z",
+      "ended_at": "2026-12-17T21:44:46.989Z",
+      "code": "await af.cua.keypress({keys:['Control','Home']});",
+      "title": "返回页面顶部切换临床角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 23,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:44:51.850Z",
+      "ended_at": "2026-12-17T21:44:55.925Z",
+      "code": "await af.cua.click({x:1308,y:43}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开账户切换菜单",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/023-user-menu-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 24,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:00.143Z",
+      "ended_at": "2026-12-17T21:45:02.032Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取账户菜单",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/024-user-menu-open-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 25,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:06.707Z",
+      "ended_at": "2026-12-17T21:45:08.320Z",
+      "code": "await af.cua.click({x:1258,y:156});",
+      "title": "退出财务演示账户",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 26,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:10.522Z",
+      "ended_at": "2026-12-17T21:45:12.399Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对医生演示登录入口",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/026-login-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 27,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:14.999Z",
+      "ended_at": "2026-12-17T21:45:16.807Z",
+      "code": "await af.cua.click({x:1075,y:432});",
+      "title": "登录医生核对原病历",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 28,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:19.344Z",
+      "ended_at": "2026-12-17T21:45:20.829Z",
+      "code": "await af.goto('http://127.0.0.1:18310/encounters/208/');",
+      "title": "打开已签署就诊记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 29,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:23.004Z",
+      "ended_at": "2026-12-17T21:45:24.987Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对病历签署状态及版本",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/029-note-version-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 30,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:30.645Z",
+      "ended_at": "2026-12-17T21:45:32.185Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "核对签署后正文及历史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 31,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:45:34.526Z",
+      "ended_at": "2026-12-17T21:45:36.732Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存未改变的SOAP病历证据",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/031-note-unchanged-0.jpg"
+      ],
+      "text": [],
+      "isError": false
     }
   ]
 }

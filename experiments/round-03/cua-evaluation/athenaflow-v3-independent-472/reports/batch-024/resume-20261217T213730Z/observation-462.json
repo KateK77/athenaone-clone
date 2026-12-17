@@ -1,0 +1,59 @@
+{
+  "test_id": "AF3-462",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "reason": "Prepared permitted reuse claim138/encounter158 James Cedar with one approved99213 $125 charge and no initial submission/history. UI set Deny scenario. Initial validation exposed old policy malformed member ID/inactive eligibility. Created own policy210 AF3-462 Synthetic Demo Health/memberAF261217462/effective2026-01-01 through2027-12-31 and verified Active. Bound same-patient policy, re-reviewed/revalidated: claim138 Validated, total/balance$125, no validation errors/warnings, SubmittedAtblank. First Submit has NOT been clicked; awaiting manual native-confirm assistance before denial/correction/resubmission.",
+  "fixture_bindings": {
+    "patient_name": "James Cedar",
+    "patient_mrn": "AF-100058",
+    "patient_dob": "1957-10-04",
+    "encounter_id": 158,
+    "claim_id": 138,
+    "claim_url": "http://127.0.0.1:18310/records/claims/138/",
+    "policy_id": 210,
+    "policy_url": "http://127.0.0.1:18310/records/insurance/210/",
+    "payer": "AF3-462 Synthetic Demo Health",
+    "member_id": "AF261217462",
+    "scenario": "Deny",
+    "total": 125,
+    "balance": 125,
+    "baseline_charges": "One approved99213 $125 x1. No charge additions or new claim generation.",
+    "acting_users": [
+      "billing.demo"
+    ],
+    "reuse_verified": "Initial Draft claim138 had no recorded changes or submission. Original insurance remained unchanged; own new policy210 assigned. Current Validated with no errors/warnings.",
+    "pending_operation": "FIRST Submit not yet clicked. User should click Submit and OK; inspect resulting status and history before any further write."
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED",
+      "observation": "Only setup and initial validation complete; firstSubmit/denial/correction/resubmit/accepted response not yet observed."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "UNOBSERVED",
+      "observation": "No denial/resubmission histories yet; firstSubmission not attempted."
+    },
+    {
+      "criterion_id": "C3",
+      "verdict": "UNOBSERVED",
+      "observation": "Baseline one approved99213$125 charge recorded; no new charges made. Final post-correction comparison pending."
+    }
+  ],
+  "failure_attribution": "TOOL",
+  "limitations": [
+    "Automatic native-confirm handler previously repeatedly timed out; this attempt stops before Submit and requests manual button/OK assistance.",
+    "One screenshot unexpectedly1440x596; prescribed1440x900 override restored before saving form.",
+    "Date input required physical digit keypresses; initial clipboard-style typing had no effect and segment mistake corrected before save.",
+    "Full-name claim search returned0; surname search located expected claim. No unrelated policy selection was saved."
+  ],
+  "pending_write": {
+    "test_id": "AF3-462",
+    "claim_id": 138,
+    "action": "FIRST Submit",
+    "click_performed": false,
+    "post_action_state": "Validated"
+  },
+  "resume_instruction": "AF3-461 final PASS. AF3-462 claim138 Validated/Deny,$125,policy210Active, firstSubmit NOT yet clicked. After user clicks Submit/OK, inspect status/history; run payer response to denial, investigate/correct through visible UI, revalidate/resubmit, then verify accepted and one original charge. Continue463–471,472,447resetlast."
+}

@@ -1,0 +1,51 @@
+{
+  "test_id": "AF3-461",
+  "status": "PASS",
+  "reason_code": "ALL_CRITERIA_SATISFIED_MANUAL_CONFIRM",
+  "reason": "Charges165 $125 and166 $75 reconcile to claim162 $200. After user-assisted Submit, browser verified Submitted15:40; payer response Accepted15:41; Adjudicate Paid15:41 with one simulated insurance payment78 $200, receipt SIM-F20DD142698F48AF, balance$0; Close yielded Closed15:44. Fresh physician session verified encounter208 Closed, appointment319 Completed, original signed physician.demo Version2 at15:08 and unchanged intake/SOAP.",
+  "fixture_bindings": {
+    "patient_id": 208,
+    "encounter_id": 208,
+    "appointment_id": 319,
+    "policy_id": 209,
+    "charge_ids": [
+      165,
+      166
+    ],
+    "claim_id": 162,
+    "payment_id": 78,
+    "receipt": "SIM-F20DD142698F48AF",
+    "total": 200,
+    "payment_total": 200,
+    "balance": 0,
+    "claim_status": "Closed",
+    "scenario": "Pay",
+    "acting_users": [
+      "coder.demo",
+      "billing.demo",
+      "physician.demo"
+    ],
+    "reuse_verified": "Before own charges, encounter208 Closed with signed Version2 and no charges; policy209 Active. Final same signed version and unchanged SOAP verified.",
+    "pending_operation": null
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "SATISFIED",
+      "observation": "Two approved own charges $125+$75; claim162 total$200; one simulated insurance payment78 $200; final Closed and zero balance. Adjudicate Pay automatically posts full payment, so no duplicate payment was entered."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "SATISFIED",
+      "observation": "Post-settlement physician login showed same encounter208 signed physician.demo Dec17 15:08 Version2, Closed, appointment319 Completed, unchanged title/intake and all four SOAP sections; no addendum."
+    }
+  ],
+  "limitations": [
+    "Submit required user assistance after native confirmation tool failures; not fully autonomous.",
+    "Attempt2 resumes interrupted attempt1; original charge-generation and validation evidence retained by reference.",
+    "Simulation adjudication includes payment posting; not a separately entered manual payment.",
+    "Served application SHA remains UNVERIFIED."
+  ],
+  "manual_assistance": "User manually submitted after reload and reported Submitted; actual browser subsequently verified Submitted, history and timestamp before continuing.",
+  "resume_instruction": "Continue original AF3-462 denial-correction workflow, then463–471;472 and isolated reset447 remain last. AF3-461 is final PASS; do not rerun."
+}
