@@ -61,5 +61,8 @@
     "post_timeout_screenshot_available": false
   },
   "next_test_id": "AF3-459",
-  "upload_status": "UPLOAD_PENDING"
+  "upload_status": "VERIFIED",
+  "last_verified_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
+  "last_remote_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
+  "updated_at": "2026-12-17T05:43:42.523458+00:00"
 }
