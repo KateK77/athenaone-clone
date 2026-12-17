@@ -1,0 +1,92 @@
+{
+  "run_id": "20261217T001408Z-retest",
+  "batch": "batch-021",
+  "partial_batch": true,
+  "reason": "User-requested repair of missing original screenshot evidenceAF3-393–401",
+  "quality": {
+    "retest_cases": 9,
+    "retest_counts": {
+      "PASS": 8,
+      "BLOCKED": 1
+    },
+    "original_attempts_with_lost_images": 9,
+    "new_screenshot_files": 88,
+    "new_invocations": 174,
+    "new_attempt_evidence_export_complete": true,
+    "original_loss_recovered": false
+  },
+  "counts": {
+    "PASS": 254,
+    "BLOCKED": 99,
+    "FAIL": 48,
+    "NOT_RUN": 71
+  },
+  "retest_outcomes": [
+    {
+      "test_id": "AF3-394",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:15:40.265Z",
+      "ended_at": "2026-12-17T00:16:42.618Z"
+    },
+    {
+      "test_id": "AF3-395",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:16:52.624Z",
+      "ended_at": "2026-12-17T00:18:06.935Z"
+    },
+    {
+      "test_id": "AF3-396",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:18:21.405Z",
+      "ended_at": "2026-12-17T00:18:47.121Z"
+    },
+    {
+      "test_id": "AF3-397",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:18:55.630Z",
+      "ended_at": "2026-12-17T00:19:35.627Z"
+    },
+    {
+      "test_id": "AF3-401",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:20:59.013Z",
+      "ended_at": "2026-12-17T00:22:32.610Z"
+    },
+    {
+      "test_id": "AF3-398",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:22:39.685Z",
+      "ended_at": "2026-12-17T00:23:54.683Z"
+    },
+    {
+      "test_id": "AF3-393",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T00:14:21.059Z",
+      "ended_at": "2026-12-17T00:24:50.446Z"
+    },
+    {
+      "test_id": "AF3-399",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:24:11.744Z",
+      "ended_at": "2026-12-17T00:26:45.989Z"
+    },
+    {
+      "test_id": "AF3-400",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_RETEST",
+      "started_at": "2026-12-17T00:24:43.967Z",
+      "ended_at": "2026-12-17T00:27:16.356Z"
+    }
+  ],
+  "next_test_id": "AF3-402",
+  "original_loss": "../batch-021/interruption-segment-01.json",
+  "note": "Retest screenshots are new authentic captures. No old screenshot reconstruction or deletion of old outcomes. AF3-393 currentBLOCKED corrects inadequate fixture coverage in originalPASS."
+}

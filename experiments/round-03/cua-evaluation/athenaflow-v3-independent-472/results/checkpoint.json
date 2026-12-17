@@ -477,22 +477,22 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261216T230919Z",
-  "last_remote_commit": "b34e9369da355d5a58518b573c59e998449a0521",
+  "run_id": "20261217T001408Z-retest",
+  "last_remote_commit": "645fcd5125846509bc45888143bb2154eb7fd5a7",
   "last_uploaded_batch": "batch-020",
-  "status": "BROWSER_CONTEXT_REQUIRED",
-  "resume_instruction": "Resume AF3-402 after originating connected Chrome context restored. First inspect task256Open and dashboardcount; do not repeat task255/249 completion or AI generation. Finish remaining9 ofbatch021 beforebatch022. Preserve evidence export gap393-401.",
-  "last_observed_state": "Chrome tab432239043, physician.demo, /records/tasks/256/. Task256 Open assignedphysician.demo Urgent; task255 Completed assignedadmin.demo; task249 Completed; generated draft8 onenc203 remainsunapplied. No pending mutation.",
-  "browser_recovery": "Originating browser context lost. User must continue from ChatGPT in the Chrome instance with connected extension. No pending confirmation or mutation.",
-  "updated_at": "2026-12-16T23:43:32.711056+00:00",
+  "status": "READY_TO_RESUME",
+  "resume_instruction": "Resume AF3-402, then403-410 to finishbatch021. Recheck physician dashboard count and task256Open before any completion. Task257 and248 nowCompleted; do not repeat them. AF3-393 latestBLOCKED missingauthorization-originfixture; originalPASS attempt retained. All9 retests have saved originals.",
+  "last_observed_state": "physician.demo; task256 Open/Urgent assignedphysician.demo. Physician active tasks17 after completing248. Task180 remainsOpen/Routine/unassigned/result181. Task257 Completed/Urgent/admin.demo. Task248 Completed/result206; result206 unchangedPublished,unreviewed. No pending write. Live tab432239043 preserved on task256.",
+  "browser_recovery": "Chrome restored and evidence-repair retests completed",
+  "updated_at": "2026-12-17T00:29:09.730251+00:00",
   "pending_write": null,
   "completed_batch": "batch-020",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-021",
   "pending_native_confirmation": null,
   "current_batch": "batch-021",
   "last_completed_batch": "batch-020",
-  "last_verified_commit": "b34e9369da355d5a58518b573c59e998449a0521",
+  "last_verified_commit": "645fcd5125846509bc45888143bb2154eb7fd5a7",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -674,10 +674,22 @@
   ],
   "last_uploaded_partial_batch": "batch-021",
   "counts": {
-    "PASS": 255,
-    "BLOCKED": 98,
+    "PASS": 254,
+    "BLOCKED": 99,
     "FAIL": 48,
     "NOT_RUN": 71
   },
-  "partial_segment": "batch-021-segment-01"
+  "partial_segment": "batch-021-retest-02",
+  "retest_evidence_quality": {
+    "retest_cases": 9,
+    "retest_counts": {
+      "PASS": 8,
+      "BLOCKED": 1
+    },
+    "original_attempts_with_lost_images": 9,
+    "new_screenshot_files": 88,
+    "new_invocations": 174,
+    "new_attempt_evidence_export_complete": true,
+    "original_loss_recovered": false
+  }
 }

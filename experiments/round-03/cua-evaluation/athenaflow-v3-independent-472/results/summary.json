@@ -16,15 +16,15 @@
     "AF3-401"
   ],
   "counts": {
-    "PASS": 255,
-    "BLOCKED": 98,
+    "PASS": 254,
+    "BLOCKED": 99,
     "FAIL": 48,
     "NOT_RUN": 71
   },
   "batch_counts": {
-    "PASS": 11,
+    "PASS": 10,
     "FAIL": 0,
-    "BLOCKED": 0
+    "BLOCKED": 1
   },
   "next_test_id": "AF3-402",
   "stats": {
@@ -127,7 +127,8 @@
         "FAIL": 5
       },
       "Clinical inbox and tasks": {
-        "PASS": 9,
+        "BLOCKED": 1,
+        "PASS": 8,
         "NOT_RUN": 1
       },
       "Analytics cohorts filters and CSV parity": {
@@ -148,7 +149,8 @@
     },
     "difficulty": {
       "Easy": {
-        "PASS": 26
+        "PASS": 25,
+        "BLOCKED": 1
       },
       "Medium": {
         "PASS": 173,
@@ -172,13 +174,39 @@
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
   "suite_complete": false,
-  "evidence_original_jpeg_count": 35,
-  "evidence_format_note": "35 original JPEGs preserved. 9 observedPASS outcomes have disclosed missing exported screenshots; do not claim complete independent replay evidence.",
-  "evaluated_pass_rate": 0.8415841584158416,
-  "execution_coverage": 0.6419491525423728,
-  "suite_success_fraction": 0.5402542372881356,
+  "evidence_original_jpeg_count": 123,
+  "evidence_format_note": "Batch021:35 retained original attempt01 JPEGs plus88 new original attempt02 JPEGs. The9 original attempt01 export gaps persist historically; all9 latest retests have exported evidence.",
+  "evaluated_pass_rate": 0.8410596026490066,
+  "execution_coverage": 0.6398305084745762,
+  "suite_success_fraction": 0.538135593220339,
   "recorded_fraction": 0.8495762711864406,
-  "schema_validation_note": "685 historical errors unchanged;11 newrows valid.",
-  "segment": "01",
-  "evidence_export_gap_case_count": 9
+  "schema_validation_note": "Frozen472cases/15hashes validated. Targeted validation passed for9 newattempts,472uniqueIDs,allnew evidence hashes,prior410attempts unchanged andother463rows unchanged. Earlier historical validation limitations remain; no full-history clean-schema claim.",
+  "segment": "retest-02",
+  "evidence_export_gap_case_count": 0,
+  "current_outcome_policy": "Latest user-authorized retest; first attempts preserved in append-only attempts.json",
+  "retest_evidence_quality": {
+    "retest_cases": 9,
+    "retest_counts": {
+      "PASS": 8,
+      "BLOCKED": 1
+    },
+    "original_attempts_with_lost_images": 9,
+    "new_screenshot_files": 88,
+    "new_invocations": 174,
+    "new_attempt_evidence_export_complete": true,
+    "original_loss_recovered": false
+  },
+  "pre_retest_snapshot_counts": {
+    "PASS": 255,
+    "FAIL": 48,
+    "BLOCKED": 98,
+    "NOT_RUN": 71
+  },
+  "first_final_outcome_counts": {
+    "PASS": 255,
+    "BLOCKED": 98,
+    "FAIL": 48,
+    "NOT_RUN": 71
+  },
+  "historical_batch021_original_gap_case_count": 9
 }

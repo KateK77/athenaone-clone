@@ -392,5 +392,24 @@
         "Historical schema errors unchanged: 685.11newrowsvalidate."
       ]
     }
-  ]
+  ],
+  "20261217T001408Z-retest": {
+    "browser": "Chrome connected extension",
+    "tool": "mcp__codex_apps__browser_js",
+    "method": "screenshot driven",
+    "app_url": "http://127.0.0.1:18310/",
+    "served_sha": "UNVERIFIED",
+    "source_change_detected": "UNVERIFIED",
+    "viewport": "1265x578;1279x585 on error pages",
+    "zoom": "UNKNOWN_UNEXPOSED",
+    "clock": "Tool invocation UTC; app UI America/Chicago Dec16 evening",
+    "model": "UNKNOWN_UNEXPOSED",
+    "reasoning_setting": "UNKNOWN_UNEXPOSED",
+    "browser_version": "UNKNOWN_UNEXPOSED",
+    "preservation": "Every browser return image saved and hashed before next action",
+    "observation_window": {
+      "start": "2026-12-17T00:14:08.742Z",
+      "end": "2026-12-17T00:27:16.356Z"
+    }
+  }
 }

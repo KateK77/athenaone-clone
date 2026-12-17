@@ -3436,5 +3436,16 @@
       "edit_url": "/records/tasks/256/edit/",
       "detail_url": "/records/tasks/256/"
     }
+  },
+  "20261217T001408Z-retest": {
+    "AF3-394": "UI-created task257, Jamie Alder AF-100001, Documentation, Open Routine; initially unassigned then physician.demo",
+    "AF3-395": "Verified reuse task257 assigned physician.demo; eligible admin.demo by simultaneous matching role/admin field",
+    "AF3-396": "Task257 freshly reverified Open assigned admin.demo; synthetic documentation review has no clinical prerequisite",
+    "AF3-397": "Task257 reverified editable Routine although Completed; test does not require Open",
+    "AF3-401": "Task256 Open Urgent physician.demo; known editorURL observed asadmin; frontdesk outside scope",
+    "AF3-398": "Physician list contains mixed Completed/Open Result and Unsigned note tasks; Open18 total",
+    "AF3-393": "Admin and physician shared inbox: Result, Unsigned note, Order, Medication renewal, Message, Documentation and billing Denial rows observed; authorization-origin task not found in admin search Author or Auth",
+    "AF3-399": "A Jamie Alder task248/result206/order210/enc207; B Jamie Elm task180/result181",
+    "AF3-400": "Reverified task248 A JamieAlder linked result206/order210; unrelated task180 B JamieElm/result181 remainsOpen"
   }
 }
