@@ -1,0 +1,96 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-432",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 10,
+      "started_at": "2026-12-17T04:23:32.356Z",
+      "ended_at": "2026-12-17T04:23:34.276Z",
+      "test_id": "AF3-432",
+      "code": "await af.cua.click({x:107,y:619}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "开始核对处方JSON映射",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/010-medications-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 11,
+      "started_at": "2026-12-17T04:23:38.183Z",
+      "ended_at": "2026-12-17T04:23:40.407Z",
+      "test_id": "AF3-432",
+      "code": "await af.cua.click({x:1337,y:414}); await nodeRepl.write(await af.screenshot({fullPage:true})); await nodeRepl.write(await af.url());",
+      "title": "核对未签署处方原始状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/011-draft-source-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/medications/"
+        }
+      ]
+    },
+    {
+      "seq": 12,
+      "started_at": "2026-12-17T04:23:44.915Z",
+      "ended_at": "2026-12-17T04:23:46.588Z",
+      "test_id": "AF3-432",
+      "code": "await af.cua.click({x:333,y:414}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "打开处方详情",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/012-source-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/medications/303/"
+        }
+      ]
+    },
+    {
+      "seq": 13,
+      "started_at": "2026-12-17T04:23:50.484Z",
+      "ended_at": "2026-12-17T04:23:52.199Z",
+      "test_id": "AF3-432",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/MedicationRequest/303/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "对照处方导出值",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/013-json-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 14,
+      "started_at": "2026-12-17T04:23:57.092Z",
+      "ended_at": "2026-12-17T04:23:58.999Z",
+      "test_id": "AF3-432",
+      "code": "await af.cua.click({x:96,y:9}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存可读处方JSON证据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/014-json-pretty-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 15,
+      "started_at": "2026-12-17T04:24:02.409Z",
+      "ended_at": "2026-12-17T04:24:04.142Z",
+      "test_id": "AF3-432",
+      "code": "await af.goto(\"http://127.0.0.1:18310/patients/181/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对处方患者引用",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-432/attempt-01/015-subject-match-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-450",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 181,
+      "started_at": "2026-12-17T04:44:54.296Z",
+      "ended_at": "2026-12-17T04:44:56.541Z",
+      "test_id": "AF3-450",
+      "code": "await af.goto('http://127.0.0.1:18310/patients/207/'); await nodeRepl.write(await af.screenshot({})); await af.cua.click({x:1115,y:134}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "绑定患者并打开联系电话编辑",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-450/attempt-01/181-phone-before-0.jpg",
+        "evidence/20261217T042158Z/AF3-450/attempt-01/181-phone-before-1.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/patients/207/edit/"
+        }
+      ]
+    },
+    {
+      "seq": 182,
+      "started_at": "2026-12-17T04:45:03.652Z",
+      "ended_at": "2026-12-17T04:45:07.727Z",
+      "test_id": "AF3-450",
+      "code": "await af.cua.click({x:1031,y:676}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'6125550150'}); await af.cua.click({x:1120,y:205}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "更新合成患者联系电话",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 183,
+      "started_at": "2026-12-17T04:45:07.968Z",
+      "ended_at": "2026-12-17T04:45:09.511Z",
+      "test_id": "AF3-450",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对电话变更提交前状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-450/attempt-01/183-phone-edit-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 184,
+      "started_at": "2026-12-17T04:45:10.174Z",
+      "ended_at": "2026-12-17T04:45:11.914Z",
+      "test_id": "AF3-450",
+      "code": "await af.cua.click({x:1180,y:742}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存电话变更",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-450/attempt-01/184-phone-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 185,
+      "started_at": "2026-12-17T04:45:16.356Z",
+      "ended_at": "2026-12-17T04:45:18.131Z",
+      "test_id": "AF3-450",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位联系电话编辑审计",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-450/attempt-01/185-phone-audit-list-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 186,
+      "started_at": "2026-12-17T04:45:22.392Z",
+      "ended_at": "2026-12-17T04:45:24.104Z",
+      "test_id": "AF3-450",
+      "code": "await af.cua.click({x:369,y:400}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核对编辑审计中的变更上下文",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-450/attempt-01/186-phone-audit-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/audit/821/"
+        }
+      ]
+    }
+  ]
+}

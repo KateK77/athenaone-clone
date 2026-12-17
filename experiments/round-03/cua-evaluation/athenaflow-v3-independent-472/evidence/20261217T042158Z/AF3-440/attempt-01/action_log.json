@@ -1,0 +1,133 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-440",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 82,
+      "started_at": "2026-12-17T04:34:22.275Z",
+      "ended_at": "2026-12-17T04:34:24.114Z",
+      "test_id": "AF3-440",
+      "code": "await af.cua.click({x:681,y:291}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查部门管理入口",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/082-departments-list-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/departments/"
+        }
+      ]
+    },
+    {
+      "seq": 83,
+      "started_at": "2026-12-17T04:34:37.906Z",
+      "ended_at": "2026-12-17T04:34:39.572Z",
+      "test_id": "AF3-440",
+      "code": "await af.cua.click({x:1346,y:136}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "创建本次独立测试部门",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/083-new-department-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 84,
+      "started_at": "2026-12-17T04:34:45.723Z",
+      "ended_at": "2026-12-17T04:34:48.531Z",
+      "test_id": "AF3-440",
+      "code": "await af.cua.click({x:1002,y:353}); await af.cua.type({text:'AF3_042158_440 Synthetic Unit'}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "填写唯一部门名称与所属机构",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/084-department-filled-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 85,
+      "started_at": "2026-12-17T04:34:52.276Z",
+      "ended_at": "2026-12-17T04:34:53.611Z",
+      "test_id": "AF3-440",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认部门所属机构选择",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/085-department-selection-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 86,
+      "started_at": "2026-12-17T04:35:01.063Z",
+      "ended_at": "2026-12-17T04:35:02.834Z",
+      "test_id": "AF3-440",
+      "code": "await af.cua.click({x:1191,y:453}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "保存部门并核对持久化",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/086-department-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/departments/8/"
+        }
+      ]
+    },
+    {
+      "seq": 87,
+      "started_at": "2026-12-17T04:35:03.438Z",
+      "ended_at": "2026-12-17T04:35:05.643Z",
+      "test_id": "AF3-440",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/staff/new/'); await af.cua.click({x:746,y:518}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查员工部门选择列表",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/087-department-selector-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 88,
+      "started_at": "2026-12-17T04:35:10.033Z",
+      "ended_at": "2026-12-17T04:35:11.434Z",
+      "test_id": "AF3-440",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看部门下拉选项",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/088-selector-open-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 89,
+      "started_at": "2026-12-17T04:35:18.102Z",
+      "ended_at": "2026-12-17T04:35:20.034Z",
+      "test_id": "AF3-440",
+      "code": "await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "选择新部门核对标签",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 90,
+      "started_at": "2026-12-17T04:35:20.204Z",
+      "ended_at": "2026-12-17T04:35:21.631Z",
+      "test_id": "AF3-440",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录新部门选择标签",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-440/attempt-01/090-selector-label-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

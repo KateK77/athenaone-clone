@@ -1,0 +1,75 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-442",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 110,
+      "started_at": "2026-12-17T04:37:15.448Z",
+      "ended_at": "2026-12-17T04:37:17.356Z",
+      "test_id": "AF3-442",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await af.cua.click({x:966,y:289}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查预约类型配置",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-442/attempt-01/110-visit-types-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/appointment-types/"
+        }
+      ]
+    },
+    {
+      "seq": 111,
+      "started_at": "2026-12-17T04:37:22.174Z",
+      "ended_at": "2026-12-17T04:37:23.932Z",
+      "test_id": "AF3-442",
+      "code": "await af.cua.click({x:1310,y:134}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "建立独立预约类型",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-442/attempt-01/111-new-visit-type-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 112,
+      "started_at": "2026-12-17T04:37:28.951Z",
+      "ended_at": "2026-12-17T04:37:33.217Z",
+      "test_id": "AF3-442",
+      "code": "await af.cua.click({x:520,y:355}); await af.cua.type({text:'AF3_042158_442 Demo visit'}); await af.cua.click({x:995,y:355}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'20'}); await af.cua.click({x:1194,y:453}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "保存二十分钟预约类型",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-442/attempt-01/112-type-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/appointment-types/19/"
+        }
+      ]
+    },
+    {
+      "seq": 113,
+      "started_at": "2026-12-17T04:37:40.769Z",
+      "ended_at": "2026-12-17T04:37:43.406Z",
+      "test_id": "AF3-442",
+      "code": "await af.cua.click({x:1356,y:135}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "重新打开并核对预约类型配置",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-442/attempt-01/113-type-reopened-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/appointment-types/19/edit/"
+        }
+      ]
+    }
+  ]
+}

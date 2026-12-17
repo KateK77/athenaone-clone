@@ -1,0 +1,78 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-435",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 33,
+      "started_at": "2026-12-17T04:26:29.279Z",
+      "ended_at": "2026-12-17T04:26:30.889Z",
+      "test_id": "AF3-435",
+      "code": "await af.cua.click({x:95,y:675}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对保险资源映射",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-435/attempt-01/033-insurance-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 34,
+      "started_at": "2026-12-17T04:26:34.940Z",
+      "ended_at": "2026-12-17T04:26:36.720Z",
+      "test_id": "AF3-435",
+      "code": "await af.cua.click({x:401,y:401}); await nodeRepl.write(await af.screenshot({fullPage:true})); await nodeRepl.write(await af.url());",
+      "title": "读取保险原始保单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-435/attempt-01/034-policy-source-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/insurance/208/"
+        }
+      ]
+    },
+    {
+      "seq": 35,
+      "started_at": "2026-12-17T04:26:40.481Z",
+      "ended_at": "2026-12-17T04:26:42.009Z",
+      "test_id": "AF3-435",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/Coverage/208/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对保单状态和会员编号",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-435/attempt-01/035-json-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 36,
+      "started_at": "2026-12-17T04:26:46.926Z",
+      "ended_at": "2026-12-17T04:26:48.694Z",
+      "test_id": "AF3-435",
+      "code": "await af.cua.click({x:97,y:9}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录保单状态映射差异",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-435/attempt-01/036-json-pretty-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 37,
+      "started_at": "2026-12-17T04:26:49.204Z",
+      "ended_at": "2026-12-17T04:26:50.917Z",
+      "test_id": "AF3-435",
+      "code": "await af.goto(\"http://127.0.0.1:18310/patients/204/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证保单所属患者",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-435/attempt-01/037-subject-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-439",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 76,
+      "started_at": "2026-12-17T04:33:31.312Z",
+      "ended_at": "2026-12-17T04:33:33.264Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:1320,y:47}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备停用独立测试员工",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/076-nurse-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 77,
+      "started_at": "2026-12-17T04:33:37.554Z",
+      "ended_at": "2026-12-17T04:33:42.046Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:1283,y:183}); await af.cua.click({x:887,y:593}); await af.cua.click({x:1073,y:433}); await af.goto('http://127.0.0.1:18310/administration/staff/27/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认待停用账户及当前状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/077-active-account-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 78,
+      "started_at": "2026-12-17T04:33:48.336Z",
+      "ended_at": "2026-12-17T04:33:50.918Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:325,y:619}); await af.cua.click({x:1188,y:714}); await af.goto('http://127.0.0.1:18310/administration/staff/27/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存并核对员工停用状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/078-inactive-persisted-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 79,
+      "started_at": "2026-12-17T04:33:51.528Z",
+      "ended_at": "2026-12-17T04:33:53.443Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:1320,y:47}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备全新登录验证",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/079-admin-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 80,
+      "started_at": "2026-12-17T04:33:59.410Z",
+      "ended_at": "2026-12-17T04:34:03.445Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:1284,y:157}); await af.cua.click({x:1046,y:258}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'af3_20261217_042158_437.demo'}); await af.cua.click({x:1086,y:435}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证停用账户登录被拒",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/080-disabled-login-denied-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 81,
+      "started_at": "2026-12-17T04:34:14.422Z",
+      "ended_at": "2026-12-17T04:34:17.245Z",
+      "test_id": "AF3-439",
+      "code": "await af.cua.click({x:870,y:629}); await af.cua.click({x:1055,y:476}); await af.goto('http://127.0.0.1:18310/administration/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证其他演示账户仍可登录",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-439/attempt-01/081-admin-still-works-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

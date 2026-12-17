@@ -1,0 +1,60 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-443",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 114,
+      "started_at": "2026-12-17T04:37:44.057Z",
+      "ended_at": "2026-12-17T04:37:45.900Z",
+      "test_id": "AF3-443",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查机构显示设置入口",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-443/attempt-01/114-admin-settings-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 115,
+      "started_at": "2026-12-17T04:37:54.677Z",
+      "ended_at": "2026-12-17T04:37:56.317Z",
+      "test_id": "AF3-443",
+      "code": "await af.cua.keypress({keys:['Control','End']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查完整管理页面设置范围",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-443/attempt-01/115-admin-settings-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 116,
+      "started_at": "2026-12-17T04:37:56.925Z",
+      "ended_at": "2026-12-17T04:37:58.806Z",
+      "test_id": "AF3-443",
+      "code": "await af.goto('http://127.0.0.1:18310/help/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对应用管理说明",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-443/attempt-01/116-help-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 117,
+      "started_at": "2026-12-17T04:38:03.731Z",
+      "ended_at": "2026-12-17T04:38:05.422Z",
+      "test_id": "AF3-443",
+      "code": "await af.cua.keypress({keys:['Control','End']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查说明中的机构配置范围",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-443/attempt-01/117-help-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-445",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 140,
+      "started_at": "2026-12-17T04:40:25.479Z",
+      "ended_at": "2026-12-17T04:40:27.399Z",
+      "test_id": "AF3-445",
+      "code": "await af.cua.click({x:1077,y:433}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录重置检查前数据基线",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-445/attempt-01/140-patient-count-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 141,
+      "started_at": "2026-12-17T04:40:28.129Z",
+      "ended_at": "2026-12-17T04:40:29.902Z",
+      "test_id": "AF3-445",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await af.cua.keypress({keys:['Control','End']});",
+      "title": "定位重置设置状态",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 142,
+      "started_at": "2026-12-17T04:40:30.102Z",
+      "ended_at": "2026-12-17T04:40:31.704Z",
+      "test_id": "AF3-445",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录当前环境重置禁用",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-445/attempt-01/142-reset-disabled-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 143,
+      "started_at": "2026-12-17T04:40:32.330Z",
+      "ended_at": "2026-12-17T04:40:34.005Z",
+      "test_id": "AF3-445",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/reset/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查文档所列重置页面",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-445/attempt-01/143-reset-route-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 144,
+      "started_at": "2026-12-17T04:40:42.830Z",
+      "ended_at": "2026-12-17T04:40:44.635Z",
+      "test_id": "AF3-445",
+      "code": "await af.cua.click({x:847,y:287}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对检查后患者数量",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-445/attempt-01/144-count-after-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

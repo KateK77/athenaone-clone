@@ -430,10 +430,7 @@
     "AF3-427",
     "AF3-428",
     "AF3-429",
-    "AF3-430"
-  ],
-  "next_test_id": "AF3-431",
-  "pending_ids": [
+    "AF3-430",
     "AF3-431",
     "AF3-432",
     "AF3-433",
@@ -453,7 +450,10 @@
     "AF3-448",
     "AF3-449",
     "AF3-450",
-    "AF3-451",
+    "AF3-451"
+  ],
+  "next_test_id": "AF3-452",
+  "pending_ids": [
     "AF3-452",
     "AF3-453",
     "AF3-454",
@@ -477,21 +477,21 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T012302Z",
-  "last_remote_commit": "a79bd322432c9335fcd8de6ee5793c3a58933ac7",
+  "run_id": "20261217T042158Z",
+  "last_remote_commit": "15123d3e600f075ab2e6eb8e3483971eb3f4d531",
   "last_uploaded_batch": "batch-022",
   "status": "READY_TO_RESUME",
-  "resume_instruction": "Resume frozen AF3-431 following original execution_order.json as batch023 (AF3-447 remains last). Preserve completed cases. Save every returned screenshot before next action. FHIR endpoints documented in docs/features.md; use browser JSON viewer only.",
-  "last_observed_state": "admin.demo Avery Brooks; /fhir/Condition/101/ pretty-print JSON, Patient101 Jamie Alder diagnosisE11.9 Active. Tab432239043 marked handoff. No pending mutation. AF3-424 CSV blocked byChrome ERR_BLOCKED_BY_CLIENT. AF3-429 Encounter204 JSON in-progress vs UI Scheduled retained as semantic discrepancy.",
+  "resume_instruction": "Resume frozen AF3-452 as batch024 (452–471), then batch025 472 and447 last. Do not repeat completed cases. Save screenshots immediately. Preserve application code and runtime settings.",
+  "last_observed_state": "admin.demo; appointment306 history shows Confirmed→Arrived frontdesk.demo Nov30 3:40PM. No pending mutation or dialog. TestStaff27 Nurse/Inactive, Department8 and AppointmentType19 retained. New Patient207 AF3R042158 Audit449, MRNAF-1D00F8B0CA, phone6125550150. Provider16 restored to Internal Medicine. Browser viewport reset; usertab432239042 marked handoff.",
   "browser_recovery": "Connected Chrome operational; public admin login restored; screenshots saved immediately",
-  "updated_at": "2026-12-17T01:54:51.317Z",
+  "updated_at": "2026-12-17T04:47:53.918601+00:00",
   "pending_write": null,
-  "completed_batch": "batch-022",
-  "upload_status": "VERIFIED",
-  "active_batch": "batch-023",
+  "completed_batch": "batch-023",
+  "upload_status": "UPLOAD_PENDING",
+  "active_batch": "batch-024",
   "pending_native_confirmation": null,
-  "current_batch": "batch-023",
-  "last_completed_batch": "batch-022",
+  "current_batch": "batch-024",
+  "last_completed_batch": "batch-023",
   "last_verified_commit": "a79bd322432c9335fcd8de6ee5793c3a58933ac7",
   "historical_browser_interruptions": [
     {
@@ -673,10 +673,10 @@
   "partial_batch_ids": [],
   "last_uploaded_partial_batch": null,
   "counts": {
-    "PASS": 270,
-    "BLOCKED": 106,
-    "FAIL": 54,
-    "NOT_RUN": 42
+    "PASS": 283,
+    "BLOCKED": 108,
+    "FAIL": 59,
+    "NOT_RUN": 22
   },
   "partial_segment": null,
   "retest_evidence_quality": {
@@ -699,6 +699,12 @@
   "batch022_evidence_quality": {
     "original_screenshot_files": 147,
     "actual_invocations": 261,
+    "all_current_batch_images_exported": true
+  },
+  "batch023_evidence_quality": {
+    "original_screenshot_files": 171,
+    "actual_invocation_records": 192,
+    "authored_action_logs": 20,
     "all_current_batch_images_exported": true
   }
 }

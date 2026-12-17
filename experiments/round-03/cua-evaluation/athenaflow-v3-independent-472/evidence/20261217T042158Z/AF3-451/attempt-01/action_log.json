@@ -1,0 +1,82 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-451",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 187,
+      "started_at": "2026-12-17T04:45:37.566Z",
+      "ended_at": "2026-12-17T04:45:39.099Z",
+      "test_id": "AF3-451",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/304/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "绑定已有预约状态变化历史",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-451/attempt-01/187-appointment-history-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 188,
+      "started_at": "2026-12-17T04:45:43.313Z",
+      "ended_at": "2026-12-17T04:45:45.350Z",
+      "test_id": "AF3-451",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/306/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查明确的已确认到已到达历史",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-451/attempt-01/188-confirmed-arrived-history-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 189,
+      "started_at": "2026-12-17T04:45:52.218Z",
+      "ended_at": "2026-12-17T04:45:53.632Z",
+      "test_id": "AF3-451",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "展开预约早期状态历史",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 190,
+      "started_at": "2026-12-17T04:45:53.860Z",
+      "ended_at": "2026-12-17T04:45:55.214Z",
+      "test_id": "AF3-451",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存可读状态流转证据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-451/attempt-01/190-history-confirmed-arrived-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 191,
+      "started_at": "2026-12-17T04:45:55.863Z",
+      "ended_at": "2026-12-17T04:45:57.504Z",
+      "test_id": "AF3-451",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/306/'); await af.cua.keypress({keys:['Control','End']});",
+      "title": "重新加载验证审计持久化",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 192,
+      "started_at": "2026-12-17T04:45:57.706Z",
+      "ended_at": "2026-12-17T04:45:59.185Z",
+      "test_id": "AF3-451",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录重新加载后的同一状态历史",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-451/attempt-01/192-history-persisted-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

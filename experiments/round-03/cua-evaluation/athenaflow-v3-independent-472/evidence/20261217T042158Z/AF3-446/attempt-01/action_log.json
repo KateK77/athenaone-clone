@@ -1,0 +1,86 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-446",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 145,
+      "started_at": "2026-12-17T04:40:45.307Z",
+      "ended_at": "2026-12-17T04:40:47.187Z",
+      "test_id": "AF3-446",
+      "code": "await af.cua.click({x:1315,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换前台核对重置拒绝",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/145-admin-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 146,
+      "started_at": "2026-12-17T04:40:55.316Z",
+      "ended_at": "2026-12-17T04:40:58.300Z",
+      "test_id": "AF3-446",
+      "code": "await af.cua.click({x:1253,y:155}); await af.cua.click({x:1272,y:591}); await af.cua.click({x:1080,y:433}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录前台重置访问前基线",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/146-frontdesk-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 147,
+      "started_at": "2026-12-17T04:40:58.933Z",
+      "ended_at": "2026-12-17T04:41:02.201Z",
+      "test_id": "AF3-446",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/246/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录原有预约状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/147-record-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 148,
+      "started_at": "2026-12-17T04:41:02.856Z",
+      "ended_at": "2026-12-17T04:41:04.584Z",
+      "test_id": "AF3-446",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/reset/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证前台不能打开重置",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/148-reset-denied-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 149,
+      "started_at": "2026-12-17T04:41:14.241Z",
+      "ended_at": "2026-12-17T04:41:15.859Z",
+      "test_id": "AF3-446",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/246/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认拒绝后预约保持不变",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/149-record-after-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 150,
+      "started_at": "2026-12-17T04:41:16.494Z",
+      "ended_at": "2026-12-17T04:41:18.123Z",
+      "test_id": "AF3-446",
+      "code": "await af.cua.click({x:88,y:280}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认拒绝后患者数量保持不变",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-446/attempt-01/150-count-after-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

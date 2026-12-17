@@ -1,0 +1,161 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-438",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 65,
+      "started_at": "2026-12-17T04:32:11.200Z",
+      "ended_at": "2026-12-17T04:32:13.019Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1321,y:48}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换管理员修改测试角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/065-user-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 66,
+      "started_at": "2026-12-17T04:32:18.726Z",
+      "ended_at": "2026-12-17T04:32:20.435Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1284,y:183}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "退出测试员工会话",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/066-logout-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 67,
+      "started_at": "2026-12-17T04:32:26.784Z",
+      "ended_at": "2026-12-17T04:32:29.596Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:900,y:591}); await af.cua.click({x:1090,y:433}); await af.goto('http://127.0.0.1:18310/administration/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开管理员员工列表",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/067-admin-staff-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 68,
+      "started_at": "2026-12-17T04:32:35.671Z",
+      "ended_at": "2026-12-17T04:32:37.487Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.keypress({keys:['Control','End']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位本次新增员工",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/068-staff-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 69,
+      "started_at": "2026-12-17T04:32:42.797Z",
+      "ended_at": "2026-12-17T04:32:44.453Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1332,y:566}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "打开独立测试员工编辑页",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/069-staff-edit-before-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/administration/staff/27/"
+        }
+      ]
+    },
+    {
+      "seq": 70,
+      "started_at": "2026-12-17T04:32:51.006Z",
+      "ended_at": "2026-12-17T04:32:53.938Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:517,y:409}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "将测试员工角色改为护士",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/070-nurse-selected-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 71,
+      "started_at": "2026-12-17T04:32:59.418Z",
+      "ended_at": "2026-12-17T04:33:01.263Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1192,y:713}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存护士角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/071-nurse-role-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 72,
+      "started_at": "2026-12-17T04:33:01.876Z",
+      "ended_at": "2026-12-17T04:33:03.831Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1314,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开管理员退出菜单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/072-admin-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 73,
+      "started_at": "2026-12-17T04:33:10.668Z",
+      "ended_at": "2026-12-17T04:33:14.974Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1258,y:155}); await af.cua.click({x:1064,y:258}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'af3_20261217_042158_437.demo'}); await af.cua.click({x:1074,y:433}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "重新登录验证护士身份",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/073-nurse-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 74,
+      "started_at": "2026-12-17T04:33:20.298Z",
+      "ended_at": "2026-12-17T04:33:22.072Z",
+      "test_id": "AF3-438",
+      "code": "await af.cua.click({x:1260,y:135}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查护士工作队列",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/074-nurse-worklist-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/tasks/"
+        }
+      ]
+    },
+    {
+      "seq": 75,
+      "started_at": "2026-12-17T04:33:22.731Z",
+      "ended_at": "2026-12-17T04:33:24.408Z",
+      "test_id": "AF3-438",
+      "code": "await af.goto('http://127.0.0.1:18310/records/patients/new/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证旧前台登记权限撤销",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-438/attempt-01/075-nurse-registration-denied-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+[
+  {
+    "id": "AF3-431",
+    "status": "BLOCKED",
+    "reason_code": "OBSERVATION_IDENTIFIER_UNAVAILABLE",
+    "observed_result": "Chart patient202 Vitals shows saved65in/140lb (Nov28) and65in/150lb (Dec16). Opening the65in row goes to encounter203, whose latest measurement is65.37in. No Observation resource identifier or mapping link exposed by chart/help; docs only provide generic /fhir/{resource}/{id}/. Cannot bind the required65in Observation without guessing.",
+    "criteria": [
+      [
+        "UNOBSERVED",
+        "Required Observation resource could not be bound to65in source measurement."
+      ],
+      [
+        "UNOBSERVED",
+        "No matching JSON resource opened; export unit labeling unobserved."
+      ]
+    ],
+    "fixture": "patient202; encounter203;65in chart measurement rows"
+  },
+  {
+    "id": "AF3-432",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Medication303 source is Amoxicillin AF3-187 synthetic test, Synthetic test dose, Simulation only, Draft for Jamie Elm. JSON agrees, Patient/181 verified as Jamie Elm; status draft, synthetic-educational-nonconformant tag, no real transmission assertion.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Name, strength, dose, frequency, patient181 and draft status match visible source."
+      ],
+      [
+        "SATISFIED",
+        "Unsigned source exports status draft; synthetic tag remains and no signed pharmacy transmission claimed."
+      ]
+    ],
+    "fixture": "Medication303; Patient181 Jamie Elm"
+  },
+  {
+    "id": "AF3-433",
+    "status": "FAIL",
+    "reason_code": "MISSING_ENCOUNTER_REFERENCE",
+    "observed_result": "Completed Urinalysis order212 has encounter207 Jamie Alder and diagnosisE11.9 in UI. JSON retains service name,status completed,Patient/101 but omits encounter and diagnosis references. Frozen step explicitly requires encounter comparison. No documented mapping exclusion found. Cancelled variant not established; filter controls changed unexpectedly and one key action timed out, so no cancellation inference.",
+    "criteria": [
+      [
+        "VIOLATED",
+        "Required encounter reference absent from entire ServiceRequest JSON, despite source encounter207. Service name and completed status agree."
+      ],
+      [
+        "UNOBSERVED",
+        "No cancelled fixture verified; existing cancellation setup203 was blocked and was not retried."
+      ]
+    ],
+    "fixture": "Order212; Encounter207; Patient101; E11.9"
+  },
+  {
+    "id": "AF3-434",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Published TSH result207 for order211/encounter207 Jamie Alder:2.1mIU/L,reference0.4–4.0,Normal. DiagnosticReport207 names same TSH,Patient/101 verified Jamie Alder,status final; conclusion repeats source value/unit/reference/flag, no additional diagnostic inference.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Report207/test name/value/unit/reference/flag and Patient101 agree with source and order211. Published maps to final in the nonconformant representation."
+      ],
+      [
+        "SATISFIED",
+        "Conclusion contains only2.1mIU/L,reference0.4–4.0,flagNormal from source; no fabricated diagnostic interpretation."
+      ]
+    ],
+    "fixture": "Result207; Order211; Encounter207; Patient101 Jamie Alder",
+    "limitations": [
+      "Simplified JSON inlines value/reference instead of separate Observation links; no formal FHIR certification."
+    ]
+  },
+  {
+    "id": "AF3-435",
+    "status": "FAIL",
+    "reason_code": "COVERAGE_STATUS_MAPPING_MISMATCH",
+    "observed_result": "Policy208 source is Inactive,verifiedDec1,expiredNov30. Coverage208 exports status draft. PayerAF3-228,memberAF261201230,period andPatient204 match. No documentation explains Inactive→draft semantics.",
+    "criteria": [
+      [
+        "VIOLATED",
+        "Confirmed inactive expired policy exported as draft, not matching source status; payer/member/dates match."
+      ],
+      [
+        "SATISFIED",
+        "Export subscriberIdAF261201230 is this policy's member ID and subject204 is same Validation AF3 patient. No foreign member ID appears."
+      ]
+    ],
+    "fixture": "Coverage208; Patient204"
+  },
+  {
+    "id": "AF3-436",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "admin.demo readsCoverage208; after Sign out sameURL redirects login with next=/fhir/Coverage/208/. patient.demo JamieAlder then sees Access is restricted for foreignPatient204 Coverage208. AuthorizedJSON viewer only offers Pretty-print, no mutation controls.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Anonymous request requires login; authenticated foreign patient is denied; authorized staff read succeeds."
+      ],
+      [
+        "SATISFIED",
+        "Inspected rendered JSON and denial/login pages expose no resource mutation action."
+      ],
+      [
+        "SATISFIED",
+        "Only normal browser GET/navigation used. PUT/POST/DELETE security was not tested or inferred."
+      ]
+    ],
+    "fixture": "admin.demo;patient.demo Patient101;foreignCoverage208 Patient204"
+  },
+  {
+    "id": "AF3-437",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Created unique staff af3_20261217_042158_437.demo with Front Desk role, Family Medicine department and public demo password. Save confirmation and fresh login show AF3 Staff437R042158 / Front Desk. Patient registration form accessible; administration page denied.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Saved account authenticates in a fresh login."
+      ],
+      [
+        "SATISFIED",
+        "Front Desk can open registration; administration denied."
+      ]
+    ],
+    "fixture": "af3_20261217_042158_437.demo; AF3 Staff437R042158"
+  },
+  {
+    "id": "AF3-438",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Verified staff27 initially Front Desk, changed to Nurse, saved and freshly authenticated. Nurse header and clinical workqueue visible; scope drops106→44 patients. Previously accessible patient registration URL now explicitly denied.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Fresh login shows Nurse and workqueue."
+      ],
+      [
+        "SATISFIED",
+        "Old Front Desk registration access is denied; nurse navigation/scope applied."
+      ]
+    ],
+    "fixture": "Staff27; af3_20261217_042158_437.demo; reused after verified role state"
+  },
+  {
+    "id": "AF3-439",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Verified staff27 Nurse active. Unchecked Is active, saved, revisited edit form and confirmed unchecked. Fresh login using same successful public-demo credentials denied. admin.demo fresh login still succeeds and opens administration.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Disabled test account fresh authentication denied after persistent deactivation."
+      ],
+      [
+        "SATISFIED",
+        "admin.demo authenticates successfully after test account deactivated."
+      ]
+    ],
+    "fixture": "Staff27 af3_20261217_042158_437.demo; admin.demo"
+  },
+  {
+    "id": "AF3-440",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Created Department8 AF3_042158_440 Synthetic Unit at Northstar Medical Group. Saved record displays exact name; a fresh staff form department selector contains and selects the current label. Unsaved staff form discarded.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Department8 saved with exact unique name and practice."
+      ],
+      [
+        "SATISFIED",
+        "Fresh staff department selector displays same label."
+      ]
+    ],
+    "fixture": "Department8 AF3_042158_440 Synthetic Unit"
+  },
+  {
+    "id": "AF3-441",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Verified provider16 Dr Iris West/Internal Medicine and existing appointment246 Henry Elm (Oct16 11am,30min,Internal Medicine,In Progress). Assigned provider16 to testDepartment8, persisted; scheduling form permits same provider/newdepartment. Appointment246 retains original provider, department,time,status with no new activity. Restored provider16 to Internal Medicine and verified save.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Provider16 detail persists testDepartment8; scheduling selectors show provider and department."
+      ],
+      [
+        "SATISFIED",
+        "Bound existing appointment246 unchanged after provider assignment; sampled appointment evidence, not exhaustive database audit."
+      ]
+    ],
+    "fixture": "Provider16; Department8; Appointment246 Henry Elm; original provider department restored"
+  },
+  {
+    "id": "AF3-442",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Created appointment type19 AF3_042158_442 Demo visit with default duration20. Saved detail and reopened edit form show same name and readable numeric20.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Name and duration20 persist after reopen."
+      ],
+      [
+        "SATISFIED",
+        "Duration field readable and saved without validation error."
+      ]
+    ],
+    "fixture": "AppointmentType19 AF3_042158_442 Demo visit"
+  },
+  {
+    "id": "AF3-443",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_FEATURE",
+    "observed_result": "Admin administration top/bottom and Workflow guide expose staff, providers, departments, visit types, audit, reset but no editable practice display setting. Public feature inventory independently documents Practice identity fixed. Required change/save/reload workflow unavailable.",
+    "criteria": [
+      [
+        "VIOLATED",
+        "No supported practice display editing control at administration or sensible alternate Workflow guide navigation."
+      ],
+      [
+        "UNOBSERVED",
+        "No setting edit possible; cannot verify substitution behavior after change."
+      ]
+    ],
+    "fixture": "admin.demo; Northstar Medical Group; /administration/ and /help/"
+  },
+  {
+    "id": "AF3-444",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Rendered repository README lists all9 role usernames, descriptions/workflows and publicDemoCare2026! password. Clicked all9 local sign-in role tiles; each populates matching username and public demo password. No production credentials needed. Scope is documented identities/entrypoint mapping, not nine full role workflow reruns.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "All9 README identities match corresponding sign-in selections."
+      ],
+      [
+        "SATISFIED",
+        "README/login explicitly expose dedicated fictional public demo password."
+      ]
+    ],
+    "fixture": "README main rendered; /login/ nine role tiles"
+  },
+  {
+    "id": "AF3-445",
+    "status": "BLOCKED",
+    "reason_code": "RESET_DISABLED_IN_ENVIRONMENT",
+    "observed_result": "Admin sees Reset unavailable in this environment. Documented /administration/reset/ denies even admin; no warning/confirmation/cancel workflow is exposed. Returned dashboard retains106patients. No reset action submitted.",
+    "criteria": [
+      [
+        "UNOBSERVED",
+        "Environment policy prevents opening warning/confirmation page."
+      ],
+      [
+        "UNOBSERVED",
+        "No cancel path available; count106 unchanged after navigation but this is not confirmation/cancel behavior."
+      ]
+    ],
+    "fixture": "admin.demo; /administration/reset/; baseline106patients",
+    "recovery": "Provide separately designated isolated synthetic instance with reset enabled; do not change current runtime policy."
+  },
+  {
+    "id": "AF3-446",
+    "status": "PASS",
+    "reason_code": "OBSERVED_GET_DENIAL",
+    "observed_result": "frontdesk.demo navigates documented resetURL and receives Access is restricted. No reset action exposed. Dashboard106patients and appointment246 provider/department/time/status unchanged before/after.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Front desk GET reset page denied with no exposed reset action."
+      ],
+      [
+        "SATISFIED",
+        "106patient count and sampled appointment246 unchanged."
+      ]
+    ],
+    "fixture": "frontdesk.demo; appointment246;106patients",
+    "limitations": [
+      "Reset is globally disabled even for admin, so this does not isolate role enforcement when reset is enabled.",
+      "Only browser GET denial verified; no crafted POST or full database audit."
+    ]
+  },
+  {
+    "id": "AF3-448",
+    "status": "FAIL",
+    "reason_code": "MISSING_REQUIRED_FEATURE",
+    "observed_result": "manager.demo denied administration and appointment-type19 edit; department8 readable with no edit control. No permitted operational configuration edit available from these settings paths. Direct staff27 management denied; admin subsequently confirms staff27 still Nurse/Inactive.",
+    "criteria": [
+      [
+        "VIOLATED",
+        "Required manager operational setting save unavailable: config edit denied and department read-only."
+      ],
+      [
+        "SATISFIED",
+        "Manager GET staff management denied; staff27 role/active state unchanged after admin revisit."
+      ]
+    ],
+    "fixture": "manager.demo; department8; appointmentType19; staff27",
+    "limitations": [
+      "Only normal UI and known GET routes checked; no crafted POST authorization coverage."
+    ]
+  },
+  {
+    "id": "AF3-449",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Created Patient207 AF3R042158 Audit449 MRNAF-1D00F8B0CA. Marker-name audit search returns0; clearing filter finds latest Record created/core.Patient207. Audit820 shows actoradmin.demo, actionRecord created, entitycore.Patient,object207,Dec16 2026 10:44PM, correctly matching newpatient.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Audit820 identifies creation,patient207,admin.demo and timestamp; patient207 bound to exact marker via savedchart URL."
+      ],
+      [
+        "SATISFIED",
+        "Object207 agrees with newly created patient207; no unrelatedpatient attributed."
+      ]
+    ],
+    "fixture": "Patient207 AF3R042158 Audit449; Audit820",
+    "limitations": [
+      "Name-marker search does not find the event; located via cleared list and verified objectID instead.",
+      "Setup first submit was blocked by required address and abandoned; preserved trace, then completed a single successful registration."
+    ]
+  },
+  {
+    "id": "AF3-450",
+    "status": "FAIL",
+    "reason_code": "AUDIT_CHANGE_CONTEXT_MISSING",
+    "observed_result": "Patient207 phone changed through UI from6125550149 to6125550150 and savedchart confirms. Audit821 Record updated/core.Patient207 gives actoradmin.demo andDec16 2026 10:45PM, but Detail=No additional details; no phone field or old/new value context.",
+    "criteria": [
+      [
+        "VIOLATED",
+        "Actor/time present but required relevant change context absent from auditdetail."
+      ],
+      [
+        "SATISFIED",
+        "Audit entitycore.Patient/object207 matches edited patient207."
+      ]
+    ],
+    "fixture": "Patient207; phone6125550149→6125550150; Audit821"
+  },
+  {
+    "id": "AF3-451",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "observed_result": "Verified existing appointment306 AveryAF3 /Dr Maya Sterling/Nov30 16:00 has history Appointment transition,Status Confirmed→Arrived,frontdesk.demo,Nov30 3:40PM. Reopened sameURL and history persists; no raw dictionary.",
+    "criteria": [
+      [
+        "SATISFIED",
+        "Readable Appointment transition label and Confirmed→Arrived arrow."
+      ],
+      [
+        "SATISFIED",
+        "frontdesk.demo and Nov30 3:40PM persist on reload."
+      ],
+      [
+        "SATISFIED",
+        "History renders business labels and readable values, no raw dictionary."
+      ]
+    ],
+    "fixture": "Appointment306; prior fixture bindingAF3-093; state/history independently verified"
+  }
+]

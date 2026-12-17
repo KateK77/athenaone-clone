@@ -1,0 +1,99 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-448",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 151,
+      "started_at": "2026-12-17T04:41:18.761Z",
+      "ended_at": "2026-12-17T04:41:20.621Z",
+      "test_id": "AF3-448",
+      "code": "await af.cua.click({x:1320,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换经理核对配置边界",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/151-frontdesk-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 152,
+      "started_at": "2026-12-17T04:41:25.707Z",
+      "ended_at": "2026-12-17T04:41:28.981Z",
+      "test_id": "AF3-448",
+      "code": "await af.cua.click({x:1258,y:154}); await af.cua.click({x:1080,y:590}); await af.cua.click({x:1080,y:433}); await af.goto('http://127.0.0.1:18310/administration/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查经理管理入口范围",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/152-manager-admin-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 153,
+      "started_at": "2026-12-17T04:41:35.234Z",
+      "ended_at": "2026-12-17T04:41:36.900Z",
+      "test_id": "AF3-448",
+      "code": "await af.goto('http://127.0.0.1:18310/records/departments/8/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查经理可配置部门入口",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/153-manager-department-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 154,
+      "started_at": "2026-12-17T04:41:37.562Z",
+      "ended_at": "2026-12-17T04:41:39.260Z",
+      "test_id": "AF3-448",
+      "code": "await af.goto('http://127.0.0.1:18310/records/appointment-types/19/edit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查经理预约类型配置权限",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/154-manager-visit-setting-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 155,
+      "started_at": "2026-12-17T04:41:39.924Z",
+      "ended_at": "2026-12-17T04:41:41.446Z",
+      "test_id": "AF3-448",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/staff/27/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证经理不能管理员工角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/155-manager-staff-denied-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 156,
+      "started_at": "2026-12-17T04:41:46.728Z",
+      "ended_at": "2026-12-17T04:41:48.765Z",
+      "test_id": "AF3-448",
+      "code": "await af.cua.click({x:1326,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "返回管理员验证员工权限未变",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/156-manager-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 157,
+      "started_at": "2026-12-17T04:41:58.082Z",
+      "ended_at": "2026-12-17T04:42:05.789Z",
+      "test_id": "AF3-448",
+      "code": "await af.cua.click({x:1286,y:158}); await af.cua.click({x:890,y:590}); await af.cua.click({x:1079,y:433}); await af.goto('http://127.0.0.1:18310/administration/staff/27/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认经理访问后测试账户没有变更",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-448/attempt-01/157-staff-unchanged-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

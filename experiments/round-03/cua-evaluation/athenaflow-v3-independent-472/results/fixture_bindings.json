@@ -3480,5 +3480,87 @@
     "AF3-428": "Appointment306 AveryAF3-039 patient202, MayaSterling, Nov30 16:00 America/Chicago,30minutes,Roomed. docs/features route template used.",
     "AF3-429": "ENC-0204 patient202; UI Documentation statusScheduled andAppointment statusRoomed, normalworkflow has not yet begun InProgress. KnownUIlinkencounters/204 and documentedFHIRtemplate.",
     "AF3-430": "JamieAlder Patient101, diagnosis101 E11.9 Type2diabetesmellitus withoutcomplications Active, ENC0101, PrimaryYes. DocumentedFHIRroute/UIrecordID."
+  },
+  "20261217T042158Z": {
+    "AF3-431": {
+      "summary": "patient202; encounter203;65in chart measurement rows",
+      "recovery": null
+    },
+    "AF3-432": {
+      "summary": "Medication303; Patient181 Jamie Elm",
+      "recovery": null
+    },
+    "AF3-433": {
+      "summary": "Order212; Encounter207; Patient101; E11.9",
+      "recovery": null
+    },
+    "AF3-434": {
+      "summary": "Result207; Order211; Encounter207; Patient101 Jamie Alder",
+      "recovery": null
+    },
+    "AF3-435": {
+      "summary": "Coverage208; Patient204",
+      "recovery": null
+    },
+    "AF3-436": {
+      "summary": "admin.demo;patient.demo Patient101;foreignCoverage208 Patient204",
+      "recovery": null
+    },
+    "AF3-437": {
+      "summary": "af3_20261217_042158_437.demo; AF3 Staff437R042158",
+      "recovery": null
+    },
+    "AF3-438": {
+      "summary": "Staff27; af3_20261217_042158_437.demo; reused after verified role state",
+      "recovery": null
+    },
+    "AF3-439": {
+      "summary": "Staff27 af3_20261217_042158_437.demo; admin.demo",
+      "recovery": null
+    },
+    "AF3-440": {
+      "summary": "Department8 AF3_042158_440 Synthetic Unit",
+      "recovery": null
+    },
+    "AF3-441": {
+      "summary": "Provider16; Department8; Appointment246 Henry Elm; original provider department restored",
+      "recovery": null
+    },
+    "AF3-442": {
+      "summary": "AppointmentType19 AF3_042158_442 Demo visit",
+      "recovery": null
+    },
+    "AF3-443": {
+      "summary": "admin.demo; Northstar Medical Group; /administration/ and /help/",
+      "recovery": null
+    },
+    "AF3-444": {
+      "summary": "README main rendered; /login/ nine role tiles",
+      "recovery": null
+    },
+    "AF3-445": {
+      "summary": "admin.demo; /administration/reset/; baseline106patients",
+      "recovery": "Provide separately designated isolated synthetic instance with reset enabled; do not change current runtime policy."
+    },
+    "AF3-446": {
+      "summary": "frontdesk.demo; appointment246;106patients",
+      "recovery": null
+    },
+    "AF3-448": {
+      "summary": "manager.demo; department8; appointmentType19; staff27",
+      "recovery": null
+    },
+    "AF3-449": {
+      "summary": "Patient207 AF3R042158 Audit449; Audit820",
+      "recovery": null
+    },
+    "AF3-450": {
+      "summary": "Patient207; phone6125550149→6125550150; Audit821",
+      "recovery": null
+    },
+    "AF3-451": {
+      "summary": "Appointment306; prior fixture bindingAF3-093; state/history independently verified",
+      "recovery": null
+    }
   }
 }

@@ -1,0 +1,130 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-431",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 1,
+      "started_at": "2026-12-17T04:22:07.177Z",
+      "ended_at": "2026-12-17T04:22:08.688Z",
+      "test_id": "AF3-431",
+      "code": "const vp = await browser.capabilities.get(\"viewport\"); await vp.set({width:1440,height:900}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对第431项的原始测量",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/001-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 2,
+      "started_at": "2026-12-17T04:22:25.986Z",
+      "ended_at": "2026-12-17T04:22:30.529Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.keypress({keys:[\"Control\",\"Home\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取患者测量和角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/002-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 3,
+      "started_at": "2026-12-17T04:22:35.760Z",
+      "ended_at": "2026-12-17T04:22:37.734Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.click({x:1118,y:133}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认实时患者档案",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/003-chart-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 4,
+      "started_at": "2026-12-17T04:22:41.907Z",
+      "ended_at": "2026-12-17T04:22:43.671Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.click({x:892,y:586}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "恢复公开演示账号登录",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/004-demo-login-select-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 5,
+      "started_at": "2026-12-17T04:22:48.368Z",
+      "ended_at": "2026-12-17T04:22:50.748Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.click({x:1070,y:434}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "进入合成测试档案",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/005-authenticated-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 6,
+      "started_at": "2026-12-17T04:22:56.398Z",
+      "ended_at": "2026-12-17T04:22:58.079Z",
+      "test_id": "AF3-431",
+      "code": "await af.goto(\"http://127.0.0.1:18310/patients/202/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位身高记录的资源编号",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/006-chart-fresh-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 7,
+      "started_at": "2026-12-17T04:23:01.350Z",
+      "ended_at": "2026-12-17T04:23:03.492Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.click({x:984,y:374}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查已保存生命体征列表",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/007-vitals-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 8,
+      "started_at": "2026-12-17T04:23:07.852Z",
+      "ended_at": "2026-12-17T04:23:09.806Z",
+      "test_id": "AF3-431",
+      "code": "await af.cua.click({x:593,y:553}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "读取65英寸测量原始详情",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/008-vital-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/encounters/203/"
+        }
+      ]
+    },
+    {
+      "seq": 9,
+      "started_at": "2026-12-17T04:23:22.197Z",
+      "ended_at": "2026-12-17T04:23:24.303Z",
+      "test_id": "AF3-431",
+      "code": "await af.goto(\"http://127.0.0.1:18310/help/\"); await nodeRepl.write(await af.screenshot({fullPage:true}));",
+      "title": "核对资源映射说明",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-431/attempt-01/009-help-mapping-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

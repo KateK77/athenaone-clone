@@ -1,0 +1,14 @@
+{
+  "new_rows_valid": 20,
+  "evidence_hashes_verified": 191,
+  "frozen_validation": "PASS 472 cases/15 files",
+  "historical_schema_errors": 694,
+  "historical_affected_case_count": 79,
+  "historical_errors_not_modified": true,
+  "counts": {
+    "PASS": 283,
+    "BLOCKED": 108,
+    "FAIL": 59,
+    "NOT_RUN": 22
+  }
+}

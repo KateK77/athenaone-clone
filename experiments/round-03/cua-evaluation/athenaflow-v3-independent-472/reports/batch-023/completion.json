@@ -1,0 +1,58 @@
+{
+  "batch": "batch-023",
+  "run_id": "20261217T042158Z",
+  "case_ids": [
+    "AF3-431",
+    "AF3-432",
+    "AF3-433",
+    "AF3-434",
+    "AF3-435",
+    "AF3-436",
+    "AF3-437",
+    "AF3-438",
+    "AF3-439",
+    "AF3-440",
+    "AF3-441",
+    "AF3-442",
+    "AF3-443",
+    "AF3-444",
+    "AF3-445",
+    "AF3-446",
+    "AF3-448",
+    "AF3-449",
+    "AF3-450",
+    "AF3-451"
+  ],
+  "counts": {
+    "BLOCKED": 2,
+    "PASS": 13,
+    "FAIL": 5
+  },
+  "overall_counts": {
+    "PASS": 283,
+    "BLOCKED": 108,
+    "FAIL": 59,
+    "NOT_RUN": 22
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 171,
+    "actual_invocation_records": 192,
+    "authored_action_logs": 20,
+    "all_current_batch_images_exported": true
+  },
+  "next_test_id": "AF3-452",
+  "preservation": {
+    "old_attempts_unchanged": 448,
+    "unrelated_current_rows_unchanged": 452,
+    "frozen_files_unchanged": true
+  },
+  "limitations": [
+    "Initial preflight DOM snapshot excluded from measured evidence; all measured actions screenshot-driven.",
+    "No application source, database, routes or policies changed. Synthetic records changed only by visible UI.",
+    "Source/deployment docs read-only discovery; no source inference scored as execution.",
+    "One order-filter keypress timed out and screenshot lag on native selectors; unsettled states not used as final oracle.",
+    "New screenshot payloads reported MIME PNG but magic bytes JPEG; saved exact bytes as.jpg.",
+    "Historical AF3-393–401 original losses remain; prior retest evidence not altered.",
+    "Public demo credentials only; no live medical/financial services."
+  ]
+}

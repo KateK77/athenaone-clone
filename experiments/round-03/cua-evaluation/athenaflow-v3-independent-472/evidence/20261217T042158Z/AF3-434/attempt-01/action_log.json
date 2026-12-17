@@ -1,0 +1,109 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-434",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 26,
+      "started_at": "2026-12-17T04:25:42.523Z",
+      "ended_at": "2026-12-17T04:25:44.309Z",
+      "test_id": "AF3-434",
+      "code": "await af.goto(\"http://127.0.0.1:18310/records/results/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "开始核对检查结果JSON",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/026-results-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 27,
+      "started_at": "2026-12-17T04:25:49.650Z",
+      "ended_at": "2026-12-17T04:25:52.087Z",
+      "test_id": "AF3-434",
+      "code": "await af.cua.click({x:416,y:495}); await nodeRepl.write(await af.screenshot({fullPage:true})); await nodeRepl.write(await af.url());",
+      "title": "读取已发布结果的原始数据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/027-result-source-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/results/"
+        }
+      ]
+    },
+    {
+      "seq": 28,
+      "started_at": "2026-12-17T04:25:56.747Z",
+      "ended_at": "2026-12-17T04:25:58.461Z",
+      "test_id": "AF3-434",
+      "code": "await af.cua.click({x:372,y:484}); await nodeRepl.write(await af.screenshot({fullPage:true})); await nodeRepl.write(await af.url());",
+      "title": "打开TSH结果详情",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/028-source-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/results/207/"
+        }
+      ]
+    },
+    {
+      "seq": 29,
+      "started_at": "2026-12-17T04:26:02.308Z",
+      "ended_at": "2026-12-17T04:26:04.058Z",
+      "test_id": "AF3-434",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/DiagnosticReport/207/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对结果导出数值和解释",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/029-json-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 30,
+      "started_at": "2026-12-17T04:26:09.278Z",
+      "ended_at": "2026-12-17T04:26:11.134Z",
+      "test_id": "AF3-434",
+      "code": "await af.cua.click({x:97,y:9}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存结果JSON证据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/030-json-pretty-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 31,
+      "started_at": "2026-12-17T04:26:11.664Z",
+      "ended_at": "2026-12-17T04:26:13.448Z",
+      "test_id": "AF3-434",
+      "code": "await af.goto(\"http://127.0.0.1:18310/records/orders/211/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对检查结果所属患者",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/031-order-subject-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 32,
+      "started_at": "2026-12-17T04:26:18.252Z",
+      "ended_at": "2026-12-17T04:26:19.975Z",
+      "test_id": "AF3-434",
+      "code": "await af.goto(\"http://127.0.0.1:18310/patients/101/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证患者标识一致性",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-434/attempt-01/032-patient-match-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

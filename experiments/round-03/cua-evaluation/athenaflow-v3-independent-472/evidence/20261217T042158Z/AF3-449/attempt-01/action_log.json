@@ -1,0 +1,311 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-449",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 158,
+      "started_at": "2026-12-17T04:42:06.476Z",
+      "ended_at": "2026-12-17T04:42:08.158Z",
+      "test_id": "AF3-449",
+      "code": "await af.goto('http://127.0.0.1:18310/records/patients/new/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "创建独立审计测试患者",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/158-patient-new-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 159,
+      "started_at": "2026-12-17T04:42:19.002Z",
+      "ended_at": "2026-12-17T04:42:26.804Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:523,y:351}); await af.cua.type({text:'AF3R042158'}); await af.cua.click({x:517,y:460}); await af.cua.type({text:'Audit449'}); await af.cua.click({x:331,y:568}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.keypress({keys:['ArrowRight']}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "填写审计患者唯一身份与生日",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 160,
+      "started_at": "2026-12-17T04:42:27.027Z",
+      "ended_at": "2026-12-17T04:42:28.346Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者日期输入",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/160-patient-dob-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 161,
+      "started_at": "2026-12-17T04:42:39.271Z",
+      "ended_at": "2026-12-17T04:42:45.304Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:353,y:568}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.click({x:390,y:568}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['0']}); await af.cua.click({x:1020,y:676}); await af.cua.type({text:'6125550149'}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "修正日期分段并填写测试联系电话",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 162,
+      "started_at": "2026-12-17T04:42:45.534Z",
+      "ended_at": "2026-12-17T04:42:47.021Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者登记字段",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/162-patient-fields-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 163,
+      "started_at": "2026-12-17T04:42:52.038Z",
+      "ended_at": "2026-12-17T04:42:53.367Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "检查患者登记剩余必填项",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 164,
+      "started_at": "2026-12-17T04:42:53.616Z",
+      "ended_at": "2026-12-17T04:42:55.058Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取登记表底部",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/164-form-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 165,
+      "started_at": "2026-12-17T04:43:00.025Z",
+      "ended_at": "2026-12-17T04:43:02.517Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:1102,y:205}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "滚动至登记保存区",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 166,
+      "started_at": "2026-12-17T04:43:02.759Z",
+      "ended_at": "2026-12-17T04:43:04.242Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看登记表下半部分",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/166-registration-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 167,
+      "started_at": "2026-12-17T04:43:09.975Z",
+      "ended_at": "2026-12-17T04:43:12.863Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:979,y:472}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['Space']});",
+      "title": "配置测试患者医生与模拟同意",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 168,
+      "started_at": "2026-12-17T04:43:13.096Z",
+      "ended_at": "2026-12-17T04:43:14.490Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对登记提交前状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/168-registration-ready-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 169,
+      "started_at": "2026-12-17T04:43:23.215Z",
+      "ended_at": "2026-12-17T04:43:24.991Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:1181,y:742}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "保存唯一审计测试患者",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/169-patient-created-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/patients/new/"
+        }
+      ]
+    },
+    {
+      "seq": 170,
+      "started_at": "2026-12-17T04:43:25.735Z",
+      "ended_at": "2026-12-17T04:43:27.618Z",
+      "test_id": "AF3-449",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await af.cua.click({x:1236,y:287}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "打开审计检索",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/170-audit-list-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/audit/"
+        }
+      ]
+    },
+    {
+      "seq": 171,
+      "started_at": "2026-12-17T04:43:35.317Z",
+      "ended_at": "2026-12-17T04:43:36.848Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.keypress({keys:['Alt','ArrowLeft']}); await af.cua.keypress({keys:['Alt','ArrowLeft']});",
+      "title": "返回未提交登记表补齐必填字段",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 172,
+      "started_at": "2026-12-17T04:43:37.084Z",
+      "ended_at": "2026-12-17T04:43:38.404Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对返回后的登记表状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/172-unsaved-form-state-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 173,
+      "started_at": "2026-12-17T04:43:51.719Z",
+      "ended_at": "2026-12-17T04:44:05.364Z",
+      "test_id": "AF3-449",
+      "code": "await af.goto('http://127.0.0.1:18310/records/patients/new/'); await af.cua.click({x:520,y:351}); await af.cua.type({text:'AF3R042158'}); await af.cua.click({x:520,y:459}); await af.cua.type({text:'Audit449'}); await af.cua.click({x:332,y:568}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['1']}); await af.cua.click({x:352,y:568}); await af.cua.keypress({keys:['0']}); await af.cua.keypress({keys:['2']}); await af.cua.click({x:390,y:568}); await af.cua.keypress({keys:['1']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['9']}); await af.cua.keypress({keys:['0']}); await af.cua.click({x:1020,y:677}); await af.cua.type({text:'6125550149'}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await af.cua.click({x:1017,y:786}); await af.cua.type({text:'449 Fictional Demo Lane, Test City MN 00000'}); await af.cua.click({x:1100,y:205}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "补齐合成患者登记资料",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 174,
+      "started_at": "2026-12-17T04:44:05.604Z",
+      "ended_at": "2026-12-17T04:44:06.967Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对补全后的登记信息",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/174-completed-form-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 175,
+      "started_at": "2026-12-17T04:44:13.347Z",
+      "ended_at": "2026-12-17T04:44:15.933Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:982,y:474}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['Space']});",
+      "title": "补齐医生及模拟同意",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 176,
+      "started_at": "2026-12-17T04:44:16.169Z",
+      "ended_at": "2026-12-17T04:44:17.551Z",
+      "test_id": "AF3-449",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认登记提交条件",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/176-ready-second-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 177,
+      "started_at": "2026-12-17T04:44:18.208Z",
+      "ended_at": "2026-12-17T04:44:19.821Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:1180,y:742}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "提交完整合成患者登记",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/177-patient-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/patients/207/"
+        }
+      ]
+    },
+    {
+      "seq": 178,
+      "started_at": "2026-12-17T04:44:25.242Z",
+      "ended_at": "2026-12-17T04:44:28.078Z",
+      "test_id": "AF3-449",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await af.cua.click({x:475,y:277}); await af.cua.type({text:'AF3R042158'}); await af.cua.click({x:833,y:277}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "按唯一患者标记检索登记审计",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/178-audit-marker-search-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 179,
+      "started_at": "2026-12-17T04:44:32.450Z",
+      "ended_at": "2026-12-17T04:44:35.244Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:911,y:279}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对未筛选登记事件",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/179-audit-unfiltered-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 180,
+      "started_at": "2026-12-17T04:44:39.900Z",
+      "ended_at": "2026-12-17T04:44:41.485Z",
+      "test_id": "AF3-449",
+      "code": "await af.cua.click({x:371,y:400}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查患者登记审计关联",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-449/attempt-01/180-creation-audit-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/audit/820/"
+        }
+      ]
+    }
+  ]
+}

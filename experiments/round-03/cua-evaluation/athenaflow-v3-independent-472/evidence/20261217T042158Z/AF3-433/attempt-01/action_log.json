@@ -1,0 +1,146 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-433",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 16,
+      "started_at": "2026-12-17T04:24:12.962Z",
+      "ended_at": "2026-12-17T04:24:14.641Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.click({x:81,y:533}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "查找有诊断的实验室订单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/016-orders-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 17,
+      "started_at": "2026-12-17T04:24:18.986Z",
+      "ended_at": "2026-12-17T04:24:21.656Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.click({x:711,y:276}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "筛选已取消订单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/017-status-filter-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 18,
+      "started_at": "2026-12-17T04:24:26.764Z",
+      "ended_at": "2026-12-17T04:24:28.693Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.keypress({keys:[\"C\"]}); await af.cua.keypress({keys:[\"Enter\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "设置取消状态筛选",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/018-selected-filter-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 19,
+      "started_at": "2026-12-17T04:24:32.390Z",
+      "ended_at": "2026-12-17T04:24:34.237Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.keypress({keys:[\"C\"]}); await af.cua.keypress({keys:[\"Enter\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择取消记录",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/019-cancelled-filter-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 20,
+      "started_at": "2026-12-17T04:24:40.412Z",
+      "ended_at": "2026-12-17T04:24:42.834Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.click({x:710,y:278}); await af.cua.keypress({keys:[\"ArrowDown\"]}); await af.cua.keypress({keys:[\"Enter\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取相邻订单状态选项",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/020-filter-next-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 21,
+      "started_at": "2026-12-17T04:24:49.083Z",
+      "ended_at": "2026-12-17T04:25:05.230Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.keypress({keys:[\"End\"]}); await af.cua.keypress({keys:[\"Tab\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对筛选控件的实际选项",
+      "evidence_paths": [],
+      "isError": true,
+      "text": [
+        {
+          "type": "text",
+          "text": "Error: Chat API request timed out."
+        }
+      ]
+    },
+    {
+      "seq": 22,
+      "started_at": "2026-12-17T04:25:12.275Z",
+      "ended_at": "2026-12-17T04:25:13.851Z",
+      "test_id": "AF3-433",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查浏览器恢复后的筛选状态",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/022-recovery-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 23,
+      "started_at": "2026-12-17T04:25:19.084Z",
+      "ended_at": "2026-12-17T04:25:25.193Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.click({x:395,y:402}); await nodeRepl.write(await af.screenshot({fullPage:true})); await nodeRepl.write(await af.url());",
+      "title": "核对实验室订单详情",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/023-order-source-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/orders/212/"
+        }
+      ]
+    },
+    {
+      "seq": 24,
+      "started_at": "2026-12-17T04:25:28.976Z",
+      "ended_at": "2026-12-17T04:25:30.546Z",
+      "test_id": "AF3-433",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/ServiceRequest/212/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取订单JSON映射",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/024-json-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 25,
+      "started_at": "2026-12-17T04:25:39.941Z",
+      "ended_at": "2026-12-17T04:25:42.026Z",
+      "test_id": "AF3-433",
+      "code": "await af.cua.click({x:97,y:9}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存订单引用缺失证据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-433/attempt-01/025-json-pretty-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

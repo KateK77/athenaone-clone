@@ -1,0 +1,104 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-436",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 38,
+      "started_at": "2026-12-17T04:27:01.823Z",
+      "ended_at": "2026-12-17T04:27:03.397Z",
+      "test_id": "AF3-436",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/Coverage/208/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证授权员工可读取资源",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/038-authorized-resource-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 39,
+      "started_at": "2026-12-17T04:27:04.050Z",
+      "ended_at": "2026-12-17T04:27:06.415Z",
+      "test_id": "AF3-436",
+      "code": "await af.goto(\"http://127.0.0.1:18310/patients/204/\"); await af.cua.click({x:1318,y:47}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备测试退出登录后的访问",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/039-account-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 40,
+      "started_at": "2026-12-17T04:27:12.874Z",
+      "ended_at": "2026-12-17T04:27:14.495Z",
+      "test_id": "AF3-436",
+      "code": "await af.cua.click({x:1260,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "退出员工测试会话",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/040-signed-out-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 41,
+      "started_at": "2026-12-17T04:27:15.038Z",
+      "ended_at": "2026-12-17T04:27:16.906Z",
+      "test_id": "AF3-436",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/Coverage/208/\"); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查未登录读取是否被阻止",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/041-anonymous-denial-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/login/?next=/fhir/Coverage/208/"
+        }
+      ]
+    },
+    {
+      "seq": 42,
+      "started_at": "2026-12-17T04:27:21.752Z",
+      "ended_at": "2026-12-17T04:27:23.618Z",
+      "test_id": "AF3-436",
+      "code": "await af.cua.click({x:1267,y:720}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择患者演示账号",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/042-patient-select-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 43,
+      "started_at": "2026-12-17T04:27:24.178Z",
+      "ended_at": "2026-12-17T04:27:26.460Z",
+      "test_id": "AF3-436",
+      "code": "await af.cua.click({x:1096,y:435}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "进入患者本人门户",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/043-patient-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 44,
+      "started_at": "2026-12-17T04:27:31.825Z",
+      "ended_at": "2026-12-17T04:27:33.557Z",
+      "test_id": "AF3-436",
+      "code": "await af.goto(\"http://127.0.0.1:18310/fhir/Coverage/208/\"); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证患者不能读取他人的保单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-436/attempt-01/044-foreign-denial-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

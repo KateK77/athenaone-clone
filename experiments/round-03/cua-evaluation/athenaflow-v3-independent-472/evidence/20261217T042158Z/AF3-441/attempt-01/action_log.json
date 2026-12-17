@@ -1,0 +1,282 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-441",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 91,
+      "started_at": "2026-12-17T04:35:30.049Z",
+      "ended_at": "2026-12-17T04:35:32.053Z",
+      "test_id": "AF3-441",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await af.cua.click({x:403,y:290}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查医生归属配置",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/091-providers-list-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/providers/"
+        }
+      ]
+    },
+    {
+      "seq": 92,
+      "started_at": "2026-12-17T04:35:38.084Z",
+      "ended_at": "2026-12-17T04:35:39.820Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:350,y:402}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "读取医生当前部门基线",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/092-provider-before-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/providers/16/"
+        }
+      ]
+    },
+    {
+      "seq": 93,
+      "started_at": "2026-12-17T04:35:40.388Z",
+      "ended_at": "2026-12-17T04:35:42.157Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:85,y:341}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "绑定现有预约基线",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/093-schedule-baseline-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/schedule/"
+        }
+      ]
+    },
+    {
+      "seq": 94,
+      "started_at": "2026-12-17T04:35:47.241Z",
+      "ended_at": "2026-12-17T04:35:48.900Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1271,y:363}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "查找现有医生预约",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/094-appointment-list-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/schedule/"
+        }
+      ]
+    },
+    {
+      "seq": 95,
+      "started_at": "2026-12-17T04:35:53.789Z",
+      "ended_at": "2026-12-17T04:35:56.911Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:765,y:277}); await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "选择医生预约筛选",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 96,
+      "started_at": "2026-12-17T04:35:57.084Z",
+      "ended_at": "2026-12-17T04:35:58.439Z",
+      "test_id": "AF3-441",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对医生筛选值",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/096-filter-value-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 97,
+      "started_at": "2026-12-17T04:36:01.862Z",
+      "ended_at": "2026-12-17T04:36:03.645Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1323,y:277}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录医生现有预约列表",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/097-iris-appointments-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 98,
+      "started_at": "2026-12-17T04:36:08.875Z",
+      "ended_at": "2026-12-17T04:36:10.515Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:385,y:438}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "绑定现有预约详情",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/098-appointment-before-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/schedule/246/"
+        }
+      ]
+    },
+    {
+      "seq": 99,
+      "started_at": "2026-12-17T04:36:11.107Z",
+      "ended_at": "2026-12-17T04:36:12.961Z",
+      "test_id": "AF3-441",
+      "code": "await af.goto('http://127.0.0.1:18310/records/providers/16/'); await af.cua.click({x:1356,y:135}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "打开医生部门编辑",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/099-provider-edit-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/providers/16/edit/"
+        }
+      ]
+    },
+    {
+      "seq": 100,
+      "started_at": "2026-12-17T04:36:18.481Z",
+      "ended_at": "2026-12-17T04:36:20.908Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1045,y:462}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "指定独立测试部门",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 101,
+      "started_at": "2026-12-17T04:36:21.079Z",
+      "ended_at": "2026-12-17T04:36:22.526Z",
+      "test_id": "AF3-441",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对医生部门变更值",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/101-assignment-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 102,
+      "started_at": "2026-12-17T04:36:28.353Z",
+      "ended_at": "2026-12-17T04:36:30.049Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1189,y:670}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存医生部门归属",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/102-provider-department-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 103,
+      "started_at": "2026-12-17T04:36:30.656Z",
+      "ended_at": "2026-12-17T04:36:32.239Z",
+      "test_id": "AF3-441",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/246/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证原预约没有被重新分配",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/103-appointment-after-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 104,
+      "started_at": "2026-12-17T04:36:36.371Z",
+      "ended_at": "2026-12-17T04:36:38.451Z",
+      "test_id": "AF3-441",
+      "code": "await af.goto('http://127.0.0.1:18310/schedule/'); await af.cua.click({x:1306,y:135}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查预约选择器里的医生和部门",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/104-scheduling-selector-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/schedule/new/"
+        }
+      ]
+    },
+    {
+      "seq": 105,
+      "started_at": "2026-12-17T04:36:44.044Z",
+      "ended_at": "2026-12-17T04:36:51.330Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1229,y:350}); await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "核对预约医生及新部门选项",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 106,
+      "started_at": "2026-12-17T04:36:51.514Z",
+      "ended_at": "2026-12-17T04:36:52.803Z",
+      "test_id": "AF3-441",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录预约配置选择结果",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/106-scheduling-values-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 107,
+      "started_at": "2026-12-17T04:36:58.699Z",
+      "ended_at": "2026-12-17T04:37:02.191Z",
+      "test_id": "AF3-441",
+      "code": "await af.goto('http://127.0.0.1:18310/records/providers/16/edit/'); await af.cua.click({x:1006,y:464}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['Home']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "恢复医生原部门",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 108,
+      "started_at": "2026-12-17T04:37:02.384Z",
+      "ended_at": "2026-12-17T04:37:04.437Z",
+      "test_id": "AF3-441",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对恢复值",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/108-restore-check-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 109,
+      "started_at": "2026-12-17T04:37:13.251Z",
+      "ended_at": "2026-12-17T04:37:14.837Z",
+      "test_id": "AF3-441",
+      "code": "await af.cua.click({x:1193,y:670}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存医生原部门恢复结果",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-441/attempt-01/109-provider-restored-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

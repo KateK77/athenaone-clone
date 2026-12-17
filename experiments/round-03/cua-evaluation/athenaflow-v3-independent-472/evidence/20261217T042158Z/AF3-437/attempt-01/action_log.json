@@ -1,0 +1,278 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous wrapper records of actual browser tool invocations and returned text/screenshots. Not a native browser trace export.",
+  "test_id": "AF3-437",
+  "run_id": "20261217T042158Z",
+  "invocations": [
+    {
+      "seq": 45,
+      "started_at": "2026-12-17T04:27:43.091Z",
+      "ended_at": "2026-12-17T04:27:45.126Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1317,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "恢复管理员角色准备账号测试",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/045-patient-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 46,
+      "started_at": "2026-12-17T04:27:51.259Z",
+      "ended_at": "2026-12-17T04:27:53.034Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1287,y:157}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "退出患者测试会话",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/046-logout-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 47,
+      "started_at": "2026-12-17T04:27:53.587Z",
+      "ended_at": "2026-12-17T04:27:55.481Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:895,y:586}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择管理员公开演示身份",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/047-admin-select-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 48,
+      "started_at": "2026-12-17T04:27:56.015Z",
+      "ended_at": "2026-12-17T04:27:57.705Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1076,y:435}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "登录管理员测试角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/048-admin-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 49,
+      "started_at": "2026-12-17T04:28:01.832Z",
+      "ended_at": "2026-12-17T04:28:03.797Z",
+      "test_id": "AF3-437",
+      "code": "await af.goto(\"http://127.0.0.1:18310/administration/\"); await nodeRepl.write(await af.screenshot({fullPage:true}));",
+      "title": "检查员工账号管理入口",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/049-administration-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 50,
+      "started_at": "2026-12-17T04:28:20.919Z",
+      "ended_at": "2026-12-17T04:28:22.579Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1320,y:134}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查新员工账号表单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/050-new-account-form-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/administration/staff/new/"
+        }
+      ]
+    },
+    {
+      "seq": 51,
+      "started_at": "2026-12-17T04:28:29.372Z",
+      "ended_at": "2026-12-17T04:28:35.346Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:518,y:298}); await af.cua.type({text:\"af3_20261217_042158_437.demo\"}); await af.cua.click({x:997,y:298}); await af.cua.type({text:\"AF3\"}); await af.cua.click({x:522,y:410}); await af.cua.type({text:\"Staff437R042158\"}); await af.cua.click({x:1025,y:409}); await af.cua.keypress({keys:[\"F\"]}); await af.cua.keypress({keys:[\"Enter\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "填写独立合成员工账号",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/051-account-fields-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 52,
+      "started_at": "2026-12-17T04:28:44.243Z",
+      "ended_at": "2026-12-17T04:28:47.288Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.keypress({keys:[\"Escape\"]}); await af.cua.click({x:535,y:411}); await af.cua.keypress({keys:[\"Tab\"]}); await af.cua.keypress({keys:[\"ArrowDown\"]}); await af.cua.keypress({keys:[\"ArrowDown\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "设置前台测试角色",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/052-role-selection-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 53,
+      "started_at": "2026-12-17T04:28:52.682Z",
+      "ended_at": "2026-12-17T04:28:56.073Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.keypress({keys:[\"Tab\"]}); await af.cua.keypress({keys:[\"ArrowDown\"]}); await af.cua.keypress({keys:[\"Tab\"]}); await af.cua.type({text:\"DemoCare2026!\"}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对账号部门及演示凭据",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/053-ready-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 54,
+      "started_at": "2026-12-17T04:29:04.222Z",
+      "ended_at": "2026-12-17T04:29:06.030Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.keypress({keys:[\"Shift\",\"Tab\"]}); await af.cua.keypress({keys:[\"Shift\",\"Tab\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位角色选择焦点",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/054-role-focus-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 55,
+      "started_at": "2026-12-17T04:29:09.990Z",
+      "ended_at": "2026-12-17T04:29:11.296Z",
+      "test_id": "AF3-437",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认表单焦点已稳定",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/055-focus-settled-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 56,
+      "started_at": "2026-12-17T04:29:16.583Z",
+      "ended_at": "2026-12-17T04:29:18.776Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.keypress({keys:[\"ArrowUp\"]}); await af.cua.keypress({keys:[\"ArrowUp\"]}); await af.cua.keypress({keys:[\"Tab\"]}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "将新账号设为前台",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/056-role-frontdesk-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 57,
+      "started_at": "2026-12-17T04:29:23.584Z",
+      "ended_at": "2026-12-17T04:29:25.440Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1190,y:712}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存合成员工账号",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/057-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 58,
+      "started_at": "2026-12-17T04:29:33.000Z",
+      "ended_at": "2026-12-17T04:29:35.812Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1318,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换到刚创建的员工",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/058-admin-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 59,
+      "started_at": "2026-12-17T04:29:36.368Z",
+      "ended_at": "2026-12-17T04:29:38.095Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1264,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "结束管理员会话",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/059-admin-logout-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 60,
+      "started_at": "2026-12-17T04:29:38.661Z",
+      "ended_at": "2026-12-17T04:29:41.478Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1065,y:258}); await af.cua.keypress({keys:[\"Control\",\"A\"]}); await af.cua.type({text:\"af3_20261217_042158_437.demo\"}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "填写新账号登录身份",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/060-new-user-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 61,
+      "started_at": "2026-12-17T04:31:37.526Z",
+      "ended_at": "2026-12-17T04:31:43.561Z",
+      "test_id": "AF3-437",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对新员工登录表单",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/061-login-ready-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 62,
+      "started_at": "2026-12-17T04:31:48.840Z",
+      "ended_at": "2026-12-17T04:31:51.046Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1077,y:434}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证新增员工登录",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/062-new-user-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 63,
+      "started_at": "2026-12-17T04:31:56.045Z",
+      "ended_at": "2026-12-17T04:31:57.757Z",
+      "test_id": "AF3-437",
+      "code": "await af.cua.click({x:1096,y:137}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "验证前台登记权限",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/063-frontdesk-registration-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/patients/new/"
+        }
+      ]
+    },
+    {
+      "seq": 64,
+      "started_at": "2026-12-17T04:32:04.718Z",
+      "ended_at": "2026-12-17T04:32:06.427Z",
+      "test_id": "AF3-437",
+      "code": "await af.goto('http://127.0.0.1:18310/administration/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证前台管理边界",
+      "evidence_paths": [
+        "evidence/20261217T042158Z/AF3-437/attempt-01/064-frontdesk-admin-denied-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}
