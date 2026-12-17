@@ -1,0 +1,500 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 1,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:51:38.072Z",
+      "ended_at": "2026-12-17T22:51:40.501Z",
+      "code": "await viewport462.set({width:1440,height:900}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核对手动签署结果",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/001-manual-sign-state-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/encounters/207/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 2,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:51:46.737Z",
+      "ended_at": "2026-12-17T22:51:48.392Z",
+      "code": "await af.cua.click({x:1281,y:135});",
+      "title": "补齐签署所需核对项目",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 3,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:51:51.601Z",
+      "ended_at": "2026-12-17T22:51:53.608Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取就诊核对表单",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/003-intake-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 4,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:51:57.298Z",
+      "ended_at": "2026-12-17T22:51:58.719Z",
+      "code": "await af.cua.click({x:1338,y:135});",
+      "title": "查看患者资料再完成核对",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 5,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:00.971Z",
+      "ended_at": "2026-12-17T22:52:03.007Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取病历入口",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/005-enc-chart-entry-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 6,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:05.697Z",
+      "ended_at": "2026-12-17T22:52:07.059Z",
+      "code": "await af.cua.click({x:1104,y:135});",
+      "title": "检查合成患者病历",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 7,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:11.518Z",
+      "ended_at": "2026-12-17T22:52:13.613Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者病史及用药",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/007-chart-summary-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 8,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:16.505Z",
+      "ended_at": "2026-12-17T22:52:17.893Z",
+      "code": "await af.cua.click({x:731,y:373});",
+      "title": "查看合成病史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 9,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:20.676Z",
+      "ended_at": "2026-12-17T22:52:22.560Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取病史核对内容",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/009-medical-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 10,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:26.391Z",
+      "ended_at": "2026-12-17T22:52:28.163Z",
+      "code": "await af.cua.click({x:803,y:373});",
+      "title": "检查手术史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 11,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:30.827Z",
+      "ended_at": "2026-12-17T22:52:32.683Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对手术史记录",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/011-surgical-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 12,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:36.947Z",
+      "ended_at": "2026-12-17T22:52:38.449Z",
+      "code": "await af.cua.click({x:868,y:373});",
+      "title": "核对家族史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 13,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:40.756Z",
+      "ended_at": "2026-12-17T22:52:42.737Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取家族史记录",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/013-family-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 14,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:45.578Z",
+      "ended_at": "2026-12-17T22:52:47.051Z",
+      "code": "await af.cua.click({x:928,y:373});",
+      "title": "核对社会史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 15,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:49.615Z",
+      "ended_at": "2026-12-17T22:52:51.586Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取社会史记录",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/015-social-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 16,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:54.779Z",
+      "ended_at": "2026-12-17T22:52:56.188Z",
+      "code": "await af.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "返回就诊核对入口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 17,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:52:58.878Z",
+      "ended_at": "2026-12-17T22:53:00.753Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认当前测试就诊",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/017-enc207-reconcile-entry-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 18,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:04.147Z",
+      "ended_at": "2026-12-17T22:53:06.490Z",
+      "code": "await af.cua.click({x:1281,y:135});",
+      "title": "打开核对状态表单",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 19,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:08.981Z",
+      "ended_at": "2026-12-17T22:53:10.880Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认核对表单待填项",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/019-reconcile-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 20,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:15.814Z",
+      "ended_at": "2026-12-17T22:53:19.978Z",
+      "code": "await af.cua.click({x:1005,y:385}); await af.cua.type({text:'AF3-463 synthetic workflow prerequisite. Reviewed listed metformin and lisinopril, penicillin/rash allergy, synthetic preventive care and lifestyle history; no surgical or family records. No new measurements.'}); await af.cua.click({x:320,y:559}); await af.cua.click({x:803,y:559}); await af.cua.click({x:320,y:626});",
+      "title": "保存已核对项目",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 21,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:24.108Z",
+      "ended_at": "2026-12-17T22:53:26.127Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对三个前置状态",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/021-reconcile-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 22,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:29.248Z",
+      "ended_at": "2026-12-17T22:53:31.109Z",
+      "code": "await af.cua.click({x:690,y:232}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "定位临床核对保存按钮",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 23,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:35.127Z",
+      "ended_at": "2026-12-17T22:53:36.820Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取临床核对保存区域",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/023-intake-save-area-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 24,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:40.398Z",
+      "ended_at": "2026-12-17T22:53:41.910Z",
+      "code": "await af.cua.click({x:1178,y:742});",
+      "title": "保存签署前核对状态",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 25,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:45.263Z",
+      "ended_at": "2026-12-17T22:53:47.146Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对前置条件保存结果",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/025-reconcile-saved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 26,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:53:55.707Z",
+      "ended_at": "2026-12-17T22:54:03.317Z",
+      "code": "await af.cua.type({text:'120'}); await af.cua.click({x:1005,y:25}); await af.cua.type({text:'80'}); await af.cua.click({x:530,y:161}); await af.cua.type({text:'72'}); await af.cua.click({x:530,y:298}); await af.cua.type({text:'36.5'}); await af.cua.click({x:1010,y:298}); await af.cua.type({text:'98'}); await af.cua.click({x:1010,y:434}); await af.cua.keypress({keys:['c']}); await af.cua.keypress({keys:['Enter']}); await af.cua.click({x:1010,y:570}); await af.cua.keypress({keys:['k']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "填写必填的合成测试生命体征",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 27,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:07.436Z",
+      "ended_at": "2026-12-17T22:54:09.351Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对合成数值及单位",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/027-vitals-partial-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 28,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:13.330Z",
+      "ended_at": "2026-12-17T22:54:16.881Z",
+      "code": "await af.cua.click({x:530,y:434}); await af.cua.type({text:'170'}); await af.cua.click({x:530,y:569}); await af.cua.type({text:'65'}); await af.cua.click({x:705,y:529}); await af.cua.keypress({keys:['Control','Home']});",
+      "title": "补齐合成身高体重",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 29,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:20.487Z",
+      "ended_at": "2026-12-17T22:54:22.659Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查核对说明文本",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/029-intake-top-review-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 30,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:26.729Z",
+      "ended_at": "2026-12-17T22:54:29.035Z",
+      "code": "await af.cua.click({x:1320,y:600}); await af.cua.keypress({keys:['Control','Home']});",
+      "title": "返回核对说明区域",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 31,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:31.747Z",
+      "ended_at": "2026-12-17T22:54:33.887Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取核对表顶部",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/031-intake-top-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 32,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:39.539Z",
+      "ended_at": "2026-12-17T22:54:43.929Z",
+      "code": "await af.cua.click({x:1005,y:385}); await af.cua.keypress({keys:['Control','a']}); await af.cua.type({text:'AF3-463 synthetic workflow prerequisite. Reviewed metformin/lisinopril, penicillin-rash allergy, synthetic preventive/lifestyle history; no surgical/family records. Required vitals are invented test values only: 120/80, pulse72, RR16,36.5C,SpO2 98%,170cm,65kg,pain0; no actual measurement.'}); await af.cua.click({x:1320,y:600}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "标明生命体征为合成测试值",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 33,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:46.277Z",
+      "ended_at": "2026-12-17T22:54:52.246Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查保存前数值",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/033-intake-complete-bottom-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 34,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:54:56.430Z",
+      "ended_at": "2026-12-17T22:54:58.312Z",
+      "code": "await viewport462.set({width:1440,height:900}); await af.cua.click({x:1320,y:600}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "恢复固定测试视窗",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 35,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:01.810Z",
+      "ended_at": "2026-12-17T22:55:03.908Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位完整表单保存按钮",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/035-intake-full-bottom-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 36,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:07.034Z",
+      "ended_at": "2026-12-17T22:55:08.651Z",
+      "code": "await af.cua.click({x:1178,y:742});",
+      "title": "提交完整核对表单",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 37,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:11.621Z",
+      "ended_at": "2026-12-17T22:55:13.550Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认核对已保存",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/037-intake-saved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 38,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:29.779Z",
+      "ended_at": "2026-12-17T22:55:31.581Z",
+      "code": "await af.cua.click({x:1400,y:600}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "定位签署入口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 39,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:35.136Z",
+      "ended_at": "2026-12-17T22:55:37.161Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查签署前页面",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/039-sign-area-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 40,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:40.689Z",
+      "ended_at": "2026-12-17T22:55:42.336Z",
+      "code": "await af.cua.click({x:319,y:278});",
+      "title": "确认签署前已复核文书",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 41,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:55:58.068Z",
+      "ended_at": "2026-12-17T22:56:00.584Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存修正后的签署现场",
+      "evidence_paths": [
+        "evidence/20261217T225138Z/AF3-463/attempt-03/041-ready-to-sign-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

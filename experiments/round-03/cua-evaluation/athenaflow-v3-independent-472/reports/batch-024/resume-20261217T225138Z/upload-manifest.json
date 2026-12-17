@@ -1,0 +1,279 @@
+{
+  "run_id": "20261217T225138Z",
+  "base_commit": "9522f0080ff70209aa39215097fdf8c53585ae87",
+  "files": [
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/environment.json",
+      "local_path": "results/environment.json",
+      "sha": "58225ee6e2ecc9956780692a0245ab8bbc67df37",
+      "size": 32268,
+      "sha256": "151463308983abfc459e0f8afa16c0196dc6c37cd2d89433e3f28567e6b4438b"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/checkpoint.json",
+      "local_path": "results/checkpoint.json",
+      "sha": "f4071cccb7b419c3d1f6f0fff609dc94a3798eec",
+      "size": 20071,
+      "sha256": "ff4de28a942bf3d8ce5113f62f978ba22602ac741e31a2f1510a3f2183e275eb"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/upload_ledger.json",
+      "local_path": "results/upload_ledger.json",
+      "sha": "528f5d6fa4df3c3ca1d99bfd0fb183be297c680f",
+      "size": 30824,
+      "sha256": "2c970104a51c8ccd281b19b62dbca10ffa7f9d5e62d76bad2848b015bb27c860"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/evidence_index.json",
+      "local_path": "results/evidence_index.json",
+      "sha": "44e46c5298775d532cbe0591747550403ce7c44f",
+      "size": 889719,
+      "sha256": "b04bc1ebd7d5ef1c1abd37b6d28da51366e64495b7066ea6bfe76a252ea64342"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/fixture_bindings.json",
+      "local_path": "results/fixture_bindings.json",
+      "sha": "92acf75b672351de448d9eba9453de34fc450ac1",
+      "size": 127111,
+      "sha256": "e94d96e4676a335372ce8661c20c202cff3a47cc8f42aca8ece7c9ae7899d6b9"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/attempts.json",
+      "local_path": "results/attempts.json",
+      "sha": "d0022fba5e6b5efa0912ab62c3de88f72917f66d",
+      "size": 2797578,
+      "sha256": "6e5bd6f3ce19b70a0f90268f04bf360b0a5156e99ccbc64f981bc431074ed763"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/results.json",
+      "local_path": "results/results.json",
+      "sha": "6b13bcbb2477f28777392142a51cbf3806b2bacd",
+      "size": 2588285,
+      "sha256": "d693c91f8c0dcb1ffac27058031201159c76c028f102c38d1f388d898e5ded0a"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/current/summary.json",
+      "local_path": "reports/current/summary.json",
+      "sha": "504ecc6355b7c655153690d884090cafa5f283ad",
+      "size": 17356,
+      "sha256": "7755ec219e5b2a6e74128a506b4b9b7b29e2bb4ad8c36352e9e48e1632d8fdfc"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/current/results.csv",
+      "local_path": "reports/current/results.csv",
+      "sha": "07a023101cddeac33ff03ce4bfa8d7ab016ab506",
+      "size": 183224,
+      "sha256": "7f3c6588833d17394c590f1dad0cd5f8f8219b657fd83b9ae73fa77de13b54da"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/results.json",
+      "local_path": "reports/batch-024/results.json",
+      "sha": "b3643e6bd47ae14c7c979d5d2277bcaa312cfa90",
+      "size": 193925,
+      "sha256": "eb242dc19357874a2f7f66b3572e25dc14fa99111e1a2dcca5b42c777008ef78"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/completion.json",
+      "local_path": "reports/batch-024/completion.json",
+      "sha": "3974fa6f8f0dd3efe5dea67a6a75608ce4e52e92",
+      "size": 1592,
+      "sha256": "e6409b23fc536ae5d98460ad4cfd924898ef70592dbfbae9b3af9b18f9f4fe11"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/report.md",
+      "local_path": "reports/batch-024/report.md",
+      "sha": "fd1c7802fde31d12849de0947587910f671502b1",
+      "size": 3356,
+      "sha256": "0d913b68f12ce37ac664ea26fde8f81d22d29a8d7a1cfaba8fa7805ebfbc7a83"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/EVALUATION_STATUS.md",
+      "local_path": "EVALUATION_STATUS.md",
+      "sha": "8d58ebcd05fded24a46ff01dfc45aaf04c466f20",
+      "size": 689,
+      "sha256": "43010baa4a47f2cb64a9aa8c408899c49c1182e67a7cdb45b36a461f7319e9b0"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/003-intake-form-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/003-intake-form-0.jpg",
+      "sha": "44578637155f1572b4e6cbf08b2415023f6a0e51",
+      "size": 94753,
+      "sha256": "f70e96c78dbf660b18e1ca2484abc2139d0bede556c64f18a473960e2cffc679"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/027-vitals-partial-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/027-vitals-partial-0.jpg",
+      "sha": "6aec489c04e560df1b99434e49e8cfafe6c47032",
+      "size": 83117,
+      "sha256": "9803b939273678c0ea57d0421ca99c871143e58f2f15890568c6cb0b3ea47bf3"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/action_log.json",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/action_log.json",
+      "sha": "b3a3e90ee8747f4a029706c1295e4169571ae04f",
+      "size": 17071,
+      "sha256": "afa1dd310e1ebd5fb56b1bfa03ad09c27c69ed308a4fa1650cf0bd9b9c9eba27"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/013-family-history-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/013-family-history-0.jpg",
+      "sha": "4ba43d583b67854e6abf81139912391bb55b641a",
+      "size": 90698,
+      "sha256": "c932f337f7ed43346e09b14f73e065bdd9c20b0a2a35a8ec51b145859d781500"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/023-intake-save-area-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/023-intake-save-area-0.jpg",
+      "sha": "86caabd06a206bb949e02420032dbc57ebafa8cf",
+      "size": 78692,
+      "sha256": "282795fcefb330db6bc7ef905419ae82779b32db6f7f9aec16c59727d91a9624"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/017-enc207-reconcile-entry-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/017-enc207-reconcile-entry-0.jpg",
+      "sha": "bbcf76cf2d30bcbfe82bf4a1a001221019c62ce6",
+      "size": 122863,
+      "sha256": "3adbcb010965143e186986e90026105ae93bc73f0e044839210b2f413596e22b"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/005-enc-chart-entry-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/005-enc-chart-entry-0.jpg",
+      "sha": "bbcf76cf2d30bcbfe82bf4a1a001221019c62ce6",
+      "size": 122863,
+      "sha256": "3adbcb010965143e186986e90026105ae93bc73f0e044839210b2f413596e22b"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/033-intake-complete-bottom-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/033-intake-complete-bottom-0.jpg",
+      "sha": "098076e1daebe364349887e58b5c8a6836f48aab",
+      "size": 56656,
+      "sha256": "2aacf0078146da1a2242044260f77e9adcceb42a31c8a9ae451fa515882f8395"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/021-reconcile-ready-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/021-reconcile-ready-0.jpg",
+      "sha": "77fe24b2cbbcc99fdf4a291769f973553f5d816c",
+      "size": 108636,
+      "sha256": "7b27f6dd3f07ea6c21d27a075b75ac0f491a6997a65cfb65f184f82391ff46ed"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/041-ready-to-sign-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/041-ready-to-sign-0.jpg",
+      "sha": "ee08ae1d9d1715c93851d2b7e5f0184af207595e",
+      "size": 90963,
+      "sha256": "48c17b43f2ae6df649a49d71db2fc94b0dd7db06c19b08eae0b99d8897793a76"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/007-chart-summary-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/007-chart-summary-0.jpg",
+      "sha": "e5bfec48ee027d0825d21cc5381c381a62b69287",
+      "size": 106026,
+      "sha256": "695716460d392f960d4f6a536ca7246a31be252a492d88bd0c8fe736b6b7343d"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/031-intake-top-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/031-intake-top-0.jpg",
+      "sha": "76fd14809ca3ec3d560b13b11d1b4b9f4aaee654",
+      "size": 107250,
+      "sha256": "bee4dc93c5e9af00220d93fb4554732b25e80aa1b69d416863306b56b8118416"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/029-intake-top-review-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/029-intake-top-review-0.jpg",
+      "sha": "81c5abb457d15997762d99ffe6cd0ff1a91f3d9a",
+      "size": 83371,
+      "sha256": "4ccee5fffc4a728a84350b1cbacf53a8624465cc1740d17fed7813cdbef27605"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/039-sign-area-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/039-sign-area-0.jpg",
+      "sha": "657731f6900ccf4274fb2aaee5bcda9a9bb077f6",
+      "size": 90630,
+      "sha256": "ff19f268cb635ca2b844e393c3442d21a1e77b592a89e121eba62f863aaff4a2"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/015-social-history-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/015-social-history-0.jpg",
+      "sha": "78f839dcb622132f4967ec281b50eade9c5eea42",
+      "size": 94192,
+      "sha256": "c87412a1ab1361c41d514cb5d910db58ff37a30572d6db88d2f9b78adda5ead5"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/019-reconcile-form-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/019-reconcile-form-0.jpg",
+      "sha": "44578637155f1572b4e6cbf08b2415023f6a0e51",
+      "size": 94753,
+      "sha256": "f70e96c78dbf660b18e1ca2484abc2139d0bede556c64f18a473960e2cffc679"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/009-medical-history-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/009-medical-history-0.jpg",
+      "sha": "292ca2033cb7c9516eeaac5e6abc5d2cc7cbb418",
+      "size": 94966,
+      "sha256": "21cb34be502f82c741d4c62473e4422e9e97d465287b33d8887c1d4d48c13b63"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/037-intake-saved-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/037-intake-saved-0.jpg",
+      "sha": "9e56325fd16ca97e71ad0b45fd72fe3052fce30e",
+      "size": 128926,
+      "sha256": "4a29d72ae9ae4c92685cea49d2a83a69240a80438b1fef23c51e28d69b6220bf"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/025-reconcile-saved-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/025-reconcile-saved-0.jpg",
+      "sha": "34ec6c49cdfc971b6ca9ae66f8c2f15f2e36ee3a",
+      "size": 82342,
+      "sha256": "30cd77dca994ef2cec99ac01cf96b2a808909b8aa2fdad6ac1a307b3258d5be1"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/035-intake-full-bottom-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/035-intake-full-bottom-0.jpg",
+      "sha": "b59e7232e942327df3d627e2a1968e7caf8eeaa3",
+      "size": 80128,
+      "sha256": "b2dc5b2ba7fd421dbf8da0230e98d2f7fb3897a6265271126e2cf445beb0c5c4"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/001-manual-sign-state-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/001-manual-sign-state-0.jpg",
+      "sha": "3b9902b94c62f508a833c74439efeed887181edb",
+      "size": 117056,
+      "sha256": "a5f44ccb68ac64ca5eeb615d95dc517f3760e69a91dcdd17689d28ce450cf7f9"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261217T225138Z/AF3-463/attempt-03/011-surgical-history-0.jpg",
+      "local_path": "evidence/20261217T225138Z/AF3-463/attempt-03/011-surgical-history-0.jpg",
+      "sha": "cffc419538a20cc11c3741bb082db5e6cd231fbb",
+      "size": 90853,
+      "sha256": "309b292999d9c2335c9a617cec0913c02eeb616196e5042245cacbb009151532"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/resume-20261217T225138Z/validation.json",
+      "local_path": "reports/batch-024/resume-20261217T225138Z/validation.json",
+      "sha": "acb453bf5f8bdbc2fd204a2686d556c2b493e603",
+      "size": 887,
+      "sha256": "af584aba87d14c0ad245048dbc4b7b3a6c5a6b0e1ad56cf766d6bb18088a2cbb"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/resume-20261217T225138Z/observation-463.json",
+      "local_path": "reports/batch-024/resume-20261217T225138Z/observation-463.json",
+      "sha": "055567e859a7ec79cf7fc14dac7034dad4ef6afa",
+      "size": 3888,
+      "sha256": "694d01e859fa4a8c8ba318201dc7fe5d6e1256482ce73085c6e0887461fc08bd"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/resume-20261217T225138Z/evidence-quality.json",
+      "local_path": "reports/batch-024/resume-20261217T225138Z/evidence-quality.json",
+      "sha": "74acadd184a43b5e1b818a8702eb92a0c86b7aa3",
+      "size": 419,
+      "sha256": "9cf30477768419fa147e58073e52f6dd0c49655931aa713c4ce0d2c6737ab540"
+    },
+    {
+      "path": "experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/reports/batch-024/resume-20261217T225138Z/results.json",
+      "local_path": "reports/batch-024/resume-20261217T225138Z/results.json",
+      "sha": "66ecf3ccaf305f693b96bd4dec0eee7ff139965a",
+      "size": 46644,
+      "sha256": "d815a0c750572b7956626f81af5355f8c2c37eb8de27269f5707d49657425834"
+    }
+  ]
+}

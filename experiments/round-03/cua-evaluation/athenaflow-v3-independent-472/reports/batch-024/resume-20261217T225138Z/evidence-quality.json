@@ -1,0 +1,8 @@
+{
+  "original_screenshot_files": 21,
+  "actual_invocation_records": 41,
+  "all_returned_images_saved": true,
+  "native_trace_available": false,
+  "manual_assistance": "User attempted signing but reconciliation prerequisite rejected it. Agent completed reconciliation and mandatory synthetic vitals; awaiting sign again.",
+  "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
+}

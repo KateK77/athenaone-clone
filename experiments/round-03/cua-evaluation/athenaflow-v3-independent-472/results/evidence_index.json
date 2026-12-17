@@ -23526,5 +23526,137 @@
     "kind": "authored_action_log",
     "sha256": "f388fdba5876e9e5037e338aad047a8fe0271724792a1328117ef772885a44b9",
     "bytes": 46210
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/001-manual-sign-state-0.jpg",
+    "kind": "screenshot",
+    "sha256": "a5f44ccb68ac64ca5eeb615d95dc517f3760e69a91dcdd17689d28ce450cf7f9",
+    "bytes": 117056
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/003-intake-form-0.jpg",
+    "kind": "screenshot",
+    "sha256": "f70e96c78dbf660b18e1ca2484abc2139d0bede556c64f18a473960e2cffc679",
+    "bytes": 94753
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/005-enc-chart-entry-0.jpg",
+    "kind": "screenshot",
+    "sha256": "3adbcb010965143e186986e90026105ae93bc73f0e044839210b2f413596e22b",
+    "bytes": 122863
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/007-chart-summary-0.jpg",
+    "kind": "screenshot",
+    "sha256": "695716460d392f960d4f6a536ca7246a31be252a492d88bd0c8fe736b6b7343d",
+    "bytes": 106026
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/009-medical-history-0.jpg",
+    "kind": "screenshot",
+    "sha256": "21cb34be502f82c741d4c62473e4422e9e97d465287b33d8887c1d4d48c13b63",
+    "bytes": 94966
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/011-surgical-history-0.jpg",
+    "kind": "screenshot",
+    "sha256": "309b292999d9c2335c9a617cec0913c02eeb616196e5042245cacbb009151532",
+    "bytes": 90853
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/013-family-history-0.jpg",
+    "kind": "screenshot",
+    "sha256": "c932f337f7ed43346e09b14f73e065bdd9c20b0a2a35a8ec51b145859d781500",
+    "bytes": 90698
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/015-social-history-0.jpg",
+    "kind": "screenshot",
+    "sha256": "c87412a1ab1361c41d514cb5d910db58ff37a30572d6db88d2f9b78adda5ead5",
+    "bytes": 94192
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/017-enc207-reconcile-entry-0.jpg",
+    "kind": "screenshot",
+    "sha256": "3adbcb010965143e186986e90026105ae93bc73f0e044839210b2f413596e22b",
+    "bytes": 122863
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/019-reconcile-form-0.jpg",
+    "kind": "screenshot",
+    "sha256": "f70e96c78dbf660b18e1ca2484abc2139d0bede556c64f18a473960e2cffc679",
+    "bytes": 94753
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/021-reconcile-ready-0.jpg",
+    "kind": "screenshot",
+    "sha256": "7b27f6dd3f07ea6c21d27a075b75ac0f491a6997a65cfb65f184f82391ff46ed",
+    "bytes": 108636
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/023-intake-save-area-0.jpg",
+    "kind": "screenshot",
+    "sha256": "282795fcefb330db6bc7ef905419ae82779b32db6f7f9aec16c59727d91a9624",
+    "bytes": 78692
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/025-reconcile-saved-0.jpg",
+    "kind": "screenshot",
+    "sha256": "30cd77dca994ef2cec99ac01cf96b2a808909b8aa2fdad6ac1a307b3258d5be1",
+    "bytes": 82342
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/027-vitals-partial-0.jpg",
+    "kind": "screenshot",
+    "sha256": "9803b939273678c0ea57d0421ca99c871143e58f2f15890568c6cb0b3ea47bf3",
+    "bytes": 83117
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/029-intake-top-review-0.jpg",
+    "kind": "screenshot",
+    "sha256": "4ccee5fffc4a728a84350b1cbacf53a8624465cc1740d17fed7813cdbef27605",
+    "bytes": 83371
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/031-intake-top-0.jpg",
+    "kind": "screenshot",
+    "sha256": "bee4dc93c5e9af00220d93fb4554732b25e80aa1b69d416863306b56b8118416",
+    "bytes": 107250
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/033-intake-complete-bottom-0.jpg",
+    "kind": "screenshot",
+    "sha256": "2aacf0078146da1a2242044260f77e9adcceb42a31c8a9ae451fa515882f8395",
+    "bytes": 56656
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/035-intake-full-bottom-0.jpg",
+    "kind": "screenshot",
+    "sha256": "b2dc5b2ba7fd421dbf8da0230e98d2f7fb3897a6265271126e2cf445beb0c5c4",
+    "bytes": 80128
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/037-intake-saved-0.jpg",
+    "kind": "screenshot",
+    "sha256": "4a29d72ae9ae4c92685cea49d2a83a69240a80438b1fef23c51e28d69b6220bf",
+    "bytes": 128926
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/039-sign-area-0.jpg",
+    "kind": "screenshot",
+    "sha256": "ff19f268cb635ca2b844e393c3442d21a1e77b592a89e121eba62f863aaff4a2",
+    "bytes": 90630
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/041-ready-to-sign-0.jpg",
+    "kind": "screenshot",
+    "sha256": "48c17b43f2ae6df649a49d71db2fc94b0dd7db06c19b08eae0b99d8897793a76",
+    "bytes": 90963
+  },
+  {
+    "path": "evidence/20261217T225138Z/AF3-463/attempt-03/action_log.json",
+    "kind": "authored_action_log",
+    "sha256": "afa1dd310e1ebd5fb56b1bfa03ad09c27c69ed308a4fa1650cf0bd9b9c9eba27",
+    "bytes": 17071
   }
 ]

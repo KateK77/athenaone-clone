@@ -3720,6 +3720,22 @@
     "clinical_note_status": "Documentation Pending",
     "charge_id": null,
     "claim_id": null,
-    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS"
+    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS",
+    "reconciliation": {
+      "medications": true,
+      "allergies": true,
+      "history": true
+    },
+    "synthetic_vitals": {
+      "systolic": 120,
+      "diastolic": 80,
+      "pulse": 72,
+      "respiratory_rate": 16,
+      "temperature_c": 36.5,
+      "spo2_percent": 98,
+      "height_cm": 170,
+      "weight_kg": 65,
+      "pain": 0
+    }
   }
 }

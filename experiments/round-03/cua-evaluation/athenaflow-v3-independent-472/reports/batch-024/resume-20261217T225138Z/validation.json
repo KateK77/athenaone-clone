@@ -1,0 +1,27 @@
+{
+  "validated_at": "2026-12-17T22:56:28.513457+00:00",
+  "current_rows": 472,
+  "attempts": 486,
+  "prior_attempts_unchanged": 485,
+  "changed_current_rows": [
+    "AF3-463"
+  ],
+  "new_rows_schema_valid": true,
+  "historical_schema_error_count": 694,
+  "historical_schema_errors_unchanged": true,
+  "counts": {
+    "PASS": 292,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 11
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 21,
+    "actual_invocation_records": 41,
+    "all_returned_images_saved": true,
+    "native_trace_available": false,
+    "manual_assistance": "User attempted signing but reconciliation prerequisite rejected it. Agent completed reconciliation and mandatory synthetic vitals; awaiting sign again.",
+    "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
+  },
+  "full_historical_images_local": false
+}

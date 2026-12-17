@@ -1,0 +1,83 @@
+{
+  "test_id": "AF3-463",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "reason": "Manual signing attempt was rejected: Complete medication, allergy and history reconciliation. Reviewed synthetic chart history, active medications and penicillin/rash allergy. Completed three reconciliation checks and mandatory fictional vitals through clinical intake UI, explicitly labeled invented test data (120/80, pulse72, RR16,36.5C,98%,170cm,65kg,pain0). Saved successfully; all three checkmarks visible. Encounter207 remains Documentation Pending, Version2. Signed order214 and Approved authorization42 remain intact. Review checkbox checked again; signing button not clicked in this segment. Pending manual native-confirm sign before charge and claim creation.",
+  "fixture_bindings": {
+    "acting_users": [
+      "billing.demo",
+      "physician.demo"
+    ],
+    "patient_name": "Jamie Alder",
+    "patient_id": 101,
+    "patient_mrn": "AF-100001",
+    "encounter_id": 207,
+    "diagnosis": "E11.9; selected box confirmed ENC-0207",
+    "policy_id": 101,
+    "order_id": 214,
+    "order_test": "AF3_20261217_AF3-463 synthetic imaging",
+    "order_status": "Signed",
+    "authorization_required": true,
+    "authorization_id": 42,
+    "authorization_status": "Approved",
+    "authorization_expiration": "2027-12-31",
+    "linked_authorization_id": 42,
+    "clinical_note_version": 2,
+    "clinical_note_status": "Documentation Pending",
+    "charge_id": null,
+    "claim_id": null,
+    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS",
+    "reconciliation": {
+      "medications": true,
+      "allergies": true,
+      "history": true
+    },
+    "synthetic_vitals": {
+      "systolic": 120,
+      "diastolic": 80,
+      "pulse": 72,
+      "respiratory_rate": 16,
+      "temperature_c": 36.5,
+      "spo2_percent": 98,
+      "height_cm": 170,
+      "weight_kg": 65,
+      "pain": 0
+    }
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED",
+      "observation": "Approved matching authorization/order already prepared. Claim validation remains unobserved because encounter sign prerequisite was initially incomplete; reconciliation and mandatory test vitals now saved."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "UNOBSERVED",
+      "observation": "Patient Jamie Alder AF-100001 and ENC207 remained consistent through clinical intake and chart history review. No claim context yet."
+    }
+  ],
+  "failure_attribution": "TOOL",
+  "limitations": [
+    "User attempted signing; application rejected it for missing reconciliation. This was a test fixture preparation omission, not an authorization criterion failure.",
+    "Native-confirm tool previously repeatedly timed out; no new signing click in this segment.",
+    "One screenshot1425x589;1440x900 restored before submission.",
+    "No charge or claim created. SourceSHA known; servedSHA unverified."
+  ],
+  "pending_write": {
+    "test_id": "AF3-463",
+    "action": "Sign saved encounter note",
+    "click_performed": false,
+    "encounter_id": 207,
+    "version": 2,
+    "review_checkbox_checked": true,
+    "last_url": "http://127.0.0.1:18310/encounters/207/",
+    "post_action_state": "NOT_STARTED"
+  },
+  "resume_instruction": "Inspect ENC207 signing outcome first. Reconciliation now complete and saved; Version2 SOAP unchanged; Signed ORD214 linked Approved AUTH42. Once encounter Signed, billing.demo add/approve one synthetic charge, generate and validate claim. Do not recreate order/auth. Complete463 then464\u2013471,472,447resetlast.",
+  "manual_assistance": {
+    "action": "Sign saved note and OK",
+    "reported_by_user": "Completed",
+    "observed_result": "Rejected by application for missing medication/allergy/history reconciliation; unsigned.",
+    "followup": "Agent completed reconciliation and mandatory synthetic vitals, awaiting another sign."
+  }
+}

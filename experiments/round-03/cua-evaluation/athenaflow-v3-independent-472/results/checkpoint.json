@@ -477,14 +477,14 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T223247Z",
-  "last_remote_commit": "12931dbba9dcf6ed08c7251090b99934be93c3bd",
+  "run_id": "20261217T225138Z",
+  "last_remote_commit": "9522f0080ff70209aa39215097fdf8c53585ae87",
   "last_uploaded_batch": "batch-023",
   "status": "WAITING_MANUAL_SIGN",
-  "resume_instruction": "Inspect ENC-0207 for manual signing outcome before any repeated click. Once Signed, billing.demo add one synthetic charge, approve, generate claim, fix policy fixture through UI if needed, and validate matching authorization gate. AUTH42 already Approved and linked to signed ORD214; do not recreate. Complete463 then464\u2013471,472,447resetlast. Preserve original472 and all completed cases.",
-  "last_observed_state": "Local service restored. Exact AF3-463 order search returned zero; created ORD-0214 once for Jamie Alder AF-100001, ENC-0207, matching encounter E11.9, Imaging/Routine, authorization required Yes. Verified active policy101 (2025-11-16 through2027-11-16). Created AUTH-0042 for exact service, same patient/policy/provider, expiry2027-12-31; submitted, reviewed, approved. Linked AUTH-0042 to ORD-0214 and signed order successfully. Charge creation for ENC-0207 blocked with 'Charges require a signed encounter'; no charge saved. Completed previously blank synthetic SOAP and saved Version2; encounter Documentation Pending. Review checkbox checked; Sign saved note not clicked because this native confirmation route has repeatedly timed out earlier in the session. Awaiting manual sign/OK assistance before claim validation. No claim created; end-to-end criteria remain unobserved.",
-  "browser_recovery": "Local service restored. ORD214 Signed linked AUTH42 Approved; ENC207 saved noteVersion2 awaits manualsign. No charge or claim created.",
-  "updated_at": "2026-12-17T22:46:23.026858+00:00",
+  "resume_instruction": "Inspect ENC207 signing outcome first. Reconciliation now complete and saved; Version2 SOAP unchanged; Signed ORD214 linked Approved AUTH42. Once encounter Signed, billing.demo add/approve one synthetic charge, generate and validate claim. Do not recreate order/auth. Complete463 then464–471,472,447resetlast.",
+  "last_observed_state": "Manual signing attempt was rejected: Complete medication, allergy and history reconciliation. Reviewed synthetic chart history, active medications and penicillin/rash allergy. Completed three reconciliation checks and mandatory fictional vitals through clinical intake UI, explicitly labeled invented test data (120/80, pulse72, RR16,36.5C,98%,170cm,65kg,pain0). Saved successfully; all three checkmarks visible. Encounter207 remains Documentation Pending, Version2. Signed order214 and Approved authorization42 remain intact. Review checkbox checked again; signing button not clicked in this segment. Pending manual native-confirm sign before charge and claim creation.",
+  "browser_recovery": "Manual sign rejected for missing reconciliation. All3 checks and explicitly synthetic mandatory vitals now saved; noteVersion2 awaits sign. ORD214/Auth42 unchanged. No charge/claim.",
+  "updated_at": "2026-12-17T22:56:01.088970+00:00",
   "pending_write": {
     "test_id": "AF3-463",
     "action": "Sign saved encounter note",
@@ -496,12 +496,12 @@
     "post_action_state": "NOT_STARTED"
   },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "12931dbba9dcf6ed08c7251090b99934be93c3bd",
+  "last_verified_commit": "9522f0080ff70209aa39215097fdf8c53585ae87",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -738,14 +738,13 @@
     "post_timeout_screenshot_available": false
   },
   "batch024_resume_evidence_quality": {
-    "original_screenshot_files": 57,
-    "actual_invocation_records": 111,
+    "original_screenshot_files": 21,
+    "actual_invocation_records": 41,
     "all_returned_images_saved": true,
     "native_trace_available": false,
-    "manual_assistance": "No manual action in this segment. Awaiting encounter207 sign/OK; signing not clicked.",
+    "manual_assistance": "User attempted signing but reconciliation prerequisite rejected it. Agent completed reconciliation and mandatory synthetic vitals; awaiting sign again.",
     "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json"
+  "active_attempt_evidence": "evidence/20261217T225138Z/AF3-463/attempt-03/action_log.json"
 }
-
