@@ -1,0 +1,27 @@
+{
+  "validated_at": "2026-12-17T22:47:06.260631+00:00",
+  "current_rows": 472,
+  "attempts": 485,
+  "prior_attempts_unchanged": 484,
+  "changed_current_rows": [
+    "AF3-463"
+  ],
+  "new_rows_schema_valid": true,
+  "historical_schema_error_count": 694,
+  "historical_schema_errors_unchanged": true,
+  "counts": {
+    "PASS": 292,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 11
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 57,
+    "actual_invocation_records": 111,
+    "all_returned_images_saved": true,
+    "native_trace_available": false,
+    "manual_assistance": "No manual action in this segment. Awaiting encounter207 sign/OK; signing not clicked.",
+    "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
+  },
+  "full_historical_images_local": false
+}

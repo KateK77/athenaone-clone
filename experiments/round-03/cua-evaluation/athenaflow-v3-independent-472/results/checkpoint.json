@@ -477,30 +477,31 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T221400Z",
-  "last_remote_commit": "699bc67ba188e53b68089b7460a7208cf15f52c2",
+  "run_id": "20261217T223247Z",
+  "last_remote_commit": "5edbbd1bb45cdfd68a1097043a45d5c10dde8d20",
   "last_uploaded_batch": "batch-023",
-  "status": "WAITING_LOCAL_SERVICE",
-  "resume_instruction": "AF3-462 finalPASS. Restore localAthenaFlow18310; inspectOrders via physician for exact AF3_20261217_AF3-463 synthetic imaging marker underenc207 before repeatingSave. Ifsaved bindID;otherwise resumeform. Continue463: establishvalidpolicyandclaimbaseline,createapproveexactmatchingauthorization,linkorder,revalidateclaimgate,verifycorrectpatient/service. Then464–471,472,447resetlast.",
-  "last_observed_state": "Preflight inspected billing authorization39 Approved through2027-02-14 and blank authorization creation form. Physician newOrder form DOES expose Authorization required and Authorization link. Prepared own Imaging order for encounter207/JamieAlder AF-100001, exact encounter207 E11.9 diagnosis, Routine, test AF3_20261217_AF3-463 synthetic imaging, Authorization requiredchecked,no linkedauthorization. Saveclickedonce;browser then ERR_CONNECTION_REFUSED at orders/new. Read-onlydashboard navigation also refused. No saved orderID observed; outcome unknown. Authorization creation/approval/linkage and before/after claimgate remain unexecuted.",
-  "browser_recovery": "462 finalPASS.463 Saveclickedonce then ERR_CONNECTION_REFUSED;read-onlydashboardalsofailed.Inspectexactordermarkerafterrecoverybefore retry.",
-  "updated_at": "2026-12-17T22:20:16.304470+00:00",
+  "status": "WAITING_MANUAL_SIGN",
+  "resume_instruction": "Inspect ENC-0207 for manual signing outcome before any repeated click. Once Signed, billing.demo add one synthetic charge, approve, generate claim, fix policy fixture through UI if needed, and validate matching authorization gate. AUTH42 already Approved and linked to signed ORD214; do not recreate. Complete463 then464–471,472,447resetlast. Preserve original472 and all completed cases.",
+  "last_observed_state": "Local service restored. Exact AF3-463 order search returned zero; created ORD-0214 once for Jamie Alder AF-100001, ENC-0207, matching encounter E11.9, Imaging/Routine, authorization required Yes. Verified active policy101 (2025-11-16 through2027-11-16). Created AUTH-0042 for exact service, same patient/policy/provider, expiry2027-12-31; submitted, reviewed, approved. Linked AUTH-0042 to ORD-0214 and signed order successfully. Charge creation for ENC-0207 blocked with 'Charges require a signed encounter'; no charge saved. Completed previously blank synthetic SOAP and saved Version2; encounter Documentation Pending. Review checkbox checked; Sign saved note not clicked because this native confirmation route has repeatedly timed out earlier in the session. Awaiting manual sign/OK assistance before claim validation. No claim created; end-to-end criteria remain unobserved.",
+  "browser_recovery": "Local service restored. ORD214 Signed linked AUTH42 Approved; ENC207 saved noteVersion2 awaits manualsign. No charge or claim created.",
+  "updated_at": "2026-12-17T22:46:23.026858+00:00",
   "pending_write": {
     "test_id": "AF3-463",
-    "action": "Create order",
-    "click_performed": true,
-    "marker": "AF3_20261217_AF3-463 synthetic imaging",
+    "action": "Sign saved encounter note",
+    "click_performed": false,
     "encounter_id": 207,
-    "post_action_state": "UNKNOWN",
-    "last_url": "http://127.0.0.1:18310/records/orders/new/"
+    "version": 2,
+    "review_checkbox_checked": true,
+    "last_url": "http://127.0.0.1:18310/encounters/207/",
+    "post_action_state": "NOT_STARTED"
   },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "699bc67ba188e53b68089b7460a7208cf15f52c2",
+  "last_verified_commit": "5edbbd1bb45cdfd68a1097043a45d5c10dde8d20",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -691,7 +692,6 @@
   ],
   "partial_batch": true,
   "partial_batch_ids": [
-    "AF3-462",
     "AF3-463"
   ],
   "last_uploaded_partial_batch": "batch-024",
@@ -738,13 +738,13 @@
     "post_timeout_screenshot_available": false
   },
   "batch024_resume_evidence_quality": {
-    "original_screenshot_files": 26,
-    "actual_invocation_records": 53,
+    "original_screenshot_files": 57,
+    "actual_invocation_records": 111,
     "all_returned_images_saved": true,
     "native_trace_available": false,
-    "manual_assistance": "462 secondSubmit verified16:13;finalAccepted16:14.",
-    "viewport_exception": "One463 screenshot1425x589;1440x900 restored beforeSave."
+    "manual_assistance": "No manual action in this segment. Awaiting encounter207 sign/OK; signing not clicked.",
+    "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json"
+  "active_attempt_evidence": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json"
 }

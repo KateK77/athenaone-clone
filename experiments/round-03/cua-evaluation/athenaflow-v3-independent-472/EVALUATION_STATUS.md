@@ -4,8 +4,6 @@ Original frozen472;screenshot-driven CUA;no application/source changes.
 
 Current:292PASS,61FAIL,108BLOCKED,11NOT_RUN. Batch024partial;next463.
 
-462 finalPASS with user-assisted firstandsecondSubmit. Claim138 accepted after correction16:14,originaldenial42andhistory retained,oneapproved99213$125charge unchanged.
+Local18310 restored. AF3-463 attempt02: zero matching order found, created ORD214 once; AUTH42 Approved through2027-12-31 linked to matching Signed order. PatientJamieAlder AF-100001 ENC207; activepolicy101. Charge attempt blocked by unsignedencounter; nocharge/claim saved. Synthetic SOAP savedVersion2. Awaiting manual Sign saved note/OK; button not clicked due known nativeconfirmation handler failure. Inspect signedstate before resuming.
 
-463 interrupted by localhost18310 ERR_CONNECTION_REFUSED afterneworderSave. IntendedmarkerAF3_20261217_AF3-463 synthetic imaging,enc207JamieAlder,matchingE11.9,Imaging,Routine,AuthorizationrequiredYes,noauthorization. SaveoutcomeUNKNOWN:inspectorderlistafterserverrecoverybefore repeating. Authorizationrequired/link controls DO exist in physicianorderform;preflightbillingauthformalone wasinsufficient.
-
-Originalimages/authoredactuallogs retained. Nativeconfirmhandlerunreliable. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393–401missingoriginalsremain disclosed;retestsseparate.
+462 finalPASS with manualfirstandsecondSubmit. 463 remainsincomplete;484 historicalattempts unchanged,485total. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393–401missingoriginals remain disclosed;retests separate.

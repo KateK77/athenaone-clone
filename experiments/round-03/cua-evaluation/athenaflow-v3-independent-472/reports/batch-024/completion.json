@@ -69,10 +69,10 @@
     "post_timeout_screenshot_available": false
   },
   "next_test_id": "AF3-463",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "last_verified_commit": "699bc67ba188e53b68089b7460a7208cf15f52c2",
   "last_remote_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
-  "updated_at": "2026-12-17T22:20:16.304470+00:00",
+  "updated_at": "2026-12-17T22:46:23.026858+00:00",
   "resume_evidence_quality": {
     "original_screenshot_files": 72,
     "actual_invocation_records": 146,

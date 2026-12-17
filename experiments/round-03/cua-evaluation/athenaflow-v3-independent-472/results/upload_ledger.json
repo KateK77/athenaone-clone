@@ -1002,5 +1002,15 @@
       "unrelated_blobs_unchanged": 4636,
       "partial_batch": true
     }
+  },
+  {
+    "kind": "batch-024-continuation",
+    "status": "UPLOAD_PENDING",
+    "run_id": "20261217T223247Z",
+    "recorded_at": "2026-12-17T22:47:06.260631+00:00",
+    "base_commit": "5edbbd1bb45cdfd68a1097043a45d5c10dde8d20",
+    "completed_ids": [],
+    "interrupted_id": "AF3-463",
+    "source_of_evidence": "Original screenshots and authored actual CUA invocation logs"
   }
 ]

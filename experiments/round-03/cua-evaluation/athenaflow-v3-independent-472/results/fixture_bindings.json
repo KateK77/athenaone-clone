@@ -3703,18 +3703,23 @@
       "physician.demo"
     ],
     "patient_name": "Jamie Alder",
+    "patient_id": 101,
     "patient_mrn": "AF-100001",
     "encounter_id": 207,
-    "diagnosis": "E11.9,JamieAlder,AF-100001,ENC0207",
-    "intended_order_test": "AF3_20261217_AF3-463 synthetic imaging",
-    "intended_category": "Imaging",
-    "intended_priority": "Routine",
+    "diagnosis": "E11.9; selected box confirmed ENC-0207",
+    "policy_id": 101,
+    "order_id": 214,
+    "order_test": "AF3_20261217_AF3-463 synthetic imaging",
+    "order_status": "Signed",
     "authorization_required": true,
-    "authorization_id": null,
-    "order_id": null,
-    "save_outcome": "UNKNOWN_AFTER_CONNECTION_REFUSED",
-    "inspected_reference_authorization": 39,
-    "reference_authorization_not_reused": true,
-    "pending_operation": "Inspect orderlist for exact marker andenc207 afterserverrestores before retryingSave. Saveclickedonce;noorderIDconfirmed."
+    "authorization_id": 42,
+    "authorization_status": "Approved",
+    "authorization_expiration": "2027-12-31",
+    "linked_authorization_id": 42,
+    "clinical_note_version": 2,
+    "clinical_note_status": "Documentation Pending",
+    "charge_id": null,
+    "claim_id": null,
+    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "test_id": "AF3-463",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "reason": "Local service restored. Exact AF3-463 order search returned zero; created ORD-0214 once for Jamie Alder AF-100001, ENC-0207, matching encounter E11.9, Imaging/Routine, authorization required Yes. Verified active policy101 (2025-11-16 through2027-11-16). Created AUTH-0042 for exact service, same patient/policy/provider, expiry2027-12-31; submitted, reviewed, approved. Linked AUTH-0042 to ORD-0214 and signed order successfully. Charge creation for ENC-0207 blocked with 'Charges require a signed encounter'; no charge saved. Completed previously blank synthetic SOAP and saved Version2; encounter Documentation Pending. Review checkbox checked; Sign saved note not clicked because this native confirmation route has repeatedly timed out earlier in the session. Awaiting manual sign/OK assistance before claim validation. No claim created; end-to-end criteria remain unobserved.",
+  "fixture_bindings": {
+    "acting_users": [
+      "billing.demo",
+      "physician.demo"
+    ],
+    "patient_name": "Jamie Alder",
+    "patient_id": 101,
+    "patient_mrn": "AF-100001",
+    "encounter_id": 207,
+    "diagnosis": "E11.9; selected box confirmed ENC-0207",
+    "policy_id": 101,
+    "order_id": 214,
+    "order_test": "AF3_20261217_AF3-463 synthetic imaging",
+    "order_status": "Signed",
+    "authorization_required": true,
+    "authorization_id": 42,
+    "authorization_status": "Approved",
+    "authorization_expiration": "2027-12-31",
+    "linked_authorization_id": 42,
+    "clinical_note_version": 2,
+    "clinical_note_status": "Documentation Pending",
+    "charge_id": null,
+    "claim_id": null,
+    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS"
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED",
+      "observation": "Approved unexpired exact matching authorization was created and linked to signed order214. Claim gate validation awaits signed encounter; no claim exists yet."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "UNOBSERVED",
+      "observation": "Persisted order/auth/note all retained Jamie Alder AF-100001 and matching service/encounter. Unrelated options were navigated while selecting authorization but not saved. End-to-end claim context is not yet observed."
+    }
+  ],
+  "failure_attribution": "TOOL",
+  "limitations": [
+    "Not a final PASS or FAIL. Pending encounter sign uses a native confirmation route previously repeatedly timing out; no new signing click was made.",
+    "The charge attempt was rejected for unsigned encounter; it did not create a charge.",
+    "One screenshot changed to1425x589;1440x900 restored before further mutation.",
+    "Source commit known; served commit unverified. No DOM/source/database used for scoring."
+  ],
+  "pending_write": {
+    "test_id": "AF3-463",
+    "action": "Sign saved encounter note",
+    "click_performed": false,
+    "encounter_id": 207,
+    "version": 2,
+    "review_checkbox_checked": true,
+    "last_url": "http://127.0.0.1:18310/encounters/207/",
+    "post_action_state": "NOT_STARTED"
+  },
+  "resume_instruction": "Inspect ENC-0207 for manual signing outcome before any repeated click. Once Signed, billing.demo add one synthetic charge, approve, generate claim, fix policy fixture through UI if needed, and validate matching authorization gate. AUTH42 already Approved and linked to signed ORD214; do not recreate. Complete463 then464–471,472,447resetlast. Preserve original472 and all completed cases."
+}

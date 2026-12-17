@@ -2832,14 +2832,14 @@
   {
     "test_id": "AF3-463",
     "status": "NOT_RUN",
-    "attempt_number": 1,
+    "attempt_number": 2,
     "reason_code": "INTERRUPTED",
-    "observed_result": "Preflight inspected billing authorization39 Approved through2027-02-14 and blank authorization creation form. Physician newOrder form DOES expose Authorization required and Authorization link. Prepared own Imaging order for encounter207/JamieAlder AF-100001, exact encounter207 E11.9 diagnosis, Routine, test AF3_20261217_AF3-463 synthetic imaging, Authorization requiredchecked,no linkedauthorization. Saveclickedonce;browser then ERR_CONNECTION_REFUSED at orders/new. Read-onlydashboard navigation also refused. No saved orderID observed; outcome unknown. Authorization creation/approval/linkage and before/after claimgate remain unexecuted.",
-    "reason": "Preflight inspected billing authorization39 Approved through2027-02-14 and blank authorization creation form. Physician newOrder form DOES expose Authorization required and Authorization link. Prepared own Imaging order for encounter207/JamieAlder AF-100001, exact encounter207 E11.9 diagnosis, Routine, test AF3_20261217_AF3-463 synthetic imaging, Authorization requiredchecked,no linkedauthorization. Saveclickedonce;browser then ERR_CONNECTION_REFUSED at orders/new. Read-onlydashboard navigation also refused. No saved orderID observed; outcome unknown. Authorization creation/approval/linkage and before/after claimgate remain unexecuted.",
-    "run_id": "20261217T221400Z",
-    "started_at": "2026-12-17T22:15:44.720Z",
-    "ended_at": "2026-12-17T22:19:47.940Z",
-    "environment_id": "Chrome-extension-local-user-browser-20261217T221400Z",
+    "observed_result": "Local service restored. Exact AF3-463 order search returned zero; created ORD-0214 once for Jamie Alder AF-100001, ENC-0207, matching encounter E11.9, Imaging/Routine, authorization required Yes. Verified active policy101 (2025-11-16 through2027-11-16). Created AUTH-0042 for exact service, same patient/policy/provider, expiry2027-12-31; submitted, reviewed, approved. Linked AUTH-0042 to ORD-0214 and signed order successfully. Charge creation for ENC-0207 blocked with 'Charges require a signed encounter'; no charge saved. Completed previously blank synthetic SOAP and saved Version2; encounter Documentation Pending. Review checkbox checked; Sign saved note not clicked because this native confirmation route has repeatedly timed out earlier in the session. Awaiting manual sign/OK assistance before claim validation. No claim created; end-to-end criteria remain unobserved.",
+    "reason": "Local service restored. Exact AF3-463 order search returned zero; created ORD-0214 once for Jamie Alder AF-100001, ENC-0207, matching encounter E11.9, Imaging/Routine, authorization required Yes. Verified active policy101 (2025-11-16 through2027-11-16). Created AUTH-0042 for exact service, same patient/policy/provider, expiry2027-12-31; submitted, reviewed, approved. Linked AUTH-0042 to ORD-0214 and signed order successfully. Charge creation for ENC-0207 blocked with 'Charges require a signed encounter'; no charge saved. Completed previously blank synthetic SOAP and saved Version2; encounter Documentation Pending. Review checkbox checked; Sign saved note not clicked because this native confirmation route has repeatedly timed out earlier in the session. Awaiting manual sign/OK assistance before claim validation. No claim created; end-to-end criteria remain unobserved.",
+    "run_id": "20261217T223247Z",
+    "started_at": "2026-12-17T22:32:50.791Z",
+    "ended_at": "2026-12-17T22:45:52.563Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261217T223247Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
     "fixture_bindings": {
@@ -2848,25 +2848,30 @@
         "physician.demo"
       ],
       "patient_name": "Jamie Alder",
+      "patient_id": 101,
       "patient_mrn": "AF-100001",
       "encounter_id": 207,
-      "diagnosis": "E11.9,JamieAlder,AF-100001,ENC0207",
-      "intended_order_test": "AF3_20261217_AF3-463 synthetic imaging",
-      "intended_category": "Imaging",
-      "intended_priority": "Routine",
+      "diagnosis": "E11.9; selected box confirmed ENC-0207",
+      "policy_id": 101,
+      "order_id": 214,
+      "order_test": "AF3_20261217_AF3-463 synthetic imaging",
+      "order_status": "Signed",
       "authorization_required": true,
-      "authorization_id": null,
-      "order_id": null,
-      "save_outcome": "UNKNOWN_AFTER_CONNECTION_REFUSED",
-      "inspected_reference_authorization": 39,
-      "reference_authorization_not_reused": true,
-      "pending_operation": "Inspect orderlist for exact marker andenc207 afterserverrestores before retryingSave. Saveclickedonce;noorderIDconfirmed."
+      "authorization_id": 42,
+      "authorization_status": "Approved",
+      "authorization_expiration": "2027-12-31",
+      "linked_authorization_id": 42,
+      "clinical_note_version": 2,
+      "clinical_note_status": "Documentation Pending",
+      "charge_id": null,
+      "claim_id": null,
+      "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS"
     },
     "criteria_results": [
       {
         "criterion_id": "C1",
         "verdict": "UNOBSERVED",
-        "observation": "Authorizationrequiredandlinkcontrols discovered;ownorderSaveinterruptedbysiteconnectionrefused. No matchingapproval or claimgate comparison yet.",
+        "observation": "Approved unexpired exact matching authorization was created and linked to signed order214. Claim gate validation awaits signed encounter; no claim exists yet.",
         "evidence_paths": [
           "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg",
@@ -2888,13 +2893,71 @@
           "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg",
-          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json"
+          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/002-recovered-dashboard-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/004-orders-recovered-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/006-marker-results-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/007-new-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/008-select-context-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/009-order-ready-top-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/010-order-ready-bottom-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/011-stable-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/013-checked-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/015-saved-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/017-role-menu-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/019-login-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/021-billing-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/023-billing-workspace-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/025-insurance-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/027-insurance-match-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/029-insurance-details-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/031-authorization-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/033-auth-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/035-auth-patient-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/037-auth-fields-review-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/039-auth-bottom-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/041-auth-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/043-auth-created-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/045-auth-submitted-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/047-auth-review-options-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/049-auth-approved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/051-encounters-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/053-enc207-billing-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/055-enc207-details-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/057-charge-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/059-procedure-options-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/061-charge-selected-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/063-procedure-next-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/065-procedure-third-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/067-procedure-last-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/069-procedure-previous-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/071-charge-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/073-charge-saved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/075-role-switch-menu-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/077-physician-login-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/080-enc207-clinical-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/082-note-fields-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/084-note-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/086-note-actions-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/088-note-draft-saved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/090-order214-prelink-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/092-order-edit-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/094-order-auth-field-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/096-order-auth-selected-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/098-order-auth42-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/100-auth-viewport-restored-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/102-auth-option-next-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/104-order-auth-linked-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/106-order-signed-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/109-note-sign-area-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/111-note-ready-sign-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json"
         ]
       },
       {
         "criterion_id": "C2",
         "verdict": "UNOBSERVED",
-        "observation": "BeforeSave formcorrectly showedenc207JamieAlderandmatching207diagnosis. End-to-endauthorizationandclaimcontext not yet available.",
+        "observation": "Persisted order/auth/note all retained Jamie Alder AF-100001 and matching service/encounter. Unrelated options were navigated while selecting authorization but not saved. End-to-end claim context is not yet observed.",
         "evidence_paths": [
           "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg",
@@ -2916,7 +2979,65 @@
           "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg",
           "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg",
-          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json"
+          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/002-recovered-dashboard-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/004-orders-recovered-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/006-marker-results-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/007-new-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/008-select-context-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/009-order-ready-top-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/010-order-ready-bottom-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/011-stable-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/013-checked-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/015-saved-order-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/017-role-menu-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/019-login-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/021-billing-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/023-billing-workspace-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/025-insurance-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/027-insurance-match-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/029-insurance-details-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/031-authorization-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/033-auth-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/035-auth-patient-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/037-auth-fields-review-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/039-auth-bottom-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/041-auth-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/043-auth-created-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/045-auth-submitted-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/047-auth-review-options-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/049-auth-approved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/051-encounters-list-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/053-enc207-billing-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/055-enc207-details-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/057-charge-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/059-procedure-options-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/061-charge-selected-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/063-procedure-next-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/065-procedure-third-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/067-procedure-last-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/069-procedure-previous-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/071-charge-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/073-charge-saved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/075-role-switch-menu-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/077-physician-login-form-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/080-enc207-clinical-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/082-note-fields-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/084-note-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/086-note-actions-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/088-note-draft-saved-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/090-order214-prelink-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/092-order-edit-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/094-order-auth-field-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/096-order-auth-selected-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/098-order-auth42-ready-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/100-auth-viewport-restored-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/102-auth-option-next-view-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/104-order-auth-linked-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/106-order-signed-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/109-note-sign-area-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/111-note-ready-sign-0.jpg",
+          "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json"
         ]
       }
     ],
@@ -3046,18 +3167,372 @@
         "kind": "authored_action_log",
         "sha256": "6baee06dda599e33008ce524f2f47a82e7808618b4843b795d244319a101948e",
         "bytes": 16368
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/002-recovered-dashboard-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2a717068ecc61e48272c2bc422bd3132305acd33a6fc9e7f553c17235bbbae97",
+        "bytes": 113500
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/004-orders-recovered-0.jpg",
+        "kind": "screenshot",
+        "sha256": "771b33a6e210e5b53ea6f9604a33a0753916d158fba8b15ab68617289d55af0b",
+        "bytes": 123830
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/006-marker-results-0.jpg",
+        "kind": "screenshot",
+        "sha256": "eb8c504f6c749a90186ec33a616a7bb21efc876afb2b31af02c881e1eee380d4",
+        "bytes": 75154
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/007-new-order-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4fbc153c57b50f6f45109d0c347cb1981c4988a6fc114ee4a6605f2d92dc6a18",
+        "bytes": 86723
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/008-select-context-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbb757a7408e03f4dd63a00351e0add5cdb0ca6f6e50f7fe9ce0e9452e4ad072",
+        "bytes": 98233
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/009-order-ready-top-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4181a18b5ef8f7ea2d0c91a36bc7e08ba36ad89197c73bdc41efd55781d9639b",
+        "bytes": 100944
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/010-order-ready-bottom-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ffb68e6a681b741eb046854a3c391f024d799e34ce02f220d914666cbbb0bdcb",
+        "bytes": 99218
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/011-stable-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bf6c930ab63ae5e7afd4f5a0555c6efefd6c84aa2028196167a758f82ca55d8a",
+        "bytes": 95351
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/013-checked-order-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6c306a38f0e63177c5cb536ad1b9ba9b54792f42373ba79f04b59dc06aec44bb",
+        "bytes": 95732
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/015-saved-order-0.jpg",
+        "kind": "screenshot",
+        "sha256": "899e48cf4e11bdfcc8a3d7a08ce517550ab2eb686dce304cead25018eeeaa8f4",
+        "bytes": 100662
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/017-role-menu-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "990493971532213a937461fda64cc085a1bcbd29f8ef70e04cc7d86efc879471",
+        "bytes": 101557
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/019-login-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/021-billing-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7c60213498831394c1380e53cde1830b16642b13579a2afab223747b3ff81a27",
+        "bytes": 82236
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/023-billing-workspace-0.jpg",
+        "kind": "screenshot",
+        "sha256": "36ad62a280b81efdc01c53385053dc9e30396819ce8514e691871bc1d5504488",
+        "bytes": 110936
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/025-insurance-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8b46e9134326436c748728e721ea70a1d36487b7f4e19f394e599cfef4202e",
+        "bytes": 112877
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/027-insurance-match-0.jpg",
+        "kind": "screenshot",
+        "sha256": "919761458922d04dc4d10c20359e7285ec7a9d6eb5d250db45bd39b804abc5dc",
+        "bytes": 75611
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/029-insurance-details-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b947b6176b8f2deea2428e60e68a188a1d1945362e129cae5e12d10fd80d6ccf",
+        "bytes": 88073
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/031-authorization-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b5165f5290c4879212a49043a309d883a9789afbf5e13ed1bf643d7213f6c147",
+        "bytes": 115491
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/033-auth-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "48cbe5dd6d54a3b1fa7fe1594d10b3b270c85329ef4414cd189403551c412c31",
+        "bytes": 81213
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/035-auth-patient-0.jpg",
+        "kind": "screenshot",
+        "sha256": "27d32aba1f87548d7dd270eb3c4bfd2ea0e58cac09659476329f9fb25fc2c999",
+        "bytes": 87918
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/037-auth-fields-review-0.jpg",
+        "kind": "screenshot",
+        "sha256": "90ec05ddc161c783d05faff0f5ee3daab5315507002f02ccd5958fca121d800f",
+        "bytes": 102389
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/039-auth-bottom-0.jpg",
+        "kind": "screenshot",
+        "sha256": "aaec6e3537decae48936d1f1040296579b8d45655120832384a3d35d352a524e",
+        "bytes": 98228
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/041-auth-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e967914f1c8410283198d868309e83a64ff92ef326704e9d8cceab33f60d01b3",
+        "bytes": 98136
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/043-auth-created-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d4af93c77fc08d31e732b01c0dcf50af0d01ee641cacbb3750c6ce0d0248da5c",
+        "bytes": 106198
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/045-auth-submitted-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6dafecbcb91a5188fff885ad5ecc24fa9a23442e95b7a51d2bcac068c78fa3d5",
+        "bytes": 111140
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/047-auth-review-options-0.jpg",
+        "kind": "screenshot",
+        "sha256": "030b9f144d0124a0b2ee5af37973b6be81b9de38f835a81bb09a4a698c298638",
+        "bytes": 118288
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/049-auth-approved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d94a2bb2486d8ecc1fd6ee254d798b02782538d03773e6fd8264d164fa4ec626",
+        "bytes": 115945
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/051-encounters-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c74a4d9447d5a304c6b943b52db4baf9d3b83078c83b5dd123e08c89d71da907",
+        "bytes": 115977
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/053-enc207-billing-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5e10d80540de24668efa55cf3825740ec1a6c056393c1d57a331097bef3f7f18",
+        "bytes": 115817
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/055-enc207-details-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e047472969c11dc1739e6f298091063cb48fa0ecdb5727274d059603db8b24a0",
+        "bytes": 70847
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/057-charge-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "908e31e380c8e44de160a1af4aa2c39d9826a9c510920e698f581962c18c5a10",
+        "bytes": 75102
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/059-procedure-options-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5f911de4ea2151938163d4fe0d774420c016555adc8983a81c7482cf73bd8c3b",
+        "bytes": 76671
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/061-charge-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b5d70b9561b756400f7f4f936cc10237ed1e8b20eb0e3fb92062f439ba2fd749",
+        "bytes": 82617
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/063-procedure-next-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5246d8c8caca277b9b33a66b781e8ae06fb1682491a38b0af589495ab8efdd9f",
+        "bytes": 82381
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/065-procedure-third-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "abd612ccdd6714d7d3f181207b396c222fb3c1c5e02bab8316eb8265a1f07afc",
+        "bytes": 81662
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/067-procedure-last-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "715c04eb68747b477688c01e3e0631edc373b698b9533ca1a91b296a9d75cfd4",
+        "bytes": 81690
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/069-procedure-previous-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d3490c01ef2279345d80d16facee8fb79c81f0789db5dde172b91d3ad718baab",
+        "bytes": 82386
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/071-charge-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "59a34253b573c02b4709ecfa5846810dd6b140fc4967e438cee6dcf2058649bd",
+        "bytes": 84026
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/073-charge-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f3ae2dab739fd4a992acee97b1039da88ec2237bd0e28bd9ee374cf620161f6b",
+        "bytes": 84543
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/075-role-switch-menu-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6487d96d3417ba4a79e9dce7200d53a6a557b1020f99b6481fecbafabb9e1682",
+        "bytes": 117257
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/077-physician-login-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/080-enc207-clinical-0.jpg",
+        "kind": "screenshot",
+        "sha256": "58f53d50d8ced2241e18c4fec9ba333ec5f7270cc491e9bd102318b28e6643e3",
+        "bytes": 112678
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/082-note-fields-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7fa1cabe2d57f3506a5d44218b97ec201390593ca593d49970695476326c1621",
+        "bytes": 87932
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/084-note-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e117745d0a95f7696b7fec42950f15557c3712ca3bd752f8cc9785df34a48006",
+        "bytes": 121826
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/086-note-actions-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fdfd18f8d079e26797c48dd2ecaa22284c556a5b59822bae3fafb2d99382117a",
+        "bytes": 90487
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/088-note-draft-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4c8e40fb9c6342a912aec9d6f976813b4c9fbe92d5e7f2f051550c139f1705aa",
+        "bytes": 115064
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/090-order214-prelink-0.jpg",
+        "kind": "screenshot",
+        "sha256": "296246f35acb87c2a7b814d85f2333f93c12511c2417088d52ee033a7f8e36f2",
+        "bytes": 97834
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/092-order-edit-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0281894d3f6e3051d3c38637d135d4dec080de66e37eac683c14c535d1131fa9",
+        "bytes": 99709
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/094-order-auth-field-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3909e462c86ba128fe544dc9650d3c5f0db64bfd1233eff90925a82b922ad848",
+        "bytes": 95647
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/096-order-auth-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fe33c2e97676af938a7c8dc77d729dfc4b4c3fa50021b757162a3faa373514df",
+        "bytes": 100482
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/098-order-auth42-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "263fc5febb9c806c2154280383f93c1c78db7c7c562968ff8d78d22156188011",
+        "bytes": 67115
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/100-auth-viewport-restored-0.jpg",
+        "kind": "screenshot",
+        "sha256": "160d21f35994a7a32a9a5966c4599b9e05a07fb17a937b1d4a8d49a81e9e245f",
+        "bytes": 99142
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/102-auth-option-next-view-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fa538dd2b393d6be62f1c472c2d7956aee3d7b882625259baeaf4c4ea05dffdf",
+        "bytes": 101597
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/104-order-auth-linked-0.jpg",
+        "kind": "screenshot",
+        "sha256": "54259785a568087f77967a690a92e587b8d2bd41c98837f481de5e1444179d88",
+        "bytes": 107648
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/106-order-signed-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2afc91f2d4594568e0811f64cdbd789acda633dc1d409f959f9e40bdb4ee25d6",
+        "bytes": 109551
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/109-note-sign-area-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ccdb76cd4418cb160d314542d84868490c0d3fa3b8046a887ee1efc5ebb8ef32",
+        "bytes": 91246
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/111-note-ready-sign-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ebe339bafad88e2e782ca7abde051eac39898a592cc62686edbba9bb59c1d155",
+        "bytes": 91525
+      },
+      {
+        "path": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "f388fdba5876e9e5037e338aad047a8fe0271724792a1328117ef772885a44b9",
+        "bytes": 46210
       }
     ],
-    "action_log_path": "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json",
+    "action_log_path": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json",
     "action_log_type": "Authored contemporaneous summaries of actual Browser CUA invocations; not native export",
-    "failure_attribution": "ENVIRONMENT",
+    "failure_attribution": "TOOL",
     "outcome_conclusive": false,
     "limitations": [
-      "Local site became unreachable during Save;not a demonstrated application criterion violation.",
-      "Save may or may not have persisted;must inspect exactmarker before retry.",
-      "One screenshot hadchangedviewport1425x589;1440x900 restoredbeforeSave.",
-      "Reference authorization39 inspected only;not used as thiscase's authorization."
+      "Not a final PASS or FAIL. Pending encounter sign uses a native confirmation route previously repeatedly timing out; no new signing click was made.",
+      "The charge attempt was rejected for unsigned encounter; it did not create a charge.",
+      "One screenshot changed to1425x589;1440x900 restored before further mutation.",
+      "Source commit known; served commit unverified. No DOM/source/database used for scoring."
     ],
-    "prior_attempts": []
+    "prior_attempts": [
+      {
+        "attempt_number": 1,
+        "run_id": "20261217T221400Z",
+        "status": "NOT_RUN"
+      }
+    ]
   }
 ]
