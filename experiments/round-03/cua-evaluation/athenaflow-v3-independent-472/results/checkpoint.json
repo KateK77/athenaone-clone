@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261217T213730Z",
-  "last_remote_commit": "fb3b24e1a6d56f65e67c0e3f642acb9ab634c429",
+  "last_remote_commit": "5c04c66e8cf74e0685e9ae11bd096c77014f464d",
   "last_uploaded_batch": "batch-023",
   "status": "WAITING_USER_SUBMIT",
   "resume_instruction": "AF3-461 final PASS. AF3-462 claim138 Validated/Deny,$125,policy210Active, firstSubmit NOT yet clicked. After user clicks Submit/OK, inspect status/history; run payer response to denial, investigate/correct through visible UI, revalidate/resubmit, then verify accepted and one original charge. Continue463–471,472,447resetlast.",
@@ -493,12 +493,12 @@
     "post_action_state": "Validated"
   },
   "completed_batch": "batch-023",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "VERIFIED",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "fb3b24e1a6d56f65e67c0e3f642acb9ab634c429",
+  "last_verified_commit": "5c04c66e8cf74e0685e9ae11bd096c77014f464d",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -692,7 +692,7 @@
     "AF3-461",
     "AF3-462"
   ],
-  "last_uploaded_partial_batch": null,
+  "last_uploaded_partial_batch": "batch-024",
   "counts": {
     "PASS": 291,
     "BLOCKED": 108,

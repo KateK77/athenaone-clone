@@ -1,0 +1,9 @@
+{
+  "payload_commit": "5c04c66e8cf74e0685e9ae11bd096c77014f464d",
+  "tree": "24576a6d646ed089ece5c2d1d300cf4ca63c2ac7",
+  "verified_at": "2026-12-17T21:59:59.157Z",
+  "files_verified": 80,
+  "sha_and_size_all_match": true,
+  "unrelated_blobs_unchanged": 4544,
+  "partial_batch": true
+}
