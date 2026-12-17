@@ -65,10 +65,10 @@
     "post_timeout_screenshot_available": false
   },
   "next_test_id": "AF3-461",
-  "upload_status": "UPLOAD_PENDING",
-  "last_verified_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
-  "last_remote_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
-  "updated_at": "2026-12-17T21:31:08.166844+00:00",
+  "upload_status": "VERIFIED",
+  "last_verified_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
+  "last_remote_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
+  "updated_at": "2026-12-17T21:32:42.797621+00:00",
   "resume_evidence_quality": {
     "original_screenshot_files": 72,
     "actual_invocation_records": 146,

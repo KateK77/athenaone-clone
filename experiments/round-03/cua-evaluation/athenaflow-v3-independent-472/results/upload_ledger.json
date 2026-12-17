@@ -918,7 +918,7 @@
   },
   {
     "kind": "batch-024-continuation",
-    "status": "UPLOAD_PENDING",
+    "status": "VERIFIED",
     "run_id": "20261217T210231Z",
     "recorded_at": "2026-12-17T21:29:02.026980+00:00",
     "base_commit": "90ef8b3d658560b2ee2362efda2442ef5d11298d",
@@ -927,6 +927,16 @@
       "AF3-460"
     ],
     "interrupted_id": "AF3-461",
-    "source_of_evidence": "Original screenshot files and authored summaries of actual Browser invocations; no native export"
+    "source_of_evidence": "Original screenshot files and authored summaries of actual Browser invocations; no native export",
+    "commit_sha": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
+    "verification": {
+      "payload_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
+      "tree": "4b4975becaadcd6b50db52f452a046338075347b",
+      "verified_at": "2026-12-17T21:32:20.186Z",
+      "files_verified": 94,
+      "sha_and_size_all_match": true,
+      "unrelated_blobs_unchanged": 4459,
+      "partial_batch": true
+    }
   }
 ]
