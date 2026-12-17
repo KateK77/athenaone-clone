@@ -478,7 +478,7 @@
     "AF3-447"
   ],
   "run_id": "20261217T221400Z",
-  "last_remote_commit": "69fabd098b2432bb315cc4aa761f64c53569a5d5",
+  "last_remote_commit": "699bc67ba188e53b68089b7460a7208cf15f52c2",
   "last_uploaded_batch": "batch-023",
   "status": "WAITING_LOCAL_SERVICE",
   "resume_instruction": "AF3-462 finalPASS. Restore localAthenaFlow18310; inspectOrders via physician for exact AF3_20261217_AF3-463 synthetic imaging marker underenc207 before repeatingSave. Ifsaved bindID;otherwise resumeform. Continue463: establishvalidpolicyandclaimbaseline,createapproveexactmatchingauthorization,linkorder,revalidateclaimgate,verifycorrectpatient/service. Then464–471,472,447resetlast.",
@@ -495,12 +495,12 @@
     "last_url": "http://127.0.0.1:18310/records/orders/new/"
   },
   "completed_batch": "batch-023",
-  "upload_status": "UPLOAD_PENDING",
+  "upload_status": "VERIFIED",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "69fabd098b2432bb315cc4aa761f64c53569a5d5",
+  "last_verified_commit": "699bc67ba188e53b68089b7460a7208cf15f52c2",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
