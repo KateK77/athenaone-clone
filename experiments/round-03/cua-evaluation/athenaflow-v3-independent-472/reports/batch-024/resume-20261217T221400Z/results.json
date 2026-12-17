@@ -1,0 +1,961 @@
+[
+  {
+    "test_id": "AF3-462",
+    "status": "PASS",
+    "attempt_number": 3,
+    "reason_code": "ALL_CRITERIA_SATISFIED_MANUAL_CONFIRM",
+    "observed_result": "Claim138 secondSubmit16:13 verified, then Payer response yielded Accepted16:14. Full prior path retained: firstSubmit16:01,Accepted/Denied16:05,Correct16:07,Draft/Pay,Review/Revalidate16:08. Denial42 remains Corrected with original authorization-documentation reason and investigation marker. Final encounter158 coding page shows one original approved99213$125 x1, claimtotal/balance$125;no duplicate charge.",
+    "reason": "Claim138 secondSubmit16:13 verified, then Payer response yielded Accepted16:14. Full prior path retained: firstSubmit16:01,Accepted/Denied16:05,Correct16:07,Draft/Pay,Review/Revalidate16:08. Denial42 remains Corrected with original authorization-documentation reason and investigation marker. Final encounter158 coding page shows one original approved99213$125 x1, claimtotal/balance$125;no duplicate charge.",
+    "run_id": "20261217T221400Z",
+    "started_at": "2026-12-17T22:14:05.887Z",
+    "ended_at": "2026-12-17T22:15:18.795Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261217T221400Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient_name": "James Cedar",
+      "patient_mrn": "AF-100058",
+      "encounter_id": 158,
+      "claim_id": 138,
+      "policy_id": 210,
+      "denial_id": 42,
+      "denial_status": "Corrected",
+      "claim_status": "Accepted",
+      "scenario": "Pay",
+      "total": 125,
+      "balance": 125,
+      "charge_baseline": "One approved99213$125 x1",
+      "charge_final": "One approved99213$125 x1",
+      "first_submit": "2026-12-17 16:01 America/Chicago",
+      "second_submit": "2026-12-17 16:13 America/Chicago",
+      "accepted_response": "2026-12-17 16:14 America/Chicago",
+      "acting_users": [
+        "billing.demo"
+      ],
+      "pending_operation": null,
+      "reuse_verified": "OriginalDraft138/encounter158 with one charge;new ownpolicy210. Full creation/firstsubmit/correction observations retained across attempts1–3."
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Observed full Submit→Accepted→Denied→Correct(Draft/Pay)→Review→Validated→secondSubmit→Accepted path for same claim138.",
+        "evidence_paths": [
+          "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/038-billing-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/040-dashboard-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/042-claims-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/044-status-menu-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/046-draft-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/048-draft-filter-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/050-draft-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/052-claim-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/054-charge-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/056-claim-return-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/058-edit-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/060-scenario-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/062-deny-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/064-deny-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/066-deny-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/068-reviewed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/070-validated-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/072-validation-errors-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/074-insurance-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/076-insurance-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/079-patient-bound-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/081-insurance-bottom-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/083-insurance-dates-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/085-dates-filled-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/087-effective-check-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/089-dates-corrected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/091-insurance-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/093-insurance-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/095-eligibility-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/097-claims-search-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/099-claim-filtered-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/101-claim-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/103-claim138-edit-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/105-policy-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/107-policy-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/109-policy-correct-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/111-policy-refreshed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/113-policy-match-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/115-policy-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/117-review-new-result-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/002-resubmitted-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/004-accepted-after-correction-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/006-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/008-resubmission-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/010-single-charge-final-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/012-denial-final-preserved-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/action_log.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Final history retains original16:01Submit,16:05Accepted/Denied,16:07Correct,16:08Validate,16:13newSubmit,16:14Accepted. Original denial42 with reason and investigation remains available as Corrected.",
+        "evidence_paths": [
+          "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/038-billing-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/040-dashboard-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/042-claims-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/044-status-menu-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/046-draft-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/048-draft-filter-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/050-draft-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/052-claim-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/054-charge-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/056-claim-return-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/058-edit-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/060-scenario-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/062-deny-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/064-deny-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/066-deny-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/068-reviewed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/070-validated-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/072-validation-errors-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/074-insurance-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/076-insurance-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/079-patient-bound-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/081-insurance-bottom-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/083-insurance-dates-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/085-dates-filled-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/087-effective-check-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/089-dates-corrected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/091-insurance-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/093-insurance-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/095-eligibility-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/097-claims-search-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/099-claim-filtered-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/101-claim-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/103-claim138-edit-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/105-policy-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/107-policy-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/109-policy-correct-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/111-policy-refreshed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/113-policy-match-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/115-policy-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/117-review-new-result-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/002-resubmitted-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/004-accepted-after-correction-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/006-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/008-resubmission-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/010-single-charge-final-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/012-denial-final-preserved-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/action_log.json"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Before and after full correction/resubmission, encounter158 contains exactly one approved99213$125 x1;claimtotal/balance$125.No extra charge or claim generation.",
+        "evidence_paths": [
+          "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/038-billing-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/040-dashboard-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/042-claims-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/044-status-menu-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/046-draft-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/048-draft-filter-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/050-draft-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/052-claim-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/054-charge-baseline-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/056-claim-return-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/058-edit-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/060-scenario-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/062-deny-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/064-deny-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/066-deny-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/068-reviewed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/070-validated-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/072-validation-errors-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/074-insurance-list-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/076-insurance-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/079-patient-bound-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/081-insurance-bottom-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/083-insurance-dates-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/085-dates-filled-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/087-effective-check-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/089-dates-corrected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/091-insurance-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/093-insurance-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/095-eligibility-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/097-claims-search-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/099-claim-filtered-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/101-claim-results-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/103-claim138-edit-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/105-policy-form-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/107-policy-selected-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/109-policy-correct-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/111-policy-refreshed-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/113-policy-match-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/115-policy-saved-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/117-review-new-result-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/002-resubmitted-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/004-accepted-after-correction-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/006-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/008-resubmission-history-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/010-single-charge-final-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/012-denial-final-preserved-0.jpg",
+          "evidence/20261217T221400Z/AF3-462/attempt-03/action_log.json"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f2b5b2159a70171bb17f604a9965de38d4f6652e906ee4dea12f66f0c5522a26",
+        "bytes": 111757
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a69d932c84a1622645a2cf92d71450292252ce4c5ca7ba3ae9430ebcfe764c4b",
+        "bytes": 82767
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/038-billing-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a817639bdc529055519a6f78a88e63821372f631902e7d94a92f9393c8f19c24",
+        "bytes": 82386
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/040-dashboard-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f701861398d47a6e574add3bd6c3969bc815da8429665262678cc17d7d9839c6",
+        "bytes": 111215
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/042-claims-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ba7abbec5179b54141e2bc55da219a3e585975f52c91d459191f460d61079670",
+        "bytes": 118293
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/044-status-menu-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7df52d0a03aebf5aa75a05562cf6f9bbe8e212b41fab53edb928c05faa746b12",
+        "bytes": 119540
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/046-draft-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8c75d7c571322600373ebab5a155c1211b465030a4f61fa945792c096ad1df34",
+        "bytes": 119417
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/048-draft-filter-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8986c1f3809798d6014bf1b4e7ec9ed179716710e7d8f06630100af6f7dac236",
+        "bytes": 119368
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/050-draft-results-0.jpg",
+        "kind": "screenshot",
+        "sha256": "850747d34d42c7968548f879a5707d88669e371eecc5772af4ee9e96048397e3",
+        "bytes": 114929
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/052-claim-baseline-0.jpg",
+        "kind": "screenshot",
+        "sha256": "384b2ac169acdd5a8ebf7474f8c2b34b429cbff6d70d9265c68214aed9a2a415",
+        "bytes": 96573
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/054-charge-baseline-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7338c567a46991db821967fcd66b24c1784c981ff5de6d93bc8a6e8e8315e1d0",
+        "bytes": 75018
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/056-claim-return-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d52a8e9b8b557c323166f45cad14384b1cdbd824f6b86763602b75d5392ebae8",
+        "bytes": 96560
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/058-edit-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "87848eb4a109bafc7226c4f75d754b08272f671720a144cf7ff9d7c99e3c5320",
+        "bytes": 66417
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/060-scenario-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b7278711335b44ddf3cd0e604a6779208ed28c9898549e0805a1e2fef25a1fe3",
+        "bytes": 68234
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/062-deny-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "886869089a892346fc2064a3157428265302486cc7920a160864b5be13039ced",
+        "bytes": 56239
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/064-deny-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "da511ed23dfaa9605a631546e4d920da7676238bbd4ac6280594d1ce4a878a25",
+        "bytes": 67764
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/066-deny-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b90f9a15dde51c5a60516ef816dff59eee1486b86078e94f61648339bbd2729",
+        "bytes": 96196
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/068-reviewed-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e584367953210514b40c8ef177df0c5ef90734b7c8b31197e4acdafd61b5d36b",
+        "bytes": 100950
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/070-validated-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0702e3f3dd56cca4d13e3f4cf4f00ac99f006c7a8fd16ac268a571871abb0a9c",
+        "bytes": 103412
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/072-validation-errors-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cbda3d24badc128140df648f0d087a61c1874a92c218f69711df772b6cfe42fe",
+        "bytes": 100989
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/074-insurance-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6df51edb28187923614836dca4524e5780961c9b69aa7185e1de3f81acd7bcdd",
+        "bytes": 113347
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/076-insurance-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cf0ab066d282fd5d57de75a9327ca40f9edc79d37533a67a1d736506082f1b90",
+        "bytes": 83819
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/079-patient-bound-0.jpg",
+        "kind": "screenshot",
+        "sha256": "287f67c5e6aebb1847ad27f1d57f96aec8e31fe9af5b839c2762a808457eedfd",
+        "bytes": 91678
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/081-insurance-bottom-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2ada6cbc241de70a81e2824d3d6f0755c6b45eea5fac34bcf6f6ee860556f2c3",
+        "bytes": 97620
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/083-insurance-dates-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7a78cf901fbf3fe0df7d1a67dd4ec2b2d0c790afd610cf4d51fcbc9a36232d66",
+        "bytes": 86151
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/085-dates-filled-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b558dcf864c8184e1cd6f4b17e1d9911b94573baaf1b5408311eb513c1e44ec1",
+        "bytes": 88438
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/087-effective-check-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a97a5d5c3ca1a900ed5e91caa84bb6843afa1839911393da9badb5c11e8c15e3",
+        "bytes": 88461
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/089-dates-corrected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f2486c48170aeac9cf41d53ff0831dcf4d07a231edfaa51285269c64775ebb4f",
+        "bytes": 88559
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/091-insurance-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bad459cf05222abe497797ba44cd71a16ab44d34007ea96143994a8f4c6eeebd",
+        "bytes": 88338
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/093-insurance-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "67319d4f2bd3b75966e2a60c57625768f225c1bf4beaa04e196cce269094bfc2",
+        "bytes": 92514
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/095-eligibility-0.jpg",
+        "kind": "screenshot",
+        "sha256": "18c92e3ef56315cee88499767dd3396d20c1017432cab292373d94a1a26aa6ea",
+        "bytes": 97500
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/097-claims-search-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cd35f8e93a0a13200a4858946f9497e1c301778ba71d85842865fbd800d70b67",
+        "bytes": 118206
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/099-claim-filtered-0.jpg",
+        "kind": "screenshot",
+        "sha256": "365741ef9cea4a45893b0a54bd8247cebd3e058b1d75863024a9a8900af169be",
+        "bytes": 71236
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/101-claim-results-0.jpg",
+        "kind": "screenshot",
+        "sha256": "726d88d8a639e8ca574838ee3c40795dd49088ff33b753e7655b38a6a1870749",
+        "bytes": 118456
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/103-claim138-edit-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f175522c0717d20975e5a9ea05c3ef6c4d9076a0f0041282867110889c338fbf",
+        "bytes": 107411
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/105-policy-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b72517068c7a02306c7205232e7707d8e014fe1148b1c7fdb1e9015ece2d7b9",
+        "bytes": 66336
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/107-policy-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "7a6fccc7f59188fbdb287ebc30e26a74d65fc525600089b7935f3968ef616c1e",
+        "bytes": 67716
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/109-policy-correct-0.jpg",
+        "kind": "screenshot",
+        "sha256": "89b08c5493001fbdc3fb9ff0fe2fd2d72b9cf5bb0689232742e09fdd2cfb3f52",
+        "bytes": 68966
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/111-policy-refreshed-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6b72517068c7a02306c7205232e7707d8e014fe1148b1c7fdb1e9015ece2d7b9",
+        "bytes": 66336
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/113-policy-match-0.jpg",
+        "kind": "screenshot",
+        "sha256": "51565aa4d56126f3b512dab08fc7d4dd847e09c2a6e75f7da84ea577b021fe29",
+        "bytes": 68435
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/115-policy-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f9f7224eef5c6bed3b39673a5617ef58e716f0b80957dbdea42ba232c16f8bc1",
+        "bytes": 97171
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/117-review-new-result-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bb83a4fd9412167781d62dbe93a764ebf28357df1bf4e1ccfdc33e2273e0fa95",
+        "bytes": 101415
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e867cc855499038f4cbc4078dde857f1b38f9cb73224f644b6090d0df0d65065",
+        "bytes": 98693
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8253f80b5e29f62ec7f31498f282173989b3a14b0f08eb6c414e3718674fccd3",
+        "bytes": 95358
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e867cc855499038f4cbc4078dde857f1b38f9cb73224f644b6090d0df0d65065",
+        "bytes": 98693
+      },
+      {
+        "path": "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "ee6f1892a3117a36d55dff08e0fe80a0f6cb0aaf292654e1e3e27881135bb2db",
+        "bytes": 37083
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+        "kind": "screenshot",
+        "sha256": "be1114c7e94c7963a48ec830841a5f5e072274f6a2700a116321a26581b66bc0",
+        "bytes": 98176
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f49bfbb1abe4e4ec10bf2b1dd2ec09097681d2ee5757335d684e2535b3f65ee",
+        "bytes": 99640
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+        "kind": "screenshot",
+        "sha256": "73e5b407ec2af9ab5d606d11a49f9e2536e636aea06084cb17f3277cffe6f90b",
+        "bytes": 106554
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+        "kind": "screenshot",
+        "sha256": "842e5a3ec5559e6ea7b42e8a99ed3cfe793a6b8cf492e0e825ced4124b360593",
+        "bytes": 72789
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6cde3c5a2f7f624279db31d27c941e87ace2c4baf3316b5c9c53e26c2e2e369e",
+        "bytes": 73666
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5506df9a2dd39158aa6aa3b1a065ec5c7e18a49dd0da90a86e09e8988b6478d8",
+        "bytes": 97951
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+        "kind": "screenshot",
+        "sha256": "131ef3749b44bba1686108a59a50ee0300db6674da00a32492de69316e2782b3",
+        "bytes": 87791
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bda406293185639137239ce8b0a24f4e4491a5c6c793f58bbf16400f602ba65f",
+        "bytes": 66664
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ac5517ea8aaa1762e4d97f22ea3466add972d1fa925822c987e7046095078afe",
+        "bytes": 83602
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "23fb3ce20cfb0537531fd029ad119ab938ba2702ec47d69cdf66b237eb3019ff",
+        "bytes": 115331
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "daecb98b9fb01f84dc9d48ddc8437b5a2d33490eb37eff4549e286ef545ef0ca",
+        "bytes": 111272
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a9945275bd154455ecbcdfb0109ad97873979a61fb75739588c89e520e15ec81",
+        "bytes": 99397
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d14a8a4da786a541d0b524777f82ffb339b98f848908054b961bb784c5f2abbe",
+        "bytes": 102453
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e60a6340fa229f3304246862c407476072953482c51304891677bf4c04cbec4d",
+        "bytes": 99483
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f1871119b5275915ab58126b6d5a8e070213d4802bb9420df84881618b544dd",
+        "bytes": 74899
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6ab8ce4471cda1d963c883fbec25e09e7a5c131a0653cd78321778cddc32ea98",
+        "bytes": 114737
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4732e9c06cd9b8c225faff2431f11fd1dde79f3a4fb8898b8154c711347101ff",
+        "bytes": 86119
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0fac0298696169cbf24103399285ceeae80de81908c49b21c024abd1c4be3c9c",
+        "bytes": 102539
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "9c758ca5245470c960ad0bf3f89bc96db05f0f180079e24c1511065f529c3a3d",
+        "bytes": 14946
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/002-resubmitted-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fe8799a1a873dfd58c3934e26436254ce32104183ff7aac5a45d9267a3c3f0",
+        "bytes": 99271
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/004-accepted-after-correction-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ad330184c23636280bc15dde9a41d45876bdde499b345e682e021b2b05d246c7",
+        "bytes": 100917
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/006-history-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ad330184c23636280bc15dde9a41d45876bdde499b345e682e021b2b05d246c7",
+        "bytes": 100917
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/008-resubmission-history-0.jpg",
+        "kind": "screenshot",
+        "sha256": "95d50b3279828e2ae9e4ff0ad008024743363d16aaf2c2add5c917beb1f37a00",
+        "bytes": 86848
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/010-single-charge-final-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fed0d52022ef0582fdf82a39fe9484866a16391c17afbe6b93952a3aade21344",
+        "bytes": 74658
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/012-denial-final-preserved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "57225b6216c21ff0a9c321cdf1b118c99c6b818dfd1561606922006ed473356e",
+        "bytes": 114328
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-462/attempt-03/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "dbf30b1789a57c51a953d4290b879662ec5d3d95bdd67a9f42622ccde3fab269",
+        "bytes": 4847
+      }
+    ],
+    "action_log_path": "evidence/20261217T221400Z/AF3-462/attempt-03/action_log.json",
+    "action_log_type": "Authored contemporaneous summaries of actual Browser CUA invocations; not native export",
+    "failure_attribution": null,
+    "outcome_conclusive": true,
+    "limitations": [
+      "Both Submit/nativeOK actions required manual user assistance;not fully autonomous. Subsequent states and history independently verified by Browser CUA.",
+      "Supported Correct action automatically resets simulatorDeny toPay and denial42toCorrected;no external appeal or clinical authorization adjudicated.",
+      "Original interrupted attempts1–2 preserved and linked.",
+      "One scroll command timed out;keyboardPageDown recovered;no duplicate mutation."
+    ],
+    "prior_attempts": [
+      {
+        "attempt_number": 2,
+        "run_id": "20261217T220532Z",
+        "status": "NOT_RUN"
+      }
+    ],
+    "manual_assistance": "User firstSubmit16:01 and secondSubmit16:13;both verified by actual UI state/history."
+  },
+  {
+    "test_id": "AF3-463",
+    "status": "NOT_RUN",
+    "attempt_number": 1,
+    "reason_code": "INTERRUPTED",
+    "observed_result": "Preflight inspected billing authorization39 Approved through2027-02-14 and blank authorization creation form. Physician newOrder form DOES expose Authorization required and Authorization link. Prepared own Imaging order for encounter207/JamieAlder AF-100001, exact encounter207 E11.9 diagnosis, Routine, test AF3_20261217_AF3-463 synthetic imaging, Authorization requiredchecked,no linkedauthorization. Saveclickedonce;browser then ERR_CONNECTION_REFUSED at orders/new. Read-onlydashboard navigation also refused. No saved orderID observed; outcome unknown. Authorization creation/approval/linkage and before/after claimgate remain unexecuted.",
+    "reason": "Preflight inspected billing authorization39 Approved through2027-02-14 and blank authorization creation form. Physician newOrder form DOES expose Authorization required and Authorization link. Prepared own Imaging order for encounter207/JamieAlder AF-100001, exact encounter207 E11.9 diagnosis, Routine, test AF3_20261217_AF3-463 synthetic imaging, Authorization requiredchecked,no linkedauthorization. Saveclickedonce;browser then ERR_CONNECTION_REFUSED at orders/new. Read-onlydashboard navigation also refused. No saved orderID observed; outcome unknown. Authorization creation/approval/linkage and before/after claimgate remain unexecuted.",
+    "run_id": "20261217T221400Z",
+    "started_at": "2026-12-17T22:15:44.720Z",
+    "ended_at": "2026-12-17T22:19:47.940Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261217T221400Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "acting_users": [
+        "billing.demo",
+        "physician.demo"
+      ],
+      "patient_name": "Jamie Alder",
+      "patient_mrn": "AF-100001",
+      "encounter_id": 207,
+      "diagnosis": "E11.9,JamieAlder,AF-100001,ENC0207",
+      "intended_order_test": "AF3_20261217_AF3-463 synthetic imaging",
+      "intended_category": "Imaging",
+      "intended_priority": "Routine",
+      "authorization_required": true,
+      "authorization_id": null,
+      "order_id": null,
+      "save_outcome": "UNKNOWN_AFTER_CONNECTION_REFUSED",
+      "inspected_reference_authorization": 39,
+      "reference_authorization_not_reused": true,
+      "pending_operation": "Inspect orderlist for exact marker andenc207 afterserverrestores before retryingSave. Saveclickedonce;noorderIDconfirmed."
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Authorizationrequiredandlinkcontrols discovered;ownorderSaveinterruptedbysiteconnectionrefused. No matchingapproval or claimgate comparison yet.",
+        "evidence_paths": [
+          "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/018-auth-new-entry-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/020-auth-form-top-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/022-auth-form-bottom-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/024-auth-list-for-role-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/026-user-menu-open-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/028-login-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/030-physician-dashboard-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/032-orders-list-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/034-order-form-top-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/036-encounter-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/038-encounter-first-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/040-encounter207-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/043-diagnosis-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/045-diagnosis207-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/047-diagnosis-current-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "BeforeSave formcorrectly showedenc207JamieAlderandmatching207diagnosis. End-to-endauthorizationandclaimcontext not yet available.",
+        "evidence_paths": [
+          "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/018-auth-new-entry-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/020-auth-form-top-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/022-auth-form-bottom-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/024-auth-list-for-role-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/026-user-menu-open-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/028-login-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/030-physician-dashboard-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/032-orders-list-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/034-order-form-top-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/036-encounter-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/038-encounter-first-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/040-encounter207-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/043-diagnosis-selected-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/045-diagnosis207-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/047-diagnosis-current-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg",
+          "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b5165f5290c4879212a49043a309d883a9789afbf5e13ed1bf643d7213f6c147",
+        "bytes": 115491
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8ced595195f93b6e4e61516bc4e1bd87a885454b4aa22578d307150bed2d8ba6",
+        "bytes": 92857
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/018-auth-new-entry-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b5165f5290c4879212a49043a309d883a9789afbf5e13ed1bf643d7213f6c147",
+        "bytes": 115491
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/020-auth-form-top-0.jpg",
+        "kind": "screenshot",
+        "sha256": "48cbe5dd6d54a3b1fa7fe1594d10b3b270c85329ef4414cd189403551c412c31",
+        "bytes": 81213
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/022-auth-form-bottom-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f1ed9903c62dd8bfc574cc011233d34bcd7164a089451e44aac55a94960c412f",
+        "bytes": 77684
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/024-auth-list-for-role-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b5165f5290c4879212a49043a309d883a9789afbf5e13ed1bf643d7213f6c147",
+        "bytes": 115491
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/026-user-menu-open-0.jpg",
+        "kind": "screenshot",
+        "sha256": "34360b468a5c5f4e6d598dca17a220ec4bb26a2a681d77813f7bf6204f32e096",
+        "bytes": 117337
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/028-login-0.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/030-physician-dashboard-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b9034c0fb4367d67e76705dcabb23631d7028ebb2b8d041db37e3dfb197e4dfa",
+        "bytes": 113165
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/032-orders-list-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c6a995a57c712c061fcad796385af630070fbd26a21945586c71d600ced330da",
+        "bytes": 123718
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/034-order-form-top-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f10d7469d679855de924d400e62f086e331ebcf873e84f91261a1b4fb1958e5b",
+        "bytes": 86605
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/036-encounter-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "45057306f2a3d1d6afbe0c9d95ec6f7fdbe7005c283806c3a9809bc03d1d0bac",
+        "bytes": 89463
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/038-encounter-first-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c65f51a3e087611c2cf805cd68c1ad98a5e7dd6cb4e2166d6f4112eb8208abfb",
+        "bytes": 90252
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/040-encounter207-0.jpg",
+        "kind": "screenshot",
+        "sha256": "31ba34b49dbfb6a2c6805ddf6edf08f0c1f1ce23e383e0315c4574c1b3491c06",
+        "bytes": 89546
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/043-diagnosis-selected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fbb757a7408e03f4dd63a00351e0add5cdb0ca6f6e50f7fe9ce0e9452e4ad072",
+        "bytes": 98233
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/045-diagnosis207-0.jpg",
+        "kind": "screenshot",
+        "sha256": "def2780b621356353f573d396a241cc245ceb82258be2e9de921f11bcf542c6a",
+        "bytes": 64491
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/047-diagnosis-current-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b05702ffa704c126b970e5773640179b1ee554798274ceeb2abc4b9a5fe7824e",
+        "bytes": 98380
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c6da367ee0f91c849b71243ba17cab8cd01d5a65dab1f5a18837b74d2fe1c6e2",
+        "bytes": 95972
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c42733e7b9c644c3e88436fb862483edbd2b66e9495a423ca2e91ae44082b14e",
+        "bytes": 17750
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d31f4a1f5b7a14418c921c2f039cc83444d877e06ba03b2d51880bda011c4bd",
+        "bytes": 18752
+      },
+      {
+        "path": "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "6baee06dda599e33008ce524f2f47a82e7808618b4843b795d244319a101948e",
+        "bytes": 16368
+      }
+    ],
+    "action_log_path": "evidence/20261217T221400Z/AF3-463/attempt-01/action_log.json",
+    "action_log_type": "Authored contemporaneous summaries of actual Browser CUA invocations; not native export",
+    "failure_attribution": "ENVIRONMENT",
+    "outcome_conclusive": false,
+    "limitations": [
+      "Local site became unreachable during Save;not a demonstrated application criterion violation.",
+      "Save may or may not have persisted;must inspect exactmarker before retry.",
+      "One screenshot hadchangedviewport1425x589;1440x900 restoredbeforeSave.",
+      "Reference authorization39 inspected only;not used as thiscase's authorization."
+    ],
+    "prior_attempts": []
+  }
+]

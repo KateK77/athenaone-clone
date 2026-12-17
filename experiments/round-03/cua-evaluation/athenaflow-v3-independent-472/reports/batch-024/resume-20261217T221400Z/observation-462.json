@@ -1,0 +1,54 @@
+{
+  "test_id": "AF3-462",
+  "status": "PASS",
+  "reason_code": "ALL_CRITERIA_SATISFIED_MANUAL_CONFIRM",
+  "reason": "Claim138 secondSubmit16:13 verified, then Payer response yielded Accepted16:14. Full prior path retained: firstSubmit16:01,Accepted/Denied16:05,Correct16:07,Draft/Pay,Review/Revalidate16:08. Denial42 remains Corrected with original authorization-documentation reason and investigation marker. Final encounter158 coding page shows one original approved99213$125 x1, claimtotal/balance$125;no duplicate charge.",
+  "fixture_bindings": {
+    "patient_name": "James Cedar",
+    "patient_mrn": "AF-100058",
+    "encounter_id": 158,
+    "claim_id": 138,
+    "policy_id": 210,
+    "denial_id": 42,
+    "denial_status": "Corrected",
+    "claim_status": "Accepted",
+    "scenario": "Pay",
+    "total": 125,
+    "balance": 125,
+    "charge_baseline": "One approved99213$125 x1",
+    "charge_final": "One approved99213$125 x1",
+    "first_submit": "2026-12-17 16:01 America/Chicago",
+    "second_submit": "2026-12-17 16:13 America/Chicago",
+    "accepted_response": "2026-12-17 16:14 America/Chicago",
+    "acting_users": [
+      "billing.demo"
+    ],
+    "pending_operation": null,
+    "reuse_verified": "OriginalDraft138/encounter158 with one charge;new ownpolicy210. Full creation/firstsubmit/correction observations retained across attempts1–3."
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "SATISFIED",
+      "observation": "Observed full Submit→Accepted→Denied→Correct(Draft/Pay)→Review→Validated→secondSubmit→Accepted path for same claim138."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "SATISFIED",
+      "observation": "Final history retains original16:01Submit,16:05Accepted/Denied,16:07Correct,16:08Validate,16:13newSubmit,16:14Accepted. Original denial42 with reason and investigation remains available as Corrected."
+    },
+    {
+      "criterion_id": "C3",
+      "verdict": "SATISFIED",
+      "observation": "Before and after full correction/resubmission, encounter158 contains exactly one approved99213$125 x1;claimtotal/balance$125.No extra charge or claim generation."
+    }
+  ],
+  "limitations": [
+    "Both Submit/nativeOK actions required manual user assistance;not fully autonomous. Subsequent states and history independently verified by Browser CUA.",
+    "Supported Correct action automatically resets simulatorDeny toPay and denial42toCorrected;no external appeal or clinical authorization adjudicated.",
+    "Original interrupted attempts1–2 preserved and linked.",
+    "One scroll command timed out;keyboardPageDown recovered;no duplicate mutation."
+  ],
+  "manual_assistance": "User firstSubmit16:01 and secondSubmit16:13;both verified by actual UI state/history.",
+  "resume_instruction": "AF3-462 finalPASS;continue originalAF3-463 then464–471,472,447resetlast. Do not rerun461/462."
+}

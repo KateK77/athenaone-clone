@@ -1,11 +1,11 @@
 # AthenaFlow V3 independent CUA evaluation
 
-Frozen original472; screenshot-driven CUA; no application changes.
+Original frozen472;screenshot-driven CUA;no application/source changes.
 
-Current:291PASS,61FAIL,108BLOCKED,12NOT_RUN. Batch024 partial;earliest pending462.
+Current:292PASS,61FAIL,108BLOCKED,11NOT_RUN. Batch024partial;next463.
 
-461 finalPASS with manualSubmit assistance;claim162Closed,$200payment,zero balance,signedVersion2unchanged.
+462 finalPASS with user-assisted firstandsecondSubmit. Claim138 accepted after correction16:14,originaldenial42andhistory retained,oneapproved99213$125charge unchanged.
 
-462:claim138 firstSubmit16:01 verified;Accepted/Denied16:05,denial42 created,investigation saved16:07. Correct moved claim toDraft/Pay and denial42Corrected. Revalidated16:08;one original99213$125 charge remains. SECOND Submit NOT clicked;await userSubmit/OK,then verify newSubmit,Accepted response,history and unchanged charge.
+463 interrupted by localhost18310 ERR_CONNECTION_REFUSED afterneworderSave. IntendedmarkerAF3_20261217_AF3-463 synthetic imaging,enc207JamieAlder,matchingE11.9,Imaging,Routine,AuthorizationrequiredYes,noauthorization. SaveoutcomeUNKNOWN:inspectorderlistafterserverrecoverybefore repeating. Authorizationrequired/link controls DO exist in physicianorderform;preflightbillingauthformalone wasinsufficient.
 
-Original images and authored actual invocation logs retained. Native-confirm handler unreliable. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393–401 missing original images remain disclosed;retests separate.
+Originalimages/authoredactuallogs retained. Nativeconfirmhandlerunreliable. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393–401missingoriginalsremain disclosed;retestsseparate.

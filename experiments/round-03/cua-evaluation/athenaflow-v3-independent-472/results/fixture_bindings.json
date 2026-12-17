@@ -3677,23 +3677,44 @@
   "AF3-462": {
     "patient_name": "James Cedar",
     "patient_mrn": "AF-100058",
-    "patient_dob": "1957-10-04",
     "encounter_id": 158,
-    "encounter_url": "http://127.0.0.1:18310/encounters/158/",
     "claim_id": 138,
-    "claim_url": "http://127.0.0.1:18310/records/claims/138/",
     "policy_id": 210,
     "denial_id": 42,
-    "denial_url": "http://127.0.0.1:18310/records/denials/42/",
     "denial_status": "Corrected",
+    "claim_status": "Accepted",
     "scenario": "Pay",
     "total": 125,
     "balance": 125,
-    "baseline_charges": "One approved99213 $125 x1;unchanged after Correct. No charge additions or claim generation.",
+    "charge_baseline": "One approved99213$125 x1",
+    "charge_final": "One approved99213$125 x1",
+    "first_submit": "2026-12-17 16:01 America/Chicago",
+    "second_submit": "2026-12-17 16:13 America/Chicago",
+    "accepted_response": "2026-12-17 16:14 America/Chicago",
     "acting_users": [
       "billing.demo"
     ],
-    "reuse_verified": "Resumed attempt1 only after observing Submitted at16:01. Claim138 retained; own policy210 Active. Current Validated after denial correction.",
-    "pending_operation": "SECOND Submit not clicked. User to click Submit/OK; inspect new submission timestamp/history before proceeding."
+    "pending_operation": null,
+    "reuse_verified": "OriginalDraft138/encounter158 with one charge;new ownpolicy210. Full creation/firstsubmit/correction observations retained across attempts1–3."
+  },
+  "AF3-463": {
+    "acting_users": [
+      "billing.demo",
+      "physician.demo"
+    ],
+    "patient_name": "Jamie Alder",
+    "patient_mrn": "AF-100001",
+    "encounter_id": 207,
+    "diagnosis": "E11.9,JamieAlder,AF-100001,ENC0207",
+    "intended_order_test": "AF3_20261217_AF3-463 synthetic imaging",
+    "intended_category": "Imaging",
+    "intended_priority": "Routine",
+    "authorization_required": true,
+    "authorization_id": null,
+    "order_id": null,
+    "save_outcome": "UNKNOWN_AFTER_CONNECTION_REFUSED",
+    "inspected_reference_authorization": 39,
+    "reference_authorization_not_reused": true,
+    "pending_operation": "Inspect orderlist for exact marker andenc207 afterserverrestores before retryingSave. Saveclickedonce;noorderIDconfirmed."
   }
 }

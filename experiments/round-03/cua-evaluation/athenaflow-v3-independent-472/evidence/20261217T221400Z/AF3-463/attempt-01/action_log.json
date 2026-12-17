@@ -1,0 +1,502 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 13,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:15:44.720Z",
+      "ended_at": "2026-12-17T22:15:46.347Z",
+      "code": "await af.cua.click({x:100,y:659});",
+      "title": "检查授权服务的可用测试夹具",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 14,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:15:50.820Z",
+      "ended_at": "2026-12-17T22:15:52.981Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取授权服务列表",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/014-authorizations-list-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 15,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:15:57.866Z",
+      "ended_at": "2026-12-17T22:16:00.335Z",
+      "code": "await af.cua.click({x:337,y:546});",
+      "title": "查看现有授权与服务关联入口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 16,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:04.177Z",
+      "ended_at": "2026-12-17T22:16:06.126Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查授权记录的服务关联",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/016-approved-auth-detail-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/authorizations/39/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 17,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:14.766Z",
+      "ended_at": "2026-12-17T22:16:16.304Z",
+      "code": "await af.cua.click({x:1298,y:135});",
+      "title": "查看授权创建入口是否可关联服务",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 18,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:18.722Z",
+      "ended_at": "2026-12-17T22:16:20.860Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位新授权表单",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/018-auth-new-entry-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 19,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:24.478Z",
+      "ended_at": "2026-12-17T22:16:26.126Z",
+      "code": "await af.cua.click({x:1315,y:135});",
+      "title": "检查授权与医嘱关联字段",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 20,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:28.644Z",
+      "ended_at": "2026-12-17T22:16:30.615Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取授权表单上半部",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/020-auth-form-top-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 21,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:33.803Z",
+      "ended_at": "2026-12-17T22:16:35.226Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "查看授权表单全部剩余字段",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 22,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:37.793Z",
+      "ended_at": "2026-12-17T22:16:39.871Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对表单是否存在服务关联或授权要求控件",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/022-auth-form-bottom-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 23,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:44.238Z",
+      "ended_at": "2026-12-17T22:16:45.816Z",
+      "code": "await af.cua.click({x:1060,y:743});",
+      "title": "退出未填写的授权表单",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 24,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:48.542Z",
+      "ended_at": "2026-12-17T22:16:50.952Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备从临床医嘱侧核对关联",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/024-auth-list-for-role-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 25,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:55.261Z",
+      "ended_at": "2026-12-17T22:16:56.880Z",
+      "code": "await af.cua.click({x:1308,y:43});",
+      "title": "切换医生角色检查医嘱设置",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 26,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:16:59.408Z",
+      "ended_at": "2026-12-17T22:17:01.738Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对账户菜单",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/026-user-menu-open-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 27,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:05.020Z",
+      "ended_at": "2026-12-17T22:17:08.276Z",
+      "code": "await af.cua.click({x:1258,y:155});",
+      "title": "退出财务演示角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 28,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:12.969Z",
+      "ended_at": "2026-12-17T22:17:15.386Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对医生登录表单",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/028-login-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 29,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:18.261Z",
+      "ended_at": "2026-12-17T22:17:19.901Z",
+      "code": "await af.cua.click({x:1076,y:432});",
+      "title": "登录医生演示角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 30,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:22.878Z",
+      "ended_at": "2026-12-17T22:17:24.819Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位临床医嘱入口",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/030-physician-dashboard-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 31,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:28.693Z",
+      "ended_at": "2026-12-17T22:17:35.578Z",
+      "code": "await af.cua.click({x:81,y:532});",
+      "title": "查看医嘱服务与授权字段",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 32,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:38.785Z",
+      "ended_at": "2026-12-17T22:17:41.349Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取医嘱列表的服务候选",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/032-orders-list-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 33,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:44.716Z",
+      "ended_at": "2026-12-17T22:17:46.266Z",
+      "code": "await af.cua.click({x:1316,y:134});",
+      "title": "检查新医嘱能否配置授权要求",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 34,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:48.892Z",
+      "ended_at": "2026-12-17T22:17:50.943Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取医嘱创建字段",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/034-order-form-top-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 35,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:17:57.793Z",
+      "ended_at": "2026-12-17T22:18:00.000Z",
+      "code": "await af.cua.click({x:535,y:350}); await af.cua.keypress({keys:['End']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "选择本项服务就诊候选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 36,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:02.756Z",
+      "ended_at": "2026-12-17T22:18:04.592Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对服务所属患者和就诊",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/036-encounter-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 37,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:08.772Z",
+      "ended_at": "2026-12-17T22:18:10.378Z",
+      "code": "await af.cua.keypress({keys:['Home']}); await af.cua.keypress({keys:['ArrowDown']});",
+      "title": "定位可复用的当前就诊",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 38,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:13.261Z",
+      "ended_at": "2026-12-17T22:18:15.280Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对首个可用就诊",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/038-encounter-first-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 39,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:19.956Z",
+      "ended_at": "2026-12-17T22:18:21.890Z",
+      "code": "await af.cua.keypress({keys:['ArrowDown']});",
+      "title": "选择开放就诊用于独立授权医嘱",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 40,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:24.581Z",
+      "ended_at": "2026-12-17T22:18:26.638Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认独立医嘱的就诊编号",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/040-encounter207-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 41,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:31.926Z",
+      "ended_at": "2026-12-17T22:18:33.814Z",
+      "code": "await af.cua.click({x:999,y:387}); await af.cua.type({text:'Jamie Alder'});",
+      "title": "筛选当前患者的诊断",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 42,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:37.863Z",
+      "ended_at": "2026-12-17T22:18:40.487Z",
+      "code": "await af.cua.click({x:1015,y:444}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Enter']});",
+      "title": "选择该患者的诊断候选",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 43,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:43.682Z",
+      "ended_at": "2026-12-17T22:18:45.675Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对诊断与患者匹配",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/043-diagnosis-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 44,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:48.834Z",
+      "ended_at": "2026-12-17T22:18:50.252Z",
+      "code": "await af.cua.keypress({keys:['ArrowDown']});",
+      "title": "定位同患者当前就诊诊断",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 45,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:52.995Z",
+      "ended_at": "2026-12-17T22:18:54.816Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对所选诊断的就诊上下文",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/045-diagnosis207-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 46,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:18:58.446Z",
+      "ended_at": "2026-12-17T22:18:59.413Z",
+      "code": "await viewport462.set({width:1440,height:900});",
+      "title": "恢复医嘱测试视口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 47,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:02.204Z",
+      "ended_at": "2026-12-17T22:19:04.164Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对当前就诊诊断选择",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/047-diagnosis-current-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 48,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:10.527Z",
+      "ended_at": "2026-12-17T22:19:15.810Z",
+      "code": "await af.cua.click({x:535,y:689}); await af.cua.keypress({keys:['I']}); await af.cua.keypress({keys:['Enter']}); await af.cua.click({x:1014,y:689}); await af.cua.type({text:'AF3_20261217_AF3-463 synthetic imaging'}); await af.cua.click({x:803,y:761}); await af.cua.click({x:709,y:162}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "设置独立授权必需影像服务",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 49,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:18.571Z",
+      "ended_at": "2026-12-17T22:19:20.513Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对授权必需医嘱待保存状态",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/049-order-required-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 50,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:23.483Z",
+      "ended_at": "2026-12-17T22:19:25.075Z",
+      "code": "await af.cua.click({x:1179,y:743});",
+      "title": "保存本项待授权医嘱",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 51,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:28.041Z",
+      "ended_at": "2026-12-17T22:19:30.100Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核对医嘱编号和授权要求",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/051-order-saved-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/orders/new/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 52,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:39.251Z",
+      "ended_at": "2026-12-17T22:19:40.904Z",
+      "code": "await af.goto('http://127.0.0.1:18310/dashboard/');",
+      "title": "只读检查本地站点是否恢复",
+      "evidence_paths": [],
+      "text": [
+        "Error: Browser Use cannot open http://127.0.0.1:18310/dashboard/ in tab 432239042. Browser reported: net::ERR_CONNECTION_REFUSED"
+      ],
+      "isError": true
+    },
+    {
+      "seq": 53,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T22:19:46.049Z",
+      "ended_at": "2026-12-17T22:19:47.940Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存站点不可达证据",
+      "evidence_paths": [
+        "evidence/20261217T221400Z/AF3-463/attempt-01/053-connection-refused-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}
