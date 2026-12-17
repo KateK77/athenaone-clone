@@ -1,0 +1,10 @@
+{
+  "verified_at": "2026-12-17T22:57:47.479Z",
+  "payload_commit": "8ddc5a92a1f922e14526dcd1bfce43a682ffbe66",
+  "tree_sha": "bd99eef0b3807ee0c249133690be74a68a950688",
+  "changed_files_verified": 40,
+  "unrelated_blobs_unchanged": 4736,
+  "verification": "Remote Git blob SHA and size verified for every uploaded file; unrelated base-tree blobs preserved",
+  "evidence_originals": 21,
+  "status": "VERIFIED"
+}
