@@ -3447,5 +3447,16 @@
     "AF3-393": "Admin and physician shared inbox: Result, Unsigned note, Order, Medication renewal, Message, Documentation and billing Denial rows observed; authorization-origin task not found in admin search Author or Auth",
     "AF3-399": "A Jamie Alder task248/result206/order210/enc207; B Jamie Elm task180/result181",
     "AF3-400": "Reverified task248 A JamieAlder linked result206/order210; unrelated task180 B JamieElm/result181 remainsOpen"
+  },
+  "20261217T003944Z-cont": {
+    "AF3-402": "Independently reverified task256 Open physician.demo syntheticDocumentation; physician dashboardN17",
+    "AF3-403": "physician.demo AlexMorgan; dashboardDec16 visits0 unsignednotes9 opentasks16. Schedule same date0. Orders source list available withProcessing filter",
+    "AF3-404": "frontdesk.demo RileyChen; Dec16today0appointments verifiedbothdashboard andcalendar; historicalschedule hasInProgressrows",
+    "AF3-405": "billing.demo TaylorPark; dashboardOpenclaims56 Denied16 Outstanding8676 Workqueue18; Deniedfilteredclaimlist16",
+    "AF3-406": "Administrator Avery Brooks; practice overview Wednesday December 16 2026, 106 patients in scope and today's visits 0. Active patients filter returns 106 records; same-day schedule all providers/all departments returns 0.",
+    "AF3-407": "Admin report changed from Nov16-Dec16 all scopes to Dec16-Dec16 Dr Alex Morgan / Family Medicine.",
+    "AF3-408": "Existing future appointment Jamie Alder, Dr Alex Morgan, Dec17 2026 09:00 30min, Scheduled, marker AF3_20261216T023543Z_AF3-333 synthetic portal fixture. UI observed Dec16, therefore creation precedes scheduled date. Calendar Dec17 contains exactly this one appointment.",
+    "AF3-409": "ENC-0207 Jamie Alder created Nov30 2026 23:22, linked appointment Dec2 2026 15:30 Checked In; source list additionally Nov30 Consent AF3 16:53, Iteration Check 16:43, Avery AF3 16:35; next row Avery AF3 created Nov28 excluded.",
+    "AF3-410": "CLM-00141 Jamie Dale, ENC-0161, Dr Elias Wren. Claim Submitted At Dec15 2026 14:37, activity history Claim Submit same time. Source encounter list Jamie Dale created Oct26 2026 10:00. Existing read-only fixture."
   }
 }

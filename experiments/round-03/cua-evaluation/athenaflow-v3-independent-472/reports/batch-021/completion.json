@@ -1,0 +1,213 @@
+{
+  "run_id": "20261217T003944Z-cont",
+  "batch": "batch-021",
+  "partial_batch": false,
+  "ids": [
+    "AF3-391",
+    "AF3-392",
+    "AF3-393",
+    "AF3-394",
+    "AF3-395",
+    "AF3-396",
+    "AF3-397",
+    "AF3-398",
+    "AF3-399",
+    "AF3-400",
+    "AF3-401",
+    "AF3-402",
+    "AF3-403",
+    "AF3-404",
+    "AF3-405",
+    "AF3-406",
+    "AF3-407",
+    "AF3-408",
+    "AF3-409",
+    "AF3-410"
+  ],
+  "batch_counts": {
+    "PASS": 16,
+    "BLOCKED": 1,
+    "FAIL": 3
+  },
+  "cumulative_counts": {
+    "PASS": 260,
+    "BLOCKED": 99,
+    "FAIL": 51,
+    "NOT_RUN": 62
+  },
+  "continuation_quality": {
+    "new_screenshot_files": 100,
+    "new_invocations": 211,
+    "new_attempt_evidence_export_complete": true
+  },
+  "continuation_outcomes": [
+    {
+      "test_id": "AF3-402",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:39:44.828Z",
+      "ended_at": "2026-12-17T00:40:54.810Z"
+    },
+    {
+      "test_id": "AF3-403",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "started_at": "2026-12-17T00:41:11.099Z",
+      "ended_at": "2026-12-17T00:42:27.531Z"
+    },
+    {
+      "test_id": "AF3-404",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "started_at": "2026-12-17T00:42:47.206Z",
+      "ended_at": "2026-12-17T00:43:27.127Z"
+    },
+    {
+      "test_id": "AF3-405",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_FEATURE",
+      "started_at": "2026-12-17T00:43:57.528Z",
+      "ended_at": "2026-12-17T00:45:51.350Z"
+    },
+    {
+      "test_id": "AF3-406",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:46:25.000Z",
+      "ended_at": "2026-12-17T00:48:55.238Z"
+    },
+    {
+      "test_id": "AF3-407",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:49:22.761Z",
+      "ended_at": "2026-12-17T00:49:51.358Z"
+    },
+    {
+      "test_id": "AF3-408",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:49:58.330Z",
+      "ended_at": "2026-12-17T00:51:33.412Z"
+    },
+    {
+      "test_id": "AF3-409",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:51:33.785Z",
+      "ended_at": "2026-12-17T00:54:52.801Z"
+    },
+    {
+      "test_id": "AF3-410",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T00:55:02.123Z",
+      "ended_at": "2026-12-17T00:58:10.435Z"
+    }
+  ],
+  "current_batch_outcomes": [
+    {
+      "test_id": "AF3-391",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-392",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-393",
+      "status": "BLOCKED",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-394",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-395",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-396",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-397",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-398",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-399",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-400",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-401",
+      "status": "PASS",
+      "attempt_number": 2
+    },
+    {
+      "test_id": "AF3-402",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-403",
+      "status": "FAIL",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-404",
+      "status": "FAIL",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-405",
+      "status": "FAIL",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-406",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-407",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-408",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-409",
+      "status": "PASS",
+      "attempt_number": 1
+    },
+    {
+      "test_id": "AF3-410",
+      "status": "PASS",
+      "attempt_number": 1
+    }
+  ],
+  "next_test_id": "AF3-411",
+  "historical_evidence_note": "AF3-393–401 lost original attempt01 images were replaced by explicitly new attempt02 screenshots, not recovered. Original attempts remain in append-only ledger; AF3-393 latestBLOCKED.",
+  "source_commit": "UNVERIFIED"
+}
