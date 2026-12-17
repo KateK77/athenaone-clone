@@ -3458,5 +3458,27 @@
     "AF3-408": "Existing future appointment Jamie Alder, Dr Alex Morgan, Dec17 2026 09:00 30min, Scheduled, marker AF3_20261216T023543Z_AF3-333 synthetic portal fixture. UI observed Dec16, therefore creation precedes scheduled date. Calendar Dec17 contains exactly this one appointment.",
     "AF3-409": "ENC-0207 Jamie Alder created Nov30 2026 23:22, linked appointment Dec2 2026 15:30 Checked In; source list additionally Nov30 Consent AF3 16:53, Iteration Check 16:43, Avery AF3 16:35; next row Avery AF3 created Nov28 excluded.",
     "AF3-410": "CLM-00141 Jamie Dale, ENC-0161, Dr Elias Wren. Claim Submitted At Dec15 2026 14:37, activity history Claim Submit same time. Source encounter list Jamie Dale created Oct26 2026 10:00. Existing read-only fixture."
+  },
+  "20261217T012302Z": {
+    "AF3-411": "Existing correction/resubmission candidate CLM-00143 / ENC-0163 Noah Dale remains Validated, Submitted At Dec14 2026 00:13; latest activity Dec15 Validate after Correct. Prior AF3-288 resubmission blocked by native confirmation; no newer submit present.",
+    "AF3-412": "Admin Claims all records; inspected available state filter through terminal Closed. States exposed: Paid,Denied,Partially Paid,Validation Failed,Draft,Validated,Submitted,Rejected,Closed; no Accepted option/current verified Accepted record.",
+    "AF3-413": "Provider Theo Marlow; Aria Dale ENC0179 created Oct22; CLM159 payment SIM-1FE2ABCA25D84AED $125 posted Dec15 14:31. Charlotte Alder ENC0115 created Nov6; CLM95 payment SIM-9726E5B69A184D7D850E3D08D6FCE60E $10 Dec15 20:24. Aria Briar same provider ENC0139 created Oct30, SEED-PAY-0038 $210 posted Nov16 18:42.",
+    "AF3-414": "Appointment306 Avery AF3-039, Maya Sterling, Internal Medicine, copay$25 posted Nov30 16:35; claims search AF3-039 returns0. Nov30 all-provider report payments$25, Maya-only$25. No same-period other-provider $40 copay verified.",
+    "AF3-415": "Appointment306 has$25copay but ENC0204 is Scheduled/unsigned; no linked claim found in preceding fresh claims search; report period total$25, not required otherpayments$100 pluscopay$25.",
+    "AF3-416": "Nov30-Dec15 all-provider Internal Medicine report $215. Appointment306 Maya/Internal Medicine copay$25 Nov30 verified earlier in AF3-414; CLM98 James Alder ENC118 Maya/Internal Medicine payments$10+$50+$100+$25+$5 on Dec15=$190. Charlotte Alder ENC115/CLM95 Theo/Family Medicine $10 Dec15 excluded.",
+    "AF3-417": "Verified Maya/Internal Medicine appointments306 andJames118; Maya+Family Medicine schedule returns no matching records. Report Nov16-Dec16 Maya+Family Medicine displays both filters and zero metrics.",
+    "AF3-418": "Verified reuse Charlotte Alder ENC115 created Nov6 10:00, Theo, CLM95 Partially Paid total210 balance200 after Dec15 payment10. Outside-range same-provider Aria Dale ENC179 Oct22 claim159 total125 balance0 verified in413.",
+    "AF3-419": "Dec16-Dec16 all providers/all departments report zero encounter cohort; older CLM95 currentbalance200 freshly verified in413/418 remainsunpaid.",
+    "AF3-420": "Nov6-Nov6 Theo scope contains CLM95 for ENC115; claim CreatedAtNov7 2026 10:00 andcurrentbalance200, app dateDec16. Date difference39days.",
+    "AF3-421": "Nov16 Alex Morgan appointment cohort13; reportdistributionArrived4 Confirmed5 NoShow1 Scheduled3; calendar13 andJamieAlder08:00NoShow verified.",
+    "AF3-422": "Maya Sterling Nov9–Nov30: 2 encounters, Amelia Alder Closed signed provider2.demo Nov9 09:25 and Avery AF3-039 ENC0204 Scheduled unsigned Nov30. Available list sorted Created descending has older next encounter Nov6 outside range.",
+    "AF3-423": "Dec16–Dec16 Alex Morgan, All departments. Zero appointments, encounters, payments and submissions.",
+    "AF3-424": "Nov6–Nov6 Theo Marlow FamilyMedicine; appointments1 encounter1 completed100%, charges210 outstanding200, resultsawaiting1, submitted1 acceptance100%.",
+    "AF3-425": "Inspected Nov16–Dec16 all-provider report, moneytotal5618.50 and trend4632.50/125/151/25/685. Exactrequired1234.50 reportfixture not bound; priorAF3-329 searched81claims withoutsample.",
+    "AF3-426": "Theo report startedNov6–Nov6; changedstartNov7 withendNov6. RecoveryDec16–Dec16.",
+    "AF3-427": "UI JamieAlder patient101 MRNAF-100001 DOB1950-01-01 Male. Endpoint derivedfrom docs/features.md /fhir/{resource}/{id}/ and UIknownpatientID101; normal browsernavigation.",
+    "AF3-428": "Appointment306 AveryAF3-039 patient202, MayaSterling, Nov30 16:00 America/Chicago,30minutes,Roomed. docs/features route template used.",
+    "AF3-429": "ENC-0204 patient202; UI Documentation statusScheduled andAppointment statusRoomed, normalworkflow has not yet begun InProgress. KnownUIlinkencounters/204 and documentedFHIRtemplate.",
+    "AF3-430": "JamieAlder Patient101, diagnosis101 E11.9 Type2diabetesmellitus withoutcomplications Active, ENC0101, PrimaryYes. DocumentedFHIRroute/UIrecordID."
   }
 }

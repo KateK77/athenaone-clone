@@ -44652,5 +44652,3480 @@
       "No re-submission, adjudication or new claims performed; full-name search returned no rows but first-name search found source.",
       "Served source SHA and zoom unverified; observed screenshot viewport1265x578."
     ]
+  },
+  {
+    "test_id": "AF3-411",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+    "reason": "No verified claim with first and latest resubmission on different immutable dates; available candidate has not been resubmitted.; Cannot compare two submission cohorts without a second verified submission.",
+    "observed_result": "No verified claim with first and latest resubmission on different immutable dates; available candidate has not been resubmitted.; Cannot compare two submission cohorts without a second verified submission.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "No verified claim with first and latest resubmission on different immutable dates; available candidate has not been resubmitted.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012302978Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012333728Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012348287Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012400570Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-411/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Cannot compare two submission cohorts without a second verified submission.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012302978Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012333728Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012348287Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012400570Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-411/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:23:02.978Z",
+    "ended_at": "2026-12-17T01:24:01.846Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Existing correction/resubmission candidate CLM-00143 / ENC-0163 Noah Dale remains Validated, Submitted At Dec14 2026 00:13; latest activity Dec15 Validate after Correct. Prior AF3-288 resubmission blocked by native confirmation; no newer submit present.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012302978Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3bffaf4b1dbddb2d95593ade75935ea87c872e1ed065880cb3ad1404b1d017a1",
+        "bytes": 75543
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012333728Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "923ad5d31ebcc8d5c35c78e61b224f4605c440dae4a435e440c88367454d3127",
+        "bytes": 66145
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012348287Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "370e1297e949064d8dab93a2a1e6b5cf7d15caac66e02d97b634d8c267e8e897",
+        "bytes": 71800
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012400570Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "478aa246763dd695d0597d49d3c51b0a01d766907990e7007dace4f3deeb0519",
+        "bytes": 69082
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-411/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "e5cd0087c9c1886f737157508a29998ab644b4e7842c2e760f271f8ea52ce576",
+        "bytes": 3474
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-411/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Recovery: provide a UI-verifiable historical resubmitted claim or resolve upstream resubmission confirmation and establish separate dated submissions. No timestamps changed.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-412",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "Required same-period current Accepted plus Rejected pair could not be bound. No substitution of Paid/Partially Paid for Accepted.; Cannot independently reconcile exact specified submitted cohort denominator without verified pair and all in-period source records.",
+    "observed_result": "Required same-period current Accepted plus Rejected pair could not be bound. No substitution of Paid/Partially Paid for Accepted.; Cannot independently reconcile exact specified submitted cohort denominator without verified pair and all in-period source records.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required same-period current Accepted plus Rejected pair could not be bound. No substitution of Paid/Partially Paid for Accepted.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012423347Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012434860Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012443771Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012451781Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012507528Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012511089Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012522475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012526161Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012540184Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012543740Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012553973Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012557786Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012615641Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-412/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Cannot independently reconcile exact specified submitted cohort denominator without verified pair and all in-period source records.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012423347Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012434860Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012443771Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012451781Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012507528Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012511089Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012522475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012526161Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012540184Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012543740Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012553973Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012557786Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012615641Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-412/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:24:17.264Z",
+    "ended_at": "2026-12-17T01:26:17.031Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Admin Claims all records; inspected available state filter through terminal Closed. States exposed: Paid,Denied,Partially Paid,Validation Failed,Draft,Validated,Submitted,Rejected,Closed; no Accepted option/current verified Accepted record.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012423347Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae7c42a3fa6ccc44e72a74b81fb768c9bc3363809bc09ba8ced4820c3d4fd327",
+        "bytes": 74047
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012434860Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "11c5c357711dde340d38621a8baf465a2c4885354d0e92b9730d4df9a2333e28",
+        "bytes": 75295
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012443771Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "62ace3bb896f59559195dc1d6fdc715c54b842c4e1d08c5510aac32374ba0f70",
+        "bytes": 74892
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012451781Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "62ace3bb896f59559195dc1d6fdc715c54b842c4e1d08c5510aac32374ba0f70",
+        "bytes": 74892
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012507528Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6a7c8ea2499289b10d8fccbab8664eee917c9529b76f024963a119e4620985cf",
+        "bytes": 75040
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012511089Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c330371e4a4a5dfc1356610c6374f0aef271b17579ea3d42f6ae02e66b335803",
+        "bytes": 75476
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012522475Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "521d96765bf565b3b9b5bd7baea4a4a0a1717208a6ba76cb24844ea184e9e53d",
+        "bytes": 75806
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012526161Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4e1ec2eae5ff079215d7b2d612f26467a77fade7acf4b676c242c9d70e66c8c0",
+        "bytes": 74908
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012540184Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bc97cd00bb3cda42f0940743c1cd64ac31924458905e961377168481fbaa2c55",
+        "bytes": 75254
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012543740Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e4e26de42ac5bd2a7fdd644dd0c589f788d418bbcf2842fb5a75dc8c715ae92b",
+        "bytes": 75265
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012553973Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2a7f79476cbe034873bf5b997c6fd143739418094953645134c016d69df42002",
+        "bytes": 75176
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012557786Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fb581f20e92f9616c71d04167f1f17da4504a0eaa8ec642d6eaf664c6fb41627",
+        "bytes": 75022
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012615641Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fb581f20e92f9616c71d04167f1f17da4504a0eaa8ec642d6eaf664c6fb41627",
+        "bytes": 75022
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-412/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "66d2cf4865060e1d4fdfcfd7a0cea08157f007ebb0c4df92c6b29a06ff7bd9ca",
+        "bytes": 10029
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-412/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Recovery: supply a verified same-period Accepted/Rejected fixture pair and scope. This is fixture availability, not a finding that acceptance calculation is wrong.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-413",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Dec15-Dec15 provider Theo report Simulated payments $135, Payment posting date, reconciles $125+$10 from older encounters; encounter cohort0.; Same-provider Nov16 $210 payment excluded from Dec15 total; report is $135 rather than $345.",
+    "observed_result": "Dec15-Dec15 provider Theo report Simulated payments $135, Payment posting date, reconciles $125+$10 from older encounters; encounter cohort0.; Same-provider Nov16 $210 payment excluded from Dec15 total; report is $135 rather than $345.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Dec15-Dec15 provider Theo report Simulated payments $135, Payment posting date, reconciles $125+$10 from older encounters; encounter cohort0.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-413/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Same-provider Nov16 $210 payment excluded from Dec15 total; report is $135 rather than $345.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-413/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:26:17.373Z",
+    "ended_at": "2026-12-17T01:30:03.823Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Provider Theo Marlow; Aria Dale ENC0179 created Oct22; CLM159 payment SIM-1FE2ABCA25D84AED $125 posted Dec15 14:31. Charlotte Alder ENC0115 created Nov6; CLM95 payment SIM-9726E5B69A184D7D850E3D08D6FCE60E $10 Dec15 20:24. Aria Briar same provider ENC0139 created Oct30, SEED-PAY-0038 $210 posted Nov16 18:42.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f56bbcd5e9f20359b1ba165d93eaa476132e05eef4e8c585d87abffc558a067b",
+        "bytes": 62151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9bc7ecacf91d29253c2015266ef346b8ae378181cec8ec7a5f9003b1236be957",
+        "bytes": 60527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "243b0abe1d1d82f2c50308b8a6c7f38a309eb63e5c519edcd24524f59be56d27",
+        "bytes": 56207
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "458ab5bf80c40e9c6f92ce0119348162e0a16f0d6aa43fcc081667e5dec04d6a",
+        "bytes": 50487
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d9fdee7cf60be82985b3d892d8b408fc641b6d51360fd530adf7e31d3c1776cc",
+        "bytes": 70170
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b6e68d44b7396ad0ef6dd2f4a551d100193bd4f835f23415ee97408e2c627d1",
+        "bytes": 67050
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cb5347f4454b429e7e71e95bac6d01e742b7ffb21c3f5406e67841eaa915f26",
+        "bytes": 63049
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8e4669211e453e26c5075c31fda5edfff573fa124e677538b0fe36606e2884",
+        "bytes": 68881
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c0b7d4daf688bf60c91a1a424b4952d761e7d0f3e076de1c944f1044f612e155",
+        "bytes": 50540
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ac2a306ce7ae48822fb2cf0edd67a38c39c55e21bbe3c30ebc18a48f7bba6d6",
+        "bytes": 70028
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5a10f677eab5ebe0052cd6511ddf25cfef97bfb6c614f68ceca4a09dcd1d1b7f",
+        "bytes": 70139
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66d4229f7446ad09ea8243ac309c88bf9fa1476e0e16e286797cc1ecb4da4543",
+        "bytes": 76098
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9de833489c4690f4d001f4ba029dcd7b3f49853ad8ab57557837b5f255a78cf3",
+        "bytes": 73804
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4ebe91d86ebe211869aec42f4a42639e8f47c4c1fac33fe843dd87adb1c8461",
+        "bytes": 68080
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae10b7125fb2b9ccb5e2224eed0d0ff697cea130707c208fa09d329fe6d8b82d",
+        "bytes": 68712
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-413/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "b2328b59c8da19fd391b2de9c07ac381d7a4fe8996293dd04c5e1ba51b790530",
+        "bytes": 16208
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-413/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Read-only reuse of verified synthetic historical receipts; no new payment made.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-414",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "Maya-filtered Nov30 report includes $25 matching check-in history.; Required other-provider$40 copay fixture absent from verified scope; exclusion cannot be tested.; Appointment provider matches included payment but lack direct unlinked payment ledger/CSV and second-provider comparison prevents full proof.",
+    "observed_result": "Maya-filtered Nov30 report includes $25 matching check-in history.; Required other-provider$40 copay fixture absent from verified scope; exclusion cannot be tested.; Appointment provider matches included payment but lack direct unlinked payment ledger/CSV and second-provider comparison prevents full proof.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Maya-filtered Nov30 report includes $25 matching check-in history.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-414/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Required other-provider$40 copay fixture absent from verified scope; exclusion cannot be tested.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-414/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "Appointment provider matches included payment but lack direct unlinked payment ledger/CSV and second-provider comparison prevents full proof.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-414/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:30:19.631Z",
+    "ended_at": "2026-12-17T01:32:08.768Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Appointment306 Avery AF3-039, Maya Sterling, Internal Medicine, copay$25 posted Nov30 16:35; claims search AF3-039 returns0. Nov30 all-provider report payments$25, Maya-only$25. No same-period other-provider $40 copay verified.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bccd92e5737fd14a3b568510bba1a997574c5daada8384ca9c4fa0ae50e9d1b3",
+        "bytes": 68333
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6398262b343ba3029b2467e970a4ff1166a93cc2c8152bdce83f9963ba243061",
+        "bytes": 70590
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d4b0e4a06ed3954f708ebcec55f0a5f2d7b861e18db08679026d4eb7d995d00e",
+        "bytes": 70936
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1c57917ab59ef3dda1c9e708ac33a3391e3868caaad2adebae8347f883bf77b1",
+        "bytes": 54944
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b9ba6b0e8ae3f149ae9aecc222a0f4166d23389c4c6cf29c77d74913abbc5e8",
+        "bytes": 58189
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a680c7b488c0361b19156454f6f01c4b4d3fc25d60e6023243589d5f0f44059b",
+        "bytes": 70047
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20d263c2022dde5f3d00d1e996774b087b89d0b75fea2d5ac4c1004874852f2f",
+        "bytes": 75845
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0e91470c21896f6b43f2ae804999bf42348147dc0a92be437a247e5e328447bb",
+        "bytes": 70279
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a12cf7ed1f3f7d2392caa40466133694203ca73a41c2e030b13a069906373ad5",
+        "bytes": 75527
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-414/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "c268075c3f560d49a142bb779c57e44a738da9633a6da15e9382ea538dd083f9",
+        "bytes": 8328
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-414/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Exact original fixture not satisfied; no CSV parity claim. Recovery needs separate-provider$40 unlinked copay and independently inspectable unlinked payment ledger.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-415",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+    "reason": "Exact$125baseline fixture is unavailable; current known copay cohort totals$25.; No verified before/after supported linkage fixture; source encounter unsigned and unbilled. No linkage performed.",
+    "observed_result": "Exact$125baseline fixture is unavailable; current known copay cohort totals$25.; No verified before/after supported linkage fixture; source encounter unsigned and unbilled. No linkage performed.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Exact$125baseline fixture is unavailable; current known copay cohort totals$25.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-415/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No verified before/after supported linkage fixture; source encounter unsigned and unbilled. No linkage performed.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-415/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:32:09.144Z",
+    "ended_at": "2026-12-17T01:32:24.092Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Appointment306 has$25copay but ENC0204 is Scheduled/unsigned; no linked claim found in preceding fresh claims search; report period total$25, not required otherpayments$100 pluscopay$25.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0942647d674b1804fc2d786c97a38f2bd3da495597ad1971d5aaa9c29290af08",
+        "bytes": 77851
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e59ce3c59f4d1fdc2a517bbcc526710c8f17a5c357aac7726768abf0b9d51381",
+        "bytes": 47307
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-415/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "4ee75c9a65fb474a5b12ea552e7c9c39b7c767e286a3694379197aba5acec723",
+        "bytes": 1699
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-415/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Recovery: establish signed/billable encounter with eligible unlinked$25copay and$100otherpayments, then observe supported linking. Prior native-signature/charge prerequisite limitations remain; no application repair or backdated data.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-416",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Department-only Internal Medicine, All providers, Nov30-Dec15 returns$215=$190 linked claim payments+$25 appointment copay; separate Family Medicine$10 not included.; Appointment306's Internal Medicine$25 copay contributes to$215 despite claims search showing no associated claim; linked James payments alone total$190.",
+    "observed_result": "Department-only Internal Medicine, All providers, Nov30-Dec15 returns$215=$190 linked claim payments+$25 appointment copay; separate Family Medicine$10 not included.; Appointment306's Internal Medicine$25 copay contributes to$215 despite claims search showing no associated claim; linked James payments alone total$190.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Department-only Internal Medicine, All providers, Nov30-Dec15 returns$215=$190 linked claim payments+$25 appointment copay; separate Family Medicine$10 not included.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013251359Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013305337Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013312387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013342422Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013353465Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013409491Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013423334Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013436571Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013451330Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013508484Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-416/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Appointment306's Internal Medicine$25 copay contributes to$215 despite claims search showing no associated claim; linked James payments alone total$190.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013251359Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013305337Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013312387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013342422Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013353465Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013409491Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013423334Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013436571Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013451330Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013508484Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-416/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:32:46.394Z",
+    "ended_at": "2026-12-17T01:35:09.759Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Nov30-Dec15 all-provider Internal Medicine report $215. Appointment306 Maya/Internal Medicine copay$25 Nov30 verified earlier in AF3-414; CLM98 James Alder ENC118 Maya/Internal Medicine payments$10+$50+$100+$25+$5 on Dec15=$190. Charlotte Alder ENC115/CLM95 Theo/Family Medicine $10 Dec15 excluded.",
+      "shared_verified_evidence_from": [
+        "AF3-414",
+        "AF3-413"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013251359Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f86067f3db6dff78325ab319676aea0085f00db6e29fadbe2298bf216cae378a",
+        "bytes": 71520
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013305337Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d7ca50f8ea1a454bf66e5bc5031fcba7586513a35082d57d9b7176f9064c115",
+        "bytes": 72884
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013312387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e4a6ba60ae894b57097e244aaf10f0cb7f38227e3f6451e3fe2fb6c0293fdadf",
+        "bytes": 66896
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013342422Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "dbe0b58d6717bd52574f0c3084dc0a1d8b8ca29aad2a60692d69260a99ebe0a2",
+        "bytes": 70213
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013353465Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "917fa40932ddfdd5b784191e18401cc6f4833bdfb61b23dc973caf327341c341",
+        "bytes": 75817
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013409491Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "079be23ec9b9f69b97fe6f935108f7b11bf03eef257cab74a9b4e89efeb7b8cc",
+        "bytes": 71654
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013423334Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "53fadc887e591af832fca3985c45d83a52e6ac29c6453ee7e1ec814506d4f067",
+        "bytes": 69475
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013436571Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "12c09dfb999365d6facc8640450ddf17e6463621b171126d5fd6382bb782988c",
+        "bytes": 70883
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013451330Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "330c0794d8370ab5e3b0172bbe52b0364f11315262360f760022adc8f0147795",
+        "bytes": 69632
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013508484Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c57e3c4c565220d011306188b56cb36b4c9b06cfd79e23b29fe4b7bb2cf448b7",
+        "bytes": 66180
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013021214Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bccd92e5737fd14a3b568510bba1a997574c5daada8384ca9c4fa0ae50e9d1b3",
+        "bytes": 68333
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013039667Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6398262b343ba3029b2467e970a4ff1166a93cc2c8152bdce83f9963ba243061",
+        "bytes": 70590
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013052389Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d4b0e4a06ed3954f708ebcec55f0a5f2d7b861e18db08679026d4eb7d995d00e",
+        "bytes": 70936
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013059475Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1c57917ab59ef3dda1c9e708ac33a3391e3868caaad2adebae8347f883bf77b1",
+        "bytes": 54944
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013118925Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b9ba6b0e8ae3f149ae9aecc222a0f4166d23389c4c6cf29c77d74913abbc5e8",
+        "bytes": 58189
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013133377Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a680c7b488c0361b19156454f6f01c4b4d3fc25d60e6023243589d5f0f44059b",
+        "bytes": 70047
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013145106Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20d263c2022dde5f3d00d1e996774b087b89d0b75fea2d5ac4c1004874852f2f",
+        "bytes": 75845
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013150256Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0e91470c21896f6b43f2ae804999bf42348147dc0a92be437a247e5e328447bb",
+        "bytes": 70279
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013207338Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a12cf7ed1f3f7d2392caa40466133694203ca73a41c2e030b13a069906373ad5",
+        "bytes": 75527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f56bbcd5e9f20359b1ba165d93eaa476132e05eef4e8c585d87abffc558a067b",
+        "bytes": 62151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9bc7ecacf91d29253c2015266ef346b8ae378181cec8ec7a5f9003b1236be957",
+        "bytes": 60527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "243b0abe1d1d82f2c50308b8a6c7f38a309eb63e5c519edcd24524f59be56d27",
+        "bytes": 56207
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "458ab5bf80c40e9c6f92ce0119348162e0a16f0d6aa43fcc081667e5dec04d6a",
+        "bytes": 50487
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d9fdee7cf60be82985b3d892d8b408fc641b6d51360fd530adf7e31d3c1776cc",
+        "bytes": 70170
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b6e68d44b7396ad0ef6dd2f4a551d100193bd4f835f23415ee97408e2c627d1",
+        "bytes": 67050
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cb5347f4454b429e7e71e95bac6d01e742b7ffb21c3f5406e67841eaa915f26",
+        "bytes": 63049
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8e4669211e453e26c5075c31fda5edfff573fa124e677538b0fe36606e2884",
+        "bytes": 68881
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c0b7d4daf688bf60c91a1a424b4952d761e7d0f3e076de1c944f1044f612e155",
+        "bytes": 50540
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ac2a306ce7ae48822fb2cf0edd67a38c39c55e21bbe3c30ebc18a48f7bba6d6",
+        "bytes": 70028
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5a10f677eab5ebe0052cd6511ddf25cfef97bfb6c614f68ceca4a09dcd1d1b7f",
+        "bytes": 70139
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66d4229f7446ad09ea8243ac309c88bf9fa1476e0e16e286797cc1ecb4da4543",
+        "bytes": 76098
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9de833489c4690f4d001f4ba029dcd7b3f49853ad8ab57557837b5f255a78cf3",
+        "bytes": 73804
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4ebe91d86ebe211869aec42f4a42639e8f47c4c1fac33fe843dd87adb1c8461",
+        "bytes": 68080
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae10b7125fb2b9ccb5e2224eed0d0ff697cea130707c208fa09d329fe6d8b82d",
+        "bytes": 68712
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-416/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "5e5a4892edb1dff1ef98c60e16cc91450932a954f58efbfea21861448c2ff232",
+        "bytes": 9414
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-416/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Verified reuse of AF3-414 appointment306/history evidence; no provider filter applied for measured department report. Unlinked status inferred from appointment-only history and patient claim search, not backend inspection.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-417",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "Required provider A with records in both departments X/Y unavailable in verified sample; Maya has no Family Medicine appointments in list.; Both filter labels retained and empty intersection observed, but this alone does not establish nonempty-cohort intersection across applicable metrics.",
+    "observed_result": "Required provider A with records in both departments X/Y unavailable in verified sample; Maya has no Family Medicine appointments in list.; Both filter labels retained and empty intersection observed, but this alone does not establish nonempty-cohort intersection across applicable metrics.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required provider A with records in both departments X/Y unavailable in verified sample; Maya has no Family Medicine appointments in list.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013528848Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013547360Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013554531Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013612639Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-417/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Both filter labels retained and empty intersection observed, but this alone does not establish nonempty-cohort intersection across applicable metrics.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013528848Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013547360Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013554531Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013612639Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-417/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:35:24.814Z",
+    "ended_at": "2026-12-17T01:36:13.978Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Verified Maya/Internal Medicine appointments306 andJames118; Maya+Family Medicine schedule returns no matching records. Report Nov16-Dec16 Maya+Family Medicine displays both filters and zero metrics.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013528848Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bb796aa87201547e5d9e90540c0612aba2aff2522871a6b651b0bffcc4215f76",
+        "bytes": 71060
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013547360Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "df77a248d510921bb2f0f71f8b1bceb53b4a7e48ee72a0c1d00d3c2f4f98df93",
+        "bytes": 64239
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013554531Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a59e760885b640a50418c438aaf5d630b2c3076a4fc4a104cb5753525ca80904",
+        "bytes": 69249
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013612639Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5137f6be597d200481552499e44e320104bd582485204d605e058ae3e98ba11c",
+        "bytes": 75700
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-417/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "3acab885210a6caeeb4bfbfee9ec6efccaaec0a4158794a7638eec325114a191",
+        "bytes": 3868
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-417/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Recovery requires UI-verifiable A/X,A/Y,B/X records in applicable cohorts. No claim of global absence or calculation defect.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-418",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Nov6-Nov6 Theo report Encounters1,charges210,outstanding200,denial0%; matches current single non-denied source claim. Outside October encounter125 not added. Payments0 because actual10 payment posted Dec15.; Banner explicitly says charges/outstanding/aging describe encounters created in period, balances current not historical or practice-wide; cards repeat current state/encounter creation date.",
+    "observed_result": "Nov6-Nov6 Theo report Encounters1,charges210,outstanding200,denial0%; matches current single non-denied source claim. Outside October encounter125 not added. Payments0 because actual10 payment posted Dec15.; Banner explicitly says charges/outstanding/aging describe encounters created in period, balances current not historical or practice-wide; cards repeat current state/encounter creation date.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Nov6-Nov6 Theo report Encounters1,charges210,outstanding200,denial0%; matches current single non-denied source claim. Outside October encounter125 not added. Payments0 because actual10 payment posted Dec15.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013629075Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013642731Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013645838Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-418/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Banner explicitly says charges/outstanding/aging describe encounters created in period, balances current not historical or practice-wide; cards repeat current state/encounter creation date.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013629075Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013642731Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013645838Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-418/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:36:14.369Z",
+    "ended_at": "2026-12-17T01:37:11.410Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Verified reuse Charlotte Alder ENC115 created Nov6 10:00, Theo, CLM95 Partially Paid total210 balance200 after Dec15 payment10. Outside-range same-provider Aria Dale ENC179 Oct22 claim159 total125 balance0 verified in413.",
+      "shared_verified_evidence_from": [
+        "AF3-413"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013629075Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "28c52fbabd4cbffa1b61cbc9d9daeae336bb8d924e95382ea2763e229d630849",
+        "bytes": 70172
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013642731Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e238b57ba4283e4f36ae8be2af2031a9cf3e04ccaab16cb38182f468791ef283",
+        "bytes": 68889
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013645838Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3dc069eeddf6c5df61e19d3465b04ff4af6e25eaeb7b6059d7474756c8747205",
+        "bytes": 76684
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f56bbcd5e9f20359b1ba165d93eaa476132e05eef4e8c585d87abffc558a067b",
+        "bytes": 62151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9bc7ecacf91d29253c2015266ef346b8ae378181cec8ec7a5f9003b1236be957",
+        "bytes": 60527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "243b0abe1d1d82f2c50308b8a6c7f38a309eb63e5c519edcd24524f59be56d27",
+        "bytes": 56207
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "458ab5bf80c40e9c6f92ce0119348162e0a16f0d6aa43fcc081667e5dec04d6a",
+        "bytes": 50487
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d9fdee7cf60be82985b3d892d8b408fc641b6d51360fd530adf7e31d3c1776cc",
+        "bytes": 70170
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b6e68d44b7396ad0ef6dd2f4a551d100193bd4f835f23415ee97408e2c627d1",
+        "bytes": 67050
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cb5347f4454b429e7e71e95bac6d01e742b7ffb21c3f5406e67841eaa915f26",
+        "bytes": 63049
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8e4669211e453e26c5075c31fda5edfff573fa124e677538b0fe36606e2884",
+        "bytes": 68881
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c0b7d4daf688bf60c91a1a424b4952d761e7d0f3e076de1c944f1044f612e155",
+        "bytes": 50540
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ac2a306ce7ae48822fb2cf0edd67a38c39c55e21bbe3c30ebc18a48f7bba6d6",
+        "bytes": 70028
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5a10f677eab5ebe0052cd6511ddf25cfef97bfb6c614f68ceca4a09dcd1d1b7f",
+        "bytes": 70139
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66d4229f7446ad09ea8243ac309c88bf9fa1476e0e16e286797cc1ecb4da4543",
+        "bytes": 76098
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9de833489c4690f4d001f4ba029dcd7b3f49853ad8ab57557837b5f255a78cf3",
+        "bytes": 73804
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4ebe91d86ebe211869aec42f4a42639e8f47c4c1fac33fe843dd87adb1c8461",
+        "bytes": 68080
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae10b7125fb2b9ccb5e2224eed0d0ff697cea130707c208fa09d329fe6d8b82d",
+        "bytes": 68712
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-418/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "9914d76f5592c407457ead37de4f2ab4d6a77a5be26cc8b7118b0f210456620d",
+        "bytes": 3236
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-418/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Sources freshly UI-verified during413/416 reused by explicit reference; no nonzero denial-rate claim.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-419",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Outstanding0 and all aging buckets0; banner states current balances for encounters created in selected period; aging repeats scope and current balances.; Banner explicitly excludes practice-wide-total interpretation; older source claim200 remains outside selected encounter cohort.",
+    "observed_result": "Outstanding0 and all aging buckets0; banner states current balances for encounters created in selected period; aging repeats scope and current balances.; Banner explicitly excludes practice-wide-total interpretation; older source claim200 remains outside selected encounter cohort.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Outstanding0 and all aging buckets0; banner states current balances for encounters created in selected period; aging repeats scope and current balances.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013728641Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013739498Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013743417Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013746504Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-419/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Banner explicitly excludes practice-wide-total interpretation; older source claim200 remains outside selected encounter cohort.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013728641Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013739498Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013743417Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013746504Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-419/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:37:11.701Z",
+    "ended_at": "2026-12-17T01:37:47.767Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Dec16-Dec16 all providers/all departments report zero encounter cohort; older CLM95 currentbalance200 freshly verified in413/418 remainsunpaid.",
+      "shared_verified_evidence_from": [
+        "AF3-413"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013728641Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "16891e012d726952c917df4442831e3bfa3df198adab4904f5f73e70314386ea",
+        "bytes": 69827
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013739498Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a44f9695037d450a46241520a355a856795cf818f4ce6f30e783cc050fb39bbf",
+        "bytes": 68841
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013743417Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "13f016fc000fdf9aa0a82dd07ff809629c8cdcde9481c6f5de97de3afa948acc",
+        "bytes": 75646
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013746504Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "548dab8f58238b6cf5878ac5c86723f74b4d9de3c4e0aaec2f6c86f4718f8f74",
+        "bytes": 62939
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f56bbcd5e9f20359b1ba165d93eaa476132e05eef4e8c585d87abffc558a067b",
+        "bytes": 62151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9bc7ecacf91d29253c2015266ef346b8ae378181cec8ec7a5f9003b1236be957",
+        "bytes": 60527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "243b0abe1d1d82f2c50308b8a6c7f38a309eb63e5c519edcd24524f59be56d27",
+        "bytes": 56207
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "458ab5bf80c40e9c6f92ce0119348162e0a16f0d6aa43fcc081667e5dec04d6a",
+        "bytes": 50487
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d9fdee7cf60be82985b3d892d8b408fc641b6d51360fd530adf7e31d3c1776cc",
+        "bytes": 70170
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b6e68d44b7396ad0ef6dd2f4a551d100193bd4f835f23415ee97408e2c627d1",
+        "bytes": 67050
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cb5347f4454b429e7e71e95bac6d01e742b7ffb21c3f5406e67841eaa915f26",
+        "bytes": 63049
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8e4669211e453e26c5075c31fda5edfff573fa124e677538b0fe36606e2884",
+        "bytes": 68881
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c0b7d4daf688bf60c91a1a424b4952d761e7d0f3e076de1c944f1044f612e155",
+        "bytes": 50540
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ac2a306ce7ae48822fb2cf0edd67a38c39c55e21bbe3c30ebc18a48f7bba6d6",
+        "bytes": 70028
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5a10f677eab5ebe0052cd6511ddf25cfef97bfb6c614f68ceca4a09dcd1d1b7f",
+        "bytes": 70139
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66d4229f7446ad09ea8243ac309c88bf9fa1476e0e16e286797cc1ecb4da4543",
+        "bytes": 76098
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9de833489c4690f4d001f4ba029dcd7b3f49853ad8ab57557837b5f255a78cf3",
+        "bytes": 73804
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4ebe91d86ebe211869aec42f4a42639e8f47c4c1fac33fe843dd87adb1c8461",
+        "bytes": 68080
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae10b7125fb2b9ccb5e2224eed0d0ff697cea130707c208fa09d329fe6d8b82d",
+        "bytes": 68712
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-419/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "aa63c20d0f9192f60effcc90d96e5bc4ba6b8b974e1280038fd13c292b1a1fe9",
+        "bytes": 3338
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-419/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-420",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Aging buckets0-30:$0,31-60:$200,61-90:$0,90+:$0; sum200 matches current scoped outstanding and sourceCLM95.; Visible table explains aged from claim creation to today; Nov7 toDec16 is39days, consistent with31-60bucket.",
+    "observed_result": "Aging buckets0-30:$0,31-60:$200,61-90:$0,90+:$0; sum200 matches current scoped outstanding and sourceCLM95.; Visible table explains aged from claim creation to today; Nov7 toDec16 is39days, consistent with31-60bucket.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Aging buckets0-30:$0,31-60:$200,61-90:$0,90+:$0; sum200 matches current scoped outstanding and sourceCLM95.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013802468Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-420/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Visible table explains aged from claim creation to today; Nov7 toDec16 is39days, consistent with31-60bucket.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013802468Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-420/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:37:58.851Z",
+    "ended_at": "2026-12-17T01:38:03.896Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Nov6-Nov6 Theo scope contains CLM95 for ENC115; claim CreatedAtNov7 2026 10:00 andcurrentbalance200, app dateDec16. Date difference39days.",
+      "shared_verified_evidence_from": [
+        "AF3-413"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013802468Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "49ea340ce49a87441fd5909702d9b61d1d97f10838d96059253848ee65822318",
+        "bytes": 62764
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012621880Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f56bbcd5e9f20359b1ba165d93eaa476132e05eef4e8c585d87abffc558a067b",
+        "bytes": 62151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012634387Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012647904Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9bc7ecacf91d29253c2015266ef346b8ae378181cec8ec7a5f9003b1236be957",
+        "bytes": 60527
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012656989Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "243b0abe1d1d82f2c50308b8a6c7f38a309eb63e5c519edcd24524f59be56d27",
+        "bytes": 56207
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012706421Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "458ab5bf80c40e9c6f92ce0119348162e0a16f0d6aa43fcc081667e5dec04d6a",
+        "bytes": 50487
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012714576Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d9fdee7cf60be82985b3d892d8b408fc641b6d51360fd530adf7e31d3c1776cc",
+        "bytes": 70170
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012722873Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1b6e68d44b7396ad0ef6dd2f4a551d100193bd4f835f23415ee97408e2c627d1",
+        "bytes": 67050
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012754105Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cb5347f4454b429e7e71e95bac6d01e742b7ffb21c3f5406e67841eaa915f26",
+        "bytes": 63049
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012808003Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a846a62dd21a739d79c11e6138f5e3a95b18cbdeb8f3d2a0714e1fdcd1a971f3",
+        "bytes": 68231
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012823762Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2e8e4669211e453e26c5075c31fda5edfff573fa124e677538b0fe36606e2884",
+        "bytes": 68881
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012832587Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c0b7d4daf688bf60c91a1a424b4952d761e7d0f3e076de1c944f1044f612e155",
+        "bytes": 50540
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012852095Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9ac2a306ce7ae48822fb2cf0edd67a38c39c55e21bbe3c30ebc18a48f7bba6d6",
+        "bytes": 70028
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012904006Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5a10f677eab5ebe0052cd6511ddf25cfef97bfb6c614f68ceca4a09dcd1d1b7f",
+        "bytes": 70139
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012908415Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "66d4229f7446ad09ea8243ac309c88bf9fa1476e0e16e286797cc1ecb4da4543",
+        "bytes": 76098
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012931146Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9de833489c4690f4d001f4ba029dcd7b3f49853ad8ab57557837b5f255a78cf3",
+        "bytes": 73804
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T012945260Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4ebe91d86ebe211869aec42f4a42639e8f47c4c1fac33fe843dd87adb1c8461",
+        "bytes": 68080
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013001977Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ae10b7125fb2b9ccb5e2224eed0d0ff697cea130707c208fa09d329fe6d8b82d",
+        "bytes": 68712
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-420/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "49d697f5099e2e616430e26f0f5f254bb42f20aecfe7ff65db90df491e652343",
+        "bytes": 990
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-420/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Sourceclaim and scope evidence fromfresh413/418 explicitlyreused; only one nonzero aging bucket in this fixture.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-421",
+    "status": "FAIL",
+    "attempt_number": 1,
+    "reason_code": "MISSING_REQUIRED_DEFINITION",
+    "reason": "No-show card labels scheduled visit date but no explicit numerator/eligible-denominator/exclusion rule. Full report, in-apphelp and documentedworkflow guide lack that definition.; Reported7.7% is reproducible as1NoShow/13appointments roundedone decimal; calendar13 andknownNoShowrecord agree.",
+    "observed_result": "No-show card labels scheduled visit date but no explicit numerator/eligible-denominator/exclusion rule. Full report, in-apphelp and documentedworkflow guide lack that definition.; Reported7.7% is reproducible as1NoShow/13appointments roundedone decimal; calendar13 andknownNoShowrecord agree.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "No-show card labels scheduled visit date but no explicit numerator/eligible-denominator/exclusion rule. Full report, in-apphelp and documentedworkflow guide lack that definition.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013848072Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013853326Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013903820Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013907202Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013931811Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013942493Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013950349Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014001014Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014004261Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-421/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Reported7.7% is reproducible as1NoShow/13appointments roundedone decimal; calendar13 andknownNoShowrecord agree.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013848072Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013853326Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013903820Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013907202Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013931811Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013942493Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013950349Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014001014Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014004261Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-421/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:38:29.151Z",
+    "ended_at": "2026-12-17T01:40:05.771Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Nov16 Alex Morgan appointment cohort13; reportdistributionArrived4 Confirmed5 NoShow1 Scheduled3; calendar13 andJamieAlder08:00NoShow verified.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013848072Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5cc9b784bb01231663d6f1c25765ae85466bdb7f60622f10b3603166cc75381f",
+        "bytes": 70041
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013853326Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "3223b08e33947b730a09ed75d7bcbbae32c29d170b799a2a81fbc1f522f9740f",
+        "bytes": 76118
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013903820Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "47b371c88663eb3177a61d4b2ce1bdfc0e2aa5789f8542f3ace9e677b4ef3f97",
+        "bytes": 65376
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013907202Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "26e276b680ceb18f4112c9556da81c7de5140dc2a777fa20f37837f0dcc7de11",
+        "bytes": 58647
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013931811Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5be81a499e01cbe218e53b73c555afbcbb1fef0135842f710616e2cbf015ba61",
+        "bytes": 68878
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013942493Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a04a4c866b9e7a6bcc501cccf27a43dd07d75bc56ef842e9eeee5b068c8a00a2",
+        "bytes": 47460
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013950349Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0a54fbab7da319857f3176c9487c38857bc776939e3456b4cdfe2e2bf050483e",
+        "bytes": 78663
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014001014Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1ca36e05a443048561ceaba0833ee3d830bae1150bb91bc626abce83f05f4900",
+        "bytes": 95003
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014004261Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0852fc88d87aeefec4b1176c1c7b3b1406e5b2595a80f32a1a85804bea0d8748",
+        "bytes": 87475
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-421/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "83a7be9fb250537e18682ba864bc29fd48add77a94384efb7d172470ef2001dd",
+        "bytes": 7480
+      },
+      {
+        "path": "reports/batch-022/documentation/architectureDoc22.json",
+        "kind": "other",
+        "sha256": "af74666e3fcbae4eb65f39828f10a58c1339fdf253243039e7d83a87bb9b2c8e",
+        "bytes": 13456
+      },
+      {
+        "path": "reports/batch-022/documentation/featuresDoc22.json",
+        "kind": "other",
+        "sha256": "cf0e18a64e7c00f45e857a7766287826aad1605aa8c5f92cb901a0b09d09e7cf",
+        "bytes": 20544
+      },
+      {
+        "path": "reports/batch-022/documentation/readmeDoc22.json",
+        "kind": "other",
+        "sha256": "6ed707058fb71941fce03469c1d26e30de027587750105531697410aa1beccd7",
+        "bytes": 25159
+      },
+      {
+        "path": "reports/batch-022/documentation/workflowDoc22.json",
+        "kind": "other",
+        "sha256": "02e06522528c4a44d75fd77234354705b66ee55dfb69ff17b4e7f29981ae9b20",
+        "bytes": 13272
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-421/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "FAIL",
+    "outcome_conclusive": true,
+    "failure_attribution": "APPLICATION",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Failure concerns missing required definition, not observed arithmetic error. No cancelled/excluded-statefixture used; report distribution supplied remaining state counts.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-422",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Filtered report encounters2, completion50.0%, unsigned1 reconcile with 1 Closed/signed and1 Scheduled/unsigned.; Amelia signed version1 contributes completed half and is not included in single unsigned count.",
+    "observed_result": "Filtered report encounters2, completion50.0%, unsigned1 reconcile with 1 Closed/signed and1 Scheduled/unsigned.; Amelia signed version1 contributes completed half and is not included in single unsigned count.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Filtered report encounters2, completion50.0%, unsigned1 reconcile with 1 Closed/signed and1 Scheduled/unsigned.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014031360Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014038449Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014054313Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014057952Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014259627Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014306845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014316287Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014329464Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014332927Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014346318Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-422/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Amelia signed version1 contributes completed half and is not included in single unsigned count.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014031360Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014038449Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014054313Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014057952Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014259627Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014306845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014316287Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014329464Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014332927Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014346318Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-422/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:40:26.812Z",
+    "ended_at": "2026-12-17T01:43:48.027Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Maya Sterling Nov9–Nov30: 2 encounters, Amelia Alder Closed signed provider2.demo Nov9 09:25 and Avery AF3-039 ENC0204 Scheduled unsigned Nov30. Available list sorted Created descending has older next encounter Nov6 outside range.",
+      "shared_verified_evidence_from": [
+        "AF3-415"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014031360Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "88a8afd8697273b0a2a2ebe633effd0263cb0e22f6af385c5f5457d187e3389b",
+        "bytes": 68401
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014038449Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "62076c5225ec692b9b860411036d7d7c28c16b1ce5a5635c5eaefd251daa3177",
+        "bytes": 63250
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014054313Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e2434498adbfb98ca6f66b19756fa255039d227d0bb9e0f52d9e8889b2888a4a",
+        "bytes": 69434
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014057952Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "057434ac57dbe9744d76501acfd61c3c588b97b4d99866e6b72be577229bc926",
+        "bytes": 50676
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014259627Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "903b39bbe15986e9985e96be60cc29d58a403716ff00651c7feb3a938e1cdb44",
+        "bytes": 64576
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014306845Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e238b57ba4283e4f36ae8be2af2031a9cf3e04ccaab16cb38182f468791ef283",
+        "bytes": 68889
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014316287Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "05d60cac06abdfc1cbcbd8481efac094c18870fc143507f00f1190e34fca3307",
+        "bytes": 70153
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014329464Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9b66d0ce7ea67ec9c0a8a25acfbb027f1e419ddc2e28bacd07a963bcf3f69e16",
+        "bytes": 69069
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014332927Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "498224b2d702389be89a33cfd94129038b1647d644c96a394a8493cc416f2dee",
+        "bytes": 71395
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014346318Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "22e4ee23ae60e9987c7a967ae0c5e3e28f27536e92de5772a3d5022fdea3217b",
+        "bytes": 79525
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013212345Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0942647d674b1804fc2d786c97a38f2bd3da495597ad1971d5aaa9c29290af08",
+        "bytes": 77851
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T013222708Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e59ce3c59f4d1fdc2a517bbcc526710c8f17a5c357aac7726768abf0b9d51381",
+        "bytes": 47307
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-422/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "308516449690af272c46c9671d6b2fbbed2ed39686fb5515d9b79711dd561dc2",
+        "bytes": 6784
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-422/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Read-only verified reuse of Avery ENC0204 evidence from AF3-415; no state mutations.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-423",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "All count cards0, money$0.00, four aging buckets$0.00, bookedminutes0.; No-show, completion, denial and acceptance0.0%; charts explicitly Noappointments/Noencounterdiagnoses/Nopaymentactivity. NoNaN or infinity; zero handling agrees emptycohort.",
+    "observed_result": "All count cards0, money$0.00, four aging buckets$0.00, bookedminutes0.; No-show, completion, denial and acceptance0.0%; charts explicitly Noappointments/Noencounterdiagnoses/Nopaymentactivity. NoNaN or infinity; zero handling agrees emptycohort.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "All count cards0, money$0.00, four aging buckets$0.00, bookedminutes0.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014357516Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014404845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014409845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014417307Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014419212Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014427163Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014435864Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-423/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "No-show, completion, denial and acceptance0.0%; charts explicitly Noappointments/Noencounterdiagnoses/Nopaymentactivity. NoNaN or infinity; zero handling agrees emptycohort.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014357516Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014404845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014409845Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014417307Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014419212Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014427163Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014435864Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-423/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:43:57.515Z",
+    "ended_at": "2026-12-17T01:44:37.260Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Dec16–Dec16 Alex Morgan, All departments. Zero appointments, encounters, payments and submissions.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014357516Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1e5344e2bd6bb6851c8f32ff8f60b2fb2641ffe251e0a85157b32d1960a8375a",
+        "bytes": 68828
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014404845Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "fa4a05e1586b3e329af45dc6d57baebfcebb06efa3c34917c1a1b41ce255c295",
+        "bytes": 69081
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014409845Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ce738608935845242ecbd32106bd8ff5954715bd666d9bec8db7653e6192d646",
+        "bytes": 70027
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014417307Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "c4044ff33898e88623da7e10f4be48e620be26849e7dbb60d70cfc4199374884",
+        "bytes": 62939
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014419212Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "64409231a69fe07e41a0d3a3db8d53e73b6a5cc29e25447e038aa9dd911b5a61",
+        "bytes": 52213
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014427163Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bd19f73b6dd0b7c20514416b275bb7a78dd6e10288d4ac273d22945956d2b987",
+        "bytes": 52728
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014435864Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9e3e775d83c981eb38a21a2934578f595725675855f3aa40cb31b75cbb367c66",
+        "bytes": 80441
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-423/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "f8c2585d45a95ea4e257bdd3d2a9c6ec3efde10dcedc2ab9d559c7ba45e3d3e5",
+        "bytes": 3785
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-423/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-424",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "BROWSER_DOWNLOAD_BLOCKED",
+    "reason": "VisibleExportCSV click navigated selectedscope export=csv but Chrome displayedERR_BLOCKED_BY_CLIENT. CSV content unavailable.; No downloaded file could be opened in supported browser view; date-basis/provider/department columns not inspected.",
+    "observed_result": "VisibleExportCSV click navigated selectedscope export=csv but Chrome displayedERR_BLOCKED_BY_CLIENT. CSV content unavailable.; No downloaded file could be opened in supported browser view; date-basis/provider/department columns not inspected.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "VisibleExportCSV click navigated selectedscope export=csv but Chrome displayedERR_BLOCKED_BY_CLIENT. CSV content unavailable.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014445937Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014453892Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014457865Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014504934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014506829Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014512624Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014518614Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014520516Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-424/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "No downloaded file could be opened in supported browser view; date-basis/provider/department columns not inspected.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014445937Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014453892Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014457865Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014504934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014506829Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014512624Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014518614Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014520516Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-424/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:44:45.936Z",
+    "ended_at": "2026-12-17T01:45:22.128Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Nov6–Nov6 Theo Marlow FamilyMedicine; appointments1 encounter1 completed100%, charges210 outstanding200, resultsawaiting1, submitted1 acceptance100%.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014445937Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e238b57ba4283e4f36ae8be2af2031a9cf3e04ccaab16cb38182f468791ef283",
+        "bytes": 68889
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014453892Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d3217054afe7788bcbaee52dc91d76be4ad402416fcf4eb83de368b392b2fbfb",
+        "bytes": 69040
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014457865Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "614c4814e096e6c88fc55bff7f978855cedca6073f3b468bfbcd434df3169ad9",
+        "bytes": 71680
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014504934Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e317095c0adc1141527ce49c4014399b892f30db8e85139681f2417c3cea8e34",
+        "bytes": 77919
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014506829Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "67fe23502748b7178f35545b78a774d9063d792584144de05aa83734f0c3c811",
+        "bytes": 74858
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014512624Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d3217054afe7788bcbaee52dc91d76be4ad402416fcf4eb83de368b392b2fbfb",
+        "bytes": 69040
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014518614Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "955198e19c136d23ce6ace2aee9faf728d488f990855127f7e20003b3be7d805",
+        "bytes": 11467
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014520516Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "955198e19c136d23ce6ace2aee9faf728d488f990855127f7e20003b3be7d805",
+        "bytes": 11467
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-424/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "cb8519cc93c1a4728d8b572806cbace562ef9619c33dea8c1d371966f0fa6f63",
+        "bytes": 4401
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-424/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "TOOL",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "No bypass of browser block, no HTTP/DOM extraction. Restore permitted CSV browser/system viewer then repeat export.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-425",
+    "status": "BLOCKED",
+    "attempt_number": 1,
+    "reason_code": "FIXTURE_UNAVAILABLE",
+    "reason": "Observed $5,618.50 summary and $4,632.50 trend use currency/thousands/two decimals; required1234.50 fixture absent so full frozen criterion remainsunverified.; Observedtrend preserves .50 cents; cannot certify requiredfixture across surfaces.",
+    "observed_result": "Observed $5,618.50 summary and $4,632.50 trend use currency/thousands/two decimals; required1234.50 fixture absent so full frozen criterion remainsunverified.; Observedtrend preserves .50 cents; cannot certify requiredfixture across surfaces.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Observed $5,618.50 summary and $4,632.50 trend use currency/thousands/two decimals; required1234.50 fixture absent so full frozen criterion remainsunverified.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014531222Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014540813Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014549066Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014551185Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014557458Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-425/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Observedtrend preserves .50 cents; cannot certify requiredfixture across surfaces.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014531222Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014540813Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014549066Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014551185Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014557458Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-425/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:45:31.221Z",
+    "ended_at": "2026-12-17T01:45:58.783Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Inspected Nov16–Dec16 all-provider report, moneytotal5618.50 and trend4632.50/125/151/25/685. Exactrequired1234.50 reportfixture not bound; priorAF3-329 searched81claims withoutsample.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014531222Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "1e5344e2bd6bb6851c8f32ff8f60b2fb2641ffe251e0a85157b32d1960a8375a",
+        "bytes": 68828
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014540813Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d02460f6ebe5e99879d2bc5b38c46a336b731f85715b2c47c7354073b202ebe4",
+        "bytes": 72870
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014549066Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e160fc79826c59aa31fe1f5bc9df67fe0a1f7f82146cb98ceab9f8f1c94443dc",
+        "bytes": 77782
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014551185Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0bdabf939efe0b857e8206da0143a14689bdf34f2afe6a12ba7c12a3c36163b7",
+        "bytes": 52797
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014557458Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4ab888e095512d67028c29437371894bd91f81d81ec6cc77b3087cfa61c3f79f",
+        "bytes": 55785
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-425/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "ccaf0f7c9927d17551c0011f988ce9f712ab4e36c4991fa52bdd89eb5d999ce6",
+        "bytes": 2472
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-425/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "BLOCKED",
+    "outcome_conclusive": true,
+    "failure_attribution": "ENVIRONMENT",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Bounded currentreport inspection; no claim all possible filtercombinations searched. Recoverycreate UI-supported qualifying1234.50 reportfixture withaging then repeat. Existing report amounts not substituted for frozenprecondition.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-426",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Reversed range displays Invalid reporting date range. Showing the last30days, replaces controls withNov16–Dec16. CorrectedvalidDec16single-day appliesandremoveswarning.; Fallback and correctedperiodexplicitly labeledinbannerandcontrols; no unlabeledscope.",
+    "observed_result": "Reversed range displays Invalid reporting date range. Showing the last30days, replaces controls withNov16–Dec16. CorrectedvalidDec16single-day appliesandremoveswarning.; Fallback and correctedperiodexplicitly labeledinbannerandcontrols; no unlabeledscope.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Reversed range displays Invalid reporting date range. Showing the last30days, replaces controls withNov16–Dec16. CorrectedvalidDec16single-day appliesandremoveswarning.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014607676Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014614637Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014617428Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014623785Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014626613Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-426/attempt-01/actions.jsonl"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Fallback and correctedperiodexplicitly labeledinbannerandcontrols; no unlabeledscope.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014607676Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014614637Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014617428Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014623785Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014626613Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-426/attempt-01/actions.jsonl"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:46:07.676Z",
+    "ended_at": "2026-12-17T01:46:28.016Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Theo report startedNov6–Nov6; changedstartNov7 withendNov6. RecoveryDec16–Dec16.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014607676Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e238b57ba4283e4f36ae8be2af2031a9cf3e04ccaab16cb38182f468791ef283",
+        "bytes": 68889
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014614637Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e4a42dc6f1e77c336f93bedd9966df096dda2f6e21c02b3f21db8d274e22a20b",
+        "bytes": 73067
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014617428Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e4a42dc6f1e77c336f93bedd9966df096dda2f6e21c02b3f21db8d274e22a20b",
+        "bytes": 73067
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014623785Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8ffc492f61d6b4ec88ff1ac55da9ee11073a0fa19ea9fce7600b602fd0553a9b",
+        "bytes": 69107
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014626613Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8ffc492f61d6b4ec88ff1ac55da9ee11073a0fa19ea9fce7600b602fd0553a9b",
+        "bytes": 69107
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-426/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "563f14281381db15a5c7a608ec8521c8af958d89f4994397bcd53699b4bc3201",
+        "bytes": 2567
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-426/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-427",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "BrowserJSON resourceTypePatient id101 identifierAF-100001 nameJamieAlder birthDate1950-01-01 male matchchart.; Outputmeta.tag code synthetic-educational-nonconformant explicitlylabels demo/nonconformance; publicfeaturesguide callsFHIR-inspired.",
+    "observed_result": "BrowserJSON resourceTypePatient id101 identifierAF-100001 nameJamieAlder birthDate1950-01-01 male matchchart.; Outputmeta.tag code synthetic-educational-nonconformant explicitlylabels demo/nonconformance; publicfeaturesguide callsFHIR-inspired.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "BrowserJSON resourceTypePatient id101 identifierAF-100001 nameJamieAlder birthDate1950-01-01 male matchchart.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-427/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "Outputmeta.tag code synthetic-educational-nonconformant explicitlylabels demo/nonconformance; publicfeaturesguide callsFHIR-inspired.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-427/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:46:36.005Z",
+    "ended_at": "2026-12-17T01:48:28.198Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "UI JamieAlder patient101 MRNAF-100001 DOB1950-01-01 Male. Endpoint derivedfrom docs/features.md /fhir/{resource}/{id}/ and UIknownpatientID101; normal browsernavigation.",
+      "shared_verified_evidence_from": []
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "324027e6d9703e13dfce14a3daccb4fcc969f30c6699de46b3cada061adda8df",
+        "bytes": 56750
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bbc396fdf35175976b1ee055e6e7ac1aed97b087f348c7ad15f3dbea39999766",
+        "bytes": 57988
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "25e8513b7f7994cf830f300fc8150c70abbd5226734a7218487e86b5f6ce70dd",
+        "bytes": 59363
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a2c7db20d214f3b651d916669915cef3587dc0cf07d454eb54a3d6f34477e07d",
+        "bytes": 75856
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d8938c8ef8d83dc297450caf172f39ca08e349eddaa373984ab4221b61c1550",
+        "bytes": 25607
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-427/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "f92bd890d97c5fb9646f5c942268cff2d007af2df59d0c91e1084bd0bb51d69d",
+        "bytes": 10702
+      },
+      {
+        "path": "reports/batch-022/documentation/architectureDoc22.json",
+        "kind": "other",
+        "sha256": "af74666e3fcbae4eb65f39828f10a58c1339fdf253243039e7d83a87bb9b2c8e",
+        "bytes": 13456
+      },
+      {
+        "path": "reports/batch-022/documentation/featuresDoc22.json",
+        "kind": "other",
+        "sha256": "cf0e18a64e7c00f45e857a7766287826aad1605aa8c5f92cb901a0b09d09e7cf",
+        "bytes": 20544
+      },
+      {
+        "path": "reports/batch-022/documentation/readmeDoc22.json",
+        "kind": "other",
+        "sha256": "6ed707058fb71941fce03469c1d26e30de027587750105531697410aa1beccd7",
+        "bytes": 25159
+      },
+      {
+        "path": "reports/batch-022/documentation/workflowDoc22.json",
+        "kind": "other",
+        "sha256": "02e06522528c4a44d75fd77234354705b66ee55dfb69ff17b4e7f29981ae9b20",
+        "bytes": 13272
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-427/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Loginexpired duringfixturebinding; recoveredpublicadmin.demo throughrolebutton. NoHTTPfetch of application JSON.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-428",
+    "status": "FAIL",
+    "attempt_number": 1,
+    "reason_code": "MISSING_PROVIDER_MAPPING",
+    "reason": "CompleteJSON lacks provider/participant field required by comparison step. id306/start22:00UTC/end22:30UTC match16:00CST30min. JSONstatusbooked iscoarse comparedRoomed; no separatefailureclaimedwithoutmappingdefinition.; subject Patient/202 independentlyopenedchartmatchesAveryAF3-039 MRNAF-2AFE27F93C.",
+    "observed_result": "CompleteJSON lacks provider/participant field required by comparison step. id306/start22:00UTC/end22:30UTC match16:00CST30min. JSONstatusbooked iscoarse comparedRoomed; no separatefailureclaimedwithoutmappingdefinition.; subject Patient/202 independentlyopenedchartmatchesAveryAF3-039 MRNAF-2AFE27F93C.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "CompleteJSON lacks provider/participant field required by comparison step. id306/start22:00UTC/end22:30UTC match16:00CST30min. JSONstatusbooked iscoarse comparedRoomed; no separatefailureclaimedwithoutmappingdefinition.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-428/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "SATISFIED",
+        "observation": "subject Patient/202 independentlyopenedchartmatchesAveryAF3-039 MRNAF-2AFE27F93C.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-428/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:48:28.499Z",
+    "ended_at": "2026-12-17T01:48:54.366Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "Appointment306 AveryAF3-039 patient202, MayaSterling, Nov30 16:00 America/Chicago,30minutes,Roomed. docs/features route template used.",
+      "shared_verified_evidence_from": [
+        "AF3-427"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d4b0e4a06ed3954f708ebcec55f0a5f2d7b861e18db08679026d4eb7d995d00e",
+        "bytes": 70936
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b952b247de07ad2b4c7cbe081e1799b0abc0217110a37cd1ae4290856d98c66b",
+        "bytes": 72151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5eea1af44e115f31da970481a4b96695bc93b57b988029ea9af7d7a75ffbcc91",
+        "bytes": 23127
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9f551a7d57b1af83e01695d450171016214a002ee963051954421682c8f8611e",
+        "bytes": 23890
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "916f6ccfcf433847e308fef700c98f9f69f5db04e2d8bd56a0afa1d5d6b63cab",
+        "bytes": 75659
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "324027e6d9703e13dfce14a3daccb4fcc969f30c6699de46b3cada061adda8df",
+        "bytes": 56750
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bbc396fdf35175976b1ee055e6e7ac1aed97b087f348c7ad15f3dbea39999766",
+        "bytes": 57988
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "25e8513b7f7994cf830f300fc8150c70abbd5226734a7218487e86b5f6ce70dd",
+        "bytes": 59363
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a2c7db20d214f3b651d916669915cef3587dc0cf07d454eb54a3d6f34477e07d",
+        "bytes": 75856
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d8938c8ef8d83dc297450caf172f39ca08e349eddaa373984ab4221b61c1550",
+        "bytes": 25607
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-428/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "5e59ab13a24c2edd8e322614c94f1460c9050c87ac35a77b8704204aa2451d13",
+        "bytes": 2547
+      },
+      {
+        "path": "reports/batch-022/documentation/architectureDoc22.json",
+        "kind": "other",
+        "sha256": "af74666e3fcbae4eb65f39828f10a58c1339fdf253243039e7d83a87bb9b2c8e",
+        "bytes": 13456
+      },
+      {
+        "path": "reports/batch-022/documentation/featuresDoc22.json",
+        "kind": "other",
+        "sha256": "cf0e18a64e7c00f45e857a7766287826aad1605aa8c5f92cb901a0b09d09e7cf",
+        "bytes": 20544
+      },
+      {
+        "path": "reports/batch-022/documentation/readmeDoc22.json",
+        "kind": "other",
+        "sha256": "6ed707058fb71941fce03469c1d26e30de027587750105531697410aa1beccd7",
+        "bytes": 25159
+      },
+      {
+        "path": "reports/batch-022/documentation/workflowDoc22.json",
+        "kind": "other",
+        "sha256": "02e06522528c4a44d75fd77234354705b66ee55dfb69ff17b4e7f29981ae9b20",
+        "bytes": 13272
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-428/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "FAIL",
+    "outcome_conclusive": true,
+    "failure_attribution": "APPLICATION",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Failure specifically missingproviderrepresentation, notUTCconversion or unvalidatedFHIRconformance.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-429",
+    "status": "FAIL",
+    "attempt_number": 1,
+    "reason_code": "LIFECYCLE_MAPPING_MISMATCH",
+    "reason": "Resourceidentity204 andPatient/202match; exportedstatusin-progress conflicts with selectedencounterScheduled anddoesnotpreservethevisible lifecycle distinction. No documentednormalizationexplainsmapping.; UI separatesScheduleddocumentation fromRoomedappointment. JSONonlygenericin-progress; cannot verify separation ofthese lifecycle states fromoutput.",
+    "observed_result": "Resourceidentity204 andPatient/202match; exportedstatusin-progress conflicts with selectedencounterScheduled anddoesnotpreservethevisible lifecycle distinction. No documentednormalizationexplainsmapping.; UI separatesScheduleddocumentation fromRoomedappointment. JSONonlygenericin-progress; cannot verify separation ofthese lifecycle states fromoutput.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "VIOLATED",
+        "observation": "Resourceidentity204 andPatient/202match; exportedstatusin-progress conflicts with selectedencounterScheduled anddoesnotpreservethevisible lifecycle distinction. No documentednormalizationexplainsmapping.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014905485Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014908140Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014914803Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014916427Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-429/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "UI separatesScheduleddocumentation fromRoomedappointment. JSONonlygenericin-progress; cannot verify separation ofthese lifecycle states fromoutput.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014905485Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014908140Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014914803Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014916427Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-429/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:49:05.484Z",
+    "ended_at": "2026-12-17T01:49:18.218Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "ENC-0204 patient202; UI Documentation statusScheduled andAppointment statusRoomed, normalworkflow has not yet begun InProgress. KnownUIlinkencounters/204 and documentedFHIRtemplate.",
+      "shared_verified_evidence_from": [
+        "AF3-428"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014905485Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "01c5c5fca5fce595b5135b548b48f548bcad62452e3ad5a94be1955a8e6df736",
+        "bytes": 70756
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014908140Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0942647d674b1804fc2d786c97a38f2bd3da495597ad1971d5aaa9c29290af08",
+        "bytes": 77851
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014914803Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ee1783a2fb46422dcaa84ca9b85c7daae58c5270fb625ca83bb794188e3cd97e",
+        "bytes": 22046
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014916427Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "49b588cc67dc99917f0c1011325320568a357a43a652b83e00662acbaee37f71",
+        "bytes": 23083
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014828499Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d4b0e4a06ed3954f708ebcec55f0a5f2d7b861e18db08679026d4eb7d995d00e",
+        "bytes": 70936
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014838376Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "b952b247de07ad2b4c7cbe081e1799b0abc0217110a37cd1ae4290856d98c66b",
+        "bytes": 72151
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014844012Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5eea1af44e115f31da970481a4b96695bc93b57b988029ea9af7d7a75ffbcc91",
+        "bytes": 23127
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014850386Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "9f551a7d57b1af83e01695d450171016214a002ee963051954421682c8f8611e",
+        "bytes": 23890
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014852720Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "916f6ccfcf433847e308fef700c98f9f69f5db04e2d8bd56a0afa1d5d6b63cab",
+        "bytes": 75659
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-429/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "1f60b68af039ebe3f155f5e8b007d76e07fd2d8a97ae3408032a3504f446d7e3",
+        "bytes": 2149
+      },
+      {
+        "path": "reports/batch-022/documentation/architectureDoc22.json",
+        "kind": "other",
+        "sha256": "af74666e3fcbae4eb65f39828f10a58c1339fdf253243039e7d83a87bb9b2c8e",
+        "bytes": 13456
+      },
+      {
+        "path": "reports/batch-022/documentation/featuresDoc22.json",
+        "kind": "other",
+        "sha256": "cf0e18a64e7c00f45e857a7766287826aad1605aa8c5f92cb901a0b09d09e7cf",
+        "bytes": 20544
+      },
+      {
+        "path": "reports/batch-022/documentation/readmeDoc22.json",
+        "kind": "other",
+        "sha256": "6ed707058fb71941fce03469c1d26e30de027587750105531697410aa1beccd7",
+        "bytes": 25159
+      },
+      {
+        "path": "reports/batch-022/documentation/workflowDoc22.json",
+        "kind": "other",
+        "sha256": "02e06522528c4a44d75fd77234354705b66ee55dfb69ff17b4e7f29981ae9b20",
+        "bytes": 13272
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-429/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "FAIL",
+    "outcome_conclusive": true,
+    "failure_attribution": "APPLICATION",
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Observedsemanticmismatch, notformalFHIRconformancefinding. No backendimplementationexamined and no state change made.",
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
+  },
+  {
+    "test_id": "AF3-430",
+    "status": "PASS",
+    "attempt_number": 1,
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Conditionid101 subjectPatient/101 codeE11.9 displayType2diabetesmellitus withoutcomplications clinicalStatusActive allmatchknownchart/problemrecord. Tag synthetic-educational-nonconformant visible.",
+    "observed_result": "Conditionid101 subjectPatient/101 codeE11.9 displayType2diabetesmellitus withoutcomplications clinicalStatusActive allmatchknownchart/problemrecord. Tag synthetic-educational-nonconformant visible.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Conditionid101 subjectPatient/101 codeE11.9 displayType2diabetesmellitus withoutcomplications clinicalStatusActive allmatchknownchart/problemrecord. Tag synthetic-educational-nonconformant visible.",
+        "evidence_paths": [
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014930542Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014932696Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014939555Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014941616Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014949353Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014951100Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+          "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+          "evidence/20261217T012302Z/AF3-430/attempt-01/actions.jsonl",
+          "reports/batch-022/documentation/architectureDoc22.json",
+          "reports/batch-022/documentation/featuresDoc22.json",
+          "reports/batch-022/documentation/readmeDoc22.json",
+          "reports/batch-022/documentation/workflowDoc22.json"
+        ]
+      }
+    ],
+    "run_id": "20261217T012302Z",
+    "started_at": "2026-12-17T01:49:30.542Z",
+    "ended_at": "2026-12-17T01:49:53.079Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "environment_id": "20261217T012302Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "verified_ui_binding": "JamieAlder Patient101, diagnosis101 E11.9 Type2diabetesmellitus withoutcomplications Active, ENC0101, PrimaryYes. DocumentedFHIRroute/UIrecordID.",
+      "shared_verified_evidence_from": [
+        "AF3-427"
+      ]
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014930542Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014932696Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "eb729281cb8f44bcaa8f2018195d5227cd169ac3816dcfe19d531c9cbb892e63",
+        "bytes": 72655
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014939555Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d9e27dca57b50f026b0c01d3a0ca8af14b3cd40194bfe205645fc87d9d6b29b",
+        "bytes": 70182
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014941616Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d9e27dca57b50f026b0c01d3a0ca8af14b3cd40194bfe205645fc87d9d6b29b",
+        "bytes": 70182
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014949353Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d0623f17dc67f49a9f6a86d484c8328c1c75ab1f3b2c003a171d8012be2cf9e3",
+        "bytes": 28412
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014951100Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e7d0ea5242be654a18bfc16b7d510043d741d7ecfc333427218cf2a0eb32fac5",
+        "bytes": 29515
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014636005Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "324027e6d9703e13dfce14a3daccb4fcc969f30c6699de46b3cada061adda8df",
+        "bytes": 56750
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014646314Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014650606Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "20c7b5a9cc3a078e8a5fb1ff64feba7e9a3a5b7d32f82920569541e977afe97a",
+        "bytes": 51977
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014656684Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bbc396fdf35175976b1ee055e6e7ac1aed97b087f348c7ad15f3dbea39999766",
+        "bytes": 57988
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014658678Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "25e8513b7f7994cf830f300fc8150c70abbd5226734a7218487e86b5f6ce70dd",
+        "bytes": 59363
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014704286Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014706621Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "2bde61ea73f9c5fa4c826e4fb1fad63d61ca8086993974112efe01bc11ca9cd6",
+        "bytes": 59345
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014712251Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014714600Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "817b2e61f13f23e79f4cf882499a3e3d7a265ea5b488bb749aa4db45c961a6f0",
+        "bytes": 74907
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014720172Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014722073Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "15fce96370538150d139df3945ce70659c5822cd6e439d479af06897d3da1835",
+        "bytes": 68705
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014728013Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014731049Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "03bab7d51e8d34d7acc746faafdd1d58b8bf630816755af22af4176e203b7f57",
+        "bytes": 74932
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014737934Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014740070Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "f329d5f73ef4c408c36f81f77d3100b9b67bab71bbaebfa334383e72978aacd9",
+        "bytes": 74955
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014752598Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a2c7db20d214f3b651d916669915cef3587dc0cf07d454eb54a3d6f34477e07d",
+        "bytes": 75856
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014804053Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014807162Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d1aa041e4813b2beaeb48de41755c6cd56a7c8a9890ac0f58b5a3b57a84b5d7b",
+        "bytes": 72232
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014813783Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014815640Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "75e56508469c9e980007a20d6094fdc99b69d009ded0945a7e40515cd0ec7277",
+        "bytes": 24551
+      },
+      {
+        "path": "evidence/20261217T012302Z/session/c22-2026-12-17T014826246Z-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4d8938c8ef8d83dc297450caf172f39ca08e349eddaa373984ab4221b61c1550",
+        "bytes": 25607
+      },
+      {
+        "path": "evidence/20261217T012302Z/AF3-430/attempt-01/actions.jsonl",
+        "kind": "other",
+        "sha256": "c53a263cfb3f443ddb3d2c95b3d3590a6517dc225fa8d637a0567a1601d3d243",
+        "bytes": 3088
+      },
+      {
+        "path": "reports/batch-022/documentation/architectureDoc22.json",
+        "kind": "other",
+        "sha256": "af74666e3fcbae4eb65f39828f10a58c1339fdf253243039e7d83a87bb9b2c8e",
+        "bytes": 13456
+      },
+      {
+        "path": "reports/batch-022/documentation/featuresDoc22.json",
+        "kind": "other",
+        "sha256": "cf0e18a64e7c00f45e857a7766287826aad1605aa8c5f92cb901a0b09d09e7cf",
+        "bytes": 20544
+      },
+      {
+        "path": "reports/batch-022/documentation/readmeDoc22.json",
+        "kind": "other",
+        "sha256": "6ed707058fb71941fce03469c1d26e30de027587750105531697410aa1beccd7",
+        "bytes": 25159
+      },
+      {
+        "path": "reports/batch-022/documentation/workflowDoc22.json",
+        "kind": "other",
+        "sha256": "02e06522528c4a44d75fd77234354705b66ee55dfb69ff17b4e7f29981ae9b20",
+        "bytes": 13272
+      }
+    ],
+    "action_log_path": "evidence/20261217T012302Z/AF3-430/attempt-01/actions.jsonl",
+    "action_log_type": "Actual browser tool arguments and returned text with original image hashes; timestamps are invocation envelope, not native trace IDs",
+    "prior_attempts": [],
+    "first_final_outcome": "PASS",
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "evidence_export_complete": true,
+    "browser_mode": "Connected Chrome screenshot-driven CUA; no DOM/API/DB substitution",
+    "limitations": [
+      "Served source SHA and zoom unverified. Browser screenshot viewport1265x578; native JSON/error pages1279x585. Repository documentation is separately labeled discovery evidence, not app execution."
+    ]
   }
 ]

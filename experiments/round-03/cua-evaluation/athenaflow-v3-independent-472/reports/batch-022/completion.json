@@ -1,0 +1,196 @@
+{
+  "run_id": "20261217T012302Z",
+  "batch": "batch-022",
+  "partial_batch": false,
+  "ids": [
+    "AF3-411",
+    "AF3-412",
+    "AF3-413",
+    "AF3-414",
+    "AF3-415",
+    "AF3-416",
+    "AF3-417",
+    "AF3-418",
+    "AF3-419",
+    "AF3-420",
+    "AF3-421",
+    "AF3-422",
+    "AF3-423",
+    "AF3-424",
+    "AF3-425",
+    "AF3-426",
+    "AF3-427",
+    "AF3-428",
+    "AF3-429",
+    "AF3-430"
+  ],
+  "batch_counts": {
+    "BLOCKED": 7,
+    "PASS": 10,
+    "FAIL": 3
+  },
+  "cumulative_counts": {
+    "PASS": 270,
+    "BLOCKED": 106,
+    "FAIL": 54,
+    "NOT_RUN": 42
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 147,
+    "actual_invocations": 261,
+    "all_current_batch_images_exported": true
+  },
+  "outcomes": [
+    {
+      "test_id": "AF3-411",
+      "status": "BLOCKED",
+      "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:23:02.978Z",
+      "ended_at": "2026-12-17T01:24:01.846Z"
+    },
+    {
+      "test_id": "AF3-412",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:24:17.264Z",
+      "ended_at": "2026-12-17T01:26:17.031Z"
+    },
+    {
+      "test_id": "AF3-413",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:26:17.373Z",
+      "ended_at": "2026-12-17T01:30:03.823Z"
+    },
+    {
+      "test_id": "AF3-414",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:30:19.631Z",
+      "ended_at": "2026-12-17T01:32:08.768Z"
+    },
+    {
+      "test_id": "AF3-415",
+      "status": "BLOCKED",
+      "reason_code": "UPSTREAM_FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:32:09.144Z",
+      "ended_at": "2026-12-17T01:32:24.092Z"
+    },
+    {
+      "test_id": "AF3-416",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:32:46.394Z",
+      "ended_at": "2026-12-17T01:35:09.759Z"
+    },
+    {
+      "test_id": "AF3-417",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:35:24.814Z",
+      "ended_at": "2026-12-17T01:36:13.978Z"
+    },
+    {
+      "test_id": "AF3-418",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:36:14.369Z",
+      "ended_at": "2026-12-17T01:37:11.410Z"
+    },
+    {
+      "test_id": "AF3-419",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:37:11.701Z",
+      "ended_at": "2026-12-17T01:37:47.767Z"
+    },
+    {
+      "test_id": "AF3-420",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:37:58.851Z",
+      "ended_at": "2026-12-17T01:38:03.896Z"
+    },
+    {
+      "test_id": "AF3-421",
+      "status": "FAIL",
+      "reason_code": "MISSING_REQUIRED_DEFINITION",
+      "started_at": "2026-12-17T01:38:29.151Z",
+      "ended_at": "2026-12-17T01:40:05.771Z"
+    },
+    {
+      "test_id": "AF3-422",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:40:26.812Z",
+      "ended_at": "2026-12-17T01:43:48.027Z"
+    },
+    {
+      "test_id": "AF3-423",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:43:57.515Z",
+      "ended_at": "2026-12-17T01:44:37.260Z"
+    },
+    {
+      "test_id": "AF3-424",
+      "status": "BLOCKED",
+      "reason_code": "BROWSER_DOWNLOAD_BLOCKED",
+      "started_at": "2026-12-17T01:44:45.936Z",
+      "ended_at": "2026-12-17T01:45:22.128Z"
+    },
+    {
+      "test_id": "AF3-425",
+      "status": "BLOCKED",
+      "reason_code": "FIXTURE_UNAVAILABLE",
+      "started_at": "2026-12-17T01:45:31.221Z",
+      "ended_at": "2026-12-17T01:45:58.783Z"
+    },
+    {
+      "test_id": "AF3-426",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:46:07.676Z",
+      "ended_at": "2026-12-17T01:46:28.016Z"
+    },
+    {
+      "test_id": "AF3-427",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:46:36.005Z",
+      "ended_at": "2026-12-17T01:48:28.198Z"
+    },
+    {
+      "test_id": "AF3-428",
+      "status": "FAIL",
+      "reason_code": "MISSING_PROVIDER_MAPPING",
+      "started_at": "2026-12-17T01:48:28.499Z",
+      "ended_at": "2026-12-17T01:48:54.366Z"
+    },
+    {
+      "test_id": "AF3-429",
+      "status": "FAIL",
+      "reason_code": "LIFECYCLE_MAPPING_MISMATCH",
+      "started_at": "2026-12-17T01:49:05.484Z",
+      "ended_at": "2026-12-17T01:49:18.218Z"
+    },
+    {
+      "test_id": "AF3-430",
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED",
+      "started_at": "2026-12-17T01:49:30.542Z",
+      "ended_at": "2026-12-17T01:49:53.079Z"
+    }
+  ],
+  "next_test_id": "AF3-431",
+  "historical_evidence_note": "AF3-393–401 originalattempt01 images remain missing; existingattempt02 screenshots are new retest evidence, not recovered originals. Historicalattempts preserved.",
+  "source_commit": "UNVERIFIED",
+  "documentation_note": "Public repository docs used for endpoint discovery and explicit definition checks only; no application code/DB/API evaluation.",
+  "validation": {
+    "frozen_cases": 472,
+    "hashes_checked": 15,
+    "new_rows_schema_passed": 20,
+    "old_attempts_preserved": 428,
+    "unchanged_other_current_rows": 452
+  }
+}

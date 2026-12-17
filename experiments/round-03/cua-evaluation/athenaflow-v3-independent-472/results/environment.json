@@ -425,5 +425,19 @@
       "start": "2026-12-17T00:39:44.828Z",
       "end": "2026-12-17T00:58:22.164Z"
     }
+  },
+  "20261217T012302Z": {
+    "browser": "Connected Chrome extension",
+    "method": "Screenshot-driven CUA including native JSON viewer",
+    "app_url": "http://127.0.0.1:18310/",
+    "served_sha": "UNVERIFIED",
+    "viewport": "1265x578 app;1279x585 native JSON/error",
+    "zoom": "UNKNOWN_UNEXPOSED",
+    "clock": "UTC invocation timestamps; app America/Chicago Dec16 evening",
+    "preservation": "Original JPEG bytes hashed and saved before next browser action",
+    "observation_window": {
+      "start": "2026-12-17T01:23:02.978Z",
+      "end": "2026-12-17T01:49:53.079Z"
+    }
   }
 }

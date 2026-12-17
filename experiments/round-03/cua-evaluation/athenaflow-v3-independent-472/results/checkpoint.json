@@ -410,10 +410,7 @@
     "AF3-407",
     "AF3-408",
     "AF3-409",
-    "AF3-410"
-  ],
-  "next_test_id": "AF3-411",
-  "pending_ids": [
+    "AF3-410",
     "AF3-411",
     "AF3-412",
     "AF3-413",
@@ -433,7 +430,10 @@
     "AF3-427",
     "AF3-428",
     "AF3-429",
-    "AF3-430",
+    "AF3-430"
+  ],
+  "next_test_id": "AF3-431",
+  "pending_ids": [
     "AF3-431",
     "AF3-432",
     "AF3-433",
@@ -477,22 +477,22 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T003944Z-cont",
-  "last_remote_commit": "25a6f8bdea7dc5585893f9ab9980f91eb775140b",
+  "run_id": "20261217T012302Z",
+  "last_remote_commit": "9b9d90622b3503d86a38f661ec6edc34c9b45d6b",
   "last_uploaded_batch": "batch-021",
   "status": "READY_TO_RESUME",
-  "resume_instruction": "Resume frozen AF3-411 through430 as batch022, preserve original execution order (AF3-447 remains scheduled last). Do not rerun completed cases. Verify current admin report scope before new metric tests. Save every returned screenshot before next action.",
-  "last_observed_state": "admin.demo; Reports Dec15-Dec15 2026, Dr Elias Wren, all departments; Claims submitted1, Encounters0. Tab432239043 marked handoff. Task256 was completed once duringAF3-402; physician active count17->16. Tasks257 and248 alreadyCompleted. No pending write.",
-  "browser_recovery": "Connected Chrome operational; screenshots saved immediately",
-  "updated_at": "2026-12-17T01:02:37.144Z",
+  "resume_instruction": "Resume frozen AF3-431 following original execution_order.json as batch023 (AF3-447 remains last). Preserve completed cases. Save every returned screenshot before next action. FHIR endpoints documented in docs/features.md; use browser JSON viewer only.",
+  "last_observed_state": "admin.demo Avery Brooks; /fhir/Condition/101/ pretty-print JSON, Patient101 Jamie Alder diagnosisE11.9 Active. Tab432239043 marked handoff. No pending mutation. AF3-424 CSV blocked byChrome ERR_BLOCKED_BY_CLIENT. AF3-429 Encounter204 JSON in-progress vs UI Scheduled retained as semantic discrepancy.",
+  "browser_recovery": "Connected Chrome operational; public admin login restored; screenshots saved immediately",
+  "updated_at": "2026-12-17T01:52:01.109107+00:00",
   "pending_write": null,
-  "completed_batch": "batch-021",
-  "upload_status": "VERIFIED",
-  "active_batch": "batch-022",
+  "completed_batch": "batch-022",
+  "upload_status": "UPLOAD_PENDING",
+  "active_batch": "batch-023",
   "pending_native_confirmation": null,
-  "current_batch": "batch-022",
-  "last_completed_batch": "batch-021",
-  "last_verified_commit": "25a6f8bdea7dc5585893f9ab9980f91eb775140b",
+  "current_batch": "batch-023",
+  "last_completed_batch": "batch-022",
+  "last_verified_commit": "9b9d90622b3503d86a38f661ec6edc34c9b45d6b",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -648,36 +648,35 @@
   ],
   "resume_blocked_test_id": null,
   "next_batch_ids": [
-    "AF3-402",
-    "AF3-403",
-    "AF3-404",
-    "AF3-405",
-    "AF3-406",
-    "AF3-407",
-    "AF3-408",
-    "AF3-409",
-    "AF3-410"
+    "AF3-431",
+    "AF3-432",
+    "AF3-433",
+    "AF3-434",
+    "AF3-435",
+    "AF3-436",
+    "AF3-437",
+    "AF3-438",
+    "AF3-439",
+    "AF3-440",
+    "AF3-441",
+    "AF3-442",
+    "AF3-443",
+    "AF3-444",
+    "AF3-445",
+    "AF3-446",
+    "AF3-448",
+    "AF3-449",
+    "AF3-450",
+    "AF3-451"
   ],
-  "partial_batch": true,
-  "partial_batch_ids": [
-    "AF3-391",
-    "AF3-392",
-    "AF3-393",
-    "AF3-394",
-    "AF3-395",
-    "AF3-396",
-    "AF3-397",
-    "AF3-398",
-    "AF3-399",
-    "AF3-400",
-    "AF3-401"
-  ],
+  "partial_batch": false,
+  "partial_batch_ids": [],
   "last_uploaded_partial_batch": "batch-021",
   "counts": {
-    "PASS": 260,
-    "BLOCKED": 99,
-    "FAIL": 51,
-    "NOT_RUN": 62
+    "PASS": 270,
+    "BLOCKED": 106,
+    "FAIL": 54,
+    "NOT_RUN": 42
   },
   "partial_segment": null,
   "retest_evidence_quality": {
@@ -696,5 +695,10 @@
     "new_screenshot_files": 100,
     "new_invocations": 211,
     "new_attempt_evidence_export_complete": true
+  },
+  "batch022_evidence_quality": {
+    "original_screenshot_files": 147,
+    "actual_invocations": 261,
+    "all_current_batch_images_exported": true
   }
 }

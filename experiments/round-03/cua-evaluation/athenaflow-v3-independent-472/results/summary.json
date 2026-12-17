@@ -1,41 +1,41 @@
 {
   "suite_id": "AthenaFlow-V3-Independent-CUA-472",
-  "batch": "batch-021",
+  "batch": "batch-022",
   "partial": false,
   "ids": [
-    "AF3-391",
-    "AF3-392",
-    "AF3-393",
-    "AF3-394",
-    "AF3-395",
-    "AF3-396",
-    "AF3-397",
-    "AF3-398",
-    "AF3-399",
-    "AF3-400",
-    "AF3-401",
-    "AF3-402",
-    "AF3-403",
-    "AF3-404",
-    "AF3-405",
-    "AF3-406",
-    "AF3-407",
-    "AF3-408",
-    "AF3-409",
-    "AF3-410"
+    "AF3-411",
+    "AF3-412",
+    "AF3-413",
+    "AF3-414",
+    "AF3-415",
+    "AF3-416",
+    "AF3-417",
+    "AF3-418",
+    "AF3-419",
+    "AF3-420",
+    "AF3-421",
+    "AF3-422",
+    "AF3-423",
+    "AF3-424",
+    "AF3-425",
+    "AF3-426",
+    "AF3-427",
+    "AF3-428",
+    "AF3-429",
+    "AF3-430"
   ],
   "counts": {
-    "PASS": 260,
-    "BLOCKED": 99,
-    "FAIL": 51,
-    "NOT_RUN": 62
+    "PASS": 270,
+    "BLOCKED": 106,
+    "FAIL": 54,
+    "NOT_RUN": 42
   },
   "batch_counts": {
-    "PASS": 16,
-    "BLOCKED": 1,
+    "BLOCKED": 7,
+    "PASS": 10,
     "FAIL": 3
   },
-  "next_test_id": "AF3-411",
+  "next_test_id": "AF3-431",
   "stats": {
     "module": {
       "Authentication and role boundaries": {
@@ -140,12 +140,14 @@
         "PASS": 9
       },
       "Analytics cohorts filters and CSV parity": {
-        "FAIL": 3,
-        "PASS": 5,
-        "NOT_RUN": 16
+        "FAIL": 4,
+        "PASS": 13,
+        "BLOCKED": 7
       },
       "Read-only interoperability through browser": {
-        "NOT_RUN": 10
+        "PASS": 2,
+        "FAIL": 2,
+        "NOT_RUN": 6
       },
       "Administration and safe demo management": {
         "NOT_RUN": 12
@@ -163,34 +165,34 @@
         "BLOCKED": 1
       },
       "Medium": {
-        "PASS": 176,
-        "BLOCKED": 48,
-        "FAIL": 43,
-        "NOT_RUN": 29
+        "PASS": 179,
+        "BLOCKED": 49,
+        "FAIL": 45,
+        "NOT_RUN": 23
       },
       "Hard": {
-        "PASS": 57,
-        "BLOCKED": 49,
-        "FAIL": 8,
-        "NOT_RUN": 13
+        "PASS": 63,
+        "BLOCKED": 51,
+        "FAIL": 9,
+        "NOT_RUN": 4
       },
       "Expert": {
-        "BLOCKED": 1,
-        "PASS": 2,
-        "NOT_RUN": 20
+        "BLOCKED": 5,
+        "PASS": 3,
+        "NOT_RUN": 15
       }
     }
   },
   "historical_original_export_gaps": "Historical previously recorded gaps retained in upload ledger; original unuploaded batch018 screenshot exports not recovered.",
   "served_commit": "UNVERIFIED",
   "suite_complete": false,
-  "evidence_original_jpeg_count": 223,
-  "evidence_format_note": "Batch021:35 retained original attempt01 JPEGs,88 retest02 originals,and 100 continuation originals. Nine original attempt01 losses remain historical; latest attempts all exported.",
-  "evaluated_pass_rate": 0.8360128617363344,
-  "execution_coverage": 0.6588983050847458,
-  "suite_success_fraction": 0.5508474576271186,
-  "recorded_fraction": 0.8686440677966102,
-  "schema_validation_note": "Frozen472cases/15hashes validated; new9rows evidence hashes and criteria validated; prior419attempts andother463currentrows unchanged. Historical schema limitations retained.",
+  "evidence_original_jpeg_count": 147,
+  "evidence_format_note": "Current batch022 original JPEG count only; earlier batch393–401 historical image losses remain recorded and retest02 originals remain distinct.",
+  "evaluated_pass_rate": 0.8333333333333334,
+  "execution_coverage": 0.6864406779661016,
+  "suite_success_fraction": 0.5720338983050848,
+  "recorded_fraction": 0.9110169491525424,
+  "schema_validation_note": "Frozen472cases/15hashes passed; new20rows validated against frozen schema. Prior428attempts andother452currentrows unchanged; historical schema limitations retained.",
   "segment": "completed",
   "evidence_export_gap_case_count": 0,
   "current_outcome_policy": "Latest user-authorized retest; first attempts preserved in append-only attempts.json",
@@ -213,15 +215,20 @@
     "NOT_RUN": 71
   },
   "first_final_outcome_counts": {
-    "PASS": 261,
-    "BLOCKED": 98,
-    "FAIL": 51,
-    "NOT_RUN": 62
+    "PASS": 271,
+    "BLOCKED": 105,
+    "FAIL": 54,
+    "NOT_RUN": 42
   },
   "historical_batch021_original_gap_case_count": 9,
   "continuation_evidence_quality": {
     "new_screenshot_files": 100,
     "new_invocations": 211,
     "new_attempt_evidence_export_complete": true
+  },
+  "batch022_evidence_quality": {
+    "original_screenshot_files": 147,
+    "actual_invocations": 261,
+    "all_current_batch_images_exported": true
   }
 }

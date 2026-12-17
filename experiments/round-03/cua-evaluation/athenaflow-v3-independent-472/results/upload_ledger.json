@@ -842,5 +842,21 @@
     "verified_at": "2026-12-17T01:02:37.144Z",
     "verified_files": 121,
     "all_sha_and_size_match": true
+  },
+  {
+    "kind": "batch-022-completion",
+    "status": "UPLOAD_PENDING",
+    "run_id": "20261217T012302Z",
+    "recorded_at": "2026-12-17T01:52:01.109107+00:00",
+    "batch_counts": {
+      "BLOCKED": 7,
+      "PASS": 10,
+      "FAIL": 3
+    },
+    "evidence_quality": {
+      "original_screenshot_files": 147,
+      "actual_invocations": 261,
+      "all_current_batch_images_exported": true
+    }
   }
 ]
