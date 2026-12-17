@@ -450,17 +450,17 @@
     "AF3-448",
     "AF3-449",
     "AF3-450",
-    "AF3-451"
-  ],
-  "next_test_id": "AF3-452",
-  "pending_ids": [
+    "AF3-451",
     "AF3-452",
     "AF3-453",
     "AF3-454",
     "AF3-455",
     "AF3-456",
     "AF3-457",
-    "AF3-458",
+    "AF3-458"
+  ],
+  "next_test_id": "AF3-459",
+  "pending_ids": [
     "AF3-459",
     "AF3-460",
     "AF3-461",
@@ -477,19 +477,29 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T042158Z",
+  "run_id": "20261217T052006Z",
   "last_remote_commit": "3ab45e96ced970405e9c95c12f1492ba65bed7da",
   "last_uploaded_batch": "batch-023",
-  "status": "READY_TO_RESUME",
-  "resume_instruction": "Resume frozen AF3-452 as batch024 (452–471), then batch025 472 and447 last. Do not repeat completed cases. Save screenshots immediately. Preserve application code and runtime settings.",
-  "last_observed_state": "admin.demo; appointment306 history shows Confirmed→Arrived frontdesk.demo Nov30 3:40PM. No pending mutation or dialog. TestStaff27 Nurse/Inactive, Department8 and AppointmentType19 retained. New Patient207 AF3R042158 Audit449, MRNAF-1D00F8B0CA, phone6125550150. Provider16 restored to Internal Medicine. Browser viewport reset; usertab432239042 marked handoff.",
-  "browser_recovery": "Connected Chrome operational; public admin login restored; screenshots saved immediately",
-  "updated_at": "2026-12-17T04:52:14.769Z",
-  "pending_write": null,
+  "status": "INTERRUPTED",
+  "resume_instruction": "Inspect any native confirmation and encounter208 signature/version before further actions. Do not repeat Sign, Save draft, registration or appointment creation blindly. Continue AF3-459 then460–471 to finish batch024;472 and447 remain final batch.",
+  "last_observed_state": "physician.demo at encounter208; last screenshot shows unsigned Version2 and complete SOAP; Sign saved note clicked once; native confirm type observed; accept timed out. Post-action state UNKNOWN.",
+  "browser_recovery": "Native confirm accept timed out; post-action screenshot/dialog query MCP request timed out. Runtime bindings were then lost. Bootstrap succeeded and identified Chrome; subsequent session naming/documentation/tab-list call timed out.",
+  "updated_at": "2026-12-17T05:40:37.624118+00:00",
+  "pending_write": {
+    "test_id": "AF3-459",
+    "encounter_id": 208,
+    "action": "Sign saved note",
+    "post_action_state": "UNKNOWN"
+  },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
-  "pending_native_confirmation": null,
+  "pending_native_confirmation": {
+    "type": "confirm",
+    "case_id": "AF3-459",
+    "acceptance": "TIMED_OUT",
+    "post_action_state": "UNKNOWN"
+  },
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
   "last_verified_commit": "3ab45e96ced970405e9c95c12f1492ba65bed7da",
@@ -644,6 +654,12 @@
       "acceptance": "Emulation.setFocusEmulationEnabled timed out 10000ms",
       "resolved": "New tab fresh portal and staff UI showed original appointment still Scheduled, no repeated cancel.",
       "recorded_at": "2026-12-16T21:15:27.618229Z"
+    },
+    {
+      "case_id": "AF3-459",
+      "record": "reports/batch-024/recovery.json",
+      "recorded_at": "2026-12-17T05:40:37.624118+00:00",
+      "resolved": false
     }
   ],
   "resume_blocked_test_id": null,
@@ -669,14 +685,14 @@
     "AF3-450",
     "AF3-451"
   ],
-  "partial_batch": false,
+  "partial_batch": true,
   "partial_batch_ids": [],
   "last_uploaded_partial_batch": null,
   "counts": {
-    "PASS": 283,
+    "PASS": 288,
     "BLOCKED": 108,
-    "FAIL": 59,
-    "NOT_RUN": 22
+    "FAIL": 61,
+    "NOT_RUN": 15
   },
   "partial_segment": null,
   "retest_evidence_quality": {
@@ -706,5 +722,12 @@
     "actual_invocation_records": 192,
     "authored_action_logs": 20,
     "all_current_batch_images_exported": true
+  },
+  "batch024_evidence_quality": {
+    "original_screenshot_files": 90,
+    "actual_invocation_records": 113,
+    "authored_action_logs": 8,
+    "all_returned_images_saved": true,
+    "post_timeout_screenshot_available": false
   }
 }

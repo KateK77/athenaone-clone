@@ -3562,5 +3562,64 @@
       "summary": "Appointment306; prior fixture bindingAF3-093; state/history independently verified",
       "recovery": null
     }
+  },
+  "20261217T052006Z": {
+    "AF3-452": {
+      "policy_id": 207,
+      "patient_id": 204,
+      "role": "admin.demo"
+    },
+    "AF3-453": {
+      "claim": 95,
+      "patient": "Charlotte Alder",
+      "role": "admin.demo"
+    },
+    "AF3-454": {
+      "encounter_id": 201,
+      "note_id": 201,
+      "audit_id": 28,
+      "role": "admin.demo"
+    },
+    "AF3-455": {
+      "actors": [
+        "admin.demo",
+        "physician.demo",
+        "manager.demo"
+      ],
+      "role": "admin.demo"
+    },
+    "AF3-456": {
+      "patient_id": 101,
+      "role": "patient.demo",
+      "observed_staff_audit": 28
+    },
+    "AF3-457": {
+      "patient_id": 207,
+      "preferred_name": "<b>AF_TEST</b>",
+      "role": "admin.demo"
+    },
+    "AF3-458": {
+      "appointment": 306,
+      "policy": 207,
+      "claim": 139,
+      "clinical_note": 201,
+      "audit": 28,
+      "role": "admin.demo"
+    },
+    "AF3-459": {
+      "patient_id": 208,
+      "patient": "AF3R052006 Visit459",
+      "mrn": "AF-3643F4DB4C",
+      "appointment_id": 319,
+      "encounter_id": 208,
+      "policy_id": 209,
+      "roles": [
+        "frontdesk.demo",
+        "nurse.demo",
+        "physician.demo"
+      ],
+      "latest_verified_state": "Documentation Pending; unsigned Version2; appointment In Progress; primaryI10; reviews complete",
+      "pending_operation": "Sign saved note clicked once, native confirm observed; accept timed out; post-action state UNKNOWN"
+    }
   }
 }

@@ -1,0 +1,65 @@
+{
+  "batch": "batch-024",
+  "partial": true,
+  "planned_case_ids": [
+    "AF3-452",
+    "AF3-453",
+    "AF3-454",
+    "AF3-455",
+    "AF3-456",
+    "AF3-457",
+    "AF3-458",
+    "AF3-459",
+    "AF3-460",
+    "AF3-461",
+    "AF3-462",
+    "AF3-463",
+    "AF3-464",
+    "AF3-465",
+    "AF3-466",
+    "AF3-467",
+    "AF3-468",
+    "AF3-469",
+    "AF3-470",
+    "AF3-471"
+  ],
+  "case_ids": [
+    "AF3-452",
+    "AF3-453",
+    "AF3-454",
+    "AF3-455",
+    "AF3-456",
+    "AF3-457",
+    "AF3-458",
+    "AF3-459"
+  ],
+  "final_case_ids": [
+    "AF3-452",
+    "AF3-453",
+    "AF3-454",
+    "AF3-455",
+    "AF3-456",
+    "AF3-457",
+    "AF3-458"
+  ],
+  "counts": {
+    "PASS": 5,
+    "FAIL": 2,
+    "NOT_RUN": 1
+  },
+  "overall_counts": {
+    "PASS": 288,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 15
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 90,
+    "actual_invocation_records": 113,
+    "authored_action_logs": 8,
+    "all_returned_images_saved": true,
+    "post_timeout_screenshot_available": false
+  },
+  "next_test_id": "AF3-459",
+  "upload_status": "UPLOAD_PENDING"
+}

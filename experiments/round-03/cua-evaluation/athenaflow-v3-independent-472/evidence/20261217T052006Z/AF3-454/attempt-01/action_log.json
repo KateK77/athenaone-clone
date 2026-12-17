@@ -1,0 +1,139 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-454",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 10,
+      "started_at": "2026-12-17T05:21:29.518Z",
+      "ended_at": "2026-12-17T05:21:31.348Z",
+      "test_id": "AF3-454",
+      "code": "await af.goto('http://127.0.0.1:18310/encounters/201/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核查已签名病历的审计关联",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/010-signed-note-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 11,
+      "started_at": "2026-12-17T05:21:35.210Z",
+      "ended_at": "2026-12-17T05:21:37.169Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:730,y:163}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "定位病历活动历史",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 12,
+      "started_at": "2026-12-17T05:21:39.382Z",
+      "ended_at": "2026-12-17T05:21:40.792Z",
+      "test_id": "AF3-454",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看签名及追加记录",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/012-note-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 13,
+      "started_at": "2026-12-17T05:21:44.262Z",
+      "ended_at": "2026-12-17T05:21:46.269Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:478,y:766}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "展开签署版本历史",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/013-version-history-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 14,
+      "started_at": "2026-12-17T05:21:49.797Z",
+      "ended_at": "2026-12-17T05:21:51.380Z",
+      "test_id": "AF3-454",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "查找病历签署审计事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/014-audit-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 15,
+      "started_at": "2026-12-17T05:21:56.036Z",
+      "ended_at": "2026-12-17T05:21:59.290Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:471,y:279}); await af.cua.type({text:'sign'}); await af.cua.click({x:834,y:277}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "筛选签名审计事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/015-sign-filter-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 16,
+      "started_at": "2026-12-17T05:22:04.977Z",
+      "ended_at": "2026-12-17T05:22:08.157Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:463,y:278}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'note'}); await af.cua.click({x:832,y:278}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位病历文书事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/016-note-filter-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 17,
+      "started_at": "2026-12-17T05:22:11.278Z",
+      "ended_at": "2026-12-17T05:22:13.008Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:461,y:163}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "查看较早签名事件",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 18,
+      "started_at": "2026-12-17T05:22:16.417Z",
+      "ended_at": "2026-12-17T05:22:17.871Z",
+      "test_id": "AF3-454",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存病历签署与草稿事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/018-note-events-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 19,
+      "started_at": "2026-12-17T05:22:21.456Z",
+      "ended_at": "2026-12-17T05:22:23.237Z",
+      "test_id": "AF3-454",
+      "code": "await af.cua.click({x:403,y:650}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "打开匹配的签名审计详情",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-454/attempt-01/019-sign-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/audit/28/"
+        }
+      ]
+    }
+  ]
+}

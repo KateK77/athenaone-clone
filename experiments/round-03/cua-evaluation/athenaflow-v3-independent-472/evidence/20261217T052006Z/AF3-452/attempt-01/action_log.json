@@ -1,0 +1,34 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-452",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 1,
+      "started_at": "2026-12-17T05:20:12.097Z",
+      "ended_at": "2026-12-17T05:20:19.632Z",
+      "test_id": "AF3-452",
+      "code": "await vp.set({width:1440,height:900}); await af.goto('http://127.0.0.1:18310/records/insurance/207/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查资格验证历史",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-452/attempt-01/001-coverage-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 2,
+      "started_at": "2026-12-17T05:20:30.549Z",
+      "ended_at": "2026-12-17T05:20:33.438Z",
+      "test_id": "AF3-452",
+      "code": "await af.cua.click({x:832,y:240}); await af.cua.keypress({keys:['Control','End']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核查资格历史可读性",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-452/attempt-01/002-history-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

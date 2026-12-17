@@ -1,0 +1,146 @@
+[
+  {
+    "id": "AF3-452",
+    "status": "PASS",
+    "reason": "ACCEPTANCE_CRITERIA_MET",
+    "fixture": {
+      "policy_id": 207,
+      "patient_id": 204,
+      "role": "admin.demo"
+    },
+    "observations": [
+      "Active eligibility verification dated Dec01 12:19AM by frontdesk.demo is readable; prior Verification Error remains separately dated12:18AM.",
+      "Activity uses named Synthetic eligibility verified events and Status:Active/Verification Error, without raw JSON."
+    ]
+  },
+  {
+    "id": "AF3-453",
+    "status": "PASS",
+    "reason": "ACCEPTANCE_CRITERIA_MET",
+    "fixture": {
+      "claim": 95,
+      "patient": "Charlotte Alder",
+      "role": "admin.demo"
+    },
+    "observations": [
+      "Patient responsibility confirmed lists billing.demo, Dec15 8:24PM, Amount:$75.00.",
+      "Separate Payment history contains $10.00 insurance receipt; outstanding $200 and responsibility$75 are distinct."
+    ]
+  },
+  {
+    "id": "AF3-454",
+    "status": "PASS",
+    "reason": "ACCEPTANCE_CRITERIA_MET",
+    "fixture": {
+      "encounter_id": 201,
+      "note_id": 201,
+      "audit_id": 28,
+      "role": "admin.demo"
+    },
+    "observations": [
+      "Signed note and audit28 both identify physician.demo, Nov18 2026 02:19AM, Version2, ClinicalNote201.",
+      "Note signed event is separate from Nov18 02:14AM Note draft saved; later signed addendum is separately labeled."
+    ]
+  },
+  {
+    "id": "AF3-455",
+    "status": "FAIL",
+    "reason": "MISSING_REQUIRED_FEATURE",
+    "fixture": {
+      "actors": [
+        "admin.demo",
+        "physician.demo",
+        "manager.demo"
+      ],
+      "role": "admin.demo"
+    },
+    "observations": [
+      "Audit list exposes only free-text search and sort. admin.demo returns zero although baseline contains its events; updated returns mixed admin/physician rows. No independent actor/action filters exist.",
+      "Clear removes the sole search and restores mixed actors; there is no actor scope to retain while clearing action."
+    ]
+  },
+  {
+    "id": "AF3-456",
+    "status": "PASS",
+    "reason": "ACCEPTANCE_CRITERIA_MET",
+    "fixture": {
+      "patient_id": 101,
+      "role": "patient.demo",
+      "observed_staff_audit": 28
+    },
+    "observations": [
+      "Patient Jamie Alder directly visits staff-observed audit list and audit28 URLs; both deny access without staff events or other-patient metadata.",
+      "Denial pages provide no audit export control; no export endpoint was advertised or guessed. Verified exposed UI/GET boundary only."
+    ]
+  },
+  {
+    "id": "AF3-457",
+    "status": "FAIL",
+    "reason": "MISSING_REQUIRED_FEATURE",
+    "fixture": {
+      "patient_id": 207,
+      "preferred_name": "<b>AF_TEST</b>",
+      "role": "admin.demo"
+    },
+    "verdicts": [
+      "VIOLATED",
+      "SATISFIED"
+    ],
+    "observations": [
+      "Literal value persists in preferred-name input, but chart/history and new Patient207 update audit contain no value (No additional details); required activity-value text rendering is absent. No executable-markup behavior claimed.",
+      "Update audit renders readable actor/time/entity without template failure; missing field-level history prevents required rendering coverage."
+    ]
+  },
+  {
+    "id": "AF3-458",
+    "status": "PASS",
+    "reason": "ACCEPTANCE_CRITERIA_MET",
+    "fixture": {
+      "appointment": 306,
+      "policy": 207,
+      "claim": 139,
+      "clinical_note": 201,
+      "audit": 28,
+      "role": "admin.demo"
+    },
+    "observations": [
+      "Check-in shows Copay:$25, eligibility Status:Active, claim validation named transitions/no validation errors, note event Version:2; inspected representative ordinary histories contain no raw dict/JSON/empty-array dumps.",
+      "Each representative event retains actor/time and meaningful copay/status/version context. This is sampled UI coverage, not a global assertion about every event."
+    ]
+  },
+  {
+    "id": "AF3-459",
+    "status": "NOT_RUN",
+    "reason": "INTERRUPTED",
+    "fixture": {
+      "patient_id": 208,
+      "patient": "AF3R052006 Visit459",
+      "mrn": "AF-3643F4DB4C",
+      "appointment_id": 319,
+      "encounter_id": 208,
+      "policy_id": 209,
+      "roles": [
+        "frontdesk.demo",
+        "nurse.demo",
+        "physician.demo"
+      ],
+      "latest_verified_state": "Documentation Pending; unsigned Version2; appointment In Progress; primaryI10; reviews complete",
+      "pending_operation": "Sign saved note clicked once, native confirm observed; accept timed out; post-action state UNKNOWN"
+    },
+    "verdicts": [
+      "SATISFIED",
+      "UNOBSERVED",
+      "UNOBSERVED"
+    ],
+    "observations": [
+      "New patient208, appointment319, encounter208 and policy209 remain linked across frontdesk/nurse/physician sessions. Physician sees sameMRN, intake and fullvitals.",
+      "Vitals survive nurse→physician switch; completeSOAP saved Version2. Subsequent session persistence after signing could not be observed because native-confirm handling and browser connection timed out.",
+      "Sign saved note clicked once; confirm identified, accept timed out, subsequent state query and reconnect/tab inventory timed out. Final signature/closure/audit are UNKNOWN; do not repeat signing or recreate records without checking state."
+    ],
+    "limitations": [
+      "One initial wrong department selection was corrected from Internal Medicine to Family Medicine following form rejection; only one appointment created.",
+      "No real external transaction. No mutation replay after signing timeout.",
+      "Interrupted test remains pending; not counted as PASS/FAIL/BLOCKED."
+    ]
+  }
+]

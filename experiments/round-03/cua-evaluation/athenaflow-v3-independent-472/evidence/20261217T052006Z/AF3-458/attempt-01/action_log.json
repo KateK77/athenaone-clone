@@ -1,0 +1,108 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-458",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 41,
+      "started_at": "2026-12-17T05:24:38.786Z",
+      "ended_at": "2026-12-17T05:24:41.621Z",
+      "test_id": "AF3-458",
+      "code": "await af.goto('http://127.0.0.1:18310/records/schedule/306/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查普通预约活动历史",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/041-appointment-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 42,
+      "started_at": "2026-12-17T05:24:42.260Z",
+      "ended_at": "2026-12-17T05:24:44.840Z",
+      "test_id": "AF3-458",
+      "code": "await af.cua.click({x:767,y:202}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "定位预约活动详情",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 43,
+      "started_at": "2026-12-17T05:24:50.021Z",
+      "ended_at": "2026-12-17T05:24:52.490Z",
+      "test_id": "AF3-458",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存签到历史可读性证据",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/043-checkin-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 44,
+      "started_at": "2026-12-17T05:24:52.995Z",
+      "ended_at": "2026-12-17T05:24:54.568Z",
+      "test_id": "AF3-458",
+      "code": "await af.goto('http://127.0.0.1:18310/records/insurance/207/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "独立核对资格历史",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/044-eligibility-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 45,
+      "started_at": "2026-12-17T05:24:55.108Z",
+      "ended_at": "2026-12-17T05:24:56.797Z",
+      "test_id": "AF3-458",
+      "code": "await af.goto('http://127.0.0.1:18310/records/claims/139/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查理赔验证记录的业务描述",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/045-validation-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 46,
+      "started_at": "2026-12-17T05:25:00.521Z",
+      "ended_at": "2026-12-17T05:25:02.279Z",
+      "test_id": "AF3-458",
+      "code": "await af.cua.click({x:633,y:200}); await af.cua.keypress({keys:['PageDown']});",
+      "title": "定位理赔验证历史",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 47,
+      "started_at": "2026-12-17T05:25:04.829Z",
+      "ended_at": "2026-12-17T05:25:06.172Z",
+      "test_id": "AF3-458",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存理赔验证业务信息",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/047-claim-history-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 48,
+      "started_at": "2026-12-17T05:25:14.549Z",
+      "ended_at": "2026-12-17T05:25:16.246Z",
+      "test_id": "AF3-458",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/28/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "独立核对病历签署事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-458/attempt-01/048-encounter-event-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-455",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 20,
+      "started_at": "2026-12-17T05:22:29.096Z",
+      "ended_at": "2026-12-17T05:22:30.612Z",
+      "test_id": "AF3-455",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查审计筛选控件与基准记录",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-455/attempt-01/020-filters-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 21,
+      "started_at": "2026-12-17T05:22:35.740Z",
+      "ended_at": "2026-12-17T05:22:39.303Z",
+      "test_id": "AF3-455",
+      "code": "await af.cua.click({x:477,y:277}); await af.cua.type({text:'admin.demo'}); await af.cua.click({x:829,y:277}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "测试审计操作人筛选",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-455/attempt-01/021-actor-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 22,
+      "started_at": "2026-12-17T05:22:44.804Z",
+      "ended_at": "2026-12-17T05:22:48.515Z",
+      "test_id": "AF3-455",
+      "code": "await af.cua.click({x:470,y:281}); await af.cua.keypress({keys:['Control','A']}); await af.cua.type({text:'updated'}); await af.cua.click({x:844,y:280}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核查更新筛选的操作人范围",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-455/attempt-01/022-action-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 23,
+      "started_at": "2026-12-17T05:22:54.764Z",
+      "ended_at": "2026-12-17T05:22:56.484Z",
+      "test_id": "AF3-455",
+      "code": "await af.cua.click({x:902,y:280}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查清除筛选后的范围",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-455/attempt-01/023-clear-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

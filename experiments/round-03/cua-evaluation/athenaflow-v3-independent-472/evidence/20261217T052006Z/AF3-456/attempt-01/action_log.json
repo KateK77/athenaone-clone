@@ -1,0 +1,73 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-456",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 24,
+      "started_at": "2026-12-17T05:22:57.019Z",
+      "ended_at": "2026-12-17T05:22:58.882Z",
+      "test_id": "AF3-456",
+      "code": "await af.cua.click({x:1310,y:46}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备验证患者审计权限",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-456/attempt-01/024-admin-role-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 25,
+      "started_at": "2026-12-17T05:23:02.452Z",
+      "ended_at": "2026-12-17T05:23:04.099Z",
+      "test_id": "AF3-456",
+      "code": "await af.cua.click({x:1250,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换患者演示会话",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-456/attempt-01/025-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 26,
+      "started_at": "2026-12-17T05:23:07.839Z",
+      "ended_at": "2026-12-17T05:23:12.056Z",
+      "test_id": "AF3-456",
+      "code": "await af.cua.click({x:1270,y:722}); await af.cua.click({x:1074,y:433}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "登录患者演示账号",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-456/attempt-01/026-patient-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 27,
+      "started_at": "2026-12-17T05:23:18.827Z",
+      "ended_at": "2026-12-17T05:23:20.447Z",
+      "test_id": "AF3-456",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证患者不能读取审计列表",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-456/attempt-01/027-denied-list-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 28,
+      "started_at": "2026-12-17T05:23:20.913Z",
+      "ended_at": "2026-12-17T05:23:22.679Z",
+      "test_id": "AF3-456",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/28/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证审计详情也被拦截",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-456/attempt-01/028-denied-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

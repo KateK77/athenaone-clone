@@ -1,0 +1,15 @@
+{
+  "frozen_suite_valid": true,
+  "frozen_files_checked": 15,
+  "new_rows_schema_valid": 8,
+  "evidence_hashes_valid": 98,
+  "old_attempts_preserved": 468,
+  "unrelated_rows_preserved": 464,
+  "current_counts": {
+    "PASS": 288,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 15
+  },
+  "application_tests_by_validator": 0
+}

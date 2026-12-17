@@ -1,0 +1,165 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-457",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 29,
+      "started_at": "2026-12-17T05:23:27.819Z",
+      "ended_at": "2026-12-17T05:23:29.758Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:1323,y:43}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备特殊字符审计测试",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/029-patient-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 30,
+      "started_at": "2026-12-17T05:23:33.161Z",
+      "ended_at": "2026-12-17T05:23:35.007Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:1280,y:158}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "返回演示角色选择",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/030-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 31,
+      "started_at": "2026-12-17T05:23:39.808Z",
+      "ended_at": "2026-12-17T05:23:42.128Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:890,y:592}); await af.cua.click({x:1073,y:432}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "恢复管理员测试会话",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/031-admin-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 32,
+      "started_at": "2026-12-17T05:23:42.659Z",
+      "ended_at": "2026-12-17T05:23:44.347Z",
+      "test_id": "AF3-457",
+      "code": "await af.goto('http://127.0.0.1:18310/records/patients/207/edit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查独立患者测试字段",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/032-edit-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 33,
+      "started_at": "2026-12-17T05:23:50.744Z",
+      "ended_at": "2026-12-17T05:23:53.774Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:1023,y:459}); await af.cua.type({text:'<b>AF_TEST</b>'}); await af.cua.click({x:766,y:164}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "填写纯文本特殊字符测试值",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 34,
+      "started_at": "2026-12-17T05:23:55.988Z",
+      "ended_at": "2026-12-17T05:23:57.529Z",
+      "test_id": "AF3-457",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对保存前患者表单",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/034-before-save-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 35,
+      "started_at": "2026-12-17T05:24:01.449Z",
+      "ended_at": "2026-12-17T05:24:03.749Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:1182,y:743}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存并检查特殊字符显示",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/035-saved-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 36,
+      "started_at": "2026-12-17T05:24:07.617Z",
+      "ended_at": "2026-12-17T05:24:09.327Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:759,y:200}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "查看患者历史显示",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 37,
+      "started_at": "2026-12-17T05:24:12.893Z",
+      "ended_at": "2026-12-17T05:24:14.104Z",
+      "test_id": "AF3-457",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查患者页面的特殊字符展示",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/037-chart-bottom-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 38,
+      "started_at": "2026-12-17T05:24:14.588Z",
+      "ended_at": "2026-12-17T05:24:16.302Z",
+      "test_id": "AF3-457",
+      "code": "await af.goto('http://127.0.0.1:18310/records/audit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查本次更新审计事件",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/038-audit-event-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 39,
+      "started_at": "2026-12-17T05:24:24.502Z",
+      "ended_at": "2026-12-17T05:24:26.075Z",
+      "test_id": "AF3-457",
+      "code": "await af.cua.click({x:398,y:401}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核查特殊字符更新审计详情",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/039-event-detail-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/audit/826/"
+        }
+      ]
+    },
+    {
+      "seq": 40,
+      "started_at": "2026-12-17T05:24:26.579Z",
+      "ended_at": "2026-12-17T05:24:29.034Z",
+      "test_id": "AF3-457",
+      "code": "await af.goto('http://127.0.0.1:18310/records/patients/207/edit/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认特殊字符原样持久化",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-457/attempt-01/040-persisted-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

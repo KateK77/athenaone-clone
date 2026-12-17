@@ -1,0 +1,100 @@
+{
+  "kind": "authored_action_log",
+  "description": "Contemporaneous records of actual Browser tool invocations and returned text/screenshots; not a native trace export.",
+  "test_id": "AF3-453",
+  "run_id": "20261217T052006Z",
+  "invocations": [
+    {
+      "seq": 3,
+      "started_at": "2026-12-17T05:20:39.178Z",
+      "ended_at": "2026-12-17T05:20:40.868Z",
+      "test_id": "AF3-453",
+      "code": "await af.cua.click({x:76,y:768}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开财务审计测试记录",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-453/attempt-01/003-claims-list-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 4,
+      "started_at": "2026-12-17T05:20:45.140Z",
+      "ended_at": "2026-12-17T05:20:48.210Z",
+      "test_id": "AF3-453",
+      "code": "await af.cua.click({x:458,y:278}); await af.cua.type({text:'Charlotte Alder'}); await af.cua.click({x:993,y:277}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "查找责任金额为75的理赔",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-453/attempt-01/004-claim-search-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 5,
+      "started_at": "2026-12-17T05:20:52.974Z",
+      "ended_at": "2026-12-17T05:20:54.636Z",
+      "test_id": "AF3-453",
+      "code": "await af.goto('http://127.0.0.1:18310/records/claims/95/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取已绑定理赔审计",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-453/attempt-01/005-claim95-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 6,
+      "started_at": "2026-12-17T05:20:57.970Z",
+      "ended_at": "2026-12-17T05:21:09.171Z",
+      "test_id": "AF3-453",
+      "code": "await af.cua.scroll({x:1098,y:722,scrollY:634,scrollX:0}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查责任确认与付款记录分离",
+      "evidence_paths": [],
+      "isError": true,
+      "text": [
+        {
+          "type": "text",
+          "text": "Error: Timed out after 10000ms waiting for CDP command Input.synthesizeScrollGesture."
+        }
+      ]
+    },
+    {
+      "seq": 7,
+      "started_at": "2026-12-17T05:21:11.966Z",
+      "ended_at": "2026-12-17T05:21:13.658Z",
+      "test_id": "AF3-453",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查滚动后的理赔历史",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-453/attempt-01/007-history-state-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 8,
+      "started_at": "2026-12-17T05:21:17.695Z",
+      "ended_at": "2026-12-17T05:21:19.466Z",
+      "test_id": "AF3-453",
+      "code": "await af.cua.click({x:449,y:201}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "移动到理赔活动记录",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 9,
+      "started_at": "2026-12-17T05:21:21.573Z",
+      "ended_at": "2026-12-17T05:21:23.227Z",
+      "test_id": "AF3-453",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存财务审计证据",
+      "evidence_paths": [
+        "evidence/20261217T052006Z/AF3-453/attempt-01/009-history-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

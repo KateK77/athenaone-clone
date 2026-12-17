@@ -1,0 +1,24 @@
+{
+  "run_id": "20261217T052006Z",
+  "target_url": "http://127.0.0.1:18310/",
+  "source_commit": "2723877e8f52afe06c248ce21af5a5dcac4f059e",
+  "served_commit": null,
+  "commit_verification": "UNVERIFIED",
+  "browser_name": "Chrome",
+  "model": "UNKNOWN_UNEXPOSED",
+  "computer_use_tool": "mcp__codex_apps__browser_js; cua screenshots and observed/documented navigation; native dialog API",
+  "screenshot_driven": true,
+  "requested_viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewport_reset_at_end": false,
+  "viewport_reset_limitation": "Connection timeout prevented reset and tab marking.",
+  "application_timezone": "America/Chicago",
+  "notes": [
+    "No DOM, application API or database testing. No app code or runtime policy changes.",
+    "Original screenshot payloads identify MIMEPNG but bytesJPEG; stored unchanged as.jpg.",
+    "AF3-459 remains NOT_RUN/INTERRUPTED with preserved partial workflow; final signature unknown.",
+    "Historical AF3-393–401 original screenshot loss remains disclosed; separate retest evidence retained."
+  ]
+}

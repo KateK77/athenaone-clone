@@ -1,0 +1,12 @@
+{
+  "run_id": "20261217T052006Z",
+  "recorded_at": "2026-12-17T05:39:40.029Z",
+  "target": "http://127.0.0.1:18310/encounters/208/",
+  "tool_error": "Native confirm accept timed out; post-action screenshot/dialog query MCP request timed out. Runtime bindings were then lost. Bootstrap succeeded and identified Chrome; subsequent session naming/documentation/tab-list call timed out.",
+  "post_sign_state": "UNKNOWN",
+  "last_known_tab": "432239042",
+  "viewport_reset": "UNVERIFIED: connection timeout prevented reset",
+  "tab_marking": "UNAVAILABLE after connection failure",
+  "resume": "Inspect any native confirmation and encounter208 signature/version before further actions. Do not repeat Sign, Save draft, registration or appointment creation blindly. Continue AF3-459 then460–471 to finish batch024;472 and447 remain final batch.",
+  "native_trace": false
+}
