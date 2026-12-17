@@ -35,7 +35,8 @@
     "AF3-460",
     "AF3-461",
     "AF3-462",
-    "AF3-463"
+    "AF3-463",
+    "AF3-464"
   ],
   "final_case_ids": [
     "AF3-452",
@@ -48,18 +49,19 @@
     "AF3-459",
     "AF3-460",
     "AF3-461",
-    "AF3-462"
+    "AF3-462",
+    "AF3-463",
+    "AF3-464"
   ],
   "counts": {
-    "PASS": 9,
-    "FAIL": 2,
-    "NOT_RUN": 1
+    "PASS": 11,
+    "FAIL": 2
   },
   "overall_counts": {
-    "PASS": 292,
+    "PASS": 294,
     "BLOCKED": 108,
     "FAIL": 61,
-    "NOT_RUN": 11
+    "NOT_RUN": 9
   },
   "evidence_quality": {
     "original_screenshot_files": 90,
@@ -68,11 +70,11 @@
     "all_returned_images_saved": true,
     "post_timeout_screenshot_available": false
   },
-  "next_test_id": "AF3-463",
-  "upload_status": "VERIFIED",
+  "next_test_id": "AF3-465",
+  "upload_status": "UPLOAD_PENDING",
   "last_verified_commit": "8ddc5a92a1f922e14526dcd1bfce43a682ffbe66",
   "last_remote_commit": "8ddc5a92a1f922e14526dcd1bfce43a682ffbe66",
-  "updated_at": "2026-12-17T22:56:01.088970+00:00",
+  "updated_at": "2026-12-17T23:12:44.167420+00:00",
   "resume_evidence_quality": {
     "original_screenshot_files": 72,
     "actual_invocation_records": 146,

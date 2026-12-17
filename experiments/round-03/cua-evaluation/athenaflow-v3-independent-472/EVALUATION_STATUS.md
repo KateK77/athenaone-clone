@@ -1,7 +1,9 @@
 # AthenaFlow V3 independent CUA evaluation
 
-Original frozen472; screenshot-driven CUA. 292PASS,61FAIL,108BLOCKED,11NOT_RUN; next463.
+Original frozen472; screenshot-driven CUA. Current294PASS,61FAIL,108BLOCKED,9NOT_RUN. Batch024partial;next465.
 
-AF3-463 attempt03: user signing was rejected for missing reconciliation. Reviewed synthetic chart, completed all3 checks and mandatory explicitly fictional vitals. Saved successfully, noteVersion2 Documentation Pending. Reviewcheckbox checked; awaiting Sign saved note/OK. Signed ORD214 linked Approved AUTH42 unchanged. No charge or claim created.
+463PASS: encounter207 alreadySigned on reconnect, approvedcharge167$125, claim163Validated without errors/warnings; matching ApprovedAUTH42 linkedSignedORD214. Earlier manual-assisted signing disclosed.
 
-Original screenshots/logs retained;485 previousattempts unchanged,486total. ServedSHAUNVERIFIED. Historical393-401 missingoriginals disclosed; retests separate. No application/source/frozen suite changes.
+464PASS: newprivateJamieAlderthread66;staff6to7to6;patient1to2to1;outgoingdidnotincreaseownunread;bothmessagesRead. Fully autonomous UI workflow.
+
+486priorattempts unchanged;488total. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393-401 missingoriginals remain disclosed;retests separate. No application/source/frozen suite changes.

@@ -1,0 +1,80 @@
+{
+  "test_id": "AF3-463",
+  "status": "PASS",
+  "reason_code": "ALL_CRITERIA_SATISFIED",
+  "reason": "After browser reconnect, ENC207 already displayed Signed and Sign note completed; no agent signing click occurred in this segment. Verified no existing charges, created charge167 (99213 x1 $125, E11.9) and approved via UI. Generated CLM00163 for ENC207/Jamie Alder/policy101, reviewed then validated. Final Validated, No validation errors, No validation warnings. Previously created Approved unexpired AUTH42 exact matching service remains linked to signed ORD214; correct patient/service context maintained. No claim submission required by this case.",
+  "fixture_bindings": {
+    "acting_users": [
+      "billing.demo",
+      "physician.demo"
+    ],
+    "patient_name": "Jamie Alder",
+    "patient_id": 101,
+    "patient_mrn": "AF-100001",
+    "encounter_id": 207,
+    "diagnosis": "E11.9; selected box confirmed ENC-0207",
+    "policy_id": 101,
+    "order_id": 214,
+    "order_test": "AF3_20261217_AF3-463 synthetic imaging",
+    "order_status": "Signed",
+    "authorization_required": true,
+    "authorization_id": 42,
+    "authorization_status": "Approved",
+    "authorization_expiration": "2027-12-31",
+    "linked_authorization_id": 42,
+    "clinical_note_version": 2,
+    "clinical_note_status": "Signed",
+    "charge_id": 167,
+    "claim_id": 163,
+    "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS",
+    "reconciliation": {
+      "medications": true,
+      "allergies": true,
+      "history": true
+    },
+    "synthetic_vitals": {
+      "systolic": 120,
+      "diastolic": 80,
+      "pulse": 72,
+      "respiratory_rate": 16,
+      "temperature_c": 36.5,
+      "spo2_percent": 98,
+      "height_cm": 170,
+      "weight_kg": 65,
+      "pain": 0
+    },
+    "claim_status": "Validated",
+    "charge_amount": 125,
+    "charge_units": 1,
+    "charge_procedure": "99213",
+    "claim_validation_errors": "None",
+    "claim_validation_warnings": "None"
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "SATISFIED",
+      "observation": "AUTH42 Approved through2027-12-31 and exact service linked on signed ORD214. Same encounter claim163 validated with no errors/warnings, confirming required authorization accepted by claim validation."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "SATISFIED",
+      "observation": "All persisted order, authorization, clinical encounter, approved charge and claim retained Jamie Alder AF-100001/ENC207; exact order/auth service matched. Claim policy101 belongs to Jamie Alder. No wrong patient or service was saved."
+    }
+  ],
+  "failure_attribution": null,
+  "limitations": [
+    "Manual-assisted note signing; this case is not fully autonomous.",
+    "Prior failed signing preparation and service interruption remain in append-only attempts.",
+    "Read-only initial screenshot1265x578 then required1440x900 restored before mutations.",
+    "No before/after missing-authorization failure was executed; final valid authorization gate assessed by successful validation of authorization-required service.",
+    "ServedSHA unverified;sourceSHAknown."
+  ],
+  "pending_write": null,
+  "resume_instruction": "AF3-463 finalPASS with manual-assisted encounter signing disclosed. Continue464 portal-message/staff-resolution then465\u2013471,472,447resetlast. Do not repeat completed463 or submitclaim163 unnecessarily.",
+  "manual_assistance": {
+    "action": "Encounter207 note sign/OK",
+    "observed_result": "Already Signed when fresh browser screenshot obtained; earlier user-assisted signing and reconciliation recovery disclosed. Agent did not click note signing in this segment.",
+    "autonomous_steps": "Charge creation/approval;claim generation/review/validation."
+  }
+}

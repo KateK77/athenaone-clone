@@ -461,12 +461,12 @@
     "AF3-459",
     "AF3-460",
     "AF3-461",
-    "AF3-462"
-  ],
-  "next_test_id": "AF3-463",
-  "pending_ids": [
+    "AF3-462",
     "AF3-463",
-    "AF3-464",
+    "AF3-464"
+  ],
+  "next_test_id": "AF3-465",
+  "pending_ids": [
     "AF3-465",
     "AF3-466",
     "AF3-467",
@@ -477,31 +477,22 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T225138Z",
-  "last_remote_commit": "8ddc5a92a1f922e14526dcd1bfce43a682ffbe66",
+  "run_id": "20261217T230332Z",
+  "last_remote_commit": "e9913b7f8375e4e491d6223011e02f1d7032ee77",
   "last_uploaded_batch": "batch-023",
-  "status": "WAITING_MANUAL_SIGN",
-  "resume_instruction": "Inspect ENC207 signing outcome first. Reconciliation now complete and saved; Version2 SOAP unchanged; Signed ORD214 linked Approved AUTH42. Once encounter Signed, billing.demo add/approve one synthetic charge, generate and validate claim. Do not recreate order/auth. Complete463 then464\u2013471,472,447resetlast.",
-  "last_observed_state": "Manual signing attempt was rejected: Complete medication, allergy and history reconciliation. Reviewed synthetic chart history, active medications and penicillin/rash allergy. Completed three reconciliation checks and mandatory fictional vitals through clinical intake UI, explicitly labeled invented test data (120/80, pulse72, RR16,36.5C,98%,170cm,65kg,pain0). Saved successfully; all three checkmarks visible. Encounter207 remains Documentation Pending, Version2. Signed order214 and Approved authorization42 remain intact. Review checkbox checked again; signing button not clicked in this segment. Pending manual native-confirm sign before charge and claim creation.",
-  "browser_recovery": "Manual sign rejected for missing reconciliation. All3 checks and explicitly synthetic mandatory vitals now saved; noteVersion2 awaits sign. ORD214/Auth42 unchanged. No charge/claim.",
-  "updated_at": "2026-12-17T22:56:01.088970+00:00",
-  "pending_write": {
-    "test_id": "AF3-463",
-    "action": "Sign saved encounter note",
-    "click_performed": false,
-    "encounter_id": 207,
-    "version": 2,
-    "review_checkbox_checked": true,
-    "last_url": "http://127.0.0.1:18310/encounters/207/",
-    "post_action_state": "NOT_STARTED"
-  },
+  "status": "IN_PROGRESS",
+  "resume_instruction": "AF3-463 and464 finalPASS. Continue465 renewal/prescription then466–471,472,447resetlast. Do not repeat completedcases.",
+  "last_observed_state": "Created independent private patient thread66 from patient.demo/Jamie Alder AF-100001 at17:09. Patient outgoing message left own unread1 unchanged. Physician baseline6 increased7; new thread markedUnread. Reading thread reduced6 and messageRead. Physician reply17:11 left own unread6 unchanged; patient incoming increased1to2. Patient opened reply, unread2to1 and both messagesRead. Both roles consistently saw same private Jamie Alder thread and exact test marker.",
+  "browser_recovery": "463 finalPASS: SignedENC207 charge167 approved,claim163Validated noerrors/warnings. 464 finalPASS thread66 bothRead;countsverified. Next465.",
+  "updated_at": "2026-12-17T23:12:44.167420+00:00",
+  "pending_write": null,
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "8ddc5a92a1f922e14526dcd1bfce43a682ffbe66",
+  "last_verified_commit": "e9913b7f8375e4e491d6223011e02f1d7032ee77",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -667,7 +658,7 @@
       "automatic_confirm_handling_verified": false
     }
   ],
-  "resume_blocked_test_id": "AF3-463",
+  "resume_blocked_test_id": null,
   "next_batch_ids": [
     "AF3-431",
     "AF3-432",
@@ -692,14 +683,15 @@
   ],
   "partial_batch": true,
   "partial_batch_ids": [
-    "AF3-463"
+    "AF3-463",
+    "AF3-464"
   ],
   "last_uploaded_partial_batch": "batch-024",
   "counts": {
-    "PASS": 292,
+    "PASS": 294,
     "BLOCKED": 108,
     "FAIL": 61,
-    "NOT_RUN": 11
+    "NOT_RUN": 9
   },
   "partial_segment": null,
   "retest_evidence_quality": {
@@ -738,13 +730,13 @@
     "post_timeout_screenshot_available": false
   },
   "batch024_resume_evidence_quality": {
-    "original_screenshot_files": 21,
-    "actual_invocation_records": 41,
+    "original_screenshot_files": 40,
+    "actual_invocation_records": 81,
     "all_returned_images_saved": true,
     "native_trace_available": false,
-    "manual_assistance": "User attempted signing but reconciliation prerequisite rejected it. Agent completed reconciliation and mandatory synthetic vitals; awaiting sign again.",
-    "viewport_exception": "One screenshot1425x589;1440x900 restored before subsequent mutation."
+    "manual_assistance": "463 note already Signed at reconnect; earlier manual signing disclosed. Remaining463 actions and all464 actions autonomous.",
+    "viewport_exception": "Initial screenshot1265x578;1440x900 restored before mutation."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261217T225138Z/AF3-463/attempt-03/action_log.json"
+  "active_attempt_evidence": "evidence/20261217T230332Z/AF3-463/attempt-04/action_log.json"
 }

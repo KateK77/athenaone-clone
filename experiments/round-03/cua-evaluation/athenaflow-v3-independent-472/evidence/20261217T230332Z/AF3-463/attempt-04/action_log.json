@@ -1,0 +1,382 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 1,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:03:32.871Z",
+      "ended_at": "2026-12-17T23:03:34.033Z",
+      "code": "af = await afBrowserRetry.tabs.get('432239042'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取签署按钮当前状态",
+      "evidence_paths": [],
+      "text": [
+        "TypeError: Assignment to constant variable."
+      ],
+      "isError": true
+    },
+    {
+      "seq": 2,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:03:38.787Z",
+      "ended_at": "2026-12-17T23:03:45.537Z",
+      "code": "const afRetry = await afBrowserRetry.tabs.get('432239042'); await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取恢复连接后的签署页面",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/002-retry-sign-state-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 3,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:03:53.047Z",
+      "ended_at": "2026-12-17T23:03:54.219Z",
+      "code": "const afViewportRetry = await afBrowserRetry.capabilities.get('viewport'); await afViewportRetry.set({width:1440,height:900});",
+      "title": "恢复规定测试尺寸",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 4,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:03:57.809Z",
+      "ended_at": "2026-12-17T23:03:59.904Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对签署后的测试就诊",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/004-signed-encounter-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 5,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:03.729Z",
+      "ended_at": "2026-12-17T23:04:05.263Z",
+      "code": "await afRetry.cua.click({x:1300,y:42});",
+      "title": "切换至理赔工作角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 6,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:08.279Z",
+      "ended_at": "2026-12-17T23:04:10.273Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查账号菜单",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/006-role-menu-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 7,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:14.198Z",
+      "ended_at": "2026-12-17T23:04:15.792Z",
+      "code": "await afRetry.cua.click({x:1250,y:154});",
+      "title": "打开演示登录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 8,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:20.272Z",
+      "ended_at": "2026-12-17T23:04:22.357Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "查看理赔账号入口",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/008-login-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 9,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:25.597Z",
+      "ended_at": "2026-12-17T23:04:27.280Z",
+      "code": "await afRetry.cua.click({x:890,y:723});",
+      "title": "选择理赔演示账号",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 10,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:30.610Z",
+      "ended_at": "2026-12-17T23:04:32.494Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对选中的演示角色",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/010-billing-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 11,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:35.572Z",
+      "ended_at": "2026-12-17T23:04:37.286Z",
+      "code": "await afRetry.cua.click({x:1080,y:432});",
+      "title": "登录理赔账号",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 12,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:40.619Z",
+      "ended_at": "2026-12-17T23:04:42.007Z",
+      "code": "await afRetry.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "进入已签署就诊账务",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 13,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:44.804Z",
+      "ended_at": "2026-12-17T23:04:46.767Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对费用是否仍为空",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/013-charge-baseline-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 14,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:51.105Z",
+      "ended_at": "2026-12-17T23:04:52.546Z",
+      "code": "await afRetry.cua.click({x:373,y:500});",
+      "title": "添加同一就诊测试费用",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 15,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:04:56.780Z",
+      "ended_at": "2026-12-17T23:04:58.880Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查费用录入表单",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/015-charge-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 16,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:04.250Z",
+      "ended_at": "2026-12-17T23:05:09.931Z",
+      "code": "await afRetry.cua.click({x:1030,y:354}); await afRetry.cua.keypress({keys:['Home']}); await afRetry.cua.keypress({keys:['ArrowDown']}); await afRetry.cua.keypress({keys:['Enter']}); await afRetry.cua.click({x:535,y:461}); await afRetry.cua.keypress({keys:['Home']}); await afRetry.cua.keypress({keys:['ArrowDown']}); await afRetry.cua.keypress({keys:['Enter']}); await afRetry.cua.click({x:530,y:572}); await afRetry.cua.type({text:'125.00'});",
+      "title": "填写就诊费用及对应诊断",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 17,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:12.806Z",
+      "ended_at": "2026-12-17T23:05:14.780Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对费用保存前数据",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/017-charge-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 18,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:18.433Z",
+      "ended_at": "2026-12-17T23:05:20.310Z",
+      "code": "await afRetry.cua.click({x:1190,y:669});",
+      "title": "保存测试费用",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 19,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:25.068Z",
+      "ended_at": "2026-12-17T23:05:28.044Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({})); await nodeRepl.write(await afRetry.url());",
+      "title": "核对保存后的费用记录",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/019-charge-created-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/charges/167/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 20,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:32.793Z",
+      "ended_at": "2026-12-17T23:05:34.335Z",
+      "code": "await afRetry.cua.click({x:1220,y:420});",
+      "title": "批准本地模拟费用",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 21,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:37.092Z",
+      "ended_at": "2026-12-17T23:05:38.922Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "确认费用已批准",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/021-charge-approved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 22,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:54.354Z",
+      "ended_at": "2026-12-17T23:05:55.832Z",
+      "code": "await afRetry.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "返回就诊生成理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 23,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:05:59.063Z",
+      "ended_at": "2026-12-17T23:06:01.014Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对生成理赔前费用",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/023-claim-generation-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 24,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:05.684Z",
+      "ended_at": "2026-12-17T23:06:07.130Z",
+      "code": "await afRetry.cua.click({x:379,y:560});",
+      "title": "生成本地模拟理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 25,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:11.316Z",
+      "ended_at": "2026-12-17T23:06:13.285Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({})); await nodeRepl.write(await afRetry.url());",
+      "title": "核对生成的理赔记录",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/025-claim-created-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/claims/163/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 26,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:17.191Z",
+      "ended_at": "2026-12-17T23:06:18.567Z",
+      "code": "await afRetry.cua.click({x:827,y:460});",
+      "title": "审核模拟理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 27,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:21.973Z",
+      "ended_at": "2026-12-17T23:06:24.066Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查理赔校验入口",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/027-claim-review-done-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 28,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:28.619Z",
+      "ended_at": "2026-12-17T23:06:30.031Z",
+      "code": "await afRetry.cua.click({x:827,y:460});",
+      "title": "执行理赔授权校验",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 29,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:33.346Z",
+      "ended_at": "2026-12-17T23:06:35.163Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取理赔校验结果",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/029-claim-validation-result-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 30,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:40.597Z",
+      "ended_at": "2026-12-17T23:06:42.683Z",
+      "code": "await afRetry.cua.click({x:1396,y:640}); await afRetry.cua.keypress({keys:['Control','End']});",
+      "title": "检查校验错误和活动记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 31,
+      "test_id": "AF3-463",
+      "started_at": "2026-12-17T23:06:48.426Z",
+      "ended_at": "2026-12-17T23:06:50.307Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对无错误的最终理赔状态",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-463/attempt-04/031-claim-validated-details-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

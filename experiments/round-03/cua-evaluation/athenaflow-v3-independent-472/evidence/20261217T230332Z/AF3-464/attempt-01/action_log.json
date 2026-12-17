@@ -1,0 +1,607 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 32,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:29.061Z",
+      "ended_at": "2026-12-17T23:07:31.529Z",
+      "code": "await afRetry.cua.click({x:1395,y:655}); await afRetry.cua.keypress({keys:['Control','Home']});",
+      "title": "准备下一项消息流程测试",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 33,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:34.593Z",
+      "ended_at": "2026-12-17T23:07:36.672Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "定位工作人员角色切换",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/033-role-top-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 34,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:40.076Z",
+      "ended_at": "2026-12-17T23:07:41.889Z",
+      "code": "await afRetry.cua.click({x:1312,y:42});",
+      "title": "切换医生以记录消息基线",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 35,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:44.962Z",
+      "ended_at": "2026-12-17T23:07:46.788Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "查看登出按钮",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/035-billing-menu-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 36,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:50.145Z",
+      "ended_at": "2026-12-17T23:07:51.582Z",
+      "code": "await afRetry.cua.click({x:1250,y:154});",
+      "title": "打开医生演示登录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 37,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:54.715Z",
+      "ended_at": "2026-12-17T23:07:56.418Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对医生登录表单",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/037-physician-login-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 38,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:07:59.666Z",
+      "ended_at": "2026-12-17T23:08:01.213Z",
+      "code": "await afRetry.cua.click({x:1080,y:432});",
+      "title": "登录医生并核对未读基线",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 39,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:04.750Z",
+      "ended_at": "2026-12-17T23:08:06.849Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "记录工作人员未读数",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/039-staff-baseline-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 40,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:10.900Z",
+      "ended_at": "2026-12-17T23:08:12.420Z",
+      "code": "await afRetry.cua.click({x:1300,y:42});",
+      "title": "切换患者门户角色",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 41,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:15.893Z",
+      "ended_at": "2026-12-17T23:08:17.871Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查工作人员登出入口",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/041-staff-role-menu-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 42,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:21.973Z",
+      "ended_at": "2026-12-17T23:08:23.502Z",
+      "code": "await afRetry.cua.click({x:1250,y:154});",
+      "title": "打开患者演示登录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 43,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:27.090Z",
+      "ended_at": "2026-12-17T23:08:29.091Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取患者登录选项",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/043-patient-login-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 44,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:32.663Z",
+      "ended_at": "2026-12-17T23:08:34.195Z",
+      "code": "await afRetry.cua.click({x:1270,y:722});",
+      "title": "选择患者演示账号",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 45,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:37.502Z",
+      "ended_at": "2026-12-17T23:08:39.690Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对患者演示账号",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/045-patient-selected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 46,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:44.338Z",
+      "ended_at": "2026-12-17T23:08:50.460Z",
+      "code": "await afRetry.cua.click({x:1080,y:432});",
+      "title": "登录患者门户",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 47,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:08:54.095Z",
+      "ended_at": "2026-12-17T23:08:56.282Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对患者身份与未读基线",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/047-patient-baseline-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 48,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:02.044Z",
+      "ended_at": "2026-12-17T23:09:03.524Z",
+      "code": "await afRetry.cua.click({x:79,y:326});",
+      "title": "打开患者消息工作区",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 49,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:06.359Z",
+      "ended_at": "2026-12-17T23:09:08.357Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取患者消息列表",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/049-patient-messages-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 50,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:11.496Z",
+      "ended_at": "2026-12-17T23:09:12.810Z",
+      "code": "await afRetry.cua.click({x:1332,y:136});",
+      "title": "创建独立测试消息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 51,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:15.976Z",
+      "ended_at": "2026-12-17T23:09:17.864Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查新消息表单",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/051-message-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 52,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:23.166Z",
+      "ended_at": "2026-12-17T23:09:26.503Z",
+      "code": "await afRetry.cua.click({x:525,y:355}); await afRetry.cua.type({text:'AF3_20261217T230332Z_AF3-464 portal staff resolution'}); await afRetry.cua.click({x:1015,y:397}); await afRetry.cua.type({text:'Synthetic AF3-464 message from Jamie Alder AF-100001. Please acknowledge this local test message so we can verify patient-scoped reply and unread counts. No clinical care request.'});",
+      "title": "填写患者端测试消息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 53,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:29.384Z",
+      "ended_at": "2026-12-17T23:09:31.297Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对消息内容与当前身份",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/053-message-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 54,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:34.504Z",
+      "ended_at": "2026-12-17T23:09:37.147Z",
+      "code": "await afRetry.cua.click({x:1188,y:565});",
+      "title": "发送本地模拟患者消息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 55,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:41.541Z",
+      "ended_at": "2026-12-17T23:09:43.548Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({})); await nodeRepl.write(await afRetry.url());",
+      "title": "核对发送结果与发送方未读数",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/055-message-sent-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/messages/66/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 56,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:48.299Z",
+      "ended_at": "2026-12-17T23:09:50.115Z",
+      "code": "await afRetry.cua.click({x:1300,y:42});",
+      "title": "切换工作人员读取消息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 57,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:09:54.424Z",
+      "ended_at": "2026-12-17T23:09:56.288Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取患者登出菜单",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/057-patient-menu-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 58,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:01.816Z",
+      "ended_at": "2026-12-17T23:10:03.212Z",
+      "code": "await afRetry.cua.click({x:1250,y:154});",
+      "title": "返回医生登录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 59,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:09.423Z",
+      "ended_at": "2026-12-17T23:10:11.429Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对医生账号",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/059-staff-login-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 60,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:15.146Z",
+      "ended_at": "2026-12-17T23:10:16.739Z",
+      "code": "await afRetry.cua.click({x:1080,y:432});",
+      "title": "登录工作人员接收消息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 61,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:21.656Z",
+      "ended_at": "2026-12-17T23:10:23.633Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对工作人员未读增量",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/061-staff-unread-seven-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 62,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:28.938Z",
+      "ended_at": "2026-12-17T23:10:30.953Z",
+      "code": "await afRetry.cua.click({x:80,y:722});",
+      "title": "打开工作人员消息列表",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 63,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:34.451Z",
+      "ended_at": "2026-12-17T23:10:36.449Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "查找新消息的未读标记",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/063-staff-thread-unread-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 64,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:41.406Z",
+      "ended_at": "2026-12-17T23:10:42.815Z",
+      "code": "await afRetry.cua.click({x:797,y:402});",
+      "title": "读取独立测试会话",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 65,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:47.208Z",
+      "ended_at": "2026-12-17T23:10:49.126Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对阅读后的未读数和患者归属",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/065-staff-read-result-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 66,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:10:53.614Z",
+      "ended_at": "2026-12-17T23:10:55.395Z",
+      "code": "await afRetry.cua.click({x:776,y:584}); await afRetry.cua.type({text:'AF3_20261217T230332Z_AF3-464 staff reply: acknowledged for Jamie Alder AF-100001. Synthetic messaging workflow resolved; no medical advice. Please read to verify your unread count decreases.'});",
+      "title": "填写工作人员测试回复",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 67,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:00.271Z",
+      "ended_at": "2026-12-17T23:11:02.204Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对回复内容与患者会话",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/067-staff-reply-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 68,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:07.506Z",
+      "ended_at": "2026-12-17T23:11:09.014Z",
+      "code": "await afRetry.cua.click({x:385,y:686});",
+      "title": "发送工作人员模拟回复",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 69,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:12.083Z",
+      "ended_at": "2026-12-17T23:11:15.652Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对回复后的发送方未读数",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/069-staff-reply-sent-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 70,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:19.382Z",
+      "ended_at": "2026-12-17T23:11:21.209Z",
+      "code": "await afRetry.cua.click({x:1300,y:42});",
+      "title": "返回患者侧核对回复",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 71,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:24.320Z",
+      "ended_at": "2026-12-17T23:11:28.610Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "检查切换患者入口",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/071-reply-role-menu-view-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 72,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:32.833Z",
+      "ended_at": "2026-12-17T23:11:34.196Z",
+      "code": "await afRetry.cua.click({x:1250,y:154});",
+      "title": "退出工作人员会话",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 73,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:37.910Z",
+      "ended_at": "2026-12-17T23:11:39.799Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "读取患者角色选择",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/073-patient-relogin-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 74,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:43.719Z",
+      "ended_at": "2026-12-17T23:11:46.578Z",
+      "code": "await afRetry.cua.click({x:1270,y:722});",
+      "title": "选择同一患者账号",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 75,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:49.844Z",
+      "ended_at": "2026-12-17T23:11:51.975Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对患者登录身份",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/075-patient-reselected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 76,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:11:57.885Z",
+      "ended_at": "2026-12-17T23:11:59.381Z",
+      "code": "await afRetry.cua.click({x:1080,y:432});",
+      "title": "登录患者查看新回复",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 77,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:12:02.221Z",
+      "ended_at": "2026-12-17T23:12:04.235Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对患者未读数增加",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/077-patient-unread-two-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 78,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:12:08.955Z",
+      "ended_at": "2026-12-17T23:12:10.589Z",
+      "code": "await afRetry.cua.click({x:80,y:326});",
+      "title": "查看患者新回复列表",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 79,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:12:14.871Z",
+      "ended_at": "2026-12-17T23:12:16.973Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "确认患者会话未读标记",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/079-patient-reply-unread-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 80,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:12:20.671Z",
+      "ended_at": "2026-12-17T23:12:22.084Z",
+      "code": "await afRetry.cua.click({x:695,y:404});",
+      "title": "患者读取工作人员回复",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 81,
+      "test_id": "AF3-464",
+      "started_at": "2026-12-17T23:12:25.826Z",
+      "ended_at": "2026-12-17T23:12:27.812Z",
+      "code": "await nodeRepl.write(await afRetry.screenshot({}));",
+      "title": "核对双方已读与患者未读回落",
+      "evidence_paths": [
+        "evidence/20261217T230332Z/AF3-464/attempt-01/081-both-read-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

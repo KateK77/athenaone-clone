@@ -3717,9 +3717,9 @@
     "authorization_expiration": "2027-12-31",
     "linked_authorization_id": 42,
     "clinical_note_version": 2,
-    "clinical_note_status": "Documentation Pending",
-    "charge_id": null,
-    "claim_id": null,
+    "clinical_note_status": "Signed",
+    "charge_id": 167,
+    "claim_id": 163,
     "save_outcome": "CREATED_ONCE_AFTER_ZERO_RESULTS",
     "reconciliation": {
       "medications": true,
@@ -3736,6 +3736,41 @@
       "height_cm": 170,
       "weight_kg": 65,
       "pain": 0
-    }
+    },
+    "claim_status": "Validated",
+    "charge_amount": 125,
+    "charge_units": 1,
+    "charge_procedure": "99213",
+    "claim_validation_errors": "None",
+    "claim_validation_warnings": "None"
+  },
+  "AF3-464": {
+    "acting_users": [
+      "patient.demo",
+      "physician.demo"
+    ],
+    "patient_id": 101,
+    "patient_name": "Jamie Alder",
+    "patient_mrn": "AF-100001",
+    "thread_id": 66,
+    "subject": "AF3_20261217T230332Z_AF3-464 portal staff resolution",
+    "physician_name": "Alex Morgan",
+    "staff_unread_counts": [
+      6,
+      7,
+      6,
+      6
+    ],
+    "patient_unread_counts": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "final_message_states": [
+      "Read",
+      "Read"
+    ],
+    "fixture_reuse": "Existing demo patient/account reused read-only; independent new thread66 owns workflow."
   }
 }

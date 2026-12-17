@@ -1,0 +1,28 @@
+{
+  "validated_at": "2026-12-17T23:13:19.497543+00:00",
+  "current_rows": 472,
+  "attempts": 488,
+  "prior_attempts_unchanged": 486,
+  "changed_current_rows": [
+    "AF3-463",
+    "AF3-464"
+  ],
+  "new_rows_schema_valid": true,
+  "historical_schema_error_count": 694,
+  "historical_schema_errors_unchanged": true,
+  "counts": {
+    "PASS": 294,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 9
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 40,
+    "actual_invocation_records": 81,
+    "all_returned_images_saved": true,
+    "native_trace_available": false,
+    "manual_assistance": "463 note already Signed at reconnect; earlier manual signing disclosed. Remaining463 actions and all464 actions autonomous.",
+    "viewport_exception": "Initial screenshot1265x578;1440x900 restored before mutation."
+  },
+  "full_historical_images_local": false
+}
