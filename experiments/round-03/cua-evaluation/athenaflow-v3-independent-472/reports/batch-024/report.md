@@ -1,26 +1,24 @@
-# Batch024 partial checkpoint
+# Batch024 partial continuation
 
-Seven final outcomes:5 PASS,2 FAIL. AF3-459 interrupted and remains NOT_RUN. Current suite:288 PASS,61 FAIL,108 BLOCKED,15 NOT_RUN (457/472 final outcomes). Batch024 is not complete.
+Original frozen cases452–471; not a completed batch.
 
-90 original JPEG screenshots; 113 actual invocation records in8 authored action logs. Served commit UNVERIFIED.
-
-| Test | Outcome | Observation |
+| Case | Outcome | Observation |
 | --- | --- | --- |
-| AF3-452 | PASS | Active eligibility verification dated Dec01 12:19AM by frontdesk.demo is readable; prior Verification Error remains separately dated12:18AM. Activity uses named Synthetic eligibility verified events and Status:Active/Verification Error, without raw JSON. |
-| AF3-453 | PASS | Patient responsibility confirmed lists billing.demo, Dec15 8:24PM, Amount:$75.00. Separate Payment history contains $10.00 insurance receipt; outstanding $200 and responsibility$75 are distinct. |
-| AF3-454 | PASS | Signed note and audit28 both identify physician.demo, Nov18 2026 02:19AM, Version2, ClinicalNote201. Note signed event is separate from Nov18 02:14AM Note draft saved; later signed addendum is separately labeled. |
-| AF3-455 | FAIL | Audit list exposes only free-text search and sort. admin.demo returns zero although baseline contains its events; updated returns mixed admin/physician rows. No independent actor/action filters exist. Clear removes the sole search and restores mixed actors; there is no actor scope to retain while clearing action. |
-| AF3-456 | PASS | Patient Jamie Alder directly visits staff-observed audit list and audit28 URLs; both deny access without staff events or other-patient metadata. Denial pages provide no audit export control; no export endpoint was advertised or guessed. Verified exposed UI/GET boundary only. |
-| AF3-457 | FAIL | Literal value persists in preferred-name input, but chart/history and new Patient207 update audit contain no value (No additional details); required activity-value text rendering is absent. No executable-markup behavior claimed. Update audit renders readable actor/time/entity without template failure; missing field-level history prevents required rendering coverage. |
-| AF3-458 | PASS | Check-in shows Copay:$25, eligibility Status:Active, claim validation named transitions/no validation errors, note event Version:2; inspected representative ordinary histories contain no raw dict/JSON/empty-array dumps. Each representative event retains actor/time and meaningful copay/status/version context. This is sampled UI coverage, not a global assertion about every event. |
-| AF3-459 | NOT_RUN | New patient208, appointment319, encounter208 and policy209 remain linked across frontdesk/nurse/physician sessions. Physician sees sameMRN, intake and fullvitals. Vitals survive nurse→physician switch; completeSOAP saved Version2. Subsequent session persistence after signing could not be observed because native-confirm handling and browser connection timed out. Sign saved note clicked once; confirm identified, accept timed out, subsequent state query and reconnect/tab inventory timed out. Final signature/closure/audit are UNKNOWN; do not repeat signing or recreate records without checking state. |
+| AF3-452 | PASS |  |
+| AF3-453 | PASS |  |
+| AF3-454 | PASS |  |
+| AF3-455 | FAIL |  |
+| AF3-456 | PASS |  |
+| AF3-457 | FAIL |  |
+| AF3-458 | PASS |  |
+| AF3-459 | PASS | Fresh patient208/MRN AF-3643F4DB4C, appointment319, encounter208 lineage preserved from prior recorded workflow and current completion. Physician re-login retained original intake/vitals, I10 and SOAP Version2. Signature persisted after navigating appointment and closing encounter. Appointment Completed, encounter Closed; admin audit Note signed208 Version2 at15:08, appointment319 In Progress→Completed at15:09, Encounter closed208 at15:09 Dec17 2026. |
+| AF3-460 | PASS | Created own Laboratory order213 under freshly verified open encounter207/Jamie Alder101; Signed→Processing→Completed. New result209 consistently bound to213,13.9g/dL,reference13.0–17.0,Normal,unique AF3-460 marker. Patient.demo portal complete released-results card contained3 prior rows and omitted209 before release. After explicit release and fresh patient login, fourth row contains own marker13.9g/dL matching209. Published→Reviewed retained ReleasedNo and reviewerphysician.demo. Separate Released action changed flagYes while statusremainedReviewed; separate reviewed15:14/released15:16 events. |
+| AF3-461 | NOT_RUN | Own charges165 ($125) and166 ($75), both coder-approved, generated claim162 total/balance$200. Validated without errors; billing Submit clicked once, native confirm remains pending. Accepted/adjudicated/payment/closure not yet observed. User reports no visible popup; subsequent browser dialog query still returns confirm. Closed encounter208 and earlier verified signedVersion2 are the reused baseline; final post-financial-workflow note check remains pending. |
 
-## Resume without duplicate writes
+Counts: {"PASS": 7, "FAIL": 2, "NOT_RUN": 1}
 
-AF3-459 created patient208 (AF3R052006 Visit459, AF-3643F4DB4C), appointment319, encounter208, insurance209. Front desk registered/scheduled/checked in; nurse saved intake/vitals and roomed; physician started, added primary I10, saved complete SOAP Version2. Sign clicked once; native confirm acceptance timed out and later state reads failed. Signature/closure UNKNOWN. Inspect dialog and encounter208 before any repeat. Do not recreate these records. Resume459, then460–471, then472 and447 last.
+Overall: {"PASS": 290, "BLOCKED": 108, "FAIL": 61, "NOT_RUN": 13}
 
-AF3-457 literal preferred name persists in input but is absent from activity value rendering; this is missing audit context, not observed markup execution. AF3-456 tested exposed GET/UI boundary; no undisclosed export/POST endpoints inferred.
+459 required manual native-sign confirmation; 460 executed through screenshot-driven Browser CUA with no manual assistance. 461 is pending native Submit confirmation; do not repeat blindly. App served SHA remains UNVERIFIED. Historical393–401 missing originals are not claimed recovered; their separate retest evidence remains preserved.
 
-All prior attempts and unrelated rows preserved. Historical393–401 missing originals remain disclosed. No app code/configuration changed. Temporary viewport reset and handoff marking unavailable after connection outage.
-
-[Results](results.json) · [Evidence](evidence_index.json) · [Recovery](recovery.json) · [Statistics](../current/summary.md)
+Original screenshot bytes and actual invocation summaries are preserved. No app/source/frozen-suite changes. Prior attempts retained.

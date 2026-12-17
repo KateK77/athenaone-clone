@@ -1,0 +1,752 @@
+{
+  "log_type": "Authored contemporaneous summaries of actual Browser CUA invocations and returned text, not native trace export",
+  "run_id": "20261217T210231Z",
+  "test_id": "AF3-460",
+  "invocations": [
+    {
+      "seq": 32,
+      "started_at": "2026-12-17T21:11:07.016Z",
+      "ended_at": "2026-12-17T21:11:08.515Z",
+      "test_id": "AF3-460",
+      "code": "await af.goto('http://127.0.0.1:18310/patients/101/');",
+      "title": "核对门户关联患者的开放就诊",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 33,
+      "started_at": "2026-12-17T21:11:11.718Z",
+      "ended_at": "2026-12-17T21:11:13.443Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查患者与就诊入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/033-patient101-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 34,
+      "started_at": "2026-12-17T21:11:18.876Z",
+      "ended_at": "2026-12-17T21:11:20.413Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:401,y:371});",
+      "title": "核对开放就诊前置条件",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 35,
+      "started_at": "2026-12-17T21:11:23.948Z",
+      "ended_at": "2026-12-17T21:11:25.490Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取患者就诊清单",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/035-encounter-list-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 36,
+      "started_at": "2026-12-17T21:11:29.299Z",
+      "ended_at": "2026-12-17T21:11:31.146Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1305,y:43});",
+      "title": "准备医生角色创建独立检验订单",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 37,
+      "started_at": "2026-12-17T21:11:33.450Z",
+      "ended_at": "2026-12-17T21:11:34.835Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看管理员退出操作",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/037-admin-signout-control-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 38,
+      "started_at": "2026-12-17T21:11:40.142Z",
+      "ended_at": "2026-12-17T21:11:41.492Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1259,y:156});",
+      "title": "退出管理员会话",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 39,
+      "started_at": "2026-12-17T21:11:45.397Z",
+      "ended_at": "2026-12-17T21:11:47.009Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认演示角色登录页",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/039-physician-login-page-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 40,
+      "started_at": "2026-12-17T21:11:52.697Z",
+      "ended_at": "2026-12-17T21:11:54.552Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1070,y:432});",
+      "title": "登录医生创建检验",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 41,
+      "started_at": "2026-12-17T21:11:57.838Z",
+      "ended_at": "2026-12-17T21:11:59.292Z",
+      "test_id": "AF3-460",
+      "code": "await af.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "核对患者开放就诊详情",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 42,
+      "started_at": "2026-12-17T21:12:03.575Z",
+      "ended_at": "2026-12-17T21:12:04.948Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对检验创建前患者与就诊状态",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/042-enc207-before-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 43,
+      "started_at": "2026-12-17T21:12:08.401Z",
+      "ended_at": "2026-12-17T21:12:09.737Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1311,y:830});",
+      "title": "新建本用例独立检验订单",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 44,
+      "started_at": "2026-12-17T21:12:13.001Z",
+      "ended_at": "2026-12-17T21:12:14.448Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看订单字段与诊断绑定",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/044-order-form-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 45,
+      "started_at": "2026-12-17T21:12:19.667Z",
+      "ended_at": "2026-12-17T21:12:22.531Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:998,y:387}); await af.cua.type({text:'Jamie Alder'}); await af.cua.keypress({keys:['Tab']}); await af.cua.keypress({keys:['ArrowDown']}); await af.cua.keypress({keys:['Tab']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择当前患者的诊断",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/045-order-diagnosis-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 46,
+      "started_at": "2026-12-17T21:12:27.876Z",
+      "ended_at": "2026-12-17T21:12:31.069Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:995,y:497}); await af.cua.click({x:1007,y:675}); await af.cua.type({text:'AF3_20261217_AF3-460 CBC'}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['l']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "填写独立检验标记和类别",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 47,
+      "started_at": "2026-12-17T21:12:33.953Z",
+      "ended_at": "2026-12-17T21:12:35.717Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:693,y:625}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "检查检验保存前完整字段",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 48,
+      "started_at": "2026-12-17T21:12:39.761Z",
+      "ended_at": "2026-12-17T21:12:41.243Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对订单保存前值",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/048-order-ready-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 49,
+      "started_at": "2026-12-17T21:12:47.106Z",
+      "ended_at": "2026-12-17T21:12:48.517Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1179,y:745});",
+      "title": "保存新的合成检验订单",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 50,
+      "started_at": "2026-12-17T21:12:52.411Z",
+      "ended_at": "2026-12-17T21:12:53.915Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "读取新订单编号和草稿状态",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/050-draft-order-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/orders/213/"
+        }
+      ]
+    },
+    {
+      "seq": 51,
+      "started_at": "2026-12-17T21:12:57.712Z",
+      "ended_at": "2026-12-17T21:12:59.289Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1198,y:415});",
+      "title": "签署新检验订单",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 52,
+      "started_at": "2026-12-17T21:13:03.674Z",
+      "ended_at": "2026-12-17T21:13:05.042Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对签署订单后的处理入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/052-signed-order-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 53,
+      "started_at": "2026-12-17T21:13:11.249Z",
+      "ended_at": "2026-12-17T21:13:12.867Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1185,y:415});",
+      "title": "处理已签署检验订单",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 54,
+      "started_at": "2026-12-17T21:13:16.871Z",
+      "ended_at": "2026-12-17T21:13:18.238Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证处理状态及录入结果入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/054-processing-order-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 55,
+      "started_at": "2026-12-17T21:13:25.692Z",
+      "ended_at": "2026-12-17T21:13:27.062Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1196,y:587});",
+      "title": "录入独立合成检验结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 56,
+      "started_at": "2026-12-17T21:13:33.389Z",
+      "ended_at": "2026-12-17T21:13:34.732Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查结果录入字段",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/056-result-form-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 57,
+      "started_at": "2026-12-17T21:13:43.072Z",
+      "ended_at": "2026-12-17T21:13:49.807Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1006,y:350}); await af.cua.type({text:'13.9'}); await af.cua.click({x:522,y:459}); await af.cua.type({text:'g/dL'}); await af.cua.click({x:1003,y:459}); await af.cua.type({text:'13.0-17.0'}); await af.cua.click({x:1007,y:583}); await af.cua.type({text:'AF3-460 synthetic scalar CBC workflow result; no clinical interpretation.'}); await af.cua.keypress({keys:['Shift','Tab']}); await af.cua.keypress({keys:['n']}); await af.cua.keypress({keys:['Tab']});",
+      "title": "填写合成数值与追踪标记",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 58,
+      "started_at": "2026-12-17T21:13:54.481Z",
+      "ended_at": "2026-12-17T21:13:55.983Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对检验结果保存前字段",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/058-result-ready-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 59,
+      "started_at": "2026-12-17T21:14:01.454Z",
+      "ended_at": "2026-12-17T21:14:08.388Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1186,y:748});",
+      "title": "保存独立检验结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 60,
+      "started_at": "2026-12-17T21:14:14.429Z",
+      "ended_at": "2026-12-17T21:14:15.828Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "核对检验结果编号及未发布状态",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/060-result-entered-0.jpg"
+      ],
+      "isError": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/results/209/"
+        }
+      ]
+    },
+    {
+      "seq": 61,
+      "started_at": "2026-12-17T21:14:23.572Z",
+      "ended_at": "2026-12-17T21:14:25.039Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1191,y:414});",
+      "title": "发布合成检验结果供医生审核",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 62,
+      "started_at": "2026-12-17T21:14:28.805Z",
+      "ended_at": "2026-12-17T21:14:30.318Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证已发布但未向患者释放",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/062-published-result-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 63,
+      "started_at": "2026-12-17T21:14:35.172Z",
+      "ended_at": "2026-12-17T21:14:36.617Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1197,y:567});",
+      "title": "审核已发布检验结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 64,
+      "started_at": "2026-12-17T21:14:40.685Z",
+      "ended_at": "2026-12-17T21:14:42.244Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对审核与患者释放状态分离",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/064-reviewed-not-released-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 65,
+      "started_at": "2026-12-17T21:14:50.217Z",
+      "ended_at": "2026-12-17T21:14:52.430Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1306,y:44}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换患者核对释放前不可见",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/065-pre-release-switch-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 66,
+      "started_at": "2026-12-17T21:14:57.376Z",
+      "ended_at": "2026-12-17T21:14:58.821Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1260,y:156});",
+      "title": "退出医生以验证患者门户",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 67,
+      "started_at": "2026-12-17T21:15:03.389Z",
+      "ended_at": "2026-12-17T21:15:04.829Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看患者演示登录入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/067-patient-login-page-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 68,
+      "started_at": "2026-12-17T21:15:10.186Z",
+      "ended_at": "2026-12-17T21:15:12.117Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1269,y:722}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择关联患者账号",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/068-select-patient-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 69,
+      "started_at": "2026-12-17T21:15:20.348Z",
+      "ended_at": "2026-12-17T21:15:21.882Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1070,y:432});",
+      "title": "登录患者门户进行释放前检查",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 70,
+      "started_at": "2026-12-17T21:15:26.241Z",
+      "ended_at": "2026-12-17T21:15:27.883Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者身份和结果入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/070-portal-before-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 71,
+      "started_at": "2026-12-17T21:15:31.441Z",
+      "ended_at": "2026-12-17T21:15:32.813Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:831,y:401});",
+      "title": "查看释放前门户检验列表",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 72,
+      "started_at": "2026-12-17T21:15:39.145Z",
+      "ended_at": "2026-12-17T21:15:40.799Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认新检验尚未显示给患者",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/072-unreleased-absent-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 73,
+      "started_at": "2026-12-17T21:15:49.173Z",
+      "ended_at": "2026-12-17T21:15:51.355Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1090,y:278}); await af.cua.keypress({keys:['Control','Home']});",
+      "title": "返回患者账号操作区",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 74,
+      "started_at": "2026-12-17T21:15:55.337Z",
+      "ended_at": "2026-12-17T21:15:56.933Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位患者退出入口",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/074-portal-top-state-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 75,
+      "started_at": "2026-12-17T21:16:03.483Z",
+      "ended_at": "2026-12-17T21:16:05.917Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1308,y:43}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切回医生执行释放",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/075-patient-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 76,
+      "started_at": "2026-12-17T21:16:11.179Z",
+      "ended_at": "2026-12-17T21:16:12.741Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1256,y:156});",
+      "title": "退出患者会话以释放结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 77,
+      "started_at": "2026-12-17T21:16:16.725Z",
+      "ended_at": "2026-12-17T21:16:18.596Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对医生登录页",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/077-login-release-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 78,
+      "started_at": "2026-12-17T21:16:21.891Z",
+      "ended_at": "2026-12-17T21:16:23.953Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1072,y:431});",
+      "title": "恢复医生会话进行结果释放",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 79,
+      "started_at": "2026-12-17T21:16:28.636Z",
+      "ended_at": "2026-12-17T21:16:30.136Z",
+      "test_id": "AF3-460",
+      "code": "await af.goto('http://127.0.0.1:18310/records/results/209/');",
+      "title": "返回刚创建的检验结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 80,
+      "started_at": "2026-12-17T21:16:35.483Z",
+      "ended_at": "2026-12-17T21:16:37.332Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认会话切换后仍未释放",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/080-before-release-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 81,
+      "started_at": "2026-12-17T21:16:44.028Z",
+      "ended_at": "2026-12-17T21:16:45.517Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1186,y:349});",
+      "title": "向合成患者释放已审核结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 82,
+      "started_at": "2026-12-17T21:16:47.991Z",
+      "ended_at": "2026-12-17T21:16:49.387Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对释放状态和事件",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/082-released-result-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 83,
+      "started_at": "2026-12-17T21:16:54.667Z",
+      "ended_at": "2026-12-17T21:16:56.066Z",
+      "test_id": "AF3-460",
+      "code": "await af.goto('http://127.0.0.1:18310/records/orders/213/');",
+      "title": "核对同一订单自动完成状态",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 84,
+      "started_at": "2026-12-17T21:16:58.269Z",
+      "ended_at": "2026-12-17T21:16:59.715Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对订单与结果流程一致",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/084-order-completed-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 85,
+      "started_at": "2026-12-17T21:17:03.492Z",
+      "ended_at": "2026-12-17T21:17:05.672Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1308,y:43}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换患者查看已释放结果",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/085-postrelease-menu-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 86,
+      "started_at": "2026-12-17T21:17:11.489Z",
+      "ended_at": "2026-12-17T21:17:13.103Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1260,y:156});",
+      "title": "退出医生进行门户终验",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 87,
+      "started_at": "2026-12-17T21:17:17.063Z",
+      "ended_at": "2026-12-17T21:17:18.516Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看终验登录页",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/087-patient-final-login-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 88,
+      "started_at": "2026-12-17T21:17:25.161Z",
+      "ended_at": "2026-12-17T21:17:27.137Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1266,y:722}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择患者演示角色终验",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/088-select-patient-after-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 89,
+      "started_at": "2026-12-17T21:17:32.576Z",
+      "ended_at": "2026-12-17T21:17:34.179Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:1074,y:433});",
+      "title": "重新登录患者验证结果可见",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 90,
+      "started_at": "2026-12-17T21:17:38.723Z",
+      "ended_at": "2026-12-17T21:17:40.129Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对终验门户身份",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/090-portal-after-top-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 91,
+      "started_at": "2026-12-17T21:17:45.488Z",
+      "ended_at": "2026-12-17T21:17:47.089Z",
+      "test_id": "AF3-460",
+      "code": "await af.cua.click({x:833,y:400});",
+      "title": "查看已释放检验结果",
+      "evidence_paths": [],
+      "isError": false,
+      "text": []
+    },
+    {
+      "seq": 92,
+      "started_at": "2026-12-17T21:17:51.516Z",
+      "ended_at": "2026-12-17T21:17:53.132Z",
+      "test_id": "AF3-460",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核实患者现在能看到相同结果值",
+      "evidence_paths": [
+        "evidence/20261217T210231Z/AF3-460/attempt-01/092-released-visible-0.jpg"
+      ],
+      "isError": false,
+      "text": []
+    }
+  ]
+}

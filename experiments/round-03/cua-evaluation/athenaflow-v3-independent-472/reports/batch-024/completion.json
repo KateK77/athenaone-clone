@@ -31,7 +31,9 @@
     "AF3-456",
     "AF3-457",
     "AF3-458",
-    "AF3-459"
+    "AF3-459",
+    "AF3-460",
+    "AF3-461"
   ],
   "final_case_ids": [
     "AF3-452",
@@ -40,18 +42,20 @@
     "AF3-455",
     "AF3-456",
     "AF3-457",
-    "AF3-458"
+    "AF3-458",
+    "AF3-459",
+    "AF3-460"
   ],
   "counts": {
-    "PASS": 5,
+    "PASS": 7,
     "FAIL": 2,
     "NOT_RUN": 1
   },
   "overall_counts": {
-    "PASS": 288,
+    "PASS": 290,
     "BLOCKED": 108,
     "FAIL": 61,
-    "NOT_RUN": 15
+    "NOT_RUN": 13
   },
   "evidence_quality": {
     "original_screenshot_files": 90,
@@ -60,9 +64,15 @@
     "all_returned_images_saved": true,
     "post_timeout_screenshot_available": false
   },
-  "next_test_id": "AF3-459",
-  "upload_status": "VERIFIED",
+  "next_test_id": "AF3-461",
+  "upload_status": "UPLOAD_PENDING",
   "last_verified_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
   "last_remote_commit": "2fd29a1e615368d705a7a1fffc3d5d2d746ba860",
-  "updated_at": "2026-12-17T05:43:42.523458+00:00"
+  "updated_at": "2026-12-17T21:31:08.166844+00:00",
+  "resume_evidence_quality": {
+    "original_screenshot_files": 72,
+    "actual_invocation_records": 146,
+    "all_returned_images_saved": true,
+    "native_trace_available": false
+  }
 }

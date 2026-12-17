@@ -1,11 +1,11 @@
 # AthenaFlow V3 independent CUA evaluation
 
-430/472 recorded:270 PASS,54 FAIL,106 BLOCKED,42 NOT_RUN. Batch022 AF3-411–430:10 PASS,3 FAIL,7 BLOCKED. Next:AF3-431, original frozen execution order.
+459/472 have final outcomes: 290 PASS, 61 FAIL, 108 BLOCKED, 13 NOT_RUN. Batch024 is partial: AF3-452–460 completed; AF3-461 interrupted at native simulated-claim Submit confirmation. Resume by inspecting claim162 before any repeat submission. The remaining frozen order ends with472 then isolated reset447.
 
-This batch has 147 original JPEG screenshots and 261 actual browser invocation records, saved before subsequent actions. No application code, database, or hidden API substitution. Repository documents were used only for discovery/definition checks. Served source SHA remains unverified.
+This continuation completed459 and460. AF3-459 required a user click on the native signing confirmation; it is a manually assisted PASS. AF3-460 used screenshot-driven CUA throughout and verified portal absence before release and matching value after release. AF3-461 has two approved charges125+75 and a validated200 claim; no payment or closure is claimed yet.
 
-Failures:AF3-421 missing explicit no-show denominator/exclusion definition (observed arithmetic reconciles);AF3-428 appointment JSON lacks provider mapping;AF3-429 Scheduled encounter exports in-progress without documented normalization. AF3-424 CSV export was blocked by Chrome ERR_BLOCKED_BY_CLIENT. Other blocked cases lack the specified fixtures; they are not certified as passes from substitutes.
+72 original screenshot files and146 actual invocation summaries were saved in this continuation. The summaries are authored logs, not native event exports. The original472-case frozen suite passed its15-file hash validation. Current three rows conform to the result schema; preexisting legacy schema differences are unchanged. Served application SHA remains UNVERIFIED.
 
-[Batch report](reports/batch-022/completion.json) · [Attempts](results/attempts.json) · [Checkpoint](results/checkpoint.json) · [Upload ledger](results/upload_ledger.json)
+[Batch report](reports/batch-024/report.md) · [Current statistics](reports/current/summary.md) · [Attempts](results/attempts.json) · [Checkpoint](results/checkpoint.json) · [Upload ledger](results/upload_ledger.json)
 
-Historical AF3-393–401 original screenshot losses remain disclosed. Their separately recorded attempt02 originals were retested, not recovered. Frozen definitions, schedule, all428 priorattempts and452 unrelated current rows remain unchanged.
+Historical393–401 original screenshot losses remain disclosed; subsequent retest evidence is preserved, not described as recovered originals. No application/source/frozen-test changes. All476 prior attempts retained unchanged. Evaluation branch is unmerged.

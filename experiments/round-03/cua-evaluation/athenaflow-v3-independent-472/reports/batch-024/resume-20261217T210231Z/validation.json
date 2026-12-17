@@ -1,0 +1,8 @@
+{
+  "new_rows_schema_valid": true,
+  "preexisting_schema_errors_unchanged": 694,
+  "prior_attempts_unchanged": 476,
+  "unrelated_rows_unchanged": 469,
+  "new_evidence_files_hash_verified": 75,
+  "historical_evidence": "Preserved in remote baseline; not re-downloaded or rehashed locally."
+}

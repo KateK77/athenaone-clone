@@ -3621,5 +3621,53 @@
       "latest_verified_state": "Documentation Pending; unsigned Version2; appointment In Progress; primaryI10; reviews complete",
       "pending_operation": "Sign saved note clicked once, native confirm observed; accept timed out; post-action state UNKNOWN"
     }
+  },
+  "AF3-459": {
+    "patient_id": 208,
+    "patient": "AF3R052006 Visit459",
+    "mrn": "AF-3643F4DB4C",
+    "appointment_id": 319,
+    "encounter_id": 208,
+    "policy_id": 209,
+    "roles": [
+      "frontdesk.demo",
+      "nurse.demo",
+      "physician.demo"
+    ],
+    "latest_verified_state": "Encounter208 Closed, appointment319 Completed, signed physician.demo Version2, vitals and SOAP preserved",
+    "pending_operation": null
+  },
+  "AF3-460": {
+    "patient_id": 101,
+    "encounter_id": 207,
+    "order_id": 213,
+    "result_id": 209,
+    "acting_users": [
+      "physician.demo",
+      "patient.demo"
+    ],
+    "reuse_verified": "Open Scheduled encounter207/CheckedIn appointment verified; no mutation of prior orders/results.",
+    "marker": "AF3_20261217_AF3-460 CBC"
+  },
+  "AF3-461": {
+    "patient_id": 208,
+    "encounter_id": 208,
+    "appointment_id": 319,
+    "policy_id": 209,
+    "charge_ids": [
+      165,
+      166
+    ],
+    "claim_id": 162,
+    "total": 200,
+    "balance": 200,
+    "scenario": "Pay",
+    "acting_users": [
+      "coder.demo",
+      "billing.demo"
+    ],
+    "pending_operation": "Submit clicked once; native confirm observed. Inspect current claim state before repeating.",
+    "reuse_verified": "Closed encounter208 had no charges. Policy209 Active, effective2026-12-01,expires2027-12-31. Own two charges and claim created for AF3-461.",
+    "manual_confirmation_status": "User reports no visible popup; browser getJsDialog still reports confirm. No confirmation received and no outcome inferred."
   }
 }

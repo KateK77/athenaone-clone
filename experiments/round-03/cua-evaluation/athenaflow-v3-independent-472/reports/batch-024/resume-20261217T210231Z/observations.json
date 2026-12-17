@@ -1,0 +1,101 @@
+{
+  "run_id": "20261217T210231Z",
+  "outcomes": [
+    {
+      "test_id": "AF3-459",
+      "status": "PASS",
+      "manual_assistance": "User confirmed native sign dialog after dialog.accept and Enter timed out; not a fully autonomous pass.",
+      "criteria": [
+        {
+          "criterion_id": "C1",
+          "status": "PASS",
+          "observation": "Fresh patient208/MRN AF-3643F4DB4C, appointment319, encounter208 lineage preserved from prior recorded workflow and current completion."
+        },
+        {
+          "criterion_id": "C2",
+          "status": "PASS",
+          "observation": "Physician re-login retained original intake/vitals, I10 and SOAP Version2. Signature persisted after navigating appointment and closing encounter."
+        },
+        {
+          "criterion_id": "C3",
+          "status": "PASS",
+          "observation": "Appointment Completed, encounter Closed; admin audit Note signed208 Version2 at15:08, appointment319 In Progress\u2192Completed at15:09, Encounter closed208 at15:09 Dec17 2026."
+        }
+      ]
+    },
+    {
+      "test_id": "AF3-460",
+      "status": "PASS",
+      "criteria": [
+        {
+          "criterion_id": "C1",
+          "status": "PASS",
+          "observation": "Created own Laboratory order213 under freshly verified open encounter207/Jamie Alder101; Signed\u2192Processing\u2192Completed. New result209 consistently bound to213,13.9g/dL,reference13.0\u201317.0,Normal,unique AF3-460 marker."
+        },
+        {
+          "criterion_id": "C2",
+          "status": "PASS",
+          "observation": "Patient.demo portal complete released-results card contained3 prior rows and omitted209 before release. After explicit release and fresh patient login, fourth row contains own marker13.9g/dL matching209."
+        },
+        {
+          "criterion_id": "C3",
+          "status": "PASS",
+          "observation": "Published\u2192Reviewed retained ReleasedNo and reviewerphysician.demo. Separate Released action changed flagYes while statusremainedReviewed; separate reviewed15:14/released15:16 events."
+        }
+      ],
+      "limitations": [
+        "Processing branch of Collect/process specimen exercised; no separate specimen-collection UI or timestamp was asserted.",
+        "Scalar synthetic CBC value tests workflow preservation, not clinical panel correctness."
+      ],
+      "fixture_bindings": {
+        "patient_id": 101,
+        "encounter_id": 207,
+        "order_id": 213,
+        "result_id": 209,
+        "acting_users": [
+          "physician.demo",
+          "patient.demo"
+        ],
+        "reuse_verified": "Open Scheduled encounter207/CheckedIn appointment verified; no mutation of prior orders/results.",
+        "marker": "AF3_20261217_AF3-460 CBC"
+      }
+    }
+  ],
+  "pending": {
+    "test_id": "AF3-461",
+    "status": "NOT_RUN",
+    "criteria": [
+      {
+        "criterion_id": "C1",
+        "status": "UNOBSERVED",
+        "observation": "Own charges165 ($125) and166 ($75), both coder-approved, generated claim162 total/balance$200. Validated without errors; billing Submit clicked once, native confirm remains pending. Accepted/adjudicated/payment/closure not yet observed. User reports no visible popup; subsequent browser dialog query still returns confirm."
+      },
+      {
+        "criterion_id": "C2",
+        "status": "UNOBSERVED",
+        "observation": "Closed encounter208 and earlier verified signedVersion2 are the reused baseline; final post-financial-workflow note check remains pending."
+      }
+    ],
+    "fixture_bindings": {
+      "patient_id": 208,
+      "encounter_id": 208,
+      "appointment_id": 319,
+      "policy_id": 209,
+      "charge_ids": [
+        165,
+        166
+      ],
+      "claim_id": 162,
+      "total": 200,
+      "balance": 200,
+      "scenario": "Pay",
+      "acting_users": [
+        "coder.demo",
+        "billing.demo"
+      ],
+      "pending_operation": "Submit clicked once; native confirm observed. Inspect current claim state before repeating.",
+      "reuse_verified": "Closed encounter208 had no charges. Policy209 Active, effective2026-12-01,expires2027-12-31. Own two charges and claim created for AF3-461.",
+      "manual_confirmation_status": "User reports no visible popup; browser getJsDialog still reports confirm. No confirmation received and no outcome inferred."
+    }
+  }
+}
