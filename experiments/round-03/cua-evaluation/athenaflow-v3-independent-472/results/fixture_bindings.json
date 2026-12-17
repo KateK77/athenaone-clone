@@ -3679,20 +3679,21 @@
     "patient_mrn": "AF-100058",
     "patient_dob": "1957-10-04",
     "encounter_id": 158,
+    "encounter_url": "http://127.0.0.1:18310/encounters/158/",
     "claim_id": 138,
     "claim_url": "http://127.0.0.1:18310/records/claims/138/",
     "policy_id": 210,
-    "policy_url": "http://127.0.0.1:18310/records/insurance/210/",
-    "payer": "AF3-462 Synthetic Demo Health",
-    "member_id": "AF261217462",
-    "scenario": "Deny",
+    "denial_id": 42,
+    "denial_url": "http://127.0.0.1:18310/records/denials/42/",
+    "denial_status": "Corrected",
+    "scenario": "Pay",
     "total": 125,
     "balance": 125,
-    "baseline_charges": "One approved99213 $125 x1. No charge additions or new claim generation.",
+    "baseline_charges": "One approved99213 $125 x1;unchanged after Correct. No charge additions or claim generation.",
     "acting_users": [
       "billing.demo"
     ],
-    "reuse_verified": "Initial Draft claim138 had no recorded changes or submission. Original insurance remained unchanged; own new policy210 assigned. Current Validated with no errors/warnings.",
-    "pending_operation": "FIRST Submit not yet clicked. User should click Submit and OK; inspect resulting status and history before any further write."
+    "reuse_verified": "Resumed attempt1 only after observing Submitted at16:01. Claim138 retained; own policy210 Active. Current Validated after denial correction.",
+    "pending_operation": "SECOND Submit not clicked. User to click Submit/OK; inspect new submission timestamp/history before proceeding."
   }
 }

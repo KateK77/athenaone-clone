@@ -1,0 +1,62 @@
+{
+  "test_id": "AF3-462",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED",
+  "reason": "User-assisted firstSubmit verified at16:01. Payer response Accepted then Deny adjudication yielded Denied16:05 and new denial42 authorization-documentation-missing. Investigation marker saved16:07. Supported Correct action returned same claim138 to Draft, automatically changed scenario to Pay and denial42 to Corrected; Review/Revalidate reached Validated16:08 without errors/warnings. Original one approved99213$125 charge, total/balance$125, original Submit/Accepted/Denied/Correct history and denial reason/investigation retained. SECOND Submit has NOT been clicked; final resubmission and accepted response pending.",
+  "fixture_bindings": {
+    "patient_name": "James Cedar",
+    "patient_mrn": "AF-100058",
+    "patient_dob": "1957-10-04",
+    "encounter_id": 158,
+    "encounter_url": "http://127.0.0.1:18310/encounters/158/",
+    "claim_id": 138,
+    "claim_url": "http://127.0.0.1:18310/records/claims/138/",
+    "policy_id": 210,
+    "denial_id": 42,
+    "denial_url": "http://127.0.0.1:18310/records/denials/42/",
+    "denial_status": "Corrected",
+    "scenario": "Pay",
+    "total": 125,
+    "balance": 125,
+    "baseline_charges": "One approved99213 $125 x1;unchanged after Correct. No charge additions or claim generation.",
+    "acting_users": [
+      "billing.demo"
+    ],
+    "reuse_verified": "Resumed attempt1 only after observing Submitted at16:01. Claim138 retained; own policy210 Active. Current Validated after denial correction.",
+    "pending_operation": "SECOND Submit not clicked. User to click Submit/OK; inspect new submission timestamp/history before proceeding."
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED",
+      "observation": "Observed Submitted→Accepted→Denied→Correct(Draft/Pay)→ReadyforReview→Validated. Required secondSubmit and post-correctionAccepted response remain pending."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "UNOBSERVED",
+      "observation": "Original denial42 reason and marker retained with Corrected status; claim history retains original16:01Submit,16:05Accepted/Denied,16:07Correct,16:08Validate. Resubmission history not yet created."
+    },
+    {
+      "criterion_id": "C3",
+      "verdict": "UNOBSERVED",
+      "observation": "After correction, one original approved99213$125 charge remains; no duplicate observed. Final post-resubmission charge check pending."
+    }
+  ],
+  "failure_attribution": "TOOL",
+  "limitations": [
+    "FirstSubmit performed manually by user and verified in actual browser; not fully autonomous.",
+    "Paused before secondSubmit because automatic native-confirm handler previously repeatedly timed out.",
+    "One screenshot1425x589 after viewport changed;1440x900 restored.",
+    "One scroll tool timeout occurred; subsequent screenshot confirmed requested section and preserved history;no repeated mutation."
+  ],
+  "manual_assistance": "User firstSubmit16:01 verified. SecondSubmit awaiting user; not yet clicked.",
+  "pending_write": {
+    "test_id": "AF3-462",
+    "claim_id": 138,
+    "action": "SECOND Submit after correction",
+    "click_performed": false,
+    "post_action_state": "Validated",
+    "first_submit_local_time": "2026-12-17T16:01:00-06:00"
+  },
+  "resume_instruction": "AF3-462 claim138 now Validated/Pay after supported Denied→Correct workflow;denial42Corrected and original histories retained,$125singlecharge. SECOND Submit not clicked. After user Submit/OK,verify newSubmit timestamp/history,run Payer response toAccepted,then verify unchanged singlecharge and preserved originaldenial/resubmissionhistory before finaloutcome. Continue463–471,472,447resetlast."
+}

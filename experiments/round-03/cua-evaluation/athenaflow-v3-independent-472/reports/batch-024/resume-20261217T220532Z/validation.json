@@ -1,0 +1,27 @@
+{
+  "validated_at": "2026-12-17T22:10:14.518938+00:00",
+  "current_rows": 472,
+  "attempts": 482,
+  "prior_attempts_unchanged": 481,
+  "changed_current_rows": [
+    "AF3-462"
+  ],
+  "new_rows_schema_valid": true,
+  "historical_schema_error_count": 694,
+  "historical_schema_errors_unchanged": true,
+  "counts": {
+    "PASS": 291,
+    "BLOCKED": 108,
+    "FAIL": 61,
+    "NOT_RUN": 12
+  },
+  "evidence_quality": {
+    "original_screenshot_files": 18,
+    "actual_invocation_records": 38,
+    "all_returned_images_saved": true,
+    "native_trace_available": false,
+    "manual_assistance": "462 firstSubmit verified;secondSubmit pending.",
+    "viewport_exception": "One screenshot1425x589;restored1440x900."
+  },
+  "full_historical_images_local": false
+}

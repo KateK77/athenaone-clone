@@ -960,5 +960,15 @@
       "unrelated_blobs_unchanged": 4544,
       "partial_batch": true
     }
+  },
+  {
+    "kind": "batch-024-checkpoint",
+    "status": "UPLOAD_PENDING",
+    "run_id": "20261217T220532Z",
+    "recorded_at": "2026-12-17T22:10:14.518938+00:00",
+    "base_commit": "81e6228e51f2c1beef2e40fb542715eaa36f5c92",
+    "completed_ids": [],
+    "interrupted_id": "AF3-462",
+    "source_of_evidence": "Original screenshots and authored actual CUA invocation logs"
   }
 ]

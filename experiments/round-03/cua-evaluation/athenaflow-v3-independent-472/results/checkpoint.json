@@ -477,28 +477,29 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261217T213730Z",
-  "last_remote_commit": "5c04c66e8cf74e0685e9ae11bd096c77014f464d",
+  "run_id": "20261217T220532Z",
+  "last_remote_commit": "81e6228e51f2c1beef2e40fb542715eaa36f5c92",
   "last_uploaded_batch": "batch-023",
-  "status": "WAITING_USER_SUBMIT",
-  "resume_instruction": "AF3-461 final PASS. AF3-462 claim138 Validated/Deny,$125,policy210Active, firstSubmit NOT yet clicked. After user clicks Submit/OK, inspect status/history; run payer response to denial, investigate/correct through visible UI, revalidate/resubmit, then verify accepted and one original charge. Continue463–471,472,447resetlast.",
-  "last_observed_state": "Prepared permitted reuse claim138/encounter158 James Cedar with one approved99213 $125 charge and no initial submission/history. UI set Deny scenario. Initial validation exposed old policy malformed member ID/inactive eligibility. Created own policy210 AF3-462 Synthetic Demo Health/memberAF261217462/effective2026-01-01 through2027-12-31 and verified Active. Bound same-patient policy, re-reviewed/revalidated: claim138 Validated, total/balance$125, no validation errors/warnings, SubmittedAtblank. First Submit has NOT been clicked; awaiting manual native-confirm assistance before denial/correction/resubmission.",
-  "browser_recovery": "461 resolved by user-assisted Submit after reload;Closed verified.462 paused before firstSubmit because native-confirm handler remains unreliable.",
-  "updated_at": "2026-12-17T21:56:54.238673+00:00",
+  "status": "WAITING_USER_RESUBMIT",
+  "resume_instruction": "AF3-462 claim138 now Validated/Pay after supported Denied→Correct workflow;denial42Corrected and original histories retained,$125singlecharge. SECOND Submit not clicked. After user Submit/OK,verify newSubmit timestamp/history,run Payer response toAccepted,then verify unchanged singlecharge and preserved originaldenial/resubmissionhistory before finaloutcome. Continue463–471,472,447resetlast.",
+  "last_observed_state": "User-assisted firstSubmit verified at16:01. Payer response Accepted then Deny adjudication yielded Denied16:05 and new denial42 authorization-documentation-missing. Investigation marker saved16:07. Supported Correct action returned same claim138 to Draft, automatically changed scenario to Pay and denial42 to Corrected; Review/Revalidate reached Validated16:08 without errors/warnings. Original one approved99213$125 charge, total/balance$125, original Submit/Accepted/Denied/Correct history and denial reason/investigation retained. SECOND Submit has NOT been clicked; final resubmission and accepted response pending.",
+  "browser_recovery": "FirstSubmit verified. Deny adjudication and supported Correct completed;now Validated/Pay awaiting secondSubmit. Native-confirm handler still unreliable.",
+  "updated_at": "2026-12-17T22:09:44.143215+00:00",
   "pending_write": {
     "test_id": "AF3-462",
     "claim_id": 138,
-    "action": "FIRST Submit",
+    "action": "SECOND Submit after correction",
     "click_performed": false,
-    "post_action_state": "Validated"
+    "post_action_state": "Validated",
+    "first_submit_local_time": "2026-12-17T16:01:00-06:00"
   },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
-  "last_verified_commit": "5c04c66e8cf74e0685e9ae11bd096c77014f464d",
+  "last_verified_commit": "81e6228e51f2c1beef2e40fb542715eaa36f5c92",
   "historical_browser_interruptions": [
     {
       "type": "confirm",
@@ -689,7 +690,6 @@
   ],
   "partial_batch": true,
   "partial_batch_ids": [
-    "AF3-461",
     "AF3-462"
   ],
   "last_uploaded_partial_batch": "batch-024",
@@ -736,13 +736,13 @@
     "post_timeout_screenshot_available": false
   },
   "batch024_resume_evidence_quality": {
-    "original_screenshot_files": 61,
-    "actual_invocation_records": 123,
+    "original_screenshot_files": 18,
+    "actual_invocation_records": 38,
     "all_returned_images_saved": true,
     "native_trace_available": false,
-    "manual_assistance": "461 Submit manually completed by user;462 awaiting firstSubmit.",
-    "viewport_exception": "462 one screenshot1440x596;restored1440x900 before saving form."
+    "manual_assistance": "462 firstSubmit verified;secondSubmit pending.",
+    "viewport_exception": "One screenshot1425x589;restored1440x900."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json"
+  "active_attempt_evidence": "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json"
 }

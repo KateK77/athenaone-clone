@@ -1,13 +1,11 @@
 # AthenaFlow V3 independent CUA evaluation
 
-Frozen suite:472 cases, original version1.0.0. Screenshot-driven CUA; no application changes.
+Frozen original472; screenshot-driven CUA; no application changes.
 
-Current:291 PASS,61 FAIL,108 BLOCKED,12 NOT_RUN. Batch024(452–471) remains partial:8PASS,2FAIL,1interrupted;462 earliest pending.
+Current:291PASS,61FAIL,108BLOCKED,12NOT_RUN. Batch024 partial;earliest pending462.
 
-461:PASS with manual Submit assistance. Claim162 Closed,$200 insurance payment78,zero balance;encounter208 original signed Version2 unchanged.
+461 finalPASS with manualSubmit assistance;claim162Closed,$200payment,zero balance,signedVersion2unchanged.
 
-462:claim138 Validated,Deny,total/balance$125;new policy210 Active. FirstSubmit NOT clicked. Await user Submit/OK,then inspect and continue denial/correction/resubmission,charge/history checks.
+462:claim138 firstSubmit16:01 verified;Accepted/Denied16:05,denial42 created,investigation saved16:07. Correct moved claim toDraft/Pay and denial42Corrected. Revalidated16:08;one original99213$125 charge remains. SECOND Submit NOT clicked;await userSubmit/OK,then verify newSubmit,Accepted response,history and unchanged charge.
 
-Original screenshots and actual invocation summaries retained. Automatic native-confirm handling still unreliable. SourceSHA2723877e8f52afe06c248ce21af5a5dcac4f059e;servedSHAUNVERIFIED. Historical393–401 missing originals remain disclosed;separate retests do not recover originals.
-
-See results/checkpoint.json,results/attempts.json,reports/current/summary.md,and reports/batch-024/.
+Original images and authored actual invocation logs retained. Native-confirm handler unreliable. ServedSHAUNVERIFIED;source2723877e8f52afe06c248ce21af5a5dcac4f059e. Historical393–401 missing original images remain disclosed;retests separate.

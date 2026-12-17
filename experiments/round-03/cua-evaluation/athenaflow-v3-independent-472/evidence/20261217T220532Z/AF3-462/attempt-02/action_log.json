@@ -1,0 +1,465 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 1,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:05:32.292Z",
+      "ended_at": "2026-12-17T22:05:33.216Z",
+      "code": "await viewport462.set({width:1440,height:900});",
+      "title": "恢复测试规定视口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 2,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:05:35.663Z",
+      "ended_at": "2026-12-17T22:05:37.655Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对Submitted与理赔编号",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 3,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:05:42.090Z",
+      "ended_at": "2026-12-17T22:05:43.571Z",
+      "code": "await af.cua.click({x:831,y:461});",
+      "title": "取得模拟保险方响应",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 4,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:05:46.440Z",
+      "ended_at": "2026-12-17T22:05:52.821Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对拒付状态和纠正入口",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 5,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:05:55.831Z",
+      "ended_at": "2026-12-17T22:05:57.458Z",
+      "code": "await af.cua.click({x:831,y:461});",
+      "title": "运行Deny场景的模拟裁定",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 6,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:00.155Z",
+      "ended_at": "2026-12-17T22:06:02.165Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对模拟拒付及原理赔链接",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 7,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:05.000Z",
+      "ended_at": "2026-12-17T22:06:06.600Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "检查具体拒付原因及历史",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 8,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:15.061Z",
+      "ended_at": "2026-12-17T22:06:16.956Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存拒付原因与状态轨迹",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 9,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:20.407Z",
+      "ended_at": "2026-12-17T22:06:22.049Z",
+      "code": "await af.cua.scroll({x:944,y:338,scrollY:-591,scrollX:0});",
+      "title": "查看拒付详情区域",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 10,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:26.165Z",
+      "ended_at": "2026-12-17T22:06:28.088Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取拒付与财务字段",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 11,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:33.257Z",
+      "ended_at": "2026-12-17T22:06:34.372Z",
+      "code": "await viewport462.set({width:1440,height:900});",
+      "title": "恢复发生变化的测试视口",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 12,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:37.504Z",
+      "ended_at": "2026-12-17T22:06:39.387Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位拒付调查入口",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 13,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:44.296Z",
+      "ended_at": "2026-12-17T22:06:46.268Z",
+      "code": "await af.cua.click({x:1192,y:229});",
+      "title": "打开拒付调查记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 14,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:49.532Z",
+      "ended_at": "2026-12-17T22:06:51.833Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "读取拒付原因及编号",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/records/denials/42/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 15,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:54.892Z",
+      "ended_at": "2026-12-17T22:06:56.466Z",
+      "code": "await af.cua.click({x:1035,y:196});",
+      "title": "填写本项拒付调查说明",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 16,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:06:59.952Z",
+      "ended_at": "2026-12-17T22:07:01.826Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看拒付调查可编辑字段",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 17,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:07.757Z",
+      "ended_at": "2026-12-17T22:07:09.616Z",
+      "code": "await af.cua.click({x:539,y:391}); await af.cua.type({text:'AF3_20261217T220532Z_AF3-462: Investigated denial42 for claim138. The simulator reports authorization documentation missing. Original charge is one approved99213 at $125 and policy210 is Active. Preserve this original denial while using the supported correction/review/resubmission workflow. Synthetic evaluation only; no external appeal sent.'});",
+      "title": "记录拒付调查事实",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 18,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:12.667Z",
+      "ended_at": "2026-12-17T22:07:14.538Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对调查说明后保存",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 19,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:17.833Z",
+      "ended_at": "2026-12-17T22:07:19.386Z",
+      "code": "await af.cua.click({x:1193,y:539});",
+      "title": "保存拒付调查记录",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 20,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:22.566Z",
+      "ended_at": "2026-12-17T22:07:24.528Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认调查说明与原拒付原因保留",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 21,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:27.182Z",
+      "ended_at": "2026-12-17T22:07:28.748Z",
+      "code": "await af.cua.click({x:1067,y:134});",
+      "title": "返回原理赔执行纠正流程",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 22,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:31.635Z",
+      "ended_at": "2026-12-17T22:07:33.994Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对Correct操作入口",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 23,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:38.797Z",
+      "ended_at": "2026-12-17T22:07:40.275Z",
+      "code": "await af.cua.click({x:827,y:395});",
+      "title": "执行原理赔纠正操作",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 24,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:43.235Z",
+      "ended_at": "2026-12-17T22:07:45.085Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对纠正后的状态与模拟场景",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 25,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:50.996Z",
+      "ended_at": "2026-12-17T22:07:52.495Z",
+      "code": "await af.cua.click({x:830,y:461});",
+      "title": "重新审核纠正后的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 26,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:07:54.914Z",
+      "ended_at": "2026-12-17T22:07:56.785Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对纠正后的验证入口",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 27,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:00.213Z",
+      "ended_at": "2026-12-17T22:08:01.694Z",
+      "code": "await af.cua.click({x:830,y:461});",
+      "title": "重新验证纠正后的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 28,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:04.297Z",
+      "ended_at": "2026-12-17T22:08:06.092Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对重新提交前状态",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 29,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:09.584Z",
+      "ended_at": "2026-12-17T22:08:11.138Z",
+      "code": "await af.cua.click({x:1191,y:699});",
+      "title": "核对纠正后收费数量",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 30,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:14.666Z",
+      "ended_at": "2026-12-17T22:08:16.592Z",
+      "code": "await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "保存无重复收费证据",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg"
+      ],
+      "text": [
+        "http://127.0.0.1:18310/encounters/158/"
+      ],
+      "isError": false
+    },
+    {
+      "seq": 31,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:23.647Z",
+      "ended_at": "2026-12-17T22:08:25.091Z",
+      "code": "await af.goto('http://127.0.0.1:18310/records/denials/42/');",
+      "title": "复核原拒付记录保留情况",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 32,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:28.131Z",
+      "ended_at": "2026-12-17T22:08:30.140Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对原拒付Resolved及调查说明",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 33,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:34.151Z",
+      "ended_at": "2026-12-17T22:08:35.756Z",
+      "code": "await af.cua.click({x:1129,y:134});",
+      "title": "返回待重新提交的理赔",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 34,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:40.004Z",
+      "ended_at": "2026-12-17T22:08:41.493Z",
+      "code": "await af.cua.keypress({keys:['Control','End']});",
+      "title": "检查重新提交前的历史保留",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 35,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:08:45.768Z",
+      "ended_at": "2026-12-17T22:08:58.181Z",
+      "code": "await af.cua.scroll({x:937,y:339,scrollY:-604,scrollX:0});",
+      "title": "查看原拒付与纠正的连续历史",
+      "evidence_paths": [],
+      "text": [
+        "Error: Timed out after 10000ms waiting for CDP command Input.synthesizeScrollGesture."
+      ],
+      "isError": true
+    },
+    {
+      "seq": 36,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:09:01.892Z",
+      "ended_at": "2026-12-17T22:09:04.478Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对滚动超时后的实际页面",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 37,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:09:11.598Z",
+      "ended_at": "2026-12-17T22:09:12.866Z",
+      "code": "await af.cua.keypress({keys:['Control','Home']});",
+      "title": "将重新提交按钮置于当前视野",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 38,
+      "test_id": "AF3-462",
+      "started_at": "2026-12-17T22:09:19.015Z",
+      "ended_at": "2026-12-17T22:09:20.868Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存重新提交前最终检查点",
+      "evidence_paths": [
+        "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

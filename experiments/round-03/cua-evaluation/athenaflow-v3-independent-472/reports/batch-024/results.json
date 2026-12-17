@@ -2104,14 +2104,14 @@
   {
     "test_id": "AF3-462",
     "status": "NOT_RUN",
-    "attempt_number": 1,
+    "attempt_number": 2,
     "reason_code": "INTERRUPTED",
-    "observed_result": "Prepared permitted reuse claim138/encounter158 James Cedar with one approved99213 $125 charge and no initial submission/history. UI set Deny scenario. Initial validation exposed old policy malformed member ID/inactive eligibility. Created own policy210 AF3-462 Synthetic Demo Health/memberAF261217462/effective2026-01-01 through2027-12-31 and verified Active. Bound same-patient policy, re-reviewed/revalidated: claim138 Validated, total/balance$125, no validation errors/warnings, SubmittedAtblank. First Submit has NOT been clicked; awaiting manual native-confirm assistance before denial/correction/resubmission.",
-    "reason": "Prepared permitted reuse claim138/encounter158 James Cedar with one approved99213 $125 charge and no initial submission/history. UI set Deny scenario. Initial validation exposed old policy malformed member ID/inactive eligibility. Created own policy210 AF3-462 Synthetic Demo Health/memberAF261217462/effective2026-01-01 through2027-12-31 and verified Active. Bound same-patient policy, re-reviewed/revalidated: claim138 Validated, total/balance$125, no validation errors/warnings, SubmittedAtblank. First Submit has NOT been clicked; awaiting manual native-confirm assistance before denial/correction/resubmission.",
-    "run_id": "20261217T213730Z",
-    "started_at": "2026-12-17T21:45:45.433Z",
-    "ended_at": "2026-12-17T21:56:29.804Z",
-    "environment_id": "Chrome-extension-local-user-browser-20261217T213730Z",
+    "observed_result": "User-assisted firstSubmit verified at16:01. Payer response Accepted then Deny adjudication yielded Denied16:05 and new denial42 authorization-documentation-missing. Investigation marker saved16:07. Supported Correct action returned same claim138 to Draft, automatically changed scenario to Pay and denial42 to Corrected; Review/Revalidate reached Validated16:08 without errors/warnings. Original one approved99213$125 charge, total/balance$125, original Submit/Accepted/Denied/Correct history and denial reason/investigation retained. SECOND Submit has NOT been clicked; final resubmission and accepted response pending.",
+    "reason": "User-assisted firstSubmit verified at16:01. Payer response Accepted then Deny adjudication yielded Denied16:05 and new denial42 authorization-documentation-missing. Investigation marker saved16:07. Supported Correct action returned same claim138 to Draft, automatically changed scenario to Pay and denial42 to Corrected; Review/Revalidate reached Validated16:08 without errors/warnings. Original one approved99213$125 charge, total/balance$125, original Submit/Accepted/Denied/Correct history and denial reason/investigation retained. SECOND Submit has NOT been clicked; final resubmission and accepted response pending.",
+    "run_id": "20261217T220532Z",
+    "started_at": "2026-12-17T22:05:32.292Z",
+    "ended_at": "2026-12-17T22:09:20.868Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261217T220532Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
     "fixture_bindings": {
@@ -2119,27 +2119,28 @@
       "patient_mrn": "AF-100058",
       "patient_dob": "1957-10-04",
       "encounter_id": 158,
+      "encounter_url": "http://127.0.0.1:18310/encounters/158/",
       "claim_id": 138,
       "claim_url": "http://127.0.0.1:18310/records/claims/138/",
       "policy_id": 210,
-      "policy_url": "http://127.0.0.1:18310/records/insurance/210/",
-      "payer": "AF3-462 Synthetic Demo Health",
-      "member_id": "AF261217462",
-      "scenario": "Deny",
+      "denial_id": 42,
+      "denial_url": "http://127.0.0.1:18310/records/denials/42/",
+      "denial_status": "Corrected",
+      "scenario": "Pay",
       "total": 125,
       "balance": 125,
-      "baseline_charges": "One approved99213 $125 x1. No charge additions or new claim generation.",
+      "baseline_charges": "One approved99213 $125 x1;unchanged after Correct. No charge additions or claim generation.",
       "acting_users": [
         "billing.demo"
       ],
-      "reuse_verified": "Initial Draft claim138 had no recorded changes or submission. Original insurance remained unchanged; own new policy210 assigned. Current Validated with no errors/warnings.",
-      "pending_operation": "FIRST Submit not yet clicked. User should click Submit and OK; inspect resulting status and history before any further write."
+      "reuse_verified": "Resumed attempt1 only after observing Submitted at16:01. Claim138 retained; own policy210 Active. Current Validated after denial correction.",
+      "pending_operation": "SECOND Submit not clicked. User to click Submit/OK; inspect new submission timestamp/history before proceeding."
     },
     "criteria_results": [
       {
         "criterion_id": "C1",
         "verdict": "UNOBSERVED",
-        "observation": "Only setup and initial validation complete; firstSubmit/denial/correction/resubmit/accepted response not yet observed.",
+        "observation": "Observed Submitted→Accepted→Denied→Correct(Draft/Pay)→ReadyforReview→Validated. Required secondSubmit and post-correctionAccepted response remain pending.",
         "evidence_paths": [
           "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
@@ -2186,13 +2187,32 @@
           "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
-          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json"
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json"
         ]
       },
       {
         "criterion_id": "C2",
         "verdict": "UNOBSERVED",
-        "observation": "No denial/resubmission histories yet; firstSubmission not attempted.",
+        "observation": "Original denial42 reason and marker retained with Corrected status; claim history retains original16:01Submit,16:05Accepted/Denied,16:07Correct,16:08Validate. Resubmission history not yet created.",
         "evidence_paths": [
           "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
@@ -2239,13 +2259,32 @@
           "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
-          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json"
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json"
         ]
       },
       {
         "criterion_id": "C3",
         "verdict": "UNOBSERVED",
-        "observation": "Baseline one approved99213$125 charge recorded; no new charges made. Final post-correction comparison pending.",
+        "observation": "After correction, one original approved99213$125 charge remains; no duplicate observed. Final post-resubmission charge check pending.",
         "evidence_paths": [
           "evidence/20261217T213730Z/AF3-462/attempt-01/034-menu-open-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/036-login-0.jpg",
@@ -2292,7 +2331,26 @@
           "evidence/20261217T213730Z/AF3-462/attempt-01/119-validated-new-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/121-before-submit-history-0.jpg",
           "evidence/20261217T213730Z/AF3-462/attempt-01/123-handoff-ready-0.jpg",
-          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json"
+          "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+          "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json"
         ]
       }
     ],
@@ -2572,18 +2630,139 @@
         "kind": "authored_action_log",
         "sha256": "ee6f1892a3117a36d55dff08e0fe80a0f6cb0aaf292654e1e3e27881135bb2db",
         "bytes": 37083
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/002-submitted-0.jpg",
+        "kind": "screenshot",
+        "sha256": "be1114c7e94c7963a48ec830841a5f5e072274f6a2700a116321a26581b66bc0",
+        "bytes": 98176
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/004-denial-result-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f49bfbb1abe4e4ec10bf2b1dd2ec09097681d2ee5757335d684e2535b3f65ee",
+        "bytes": 99640
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/006-denied-0.jpg",
+        "kind": "screenshot",
+        "sha256": "73e5b407ec2af9ab5d606d11a49f9e2536e636aea06084cb17f3277cffe6f90b",
+        "bytes": 106554
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/008-denial-history-0.jpg",
+        "kind": "screenshot",
+        "sha256": "842e5a3ec5559e6ea7b42e8a99ed3cfe793a6b8cf492e0e825ced4124b360593",
+        "bytes": 72789
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/010-denial-details-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6cde3c5a2f7f624279db31d27c941e87ace2c4baf3316b5c9c53e26c2e2e369e",
+        "bytes": 73666
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/012-denial-review-link-0.jpg",
+        "kind": "screenshot",
+        "sha256": "5506df9a2dd39158aa6aa3b1a065ec5c7e18a49dd0da90a86e09e8988b6478d8",
+        "bytes": 97951
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/014-denial-record-0.jpg",
+        "kind": "screenshot",
+        "sha256": "131ef3749b44bba1686108a59a50ee0300db6674da00a32492de69316e2782b3",
+        "bytes": 87791
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/016-denial-form-0.jpg",
+        "kind": "screenshot",
+        "sha256": "bda406293185639137239ce8b0a24f4e4491a5c6c793f58bbf16400f602ba65f",
+        "bytes": 66664
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/018-appeal-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "ac5517ea8aaa1762e4d97f22ea3466add972d1fa925822c987e7046095078afe",
+        "bytes": 83602
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/020-appeal-saved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "23fb3ce20cfb0537531fd029ad119ab938ba2702ec47d69cdf66b237eb3019ff",
+        "bytes": 115331
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/022-correct-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "daecb98b9fb01f84dc9d48ddc8437b5a2d33490eb37eff4549e286ef545ef0ca",
+        "bytes": 111272
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/024-corrected-0.jpg",
+        "kind": "screenshot",
+        "sha256": "a9945275bd154455ecbcdfb0109ad97873979a61fb75739588c89e520e15ec81",
+        "bytes": 99397
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/026-correction-reviewed-0.jpg",
+        "kind": "screenshot",
+        "sha256": "d14a8a4da786a541d0b524777f82ffb339b98f848908054b961bb784c5f2abbe",
+        "bytes": 102453
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/028-revalidated-0.jpg",
+        "kind": "screenshot",
+        "sha256": "e60a6340fa229f3304246862c407476072953482c51304891677bf4c04cbec4d",
+        "bytes": 99483
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/030-charge-unchanged-0.jpg",
+        "kind": "screenshot",
+        "sha256": "8f1871119b5275915ab58126b6d5a8e070213d4802bb9420df84881618b544dd",
+        "bytes": 74899
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/032-denial-preserved-0.jpg",
+        "kind": "screenshot",
+        "sha256": "6ab8ce4471cda1d963c883fbec25e09e7a5c131a0653cd78321778cddc32ea98",
+        "bytes": 114737
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/036-scroll-recovery-0.jpg",
+        "kind": "screenshot",
+        "sha256": "4732e9c06cd9b8c225faff2431f11fd1dde79f3a4fb8898b8154c711347101ff",
+        "bytes": 86119
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/038-resubmit-ready-0.jpg",
+        "kind": "screenshot",
+        "sha256": "0fac0298696169cbf24103399285ceeae80de81908c49b21c024abd1c4be3c9c",
+        "bytes": 102539
+      },
+      {
+        "path": "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "9c758ca5245470c960ad0bf3f89bc96db05f0f180079e24c1511065f529c3a3d",
+        "bytes": 14946
       }
     ],
-    "action_log_path": "evidence/20261217T213730Z/AF3-462/attempt-01/action_log.json",
+    "action_log_path": "evidence/20261217T220532Z/AF3-462/attempt-02/action_log.json",
     "action_log_type": "Authored contemporaneous summaries of actual Browser CUA invocations; not native export",
     "failure_attribution": "TOOL",
     "outcome_conclusive": false,
     "limitations": [
-      "Automatic native-confirm handler previously repeatedly timed out; this attempt stops before Submit and requests manual button/OK assistance.",
-      "One screenshot unexpectedly1440x596; prescribed1440x900 override restored before saving form.",
-      "Date input required physical digit keypresses; initial clipboard-style typing had no effect and segment mistake corrected before save.",
-      "Full-name claim search returned0; surname search located expected claim. No unrelated policy selection was saved."
+      "FirstSubmit performed manually by user and verified in actual browser; not fully autonomous.",
+      "Paused before secondSubmit because automatic native-confirm handler previously repeatedly timed out.",
+      "One screenshot1425x589 after viewport changed;1440x900 restored.",
+      "One scroll tool timeout occurred; subsequent screenshot confirmed requested section and preserved history;no repeated mutation."
     ],
-    "prior_attempts": []
+    "prior_attempts": [
+      {
+        "attempt_number": 1,
+        "run_id": "20261217T213730Z",
+        "status": "NOT_RUN"
+      }
+    ],
+    "manual_assistance": "User firstSubmit16:01 verified. SecondSubmit awaiting user; not yet clicked."
   }
 ]
