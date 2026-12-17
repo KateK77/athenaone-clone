@@ -480,27 +480,16 @@
   "run_id": "20261217T210231Z",
   "last_remote_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
   "last_uploaded_batch": "batch-023",
-  "status": "WAITING_USER_NATIVE_CONFIRM",
-  "resume_instruction": "Inspect claim162 state and history after native Submit confirmation before any repeated submission. Continue AF3-461 payment/closure and post-workflow signed-note verification, then462\u2013471. AF3-472 and isolated reset447 remain last.",
-  "last_observed_state": "AF3-459 passed with manual sign confirmation;208Closed/319Completed. AF3-460 passed;own order213 Completed,result209 ReleasedYes and visible to patient101. AF3-461 claim162 Validated,total/balance200;Submit clicked once, native confirmation observed pending. User reports no visible popup; current browser dialog query continues to return confirm.",
-  "browser_recovery": "AF3-459 recovered after user-confirmed OK; signature and closure verified. AF3-461 awaits new native Submit confirmation.",
-  "updated_at": "2026-12-17T21:32:42.796919+00:00",
-  "pending_write": {
-    "test_id": "AF3-461",
-    "claim_id": 162,
-    "action": "Submit",
-    "post_action_state": "UNKNOWN"
-  },
+  "status": "WAITING_USER_MANUAL_SUBMIT",
+  "resume_instruction": "User should click Submit once and confirm any newly displayed synthetic confirmation. Inspect claim162 state/history afterward before repeating any action. Continue461 payment/closure and post-workflow signed-note verification,then462\u2013471.",
+  "last_observed_state": "After reload claim162 remains Validated; Submitted At blank; history has Created/Review/Validate only; total andbalance200. Fresh browser dialog query returns none.",
+  "browser_recovery": "Stale confirm report cleared by ordinary page reload; no Submit replay performed.",
+  "updated_at": "2026-12-17T21:38:34.039109+00:00",
+  "pending_write": null,
   "completed_batch": "batch-023",
   "upload_status": "VERIFIED",
   "active_batch": "batch-024",
-  "pending_native_confirmation": {
-    "type": "confirm",
-    "case_id": "AF3-461",
-    "automatic_accept": "Not repeated after demonstrated handler failures",
-    "user_confirmation": "USER_REPORTS_NO_VISIBLE_POPUP; browser still reports confirm",
-    "post_action_state": "UNKNOWN"
-  },
+  "pending_native_confirmation": null,
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
   "last_verified_commit": "7c8a4985e6d5f8439905d27c72f1ee4023d8de26",
@@ -746,5 +735,7 @@
     "actual_invocation_records": 146,
     "all_returned_images_saved": true,
     "native_trace_available": false
-  }
+  },
+  "active_recovery_report": "reports/batch-024/recovery-20261217T213730Z.json",
+  "active_attempt_evidence": "evidence/20261217T213730Z/AF3-461/attempt-02/action_log.json"
 }

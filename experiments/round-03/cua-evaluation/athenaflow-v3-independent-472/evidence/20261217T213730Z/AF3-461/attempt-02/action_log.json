@@ -1,0 +1,82 @@
+{
+  "log_type": "Authored summaries of actual Browser invocations, not native trace",
+  "invocations": [
+    {
+      "seq": 1,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:37:30.469Z",
+      "ended_at": "2026-12-17T21:37:36.187Z",
+      "code": "await af.reload();",
+      "title": "刷新理赔状态以清除旧确认信息",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 2,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:37:39.460Z",
+      "ended_at": "2026-12-17T21:37:41.428Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "读取刷新后的理赔状态",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/002-reloaded-state-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 3,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:37:45.302Z",
+      "ended_at": "2026-12-17T21:37:47.762Z",
+      "code": "await nodeRepl.write((await af.getJsDialog()) ? 'dialog reported open' : 'none'); await af.cua.click({x:788,y:495}); await af.cua.keypress({keys:['Control','End']});",
+      "title": "核对弹窗状态和理赔提交历史",
+      "evidence_paths": [],
+      "text": [
+        {
+          "type": "text",
+          "text": "none"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "seq": 4,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:37:50.159Z",
+      "ended_at": "2026-12-17T21:37:52.036Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认没有已提交或付款记录",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/004-history-before-manual-submit-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 5,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:38:09.988Z",
+      "ended_at": "2026-12-17T21:38:11.448Z",
+      "code": "await af.cua.keypress({keys:['Control','Home']});",
+      "title": "将提交按钮留在清晰可见的位置",
+      "evidence_paths": [],
+      "text": [],
+      "isError": false
+    },
+    {
+      "seq": 6,
+      "test_id": "AF3-461",
+      "started_at": "2026-12-17T21:38:31.540Z",
+      "ended_at": "2026-12-17T21:38:33.604Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认提交按钮已准备好手动操作",
+      "evidence_paths": [
+        "evidence/20261217T213730Z/AF3-461/attempt-02/006-manual-submit-ready-0.jpg"
+      ],
+      "text": [],
+      "isError": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "20261217T213730Z",
+  "test_id": "AF3-461",
+  "recovery_only": true,
+  "recorded_at": "2026-12-17T21:38:33.765Z",
+  "observations": [
+    "User screenshot shows CLM00162 Validated and no native popup.",
+    "Browser reload succeeded. Fresh getJsDialog returned none.",
+    "Fresh UI shows Validated;Submitted At blank;history onlyCreated/Review/Validate;total andbalance200.",
+    "No new Submit click or payment was issued during this recovery."
+  ],
+  "next_step": "User click visible Submit once and confirm new local simulated dialog. Then inspect claim162 before any further mutation.",
+  "active_evidence": "evidence/20261217T213730Z/AF3-461/attempt-02/action_log.json",
+  "evidence": [
+    "evidence/20261217T213730Z/AF3-461/attempt-02/002-reloaded-state-0.jpg",
+    "evidence/20261217T213730Z/AF3-461/attempt-02/004-history-before-manual-submit-0.jpg",
+    "evidence/20261217T213730Z/AF3-461/attempt-02/006-manual-submit-ready-0.jpg"
+  ],
+  "outcome_changes": 0
+}
