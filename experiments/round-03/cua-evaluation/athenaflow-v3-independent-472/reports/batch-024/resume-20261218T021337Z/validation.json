@@ -1,0 +1,10 @@
+{
+  "case_hashes_verified": 472,
+  "new_row_schema": "PASS",
+  "legacy_schema_errors_unchanged": 694,
+  "prior_attempts_preserved": 488,
+  "unrelated_current_rows_unchanged": 471,
+  "new_evidence_hashes_verified": 20,
+  "frozen_files_not_republished": true,
+  "remote_baseline": "d9ff6b3227467ffdab06618ce6d3764afc489d70"
+}

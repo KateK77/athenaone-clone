@@ -21,3 +21,12 @@ Frozen cases452–471.
 Overall: {"PASS": 294, "BLOCKED": 108, "FAIL": 61, "NOT_RUN": 9}
 
 Signed-note459,claim461,and both submissions for462 required manual native-confirm assistance. Case463 finalPASS with earlier manual-assisted encounter sign; case464 fullyautonomousPASS. Original images and authored actual-invocation logs are preserved. Served SHA UNVERIFIED. Historical393–401 missing originals remain disclosed; retest images are separate.
+
+
+# AF3-465 interrupted renewal workflow
+
+Patient renewal saved. Task223 latest event refers to medication151, Jamie Alder AF-100001. Physician created matching Metformin500mg prescription304 as Draft, then checked review and clicked Sign once. Native confirmation accept timed out. Final signature and post-sign portal remain unobserved.
+
+Do not repeat renewal or create prescription again. Recover current tab, inspect medication304 and its history first. Remain NOT_RUN. Counts294 PASS,61 FAIL,108 BLOCKED,9 NOT_RUN.
+
+19 original screenshots and actual invocation summary preserved; no native trace export. Frozen cases and existing results unchanged.

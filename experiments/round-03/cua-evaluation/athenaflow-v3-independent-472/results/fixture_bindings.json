@@ -3772,5 +3772,18 @@
       "Read"
     ],
     "fixture_reuse": "Existing demo patient/account reused read-only; independent new thread66 owns workflow."
+  },
+  "AF3-465": {
+    "patient": {
+      "id": 101,
+      "name": "Jamie Alder",
+      "mrn": "AF-100001"
+    },
+    "original_medication": 151,
+    "renewal_task": 223,
+    "prescription": 304,
+    "physician": "physician.demo",
+    "patient_account": "patient.demo",
+    "prescription_url": "http://127.0.0.1:18310/records/medications/304/"
   }
 }

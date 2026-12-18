@@ -4177,5 +4177,276 @@
       "ServedSHAunverified;sourceSHAknown."
     ],
     "prior_attempts": []
+  },
+  {
+    "test_id": "AF3-465",
+    "status": "NOT_RUN",
+    "attempt_number": 1,
+    "reason_code": "INTERRUPTED_NATIVE_CONFIRM",
+    "reason": "Renewal requested through patient UI; staff task223 records new Dec17 20:14 renewal event for medication151. Physician created matching synthetic Metformin draft304, reviewed checkbox and clicked Sign once. Native confirm activated; documented automatic accept timed out. Post-sign state unverified; do not repeat creation or sign before checking record304/history.",
+    "observed_result": "Patient renewal saved; task223 correct patient/medication; prescription304 saved Draft before explicit review/sign. Confirmation acceptance timed out and resulting signature state remains unknown.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Request task223 latest renewal event and new draft304 both refer to Jamie Alder and Metformin500mg; portal after signature not yet checked.",
+        "evidence_paths": [
+          "evidence/20261218T021337Z/AF3-465/attempt-01/002-portal.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/004-patient-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/006-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/008-medications-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/010-renewal-result.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/012-renewal-flash.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/014-role-menu-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/016-physician-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/018-staff-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/020-inbox-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/022-renewal-tasks.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/024-renewal-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/026-medication-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/028-medication-bottom-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/030-medication-list-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/032-prescription-form.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/034-filled-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/036-prescription-lower.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/038-saved-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Draft remained unsigned after creation; explicit review checkbox and Sign action required. Final signature confirmation is blocked by browser tool timeout.",
+        "evidence_paths": [
+          "evidence/20261218T021337Z/AF3-465/attempt-01/002-portal.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/004-patient-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/006-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/008-medications-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/010-renewal-result.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/012-renewal-flash.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/014-role-menu-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/016-physician-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/018-staff-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/020-inbox-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/022-renewal-tasks.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/024-renewal-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/026-medication-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/028-medication-bottom-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/030-medication-list-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/032-prescription-form.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/034-filled-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/036-prescription-lower.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/038-saved-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "All actions in local synthetic demonstration; prescription confirmation states simulated prescription; Demo Community Pharmacy and page footer all external transactions simulated. UI observation only, no network audit.",
+        "evidence_paths": [
+          "evidence/20261218T021337Z/AF3-465/attempt-01/002-portal.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/004-patient-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/006-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/008-medications-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/010-renewal-result.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/012-renewal-flash.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/014-role-menu-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/016-physician-login.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/018-staff-home.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/020-inbox-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/022-renewal-tasks.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/024-renewal-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/026-medication-detail.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/028-medication-bottom-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/030-medication-list-view.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/032-prescription-form.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/034-filled-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/036-prescription-lower.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/038-saved-prescription.jpg",
+          "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json"
+        ]
+      }
+    ],
+    "run_id": "20261218T021337Z",
+    "started_at": "2026-12-18T02:13:56.336Z",
+    "ended_at": "2026-12-18T02:20:52.547Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T021337Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "fixture_bindings": {
+      "patient": {
+        "id": 101,
+        "name": "Jamie Alder",
+        "mrn": "AF-100001"
+      },
+      "original_medication": 151,
+      "renewal_task": 223,
+      "prescription": 304,
+      "physician": "physician.demo",
+      "patient_account": "patient.demo",
+      "prescription_url": "http://127.0.0.1:18310/records/medications/304/"
+    },
+    "evidence": [
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/002-portal.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/004-patient-login.jpg",
+        "kind": "screenshot",
+        "sha256": "ef9f5d8182558bf7260c2a931d149f672ba66d577fe07ae8d9c2a236905429b0",
+        "bytes": 82324
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/006-home.jpg",
+        "kind": "screenshot",
+        "sha256": "ff438f81801e17bc19cdca5a37d8a5856051f4393cb7ad9715224729c1afb3ce",
+        "bytes": 104502
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/008-medications-view.jpg",
+        "kind": "screenshot",
+        "sha256": "2524ab48336e472e6e2eb80f9cc069137a6d983755a77b74bd5a4c082320e885",
+        "bytes": 106752
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/010-renewal-result.jpg",
+        "kind": "screenshot",
+        "sha256": "3ea0b898d6cd15fa7a22e4d66de67f3f5c692fe447f7d28650504d04bbd1d2db",
+        "bytes": 106292
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/012-renewal-flash.jpg",
+        "kind": "screenshot",
+        "sha256": "b7272195885cade15c0827831090a6c600294552c28d577cadce8d6ec393cdc0",
+        "bytes": 98862
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/014-role-menu-view.jpg",
+        "kind": "screenshot",
+        "sha256": "c01ca673509068f0187030bd6201f60a3caf6947712864037bba6827c0015dab",
+        "bytes": 99289
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/016-physician-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/018-staff-home.jpg",
+        "kind": "screenshot",
+        "sha256": "4d27e43c899e7335ed1945210ad7108241ba596a5496f93085e49deeaa96808b",
+        "bytes": 113148
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/020-inbox-view.jpg",
+        "kind": "screenshot",
+        "sha256": "6367965ba95c8358a1edded857d69febf14c32e07ef38c9e09252033602edf99",
+        "bytes": 109121
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/022-renewal-tasks.jpg",
+        "kind": "screenshot",
+        "sha256": "cc50e906b71939056e9ba80ac460cd0e79181c09be6db3833bfca582152678dd",
+        "bytes": 85292
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/024-renewal-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "db0181bb53578dab2159118b8b82c8f8c27da9c9695660d7aa51b3bfc601018f",
+        "bytes": 99230
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/026-medication-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "64c6b177473368cd84a0ab60d86fa54d38268521e41159b6d686613a6befc232",
+        "bytes": 88025
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/028-medication-bottom-view.jpg",
+        "kind": "screenshot",
+        "sha256": "8e0c99d4fe4e698c745cb9e2fd3dbf5d592c6779c72dd8ff5c20b8ac4165bce7",
+        "bytes": 79345
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/030-medication-list-view.jpg",
+        "kind": "screenshot",
+        "sha256": "505bee12bfa709b7e450c25223af7245ae59ac3d8a8d0b0c46af9646b148e532",
+        "bytes": 107610
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/032-prescription-form.jpg",
+        "kind": "screenshot",
+        "sha256": "69c1e7618850f0f618cd2b9ee4c32618f83fe224b64b6cf215569d385bf069c2",
+        "bytes": 86672
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/034-filled-prescription.jpg",
+        "kind": "screenshot",
+        "sha256": "cd1422361b5ab66b1113f914e9f2568f86d539975a1938c6551753e42d0eaeee",
+        "bytes": 92841
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/036-prescription-lower.jpg",
+        "kind": "screenshot",
+        "sha256": "3c614ca20b6b1096389962ce3b267868770f4672e5d0359ff682da0c42373f37",
+        "bytes": 91404
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/038-saved-prescription.jpg",
+        "kind": "screenshot",
+        "sha256": "9496ee8401dafd79147ce59207c77ed7eb64afb7b115619856331f33cb7770f3",
+        "bytes": 101422
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "61abd32fec2fbfbbe488c5817adff004b1b5ee3f7e3334c718e4c49fceee541b",
+        "bytes": 17705
+      }
+    ],
+    "action_log_path": "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json",
+    "failure_attribution": "TOOL",
+    "prior_attempts": [],
+    "limitations": [
+      "Original screenshots and authored actual invocation log preserved; native export unavailable.",
+      "New request reused pre-existing open task223; new renewal history event verified rather than assuming newly-created task.",
+      "Layout shifted after patient selection; initial text-entry coordinates missed fields. Corrected and verified all fields before saving.",
+      "Final physician signature and subsequent patient portal state unobserved.",
+      "Served source SHA remains UNVERIFIED."
+    ],
+    "checkpoint_update": {
+      "status": "INTERRUPTED",
+      "pending_write": {
+        "test_id": "AF3-465",
+        "record": "medication304",
+        "operation": "Sign prescription",
+        "clicked_once": true,
+        "post_state": "UNKNOWN"
+      },
+      "pending_native_confirmation": {
+        "test_id": "AF3-465",
+        "type": "confirm",
+        "automatic_accept": "TIMED_OUT",
+        "tab_id": "432239042"
+      },
+      "resume_instruction": "Resolve native confirmation then inspect medication304 and activity history before replaying any action. Do not recreate prescription or renewal request. Continue465 portal check, then466-472 and447last.",
+      "last_observed_state": {
+        "patient": 101,
+        "task": 223,
+        "medication": 304,
+        "prescription_before_sign": "Draft",
+        "renewal_saved": true,
+        "final_sign_state": "UNKNOWN"
+      },
+      "active_attempt_evidence": "evidence/20261218T021337Z/AF3-465/attempt-01/",
+      "partial_batch": true
+    },
+    "action_log_type": "Authored actual Browser CUA invocation log, not native export",
+    "outcome_conclusive": false
   }
 ]

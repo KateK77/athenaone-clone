@@ -627,5 +627,18 @@
       "start": "2026-12-17T01:23:02.978Z",
       "end": "2026-12-17T01:49:53.079Z"
     }
+  },
+  "resume_20261218T021337Z": {
+    "browser": "Chrome connected extension",
+    "tool": "mcp__codex_apps__browser_js",
+    "viewport_requested": [
+      1440,
+      900
+    ],
+    "model": "UNKNOWN_UNEXPOSED",
+    "reasoning": "UNKNOWN_UNEXPOSED",
+    "served_sha": "UNVERIFIED",
+    "source_sha": "2723877e8f52afe06c248ce21af5a5dcac4f059e",
+    "note": "Screenshot/CUA only. Native confirm accept timeout, subsequent screenshot MCP timeout. No application source or DB edits."
   }
 }
