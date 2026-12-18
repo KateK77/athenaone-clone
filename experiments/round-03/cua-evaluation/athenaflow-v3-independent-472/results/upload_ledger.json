@@ -1045,11 +1045,13 @@
   {
     "run_id": "20261218T021337Z",
     "batch": "batch-024",
-    "status": "PENDING",
+    "status": "VERIFIED",
     "test_ids": [
       "AF3-465"
     ],
     "evidence_count": 20,
-    "reason": "Interrupted synthetic prescription304 native confirmation; no completed result added."
+    "reason": "Interrupted synthetic prescription304 native confirmation; no completed result added.",
+    "payload_commit": "55d4a11fbc3258fd54209183215af470f00a5a02",
+    "files_verified": 36
   }
 ]
