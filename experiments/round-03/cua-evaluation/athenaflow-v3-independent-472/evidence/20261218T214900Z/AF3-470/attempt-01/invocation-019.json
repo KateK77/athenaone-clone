@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:54:40.783Z",
+  "end": "2026-12-18T21:54:42.365Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/payments/80/receipt/');",
+  "title": "核验已创建的收据记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

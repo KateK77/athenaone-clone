@@ -1,0 +1,181 @@
+{
+  "test_id": "AF3-470",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": "The temporary workspace containing run 20261218T075212Z became unavailable during runtime replacement. Its original screenshots and invocation files were not uploaded and have not been recovered. Earlier observations below are reconstructed from the surviving conversation summary, not represented as original tool exports. Current-state screenshots were captured anew without recreating the saved records.",
+  "invocations": [
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:54:40.783Z",
+      "end": "2026-12-18T21:54:42.365Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/payments/80/receipt/');",
+      "title": "核验已创建的收据记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:54:42.684Z",
+      "end": "2026-12-18T21:54:44.599Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "补存会话恢复后的收据证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/020.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:06.508Z",
+      "end": "2026-12-18T21:55:08.005Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/encounters/211/');",
+      "title": "核验新建临床记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:08.226Z",
+      "end": "2026-12-18T21:55:10.298Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "补存临床记录持久化证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/027.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:17.388Z",
+      "end": "2026-12-18T21:55:19.071Z",
+      "code": "await athena.cua.click({x:1389,y:778}); await athena.cua.keypress({keys:['PageDown']});",
+      "title": "检查保存的四段文书",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:19.304Z",
+      "end": "2026-12-18T21:55:21.318Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存文书版本与内容证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/029.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:21.543Z",
+      "end": "2026-12-18T21:55:22.953Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/orders/216/');",
+      "title": "核验已保存的测试医嘱",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:23.195Z",
+      "end": "2026-12-18T21:55:25.415Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存医嘱关联证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/031.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:25.627Z",
+      "end": "2026-12-18T21:55:27.070Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/schedule/322/');",
+      "title": "核验已保存预约",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:27.302Z",
+      "end": "2026-12-18T21:55:29.327Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存预约持久化证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/033.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:34.738Z",
+      "end": "2026-12-18T21:55:36.342Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/encounters/211/');",
+      "title": "返回文书持久化检查",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:36.566Z",
+      "end": "2026-12-18T21:55:38.030Z",
+      "code": "await athena.cua.keypress({keys:['PageDown']});",
+      "title": "查看保存后的文书段落",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-470",
+      "start": "2026-12-18T21:55:38.250Z",
+      "end": "2026-12-18T21:55:40.320Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存四段文书证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-470/attempt-01/036.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "outcome": {
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EVIDENCE_EXPORT_GAP",
+    "reason": "Created appointment322, encounter211 intake and Version2 SOAP, primary diagnosis215, draft order216 and simulated payment80 for Evelyn Alder117. Original flow signed out both same-browser site tabs, then reopened under fresh physician/billing sessions. New recovery screenshots verify every saved record persists without resubmission.",
+    "fixture_bindings": {
+      "patient": 117,
+      "name": "Evelyn Alder",
+      "mrn": "AF-100017",
+      "appointment": 322,
+      "encounter": 211,
+      "problem": 215,
+      "order": 216,
+      "payment": 80,
+      "claim": 97,
+      "payment_amount": 1,
+      "receipt": "SIM-B69FAA804C4040F88B36DF100435FE3F",
+      "remaining_balance": 179,
+      "note_version": 2,
+      "payment_scope": "New payment on older claim97 for same patient; other new records on encounter211."
+    },
+    "criteria": [
+      [
+        "SATISFIED",
+        "Appointment322 remains Checked In at Dec18 16:00; encounter211 Documentation Pending Version2 retains intake, 120/80,72,16,36.8C,98%,66in,150lb and all four exact synthetic SOAP sections; order216 remains Draft and linked to211/E11.9; payment80 remains $1 Insurance with same reference and $179 balance."
+      ],
+      [
+        "SATISFIED",
+        "Original workflow and recovery used fresh role logins and read-only reopening. No payment, intake, note, appointment or order was reposted to restore it."
+      ]
+    ]
+  }
+}

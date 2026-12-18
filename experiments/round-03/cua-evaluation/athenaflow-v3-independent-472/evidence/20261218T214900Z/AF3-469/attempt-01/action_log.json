@@ -1,0 +1,316 @@
+{
+  "test_id": "AF3-469",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": "The temporary workspace containing run 20261218T075212Z became unavailable during runtime replacement. Its original screenshots and invocation files were not uploaded and have not been recovered. Earlier observations below are reconstructed from the surviving conversation summary, not represented as original tool exports. Current-state screenshots were captured anew without recreating the saved records.",
+  "invocations": [
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:43.199Z",
+      "end": "2026-12-18T21:56:45.065Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/orders/215/');",
+      "title": "补存相似姓名测试关联",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:45.390Z",
+      "end": "2026-12-18T21:56:47.319Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认医嘱属于正确患者",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/052.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:47.542Z",
+      "end": "2026-12-18T21:56:48.879Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/patients/101/');",
+      "title": "检查患者 A 新建记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:49.105Z",
+      "end": "2026-12-18T21:56:51.022Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "核对患者 A 身份信息",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/054.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:58.120Z",
+      "end": "2026-12-18T21:56:59.587Z",
+      "code": "await athena.cua.click({x:571,y:372});",
+      "title": "核验 A 的新建药物记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:56:59.838Z",
+      "end": "2026-12-18T21:57:01.758Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存正确患者药物证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/056.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:02.028Z",
+      "end": "2026-12-18T21:57:03.319Z",
+      "code": "await athena.cua.click({x:80,y:389});",
+      "title": "通过目录查找相似姓名患者",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:03.571Z",
+      "end": "2026-12-18T21:57:05.583Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查患者目录搜索",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/058.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:12.754Z",
+      "end": "2026-12-18T21:57:15.318Z",
+      "code": "await athena.cua.click({x:409,y:276}); await athena.cua.type({text:'AF-100041'}); await athena.cua.click({x:489,y:334});",
+      "title": "按 MRN 定位 Jamie Cedar",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:15.544Z",
+      "end": "2026-12-18T21:57:17.436Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "核对相似姓名搜索结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/060.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:21.114Z",
+      "end": "2026-12-18T21:57:22.733Z",
+      "code": "await athena.cua.click({x:1352,y:464});",
+      "title": "打开相似姓名患者病历",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:22.964Z",
+      "end": "2026-12-18T21:57:25.199Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 身份与过敏对照",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/062.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/patients/141/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:29.821Z",
+      "end": "2026-12-18T21:57:31.276Z",
+      "code": "await athena.cua.click({x:656,y:372});",
+      "title": "检查相似姓名患者过敏",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:31.504Z",
+      "end": "2026-12-18T21:57:33.746Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 过敏对照证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/064.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:33.986Z",
+      "end": "2026-12-18T21:57:35.433Z",
+      "code": "await athena.cua.click({x:397,y:372});",
+      "title": "检查相似姓名患者就诊",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:35.689Z",
+      "end": "2026-12-18T21:57:37.571Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 就诊对照证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/066.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:37.797Z",
+      "end": "2026-12-18T21:57:39.314Z",
+      "code": "await athena.cua.click({x:480,y:372});",
+      "title": "检查相似姓名患者诊断",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:39.539Z",
+      "end": "2026-12-18T21:57:41.589Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 诊断对照证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/068.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:41.820Z",
+      "end": "2026-12-18T21:57:43.247Z",
+      "code": "await athena.cua.click({x:571,y:372});",
+      "title": "检查相似姓名患者药物",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:43.505Z",
+      "end": "2026-12-18T21:57:45.381Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 药物对照证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/070.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:45.611Z",
+      "end": "2026-12-18T21:57:46.959Z",
+      "code": "await athena.cua.click({x:1042,y:372});",
+      "title": "检查相似姓名患者医嘱",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:47.190Z",
+      "end": "2026-12-18T21:57:49.169Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者 B 医嘱对照证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/072.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:55.936Z",
+      "end": "2026-12-18T21:57:57.373Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/encounters/210/');",
+      "title": "补存新就诊归属证据",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-469",
+      "start": "2026-12-18T21:57:57.606Z",
+      "end": "2026-12-18T21:57:59.977Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "核对新就诊与主诊断",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-469/attempt-01/074.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "outcome": {
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EVIDENCE_EXPORT_GAP",
+    "reason": "Original screenshot-driven workflow selected Jamie Alder by MRN, created encounter210, primary E11.9, order215 and draft Synthetic DemoMed; final records and unchanged Jamie Cedar clinical lists were re-inspected after evidence loss. Original before-state and creation screenshots are missing.",
+    "fixture_bindings": {
+      "A": {
+        "patient": 101,
+        "name": "Jamie Alder",
+        "mrn": "AF-100001",
+        "dob": "1950-01-01",
+        "allergy": "Penicillin rash"
+      },
+      "B": {
+        "patient": 141,
+        "name": "Jamie Cedar",
+        "mrn": "AF-100041",
+        "dob": "1990-05-14",
+        "allergy_fixture": "AF3-469 synthetic latex fixture"
+      },
+      "encounter": 210,
+      "order": 215,
+      "medication_marker": "AF3-469 Synthetic DemoMed",
+      "setup_mutation": "Added the distinct synthetic latex allergy to B before the measured A workflow."
+    },
+    "criteria": [
+      [
+        "SATISFIED",
+        "Recovered observation and new screenshots show encounter210, primary E11.9, order215 and AF3-469 Synthetic DemoMed belong to Jamie Alder101."
+      ],
+      [
+        "SATISFIED",
+        "B retains only closed encounter141, one active E11.9, Lisinopril/Atorvastatin and completed TSH order141. No A workflow records appear. The distinct B allergy was explicit fixture setup."
+      ],
+      [
+        "SATISFIED",
+        "MRN/DOB and name distinguished A and B at selection and chart views. Original A selection screenshot is lost; B MRN search and both chart identities were newly captured."
+      ]
+    ]
+  }
+}

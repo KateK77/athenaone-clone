@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:39.255Z",
+  "end": "2026-12-18T21:59:41.376Z",
+  "code": "await athena.cua.click({x:886,y:586}); await athena.cua.click({x:1057,y:431});",
+  "title": "登录管理员检查重置可用性",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

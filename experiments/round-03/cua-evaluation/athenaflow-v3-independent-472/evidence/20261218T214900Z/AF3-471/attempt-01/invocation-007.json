@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:45:13.944Z",
+  "end": "2026-12-18T21:45:15.636Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=');",
+  "title": "恢复指定期间报表",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

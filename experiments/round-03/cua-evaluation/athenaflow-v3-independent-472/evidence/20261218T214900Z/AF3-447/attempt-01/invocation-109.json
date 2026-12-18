@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:08.656Z",
+  "end": "2026-12-18T22:00:11.919Z",
+  "code": "await athena.cua.click({x:110,y:679});",
+  "title": "检查重置环境设置",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

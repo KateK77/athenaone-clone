@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:56:15.490Z",
+  "end": "2026-12-18T21:56:17.581Z",
+  "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "记录另一患者检验地址",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-472/attempt-01/044.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/records/results/117/"
+    }
+  ]
+}

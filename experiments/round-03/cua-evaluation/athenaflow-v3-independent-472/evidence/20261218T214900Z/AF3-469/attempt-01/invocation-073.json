@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:57:55.936Z",
+  "end": "2026-12-18T21:57:57.373Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/encounters/210/');",
+  "title": "补存新就诊归属证据",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

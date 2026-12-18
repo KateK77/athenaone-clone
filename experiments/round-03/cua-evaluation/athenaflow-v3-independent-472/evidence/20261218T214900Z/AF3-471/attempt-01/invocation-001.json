@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:44:43.431Z",
+  "end": "2026-12-18T21:44:45.494Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存恢复后的报表证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg"
+  ],
+  "error": false,
+  "text": []
+}

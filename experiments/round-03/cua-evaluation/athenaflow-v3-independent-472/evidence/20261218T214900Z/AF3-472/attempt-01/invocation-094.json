@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:59:03.052Z",
+  "end": "2026-12-18T21:59:04.929Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "确认未获得临床权限",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-472/attempt-01/094.jpg"
+  ],
+  "error": false,
+  "text": []
+}

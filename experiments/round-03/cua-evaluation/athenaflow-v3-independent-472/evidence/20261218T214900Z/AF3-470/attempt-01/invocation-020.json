@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:54:42.684Z",
+  "end": "2026-12-18T21:54:44.599Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "补存会话恢复后的收据证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-470/attempt-01/020.jpg"
+  ],
+  "error": false,
+  "text": []
+}

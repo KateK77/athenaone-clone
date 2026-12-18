@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:49.105Z",
+  "end": "2026-12-18T21:56:51.022Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "核对患者 A 身份信息",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-469/attempt-01/054.jpg"
+  ],
+  "error": false,
+  "text": []
+}

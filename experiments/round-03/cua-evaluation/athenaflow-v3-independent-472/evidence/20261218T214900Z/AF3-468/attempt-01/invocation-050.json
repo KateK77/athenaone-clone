@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T21:56:33.032Z",
+  "end": "2026-12-18T21:56:35.216Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存未签署状态证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-468/attempt-01/050.jpg"
+  ],
+  "error": false,
+  "text": []
+}

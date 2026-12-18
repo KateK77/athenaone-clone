@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:59:07.077Z",
+  "end": "2026-12-18T21:59:09.150Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "定位自身收据查看入口",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-472/attempt-01/096.jpg"
+  ],
+  "error": false,
+  "text": []
+}

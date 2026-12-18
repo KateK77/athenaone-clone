@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:47.542Z",
+  "end": "2026-12-18T21:56:48.879Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/patients/101/');",
+  "title": "检查患者 A 新建记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

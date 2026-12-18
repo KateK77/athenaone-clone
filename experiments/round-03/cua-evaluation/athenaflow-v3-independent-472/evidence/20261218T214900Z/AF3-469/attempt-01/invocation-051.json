@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:43.199Z",
+  "end": "2026-12-18T21:56:45.065Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/records/orders/215/');",
+  "title": "补存相似姓名测试关联",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

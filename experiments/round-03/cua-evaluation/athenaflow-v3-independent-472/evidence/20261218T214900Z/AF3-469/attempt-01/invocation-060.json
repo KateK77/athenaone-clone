@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:57:15.544Z",
+  "end": "2026-12-18T21:57:17.436Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "核对相似姓名搜索结果",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-469/attempt-01/060.jpg"
+  ],
+  "error": false,
+  "text": []
+}

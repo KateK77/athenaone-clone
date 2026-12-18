@@ -1,7 +1,9 @@
-# AF3-468 continuation — partial
+# AthenaFlow V3 CUA status
 
-AI draft9 is applied to encounter209, Version3 unsigned at reconnect. Unit toggle65.37in/147.29lb →166.04cm/66.81kg → original imperial values passed. Saved metric readings and reload retained166.04cm,66.81kg,BMI24.2. Applied AI note retains equivalent imperial values. Synthetic plan completed and saved, review checked, Sign clicked once. Native confirmation accept timed out; final signature UNKNOWN.
+Original frozen472 cases:297 PASS,61 FAIL,114 BLOCKED,0 NOT_RUN. No untouched cases remain;114 blockers remain unresolved.
 
-Resume by inspecting encounter209 after current confirmation; never repeat Apply or Sign blindly. Final signed-note/chart comparison remains. Status NOT_RUN, totals294PASS/61FAIL/111BLOCKED/6NOT_RUN.
+Evaluated pass rate82.96%; execution coverage75.85%; suite success fraction62.92%.
 
-All new screenshots and actual invocation summaries retained. No application changes. Existing historical ledger issues preserved.
+[Continuation report](reports/recovery-20261218T214900Z/report.md) · [Current statistics](reports/current/summary.md) · [Results](results/results.json) · [Append-only attempts](results/attempts.json).
+
+Original469/470 execution screenshot files were lost before upload; newly captured final-state evidence and a reconstructed observation summary are explicitly distinguished. Do not claim a complete original evidence archive. Application served commit/model UNVERIFIED. Evaluation branch is unmerged.

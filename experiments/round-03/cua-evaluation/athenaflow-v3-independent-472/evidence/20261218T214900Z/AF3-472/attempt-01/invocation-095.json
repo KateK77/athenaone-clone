@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:59:05.186Z",
+  "end": "2026-12-18T21:59:06.839Z",
+  "code": "await athena.cua.click({x:1276,y:399});",
+  "title": "重新打开自身账单区",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

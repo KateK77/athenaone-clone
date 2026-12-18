@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:35.306Z",
+  "end": "2026-12-18T21:59:36.722Z",
+  "code": "await athena.cua.click({x:1253,y:154});",
+  "title": "退出患者会话",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

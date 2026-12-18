@@ -1,0 +1,229 @@
+{
+  "test_id": "AF3-447",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": null,
+  "invocations": [
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:26.777Z",
+      "end": "2026-12-18T21:59:32.574Z",
+      "code": "await athena.cua.click({x:1291,y:45});",
+      "title": "准备检查管理端重置前提",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:32.911Z",
+      "end": "2026-12-18T21:59:35.070Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查患者退出菜单",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/100.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:35.306Z",
+      "end": "2026-12-18T21:59:36.722Z",
+      "code": "await athena.cua.click({x:1253,y:154});",
+      "title": "退出患者会话",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:36.956Z",
+      "end": "2026-12-18T21:59:39.020Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查管理员登录入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/102.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:39.255Z",
+      "end": "2026-12-18T21:59:41.376Z",
+      "code": "await athena.cua.click({x:886,y:586}); await athena.cua.click({x:1057,y:431});",
+      "title": "登录管理员检查重置可用性",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:41.601Z",
+      "end": "2026-12-18T21:59:43.728Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "定位管理端入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/104.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:50.758Z",
+      "end": "2026-12-18T21:59:52.269Z",
+      "code": "await athena.cua.move({x:180,y:766}); await athena.cua.keypress({keys:['PageDown']});",
+      "title": "定位管理设置菜单",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:52.503Z",
+      "end": "2026-12-18T21:59:54.668Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "查看管理菜单位置",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/106.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T21:59:59.097Z",
+      "end": "2026-12-18T22:00:00.415Z",
+      "code": "await athena.cua.drag({path:[{x:245,y:420},{x:245,y:620},{x:245,y:864}]});",
+      "title": "展开侧栏下方管理入口",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:00.634Z",
+      "end": "2026-12-18T22:00:02.478Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "定位管理页面链接",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/108.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:08.656Z",
+      "end": "2026-12-18T22:00:11.919Z",
+      "code": "await athena.cua.click({x:110,y:679});",
+      "title": "检查重置环境设置",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:12.153Z",
+      "end": "2026-12-18T22:00:14.387Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存重置环境限制证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/110.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/administration/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:21.401Z",
+      "end": "2026-12-18T22:00:22.747Z",
+      "code": "await athena.cua.keypress({keys:['Control','End']});",
+      "title": "查看重置策略说明",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:22.984Z",
+      "end": "2026-12-18T22:00:25.401Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存重置不可用状态",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/112.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:25.639Z",
+      "end": "2026-12-18T22:00:27.440Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/administration/reset/');",
+      "title": "只读核验已记录的重置入口",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:27.679Z",
+      "end": "2026-12-18T22:00:29.771Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存管理员重置入口拒绝证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-447/attempt-01/114.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-447",
+      "start": "2026-12-18T22:00:30.029Z",
+      "end": "2026-12-18T22:00:32.114Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/administration/'); await athena.markDeliverable();",
+      "title": "保留管理端检查页面",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    }
+  ],
+  "outcome": {
+    "status": "BLOCKED",
+    "reason_code": "RESET_DISABLED_IN_ENVIRONMENT",
+    "reason": "Final scheduled reset prerequisite inspection only. Administrator UI explicitly states Reset unavailable in this environment; previously documented reset URL denies admin. No reset or disposable marker submitted. No explicit isolated designation for this18310 database.",
+    "fixture_bindings": {
+      "role": "admin.demo",
+      "url": "http://127.0.0.1:18310/administration/",
+      "documented_reset_url": "http://127.0.0.1:18310/administration/reset/",
+      "patients_before": 108,
+      "reset_submitted": false
+    },
+    "criteria": [
+      [
+        "UNOBSERVED",
+        "No marker/reset because prerequisite is unavailable."
+      ],
+      [
+        "UNOBSERVED",
+        "Baseline restoration cannot be tested while reset is disabled."
+      ],
+      [
+        "UNOBSERVED",
+        "No reset event generated."
+      ],
+      [
+        "UNOBSERVED",
+        "No designated isolated database established; current environment left unchanged."
+      ]
+    ]
+  }
+}

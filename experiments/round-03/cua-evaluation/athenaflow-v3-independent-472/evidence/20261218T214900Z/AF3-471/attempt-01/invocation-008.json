@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:45:15.860Z",
+  "end": "2026-12-18T21:45:17.969Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "确认报表筛选仍生效",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-471/attempt-01/008.jpg"
+  ],
+  "error": false,
+  "text": []
+}

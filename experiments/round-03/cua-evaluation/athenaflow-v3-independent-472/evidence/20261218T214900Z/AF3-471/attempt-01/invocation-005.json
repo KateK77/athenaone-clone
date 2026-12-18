@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:45:05.412Z",
+  "end": "2026-12-18T21:45:08.031Z",
+  "code": "await athena.cua.click({x:890,y:722}); await athena.cua.click({x:1074,y:432});",
+  "title": "恢复演示账务登录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

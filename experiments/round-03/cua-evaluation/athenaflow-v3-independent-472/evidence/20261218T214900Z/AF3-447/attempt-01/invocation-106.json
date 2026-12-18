@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:52.503Z",
+  "end": "2026-12-18T21:59:54.668Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "查看管理菜单位置",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/106.jpg"
+  ],
+  "error": false,
+  "text": []
+}

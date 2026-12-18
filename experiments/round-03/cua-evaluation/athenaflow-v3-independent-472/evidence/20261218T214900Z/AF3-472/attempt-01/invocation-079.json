@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:58:14.543Z",
+  "end": "2026-12-18T21:58:16.927Z",
+  "code": "await athena.cua.click({x:1267,y:723}); await athena.cua.click({x:1065,y:432});",
+  "title": "登录患者 A 演示账号",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

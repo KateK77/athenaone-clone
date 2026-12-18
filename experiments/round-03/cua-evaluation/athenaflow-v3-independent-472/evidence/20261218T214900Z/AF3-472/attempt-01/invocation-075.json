@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:58:00.206Z",
+  "end": "2026-12-18T21:58:01.836Z",
+  "code": "await athena.cua.click({x:1287,y:48});",
+  "title": "准备患者角色权限检查",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

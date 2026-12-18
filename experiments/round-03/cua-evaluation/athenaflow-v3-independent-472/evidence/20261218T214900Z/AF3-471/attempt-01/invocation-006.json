@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:45:08.251Z",
+  "end": "2026-12-18T21:45:10.340Z",
+  "code": "await nodeRepl.write(await athena.screenshot({})); await nodeRepl.write(await athena.url());",
+  "title": "确认报表导出登录结果",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-471/attempt-01/006.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/dashboard/"
+    }
+  ]
+}

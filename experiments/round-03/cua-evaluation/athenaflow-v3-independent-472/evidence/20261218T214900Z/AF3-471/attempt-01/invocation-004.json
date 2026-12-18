@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:44:59.512Z",
+  "end": "2026-12-18T21:45:01.478Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "检查登录恢复入口",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-471/attempt-01/004.jpg"
+  ],
+  "error": false,
+  "text": []
+}

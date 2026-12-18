@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:54:16.512Z",
+  "end": "2026-12-18T21:54:18.078Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/records/claims/139/');",
+  "title": "补存来源账单证据",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

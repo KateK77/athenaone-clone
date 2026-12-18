@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:21.401Z",
+  "end": "2026-12-18T22:00:22.747Z",
+  "code": "await athena.cua.keypress({keys:['Control','End']});",
+  "title": "查看重置策略说明",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

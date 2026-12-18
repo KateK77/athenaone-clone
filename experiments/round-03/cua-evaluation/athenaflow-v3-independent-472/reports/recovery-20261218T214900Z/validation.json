@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "PASS": 297,
+    "BLOCKED": 114,
+    "FAIL": 61,
+    "NOT_RUN": 0
+  },
+  "rows": 472,
+  "new_attempts": 6,
+  "prior_attempts_preserved": true,
+  "unaffected_rows_preserved": true,
+  "new_evidence_hashes_valid": true,
+  "legacy_evidence_reverified": false,
+  "original_lost_run_recovered": false,
+  "application_modified": false
+}

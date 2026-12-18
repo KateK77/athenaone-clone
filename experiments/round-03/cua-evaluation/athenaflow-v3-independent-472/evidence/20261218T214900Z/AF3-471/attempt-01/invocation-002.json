@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:44:45.714Z",
+  "end": "2026-12-18T21:44:47.141Z",
+  "code": "await athena.cua.click({x:1310,y:134});",
+  "title": "点击报表导出按钮",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

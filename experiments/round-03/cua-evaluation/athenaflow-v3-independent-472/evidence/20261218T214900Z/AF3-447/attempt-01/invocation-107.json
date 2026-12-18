@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:59.097Z",
+  "end": "2026-12-18T22:00:00.415Z",
+  "code": "await athena.cua.drag({path:[{x:245,y:420},{x:245,y:620},{x:245,y:864}]});",
+  "title": "展开侧栏下方管理入口",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

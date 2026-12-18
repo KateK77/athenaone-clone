@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:56:03.290Z",
+  "end": "2026-12-18T21:56:05.072Z",
+  "code": "await athena.cua.click({x:1105,y:371});",
+  "title": "查看患者 B 检验记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

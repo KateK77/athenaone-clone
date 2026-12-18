@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:55:46.577Z",
+  "end": "2026-12-18T21:55:48.041Z",
+  "code": "await athena.cua.keypress({keys:['Control','Home']});",
+  "title": "返回患者关联入口",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T21:56:31.139Z",
+  "end": "2026-12-18T21:56:32.687Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/encounters/209/');",
+  "title": "确认先前签署操作的最终状态",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:58:46.662Z",
+  "end": "2026-12-18T21:58:48.722Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/payments/80/receipt/');",
+  "title": "验证患者 B 收据访问限制",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:00.634Z",
+  "end": "2026-12-18T22:00:02.478Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "定位管理页面链接",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/108.jpg"
+  ],
+  "error": false,
+  "text": []
+}

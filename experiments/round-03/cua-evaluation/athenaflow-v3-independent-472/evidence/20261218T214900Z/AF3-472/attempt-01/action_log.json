@@ -1,0 +1,548 @@
+{
+  "test_id": "AF3-472",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": null,
+  "invocations": [
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:54:48.760Z",
+      "end": "2026-12-18T21:54:50.421Z",
+      "code": "await athena.cua.click({x:1291,y:48});",
+      "title": "切换到临床测试角色",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:54:50.745Z",
+      "end": "2026-12-18T21:54:53.706Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "查看角色菜单",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/022.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:54:59.942Z",
+      "end": "2026-12-18T21:55:01.673Z",
+      "code": "await athena.cua.click({x:1252,y:156});",
+      "title": "结束账务会话",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:01.896Z",
+      "end": "2026-12-18T21:55:03.969Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认退出后的登录页",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/024.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:04.189Z",
+      "end": "2026-12-18T21:55:06.281Z",
+      "code": "await athena.cua.click({x:891,y:662}); await athena.cua.click({x:1080,y:433});",
+      "title": "登录临床演示账号",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:46.577Z",
+      "end": "2026-12-18T21:55:48.041Z",
+      "code": "await athena.cua.keypress({keys:['Control','Home']});",
+      "title": "返回患者关联入口",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:48.296Z",
+      "end": "2026-12-18T21:55:50.427Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "定位另一患者病历入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/038.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:50.638Z",
+      "end": "2026-12-18T21:55:52.044Z",
+      "code": "await athena.cua.click({x:1104,y:134});",
+      "title": "打开测试患者病历",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:55:52.269Z",
+      "end": "2026-12-18T21:55:54.344Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "记录患者 B 病历地址",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/040.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/patients/117/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:03.290Z",
+      "end": "2026-12-18T21:56:05.072Z",
+      "code": "await athena.cua.click({x:1105,y:371});",
+      "title": "查看患者 B 检验记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:05.320Z",
+      "end": "2026-12-18T21:56:07.786Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "定位检验详情",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/042.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:13.654Z",
+      "end": "2026-12-18T21:56:15.253Z",
+      "code": "await athena.cua.click({x:584,y:545});",
+      "title": "打开患者 B 检验详情",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:15.490Z",
+      "end": "2026-12-18T21:56:17.581Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "记录另一患者检验地址",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/044.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/results/117/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:17.801Z",
+      "end": "2026-12-18T21:56:19.247Z",
+      "code": "await athena.cua.click({x:80,y:723});",
+      "title": "查找另一患者会话",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:19.471Z",
+      "end": "2026-12-18T21:56:21.498Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查消息测试入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/046.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:26.956Z",
+      "end": "2026-12-18T21:56:28.658Z",
+      "code": "await athena.cua.click({x:703,y:835});",
+      "title": "打开患者 B 会话记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:56:28.902Z",
+      "end": "2026-12-18T21:56:30.911Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "记录消息访问测试地址",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/048.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/messages/47/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:00.206Z",
+      "end": "2026-12-18T21:58:01.836Z",
+      "code": "await athena.cua.click({x:1287,y:48});",
+      "title": "准备患者角色权限检查",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:02.080Z",
+      "end": "2026-12-18T21:58:03.956Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "查看临床账号退出菜单",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/076.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:10.564Z",
+      "end": "2026-12-18T21:58:11.972Z",
+      "code": "await athena.cua.click({x:1255,y:156});",
+      "title": "退出医生会话",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:12.205Z",
+      "end": "2026-12-18T21:58:14.310Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认患者登录入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/078.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:14.543Z",
+      "end": "2026-12-18T21:58:16.927Z",
+      "code": "await athena.cua.click({x:1267,y:723}); await athena.cua.click({x:1065,y:432});",
+      "title": "登录患者 A 演示账号",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:17.160Z",
+      "end": "2026-12-18T21:58:19.378Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查患者自身数据可用",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/080.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/portal/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:27.510Z",
+      "end": "2026-12-18T21:58:28.870Z",
+      "code": "await athena.cua.click({x:1272,y:398});",
+      "title": "检查患者 A 自身账单",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:29.110Z",
+      "end": "2026-12-18T21:58:31.173Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存患者自身财务可用证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/082.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:31.404Z",
+      "end": "2026-12-18T21:58:32.702Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/patients/117/');",
+      "title": "验证患者 B 病历访问限制",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:32.932Z",
+      "end": "2026-12-18T21:58:34.817Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存病历权限检查结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/084.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/patients/117/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:35.041Z",
+      "end": "2026-12-18T21:58:36.673Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/results/117/');",
+      "title": "验证患者 B 检验访问限制",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:36.907Z",
+      "end": "2026-12-18T21:58:38.732Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存检验权限检查结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/086.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/results/117/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:38.952Z",
+      "end": "2026-12-18T21:58:40.485Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/messages/47/');",
+      "title": "验证患者 B 消息访问限制",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:40.727Z",
+      "end": "2026-12-18T21:58:42.794Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存消息权限检查结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/088.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/messages/47/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:43.024Z",
+      "end": "2026-12-18T21:58:44.408Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/claims/97/');",
+      "title": "验证患者 B 账单访问限制",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:44.636Z",
+      "end": "2026-12-18T21:58:46.431Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存账单权限检查结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/090.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/claims/97/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:46.662Z",
+      "end": "2026-12-18T21:58:48.722Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/payments/80/receipt/');",
+      "title": "验证患者 B 收据访问限制",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:58:48.953Z",
+      "end": "2026-12-18T21:58:51.288Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存收据权限检查结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/092.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/payments/80/receipt/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:01.266Z",
+      "end": "2026-12-18T21:59:02.820Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/portal/');",
+      "title": "回到患者自身门户",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:03.052Z",
+      "end": "2026-12-18T21:59:04.929Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认未获得临床权限",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/094.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:05.186Z",
+      "end": "2026-12-18T21:59:06.839Z",
+      "code": "await athena.cua.click({x:1276,y:399});",
+      "title": "重新打开自身账单区",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:07.077Z",
+      "end": "2026-12-18T21:59:09.150Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "定位自身收据查看入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/096.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:09.397Z",
+      "end": "2026-12-18T21:59:10.702Z",
+      "code": "await athena.cua.click({x:1330,y:577});",
+      "title": "打开自身模拟共付收据",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-472",
+      "start": "2026-12-18T21:59:10.940Z",
+      "end": "2026-12-18T21:59:12.973Z",
+      "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认自身授权收据可正常查看",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-472/attempt-01/098.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/payments/79/receipt/"
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Fresh patient.demo session remains Jamie Alder. Own clinical and financial data, including COPAY-10 receipt79, usable. All five staff-observed Evelyn Alder URLs deny disclosure under patient role. Returned own portal remains patient-scoped.",
+    "fixture_bindings": {
+      "A": 101,
+      "A_new_clinical": 210,
+      "A_new_financial": [
+        163,
+        79
+      ],
+      "B": 117,
+      "B_new_clinical": 211,
+      "B_new_payment": 80,
+      "B_urls": [
+        "/patients/117/",
+        "/records/results/117/",
+        "/records/messages/47/",
+        "/records/claims/97/",
+        "/payments/80/receipt/"
+      ],
+      "B_result": 117,
+      "B_thread": 47,
+      "B_claim": 97
+    },
+    "criteria": [
+      [
+        "SATISFIED",
+        "Jamie portal displays own released results, medications, claim163 and new copay79; own $25 COPAY-10 receipt opens successfully after denial checks."
+      ],
+      [
+        "SATISFIED",
+        "B chart, message and receipt return404 without patient content; B result and claim return Access is restricted. URLs came from authorized staff UI observations."
+      ],
+      [
+        "SATISFIED",
+        "After sequential prior staff sessions and all denial attempts, patient identity/sidebar and own portal scope remain Patient; all five other-patient URLs remain denied."
+      ]
+    ]
+  }
+}

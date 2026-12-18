@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:45:21.408Z",
+  "end": "2026-12-18T21:47:21.481Z",
+  "code": "const exportWait = athena.playwright.waitForEvent('download',{timeout:12000}); await athena.cua.click({x:1316,y:133}); const reportDownload = await exportWait; await nodeRepl.write(await reportDownload.path({timeout:12000}));",
+  "title": "下载筛选后的 CSV 证据",
+  "evidence_paths": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "tool call error: tool call failed for `codex_apps/browser.js`\n\nCaused by:\n    Mcp error: -32603: MCP request timed out"
+    }
+  ]
+}

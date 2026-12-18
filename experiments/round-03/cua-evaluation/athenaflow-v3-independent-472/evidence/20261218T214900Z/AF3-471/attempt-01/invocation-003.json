@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:44:51.580Z",
+  "end": "2026-12-18T21:44:52.928Z",
+  "code": "await athena.cua.keypress({keys:['Control','j']});",
+  "title": "查看报表下载记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:57:57.606Z",
+  "end": "2026-12-18T21:57:59.977Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "核对新就诊与主诊断",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-469/attempt-01/074.jpg"
+  ],
+  "error": false,
+  "text": []
+}

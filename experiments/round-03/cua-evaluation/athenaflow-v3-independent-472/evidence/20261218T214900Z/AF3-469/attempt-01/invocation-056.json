@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:59.838Z",
+  "end": "2026-12-18T21:57:01.758Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存正确患者药物证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-469/attempt-01/056.jpg"
+  ],
+  "error": false,
+  "text": []
+}

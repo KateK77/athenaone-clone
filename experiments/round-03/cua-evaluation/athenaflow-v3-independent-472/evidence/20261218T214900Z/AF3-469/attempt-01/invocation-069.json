@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:57:41.820Z",
+  "end": "2026-12-18T21:57:43.247Z",
+  "code": "await athena.cua.click({x:571,y:372});",
+  "title": "检查相似姓名患者药物",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

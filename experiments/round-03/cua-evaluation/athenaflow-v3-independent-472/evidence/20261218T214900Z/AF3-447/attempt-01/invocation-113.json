@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:25.639Z",
+  "end": "2026-12-18T22:00:27.440Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/administration/reset/');",
+  "title": "只读核验已记录的重置入口",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

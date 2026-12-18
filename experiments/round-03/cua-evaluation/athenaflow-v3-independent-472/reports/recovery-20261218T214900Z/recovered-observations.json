@@ -1,0 +1,140 @@
+{
+  "source": "Surviving conversation summary; authored after workspace replacement",
+  "original_run": "20261218T075212Z",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "limitation": "The temporary workspace containing run 20261218T075212Z became unavailable during runtime replacement. Its original screenshots and invocation files were not uploaded and have not been recovered. Earlier observations below are reconstructed from the surviving conversation summary, not represented as original tool exports. Current-state screenshots were captured anew without recreating the saved records.",
+  "observations": {
+    "AF3-468": {
+      "status": "BLOCKED",
+      "reason_code": "NATIVE_SIGN_CONFIRMATION_TOOL_TIMEOUT",
+      "reason": "Native Sign confirmation handling previously timed out. Reopened encounter209 now shows Version4, Documentation Pending and Unsigned; no duplicate Sign attempt. Signed-note criterion remains unobserved.",
+      "fixture_bindings": {
+        "patient": 101,
+        "encounter": 209,
+        "ai_draft": 9,
+        "version": 4,
+        "height_cm": 166.04,
+        "weight_kg": 66.81,
+        "bmi": 24.2
+      },
+      "criteria": [
+        [
+          "UNOBSERVED",
+          "Intake and chart retain metric measurements, but there is no signed note for the final comparison."
+        ],
+        [
+          "SATISFIED",
+          "Prior exported attempt observed imperial/metric round trip without drift. Fresh recovery shows same metric measurements and unsigned Version4; AI did not automatically sign."
+        ]
+      ]
+    },
+    "AF3-469": {
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EVIDENCE_EXPORT_GAP",
+      "reason": "Original screenshot-driven workflow selected Jamie Alder by MRN, created encounter210, primary E11.9, order215 and draft Synthetic DemoMed; final records and unchanged Jamie Cedar clinical lists were re-inspected after evidence loss. Original before-state and creation screenshots are missing.",
+      "fixture_bindings": {
+        "A": {
+          "patient": 101,
+          "name": "Jamie Alder",
+          "mrn": "AF-100001",
+          "dob": "1950-01-01",
+          "allergy": "Penicillin rash"
+        },
+        "B": {
+          "patient": 141,
+          "name": "Jamie Cedar",
+          "mrn": "AF-100041",
+          "dob": "1990-05-14",
+          "allergy_fixture": "AF3-469 synthetic latex fixture"
+        },
+        "encounter": 210,
+        "order": 215,
+        "medication_marker": "AF3-469 Synthetic DemoMed",
+        "setup_mutation": "Added the distinct synthetic latex allergy to B before the measured A workflow."
+      },
+      "criteria": [
+        [
+          "SATISFIED",
+          "Recovered observation and new screenshots show encounter210, primary E11.9, order215 and AF3-469 Synthetic DemoMed belong to Jamie Alder101."
+        ],
+        [
+          "SATISFIED",
+          "B retains only closed encounter141, one active E11.9, Lisinopril/Atorvastatin and completed TSH order141. No A workflow records appear. The distinct B allergy was explicit fixture setup."
+        ],
+        [
+          "SATISFIED",
+          "MRN/DOB and name distinguished A and B at selection and chart views. Original A selection screenshot is lost; B MRN search and both chart identities were newly captured."
+        ]
+      ]
+    },
+    "AF3-470": {
+      "status": "PASS",
+      "reason_code": "ALL_CRITERIA_OBSERVED_WITH_EVIDENCE_EXPORT_GAP",
+      "reason": "Created appointment322, encounter211 intake and Version2 SOAP, primary diagnosis215, draft order216 and simulated payment80 for Evelyn Alder117. Original flow signed out both same-browser site tabs, then reopened under fresh physician/billing sessions. New recovery screenshots verify every saved record persists without resubmission.",
+      "fixture_bindings": {
+        "patient": 117,
+        "name": "Evelyn Alder",
+        "mrn": "AF-100017",
+        "appointment": 322,
+        "encounter": 211,
+        "problem": 215,
+        "order": 216,
+        "payment": 80,
+        "claim": 97,
+        "payment_amount": 1,
+        "receipt": "SIM-B69FAA804C4040F88B36DF100435FE3F",
+        "remaining_balance": 179,
+        "note_version": 2,
+        "payment_scope": "New payment on older claim97 for same patient; other new records on encounter211."
+      },
+      "criteria": [
+        [
+          "SATISFIED",
+          "Appointment322 remains Checked In at Dec18 16:00; encounter211 Documentation Pending Version2 retains intake, 120/80,72,16,36.8C,98%,66in,150lb and all four exact synthetic SOAP sections; order216 remains Draft and linked to211/E11.9; payment80 remains $1 Insurance with same reference and $179 balance."
+        ],
+        [
+          "SATISFIED",
+          "Original workflow and recovery used fresh role logins and read-only reopening. No payment, intake, note, appointment or order was reposted to restore it."
+        ]
+      ]
+    },
+    "AF3-471": {
+      "status": "BLOCKED",
+      "reason_code": "CSV_DOWNLOAD_TOOL_TIMEOUT",
+      "reason": "UI current-period cohort checks satisfied; CSV download instrumentation timed out and reset browser bindings. No CSV bytes/path obtained, so CSV date-basis explanation cannot be scored. No direct API/export request used.",
+      "fixture_bindings": {
+        "patient": "Aria Cedar",
+        "encounter": 159,
+        "encounter_created": "2026-10-26 10:00",
+        "claim": 139,
+        "claim_created": "2026-10-27 10:00",
+        "submitted": "2026-12-13 22:41",
+        "payment_posted": "2026-12-15 14:30",
+        "payment_amount": 180,
+        "receipt": "SIM-16244AD48892443C",
+        "provider": "Dr. Owen Vale",
+        "period": [
+          "2026-11-18",
+          "2026-12-18"
+        ]
+      },
+      "criteria": [
+        [
+          "SATISFIED",
+          "Provider-filtered report includes one submission and $180 payment; claim139 shows Dec13 submission and Dec15 payment history."
+        ],
+        [
+          "SATISFIED",
+          "Same report shows zero encounters, zero charges and zero outstanding while retaining financial activity."
+        ],
+        [
+          "UNOBSERVED",
+          "Page explicitly labels encounter creation, latest submission and payment posting date bases. Export clicked through CUA; download wait timed out, CSV unavailable."
+        ]
+      ]
+    }
+  },
+  "failed_setup": "AF3-470 initial order form required a diagnosis and HTML validation prevented save. Primary diagnosis was then created before the order.",
+  "original_469_B_baseline": "Closed encounter141, active E11.9, active Lisinopril10mg and Atorvastatin20mg, completed TSH order141.",
+  "original_470_logout": "Signed out physician and reloaded other site portal tab to login before new role login. Original before/logout screenshots unavailable."
+}

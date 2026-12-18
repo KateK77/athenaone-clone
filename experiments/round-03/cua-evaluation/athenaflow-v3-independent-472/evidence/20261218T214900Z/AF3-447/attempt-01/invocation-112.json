@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:22.984Z",
+  "end": "2026-12-18T22:00:25.401Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存重置不可用状态",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/112.jpg"
+  ],
+  "error": false,
+  "text": []
+}

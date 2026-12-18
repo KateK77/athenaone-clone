@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:58.120Z",
+  "end": "2026-12-18T21:56:59.587Z",
+  "code": "await athena.cua.click({x:571,y:372});",
+  "title": "核验 A 的新建药物记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

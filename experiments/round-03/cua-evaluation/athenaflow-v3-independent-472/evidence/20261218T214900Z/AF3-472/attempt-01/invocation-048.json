@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:56:28.902Z",
+  "end": "2026-12-18T21:56:30.911Z",
+  "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "记录消息访问测试地址",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-472/attempt-01/048.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/records/messages/47/"
+    }
+  ]
+}

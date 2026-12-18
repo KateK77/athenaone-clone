@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:50.758Z",
+  "end": "2026-12-18T21:59:52.269Z",
+  "code": "await athena.cua.move({x:180,y:766}); await athena.cua.keypress({keys:['PageDown']});",
+  "title": "定位管理设置菜单",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

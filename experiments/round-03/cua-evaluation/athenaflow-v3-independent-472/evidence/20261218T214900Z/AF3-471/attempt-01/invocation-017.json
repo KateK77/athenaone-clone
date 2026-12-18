@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:54:29.963Z",
+  "end": "2026-12-18T21:54:31.514Z",
+  "code": "await athena.cua.keypress({keys:['PageDown']});",
+  "title": "查看模拟收款来源",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

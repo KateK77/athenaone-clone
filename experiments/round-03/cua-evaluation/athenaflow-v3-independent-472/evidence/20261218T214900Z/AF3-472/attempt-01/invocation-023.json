@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:54:59.942Z",
+  "end": "2026-12-18T21:55:01.673Z",
+  "code": "await athena.cua.click({x:1252,y:156});",
+  "title": "结束账务会话",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

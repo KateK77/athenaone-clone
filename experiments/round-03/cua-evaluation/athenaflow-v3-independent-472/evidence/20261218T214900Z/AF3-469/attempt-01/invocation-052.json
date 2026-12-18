@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-469",
+  "start": "2026-12-18T21:56:45.390Z",
+  "end": "2026-12-18T21:56:47.319Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "确认医嘱属于正确患者",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-469/attempt-01/052.jpg"
+  ],
+  "error": false,
+  "text": []
+}

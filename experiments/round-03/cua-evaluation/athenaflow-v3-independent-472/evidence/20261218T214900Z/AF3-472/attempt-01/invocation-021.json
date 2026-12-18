@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:54:48.760Z",
+  "end": "2026-12-18T21:54:50.421Z",
+  "code": "await athena.cua.click({x:1291,y:48});",
+  "title": "切换到临床测试角色",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

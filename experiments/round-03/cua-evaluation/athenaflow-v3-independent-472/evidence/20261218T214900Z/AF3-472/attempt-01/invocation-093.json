@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:59:01.266Z",
+  "end": "2026-12-18T21:59:02.820Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/portal/');",
+  "title": "回到患者自身门户",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,54 @@
+{
+  "test_id": "AF3-468",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": null,
+  "invocations": [
+    {
+      "caseId": "AF3-468",
+      "start": "2026-12-18T21:56:31.139Z",
+      "end": "2026-12-18T21:56:32.687Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/encounters/209/');",
+      "title": "确认先前签署操作的最终状态",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-468",
+      "start": "2026-12-18T21:56:33.032Z",
+      "end": "2026-12-18T21:56:35.216Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存未签署状态证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-468/attempt-01/050.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "outcome": {
+    "status": "BLOCKED",
+    "reason_code": "NATIVE_SIGN_CONFIRMATION_TOOL_TIMEOUT",
+    "reason": "Native Sign confirmation handling previously timed out. Reopened encounter209 now shows Version4, Documentation Pending and Unsigned; no duplicate Sign attempt. Signed-note criterion remains unobserved.",
+    "fixture_bindings": {
+      "patient": 101,
+      "encounter": 209,
+      "ai_draft": 9,
+      "version": 4,
+      "height_cm": 166.04,
+      "weight_kg": 66.81,
+      "bmi": 24.2
+    },
+    "criteria": [
+      [
+        "UNOBSERVED",
+        "Intake and chart retain metric measurements, but there is no signed note for the final comparison."
+      ],
+      [
+        "SATISFIED",
+        "Prior exported attempt observed imperial/metric round trip without drift. Fresh recovery shows same metric measurements and unsigned Version4; AI did not automatically sign."
+      ]
+    ]
+  }
+}

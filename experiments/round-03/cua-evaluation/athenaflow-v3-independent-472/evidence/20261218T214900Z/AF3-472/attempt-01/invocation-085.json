@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:58:35.041Z",
+  "end": "2026-12-18T21:58:36.673Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/records/results/117/');",
+  "title": "验证患者 B 检验访问限制",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

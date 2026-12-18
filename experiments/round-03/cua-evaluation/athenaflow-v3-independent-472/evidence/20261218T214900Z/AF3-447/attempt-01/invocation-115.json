@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:30.029Z",
+  "end": "2026-12-18T22:00:32.114Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/administration/'); await athena.markDeliverable();",
+  "title": "保留管理端检查页面",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

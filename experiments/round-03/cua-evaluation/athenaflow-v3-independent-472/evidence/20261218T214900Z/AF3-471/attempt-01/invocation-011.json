@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:54:08.438Z",
+  "end": "2026-12-18T21:54:13.670Z",
+  "code": "const athena = await browser.user.claimTab(tabs.find(t=>t.id==='432239042')); await athena.cua.click({x:1392,y:770}); await athena.cua.keypress({keys:['PageDown']});",
+  "title": "保存提交统计补充证据",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

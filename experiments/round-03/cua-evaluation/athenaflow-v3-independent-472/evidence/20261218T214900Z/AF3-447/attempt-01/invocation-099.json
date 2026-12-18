@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:26.777Z",
+  "end": "2026-12-18T21:59:32.574Z",
+  "code": "await athena.cua.click({x:1291,y:45});",
+  "title": "准备检查管理端重置前提",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

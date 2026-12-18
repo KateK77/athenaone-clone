@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:55:36.566Z",
+  "end": "2026-12-18T21:55:38.030Z",
+  "code": "await athena.cua.keypress({keys:['PageDown']});",
+  "title": "查看保存后的文书段落",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:12.153Z",
+  "end": "2026-12-18T22:00:14.387Z",
+  "code": "await nodeRepl.write(await athena.url()); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存重置环境限制证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/110.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/administration/"
+    }
+  ]
+}

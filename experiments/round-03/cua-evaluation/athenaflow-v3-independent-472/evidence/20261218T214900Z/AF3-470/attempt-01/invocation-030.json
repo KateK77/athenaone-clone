@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:55:21.543Z",
+  "end": "2026-12-18T21:55:22.953Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/records/orders/216/');",
+  "title": "核验已保存的测试医嘱",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:54:50.745Z",
+  "end": "2026-12-18T21:54:53.706Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "查看角色菜单",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-472/attempt-01/022.jpg"
+  ],
+  "error": false,
+  "text": []
+}

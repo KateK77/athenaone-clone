@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:54:18.296Z",
+  "end": "2026-12-18T21:54:20.352Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "检查账单提交日期",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-471/attempt-01/014.jpg"
+  ],
+  "error": false,
+  "text": []
+}

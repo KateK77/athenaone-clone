@@ -1,0 +1,254 @@
+{
+  "test_id": "AF3-471",
+  "kind": "authored_action_log",
+  "recorded_at": "2026-12-18T22:02:19.628143+00:00",
+  "recovery_disclosure": null,
+  "invocations": [
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:44:43.431Z",
+      "end": "2026-12-18T21:44:45.494Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存恢复后的报表证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:44:45.714Z",
+      "end": "2026-12-18T21:44:47.141Z",
+      "code": "await athena.cua.click({x:1310,y:134});",
+      "title": "点击报表导出按钮",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:44:51.580Z",
+      "end": "2026-12-18T21:44:52.928Z",
+      "code": "await athena.cua.keypress({keys:['Control','j']});",
+      "title": "查看报表下载记录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:44:59.512Z",
+      "end": "2026-12-18T21:45:01.478Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查登录恢复入口",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/004.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:45:05.412Z",
+      "end": "2026-12-18T21:45:08.031Z",
+      "code": "await athena.cua.click({x:890,y:722}); await athena.cua.click({x:1074,y:432});",
+      "title": "恢复演示账务登录",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:45:08.251Z",
+      "end": "2026-12-18T21:45:10.340Z",
+      "code": "await nodeRepl.write(await athena.screenshot({})); await nodeRepl.write(await athena.url());",
+      "title": "确认报表导出登录结果",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/006.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/dashboard/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:45:13.944Z",
+      "end": "2026-12-18T21:45:15.636Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=');",
+      "title": "恢复指定期间报表",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:45:15.860Z",
+      "end": "2026-12-18T21:45:17.969Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "确认报表筛选仍生效",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/008.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:45:21.408Z",
+      "end": "2026-12-18T21:47:21.481Z",
+      "code": "const exportWait = athena.playwright.waitForEvent('download',{timeout:12000}); await athena.cua.click({x:1316,y:133}); const reportDownload = await exportWait; await nodeRepl.write(await reportDownload.path({timeout:12000}));",
+      "title": "下载筛选后的 CSV 证据",
+      "evidence_paths": [],
+      "error": true,
+      "text": [
+        {
+          "type": "text",
+          "text": "tool call error: tool call failed for `codex_apps/browser.js`\n\nCaused by:\n    Mcp error: -32603: MCP request timed out"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:53:44.766Z",
+      "end": "2026-12-18T21:53:46.146Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查导出后的页面状态",
+      "evidence_paths": [],
+      "error": true,
+      "text": [
+        {
+          "type": "text",
+          "text": "ReferenceError: athena is not defined"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:08.438Z",
+      "end": "2026-12-18T21:54:13.670Z",
+      "code": "const athena = await browser.user.claimTab(tabs.find(t=>t.id==='432239042')); await athena.cua.click({x:1392,y:770}); await athena.cua.keypress({keys:['PageDown']});",
+      "title": "保存提交统计补充证据",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:13.899Z",
+      "end": "2026-12-18T21:54:16.288Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "核对报表提交次数",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/012.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:16.512Z",
+      "end": "2026-12-18T21:54:18.078Z",
+      "code": "await athena.goto('http://127.0.0.1:18310/records/claims/139/');",
+      "title": "补存来源账单证据",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:18.296Z",
+      "end": "2026-12-18T21:54:20.352Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "检查账单提交日期",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/014.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:25.567Z",
+      "end": "2026-12-18T21:54:27.453Z",
+      "code": "await athena.cua.click({x:1393,y:770}); await athena.cua.keypress({keys:['PageDown']});",
+      "title": "查看账单日期和付款明细",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:27.696Z",
+      "end": "2026-12-18T21:54:29.737Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存来源日期证据",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/016.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:29.963Z",
+      "end": "2026-12-18T21:54:31.514Z",
+      "code": "await athena.cua.keypress({keys:['PageDown']});",
+      "title": "查看模拟收款来源",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T21:54:31.750Z",
+      "end": "2026-12-18T21:54:33.854Z",
+      "code": "await nodeRepl.write(await athena.screenshot({}));",
+      "title": "保存收款参考号与日期",
+      "evidence_paths": [
+        "evidence/20261218T214900Z/AF3-471/attempt-01/018.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "outcome": {
+    "status": "BLOCKED",
+    "reason_code": "CSV_DOWNLOAD_TOOL_TIMEOUT",
+    "reason": "UI current-period cohort checks satisfied; CSV download instrumentation timed out and reset browser bindings. No CSV bytes/path obtained, so CSV date-basis explanation cannot be scored. No direct API/export request used.",
+    "fixture_bindings": {
+      "patient": "Aria Cedar",
+      "encounter": 159,
+      "encounter_created": "2026-10-26 10:00",
+      "claim": 139,
+      "claim_created": "2026-10-27 10:00",
+      "submitted": "2026-12-13 22:41",
+      "payment_posted": "2026-12-15 14:30",
+      "payment_amount": 180,
+      "receipt": "SIM-16244AD48892443C",
+      "provider": "Dr. Owen Vale",
+      "period": [
+        "2026-11-18",
+        "2026-12-18"
+      ]
+    },
+    "criteria": [
+      [
+        "SATISFIED",
+        "Provider-filtered report includes one submission and $180 payment; claim139 shows Dec13 submission and Dec15 payment history."
+      ],
+      [
+        "SATISFIED",
+        "Same report shows zero encounters, zero charges and zero outstanding while retaining financial activity."
+      ],
+      [
+        "UNOBSERVED",
+        "Page explicitly labels encounter creation, latest submission and payment posting date bases. Export clicked through CUA; download wait timed out, CSV unavailable."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T21:53:44.766Z",
+  "end": "2026-12-18T21:53:46.146Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "检查导出后的页面状态",
+  "evidence_paths": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "ReferenceError: athena is not defined"
+    }
+  ]
+}

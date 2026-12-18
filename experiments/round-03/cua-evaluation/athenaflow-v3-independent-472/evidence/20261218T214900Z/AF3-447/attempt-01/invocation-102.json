@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T21:59:36.956Z",
+  "end": "2026-12-18T21:59:39.020Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "检查管理员登录入口",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/102.jpg"
+  ],
+  "error": false,
+  "text": []
+}

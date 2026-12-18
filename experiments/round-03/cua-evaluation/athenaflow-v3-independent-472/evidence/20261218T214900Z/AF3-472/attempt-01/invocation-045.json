@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-472",
+  "start": "2026-12-18T21:56:17.801Z",
+  "end": "2026-12-18T21:56:19.247Z",
+  "code": "await athena.cua.click({x:80,y:723});",
+  "title": "查找另一患者会话",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

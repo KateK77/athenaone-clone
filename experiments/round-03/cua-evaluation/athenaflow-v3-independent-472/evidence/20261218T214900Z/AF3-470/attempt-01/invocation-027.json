@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:55:08.226Z",
+  "end": "2026-12-18T21:55:10.298Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "补存临床记录持久化证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-470/attempt-01/027.jpg"
+  ],
+  "error": false,
+  "text": []
+}

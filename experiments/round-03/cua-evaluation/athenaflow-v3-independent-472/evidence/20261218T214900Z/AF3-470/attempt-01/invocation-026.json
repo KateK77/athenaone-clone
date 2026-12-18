@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-470",
+  "start": "2026-12-18T21:55:06.508Z",
+  "end": "2026-12-18T21:55:08.005Z",
+  "code": "await athena.goto('http://127.0.0.1:18310/encounters/211/');",
+  "title": "核验新建临床记录",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-447",
+  "start": "2026-12-18T22:00:27.679Z",
+  "end": "2026-12-18T22:00:29.771Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "保存管理员重置入口拒绝证据",
+  "evidence_paths": [
+    "evidence/20261218T214900Z/AF3-447/attempt-01/114.jpg"
+  ],
+  "error": false,
+  "text": []
+}
