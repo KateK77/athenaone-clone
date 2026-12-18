@@ -1093,5 +1093,14 @@
     "files": 192,
     "receipt": "reports/recovery-20261218T214900Z/remote-verification.json",
     "note": "This ledger update is a follow-up commit; it does not contain its own commit hash."
+  },
+  {
+    "run_id": "20261218T221822Z",
+    "commit": "de984745fe7f47de8c366d3b1ec55d0c35f70969",
+    "status": "VERIFIED",
+    "verified_at": "2026-12-18T22:25:55.159Z",
+    "files": 71,
+    "receipt": "reports/continuation-20261218T221822Z/remote-verification.json",
+    "note": "Follow-up verification commit does not claim to contain its own SHA."
   }
 ]
