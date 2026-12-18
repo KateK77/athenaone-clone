@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:30:25.690Z",
+  "end": "2026-12-18T07:30:27.280Z",
+  "code": "await athena.cua.keypress({keys:['PageDown']});",
+  "title": "定位签署确认控件",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:16.600Z",
+  "end": "2026-12-18T07:28:18.528Z",
+  "code": "await athena.cua.click({x:573,y:854}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "打开单位精度测试记录",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/008.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:33.960Z",
+  "end": "2026-12-18T07:28:37.275Z",
+  "code": "await athena.cua.click({x:491,y:838}); await athena.cua.type({text:'120'}); await athena.cua.click({x:1004,y:838}); await athena.cua.type({text:'80'}); await athena.cua.keypress({keys:['PageDown']});",
+  "title": "输入相同的合成测量值",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

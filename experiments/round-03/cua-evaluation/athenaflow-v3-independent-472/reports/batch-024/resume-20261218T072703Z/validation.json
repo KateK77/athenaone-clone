@@ -1,0 +1,10 @@
+{
+  "new_segment_valid": true,
+  "frozen_cases": 472,
+  "unchanged_current_rows": 471,
+  "prior_attempts_preserved": 493,
+  "new_screenshots": 18,
+  "new_evidence_hashes_verified": 50,
+  "historical_issue": "Previously disclosed AF3-288 missing attempt_number history unchanged",
+  "application_tests_executed_by_validator": 0
+}

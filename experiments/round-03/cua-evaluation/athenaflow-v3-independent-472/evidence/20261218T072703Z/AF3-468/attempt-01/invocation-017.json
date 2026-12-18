@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:30.138Z",
+  "end": "2026-12-18T07:29:35.417Z",
+  "code": "await athena.cua.click({x:1010,y:468}); await athena.cua.keypress({keys:['ArrowDown']}); await athena.cua.keypress({keys:['Enter']}); await athena.cua.click({x:1010,y:604}); await athena.cua.keypress({keys:['ArrowDown']}); await athena.cua.keypress({keys:['Enter']}); await athena.cua.click({x:1181,y:865});",
+  "title": "保存公制单位后的体征",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

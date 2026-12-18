@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:47.752Z",
+  "end": "2026-12-18T07:29:49.086Z",
+  "code": "await athena.cua.keypress({keys:['PageDown']});",
+  "title": "查看 AI 草稿正文",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

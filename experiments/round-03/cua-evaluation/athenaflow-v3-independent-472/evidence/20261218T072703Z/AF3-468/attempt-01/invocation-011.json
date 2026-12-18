@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:40.964Z",
+  "end": "2026-12-18T07:28:42.494Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "定位身高体重单位控件",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/011.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -18,7 +18,7 @@
     "AF3-447"
   ],
   "partial": true,
-  "current_run": "20261218T064000Z",
+  "current_run": "20261218T072703Z",
   "version_provenance": "UNVERIFIED; continuation of existing local instance, no source changes made",
   "limitations": [
     "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",

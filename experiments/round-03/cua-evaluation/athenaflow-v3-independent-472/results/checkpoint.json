@@ -477,36 +477,38 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261218T064000Z",
+  "run_id": "20261218T072703Z",
   "last_remote_commit": "f089107286a6641630c727edfea2e4210b55e6ed",
   "last_uploaded_batch": "batch-023",
   "status": "INTERRUPTED",
-  "resume_instruction": "Recover browser native confirmation and inspect encounter209 saved version/AI draft9 before any replay. Do not regenerate or reapply blindly. Resume468 including still-unobserved unit toggle and signed-note comparison; then469-472 and447last. Do not rerun finalized cases without prerequisite change.",
+  "resume_instruction": "Resolve current Sign saved note confirmation for encounter209; do not repeat Sign before inspecting status/version/history. AI draft9 is already applied, unit roundtrip and metric reload verified, plan saved. After signature observed, compare signed note to chart and finalize468, then469-472 and447last.",
   "last_observed_state": {
     "patient": 101,
     "encounter": 209,
     "ai_draft": 9,
-    "saved_note_version": 2,
-    "saved_status": "Documentation Pending",
-    "apply_result": "UNKNOWN"
+    "AI_applied": true,
+    "units_round_trip_verified": true,
+    "metric_values_persisted_after_reload": true,
+    "draft_saved_after_plan_edit": true,
+    "signature": "UNKNOWN"
   },
   "browser_recovery": "Browser native confirmation accept timed out; keyboard fallback did not return. No post-apply state observed.",
-  "updated_at": "2026-12-18T06:43:14.891013+00:00",
+  "updated_at": "2026-12-18T07:32:47.504318+00:00",
   "pending_write": {
     "test_id": "AF3-468",
-    "record": "encounter209 AI draft9",
-    "operation": "Apply to unsigned draft",
+    "operation": "Sign saved note",
+    "record": "encounter209",
     "clicked_once": true,
     "post_state": "UNKNOWN"
   },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": {
     "test_id": "AF3-468",
     "type": "confirm",
     "automatic_accept": "TIMED_OUT",
-    "keyboard_enter": "DID_NOT_RETURN"
+    "tab_id": "432239042"
   },
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
@@ -758,5 +760,5 @@
     "viewport_exception": "Initial screenshot1265x578;1440x900 restored before mutation."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261218T064000Z/AF3-468/attempt-01/"
+  "active_attempt_evidence": "evidence/20261218T072703Z/AF3-468/attempt-01/"
 }

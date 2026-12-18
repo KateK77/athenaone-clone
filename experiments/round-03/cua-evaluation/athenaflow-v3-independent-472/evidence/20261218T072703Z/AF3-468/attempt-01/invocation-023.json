@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:30:13.650Z",
+  "end": "2026-12-18T07:30:15.093Z",
+  "code": "await athena.cua.click({x:985,y:449});",
+  "title": "保存已审阅的模拟文书",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

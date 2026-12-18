@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:09.534Z",
+  "end": "2026-12-18T07:28:11.758Z",
+  "code": "await athena.cua.click({x:982,y:371}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "查看已保存的生命体征记录",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/007.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -3816,6 +3816,25 @@
         "weight_lb": 147.29,
         "bmi": 24.2
       }
+    },
+    "20261218T072703Z": {
+      "AF3-468": {
+        "patient": 101,
+        "encounter": 209,
+        "ai_draft": 9,
+        "starting_version": 3,
+        "saved_version_after_edit": "UNOBSERVED",
+        "latest_vitals": {
+          "height_cm": 166.04,
+          "weight_kg": 66.81,
+          "bmi": 24.2
+        },
+        "note_vitals": {
+          "height_in": 65.37,
+          "weight_lb": 147.29,
+          "bmi": 24.2
+        }
+      }
     }
   }
 }

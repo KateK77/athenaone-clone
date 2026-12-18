@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:30:56.864Z",
+  "end": "2026-12-18T07:31:58.169Z",
+  "code": "await signDialog.accept();",
+  "title": "确认模拟文书签署",
+  "evidence_paths": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "Error: Timed out waiting for JavaScript dialog to close."
+    }
+  ]
+}

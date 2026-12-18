@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:27:59.289Z",
+  "end": "2026-12-18T07:28:01.193Z",
+  "code": "await nodeRepl.write(await athena.screenshot({}));",
+  "title": "查看滚动后的页面位置",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/005.jpg"
+  ],
+  "error": false,
+  "text": []
+}

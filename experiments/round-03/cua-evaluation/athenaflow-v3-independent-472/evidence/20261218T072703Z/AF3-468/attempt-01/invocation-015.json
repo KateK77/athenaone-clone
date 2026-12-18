@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:15.816Z",
+  "end": "2026-12-18T07:29:19.665Z",
+  "code": "await athena.cua.click({x:1010,y:468}); await athena.cua.keypress({keys:['ArrowUp']}); await athena.cua.keypress({keys:['Enter']}); await athena.cua.click({x:1012,y:604}); await athena.cua.keypress({keys:['ArrowUp']}); await athena.cua.keypress({keys:['Enter']});",
+  "title": "切回英制检查往返精度",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

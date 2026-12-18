@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:27:15.632Z",
+  "end": "2026-12-18T07:27:22.446Z",
+  "code": "const tabs = await browser.user.openTabs(); const athena = await browser.user.claimTab(tabs.find(t=>t.url==='http://127.0.0.1:18310/encounters/209/')); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "读取就诊 209 的恢复状态",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/001.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:24.897Z",
+  "end": "2026-12-18T07:28:27.213Z",
+  "code": "await athena.cua.click({x:1295,y:133}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "打开体征单位切换表单",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/009.jpg"
+  ],
+  "error": false,
+  "text": []
+}

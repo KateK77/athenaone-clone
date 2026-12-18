@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:27:38.388Z",
+  "end": "2026-12-18T07:27:40.200Z",
+  "code": "await athena.cua.keypress({keys:['Control','Home']}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "定位患者图表入口",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/003.jpg"
+  ],
+  "error": false,
+  "text": []
+}

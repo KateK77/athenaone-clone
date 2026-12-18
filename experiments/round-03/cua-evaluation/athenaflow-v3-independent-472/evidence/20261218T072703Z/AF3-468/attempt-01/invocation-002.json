@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:27:32.257Z",
+  "end": "2026-12-18T07:27:34.285Z",
+  "code": "const vp = await browser.capabilities.get('viewport'); await vp.set({width:1440,height:900}); await athena.cua.keypress({keys:['PageDown']}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "核对已应用但未签署的文书",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/002.jpg"
+  ],
+  "error": false,
+  "text": []
+}

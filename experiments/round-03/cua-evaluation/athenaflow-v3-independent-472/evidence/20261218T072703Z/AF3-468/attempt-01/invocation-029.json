@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:30:44.434Z",
+  "end": "2026-12-18T07:30:48.655Z",
+  "code": "await athena.cua.click({x:375,y:609});",
+  "title": "签署已保存的模拟文书",
+  "evidence_paths": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "Error: Timed out after 2993ms waiting for CDP command Input.dispatchMouseEvent."
+    }
+  ]
+}

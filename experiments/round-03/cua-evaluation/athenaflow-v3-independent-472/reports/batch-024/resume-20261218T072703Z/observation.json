@@ -1,0 +1,42 @@
+{
+  "test_id": "AF3-468",
+  "status": "NOT_RUN",
+  "reason_code": "INTERRUPTED_NATIVE_SIGN_CONFIRM",
+  "reason": "Recovered encounter209 showing AI draft9 applied, Version3 still unsigned. Re-entered the same full synthetic vitals through supported intake UI because reopening the intake form creates a new reading rather than editing the prior one. Toggled65.37in/147.29lb to166.04cm/66.81kg, back to exact displayed originals, then to metric and saved once. Reload retained metric values and BMI24.2. Existing AI draft retained equivalent imperial measurements. Completed synthetic plan and saved draft; reviewed signature checkbox and clicked Sign saved note once. getJsDialog returned confirm. Automatic accept timed out. User asked to confirm this existing dialog; final signature remains unobserved.",
+  "fixture_bindings": {
+    "patient": 101,
+    "encounter": 209,
+    "ai_draft": 9,
+    "starting_version": 3,
+    "saved_version_after_edit": "UNOBSERVED",
+    "latest_vitals": {
+      "height_cm": 166.04,
+      "weight_kg": 66.81,
+      "bmi": 24.2
+    },
+    "note_vitals": {
+      "height_in": 65.37,
+      "weight_lb": 147.29,
+      "bmi": 24.2
+    }
+  },
+  "criteria_results": [
+    {
+      "criterion_id": "C1",
+      "verdict": "UNOBSERVED",
+      "observation": "Measurements equivalent across saved intake, chart and applied AI draft. Signed-note final comparison not observed."
+    },
+    {
+      "criterion_id": "C2",
+      "verdict": "SATISFIED",
+      "observation": "Observed imperial to metric to imperial round trip retained65.37in/147.29lb. Metric save and reload retained166.04cm/66.81kg BMI24.2. AI generation/application and explicit draft save retained unsigned state before separate review/sign action."
+    }
+  ],
+  "pending_write": {
+    "operation": "Sign saved note",
+    "record": "encounter209",
+    "clicked_once": true,
+    "post_state": "UNKNOWN"
+  },
+  "manual_assistance": "Prior AI application observed complete after user reported Chrome reconnection. Current sign confirmation requested from user; no response yet."
+}

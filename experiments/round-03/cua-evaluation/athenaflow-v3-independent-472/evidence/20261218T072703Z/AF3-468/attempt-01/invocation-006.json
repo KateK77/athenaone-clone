@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:04.521Z",
+  "end": "2026-12-18T07:28:06.415Z",
+  "code": "await athena.cua.click({x:1100,y:135}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "打开患者图表检查体征",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/006.jpg"
+  ],
+  "error": false,
+  "text": []
+}

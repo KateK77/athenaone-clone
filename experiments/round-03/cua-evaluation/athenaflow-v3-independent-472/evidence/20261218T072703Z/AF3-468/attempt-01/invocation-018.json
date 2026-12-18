@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:40.104Z",
+  "end": "2026-12-18T07:29:41.941Z",
+  "code": "await athena.reload(); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "验证刷新后测量值与文书状态",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/018.jpg"
+  ],
+  "error": false,
+  "text": []
+}

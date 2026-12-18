@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:28:48.347Z",
+  "end": "2026-12-18T07:28:55.704Z",
+  "code": "await athena.cua.click({x:500,y:196}); await athena.cua.type({text:'72'}); await athena.cua.click({x:500,y:334}); await athena.cua.type({text:'36.8'}); await athena.cua.click({x:1000,y:334}); await athena.cua.type({text:'98'}); await athena.cua.click({x:500,y:467}); await athena.cua.type({text:'65.37'}); await athena.cua.click({x:500,y:604}); await athena.cua.type({text:'147.29'}); await athena.cua.click({x:1024,y:468}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "输入精度测试值并展开单位选项",
+  "evidence_paths": [
+    "evidence/20261218T072703Z/AF3-468/attempt-01/012.jpg"
+  ],
+  "error": false,
+  "text": []
+}

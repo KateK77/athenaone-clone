@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:30:51.737Z",
+  "end": "2026-12-18T07:30:53.744Z",
+  "code": "let signDialog = await athena.getJsDialog(); await nodeRepl.write(signDialog ? {type:signDialog.type}:{dialog:false});",
+  "title": "检查签署确认框",
+  "evidence_paths": [],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "{\"type\":\"confirm\"}"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:59.816Z",
+  "end": "2026-12-18T07:30:02.635Z",
+  "code": "await athena.cua.click({x:615,y:772}); await athena.cua.keypress({keys:['Control','a']}); await athena.cua.type({text:'AF3-468 synthetic test plan: no treatment, testing, or patient instructions are being issued. Unit-equivalent measurements reviewed for this local workflow evaluation only.'}); await athena.cua.keypress({keys:['Tab']}); await athena.cua.keypress({keys:['PageDown']});",
+  "title": "补全模拟文书并准备保存",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

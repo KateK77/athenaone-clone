@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T07:29:01.679Z",
+  "end": "2026-12-18T07:29:05.067Z",
+  "code": "await athena.cua.click({x:1009,y:468}); await athena.cua.keypress({keys:['ArrowDown']}); await athena.cua.keypress({keys:['Enter']}); await athena.cua.click({x:1013,y:605}); await athena.cua.keypress({keys:['ArrowDown']}); await athena.cua.keypress({keys:['Enter']});",
+  "title": "切换为厘米和千克",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}
