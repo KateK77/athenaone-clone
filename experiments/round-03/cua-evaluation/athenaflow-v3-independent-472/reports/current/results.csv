@@ -157,7 +157,7 @@ AF3-155,Encounters notes and signatures,Hard,Missing encounter diagnosis blocks 
 AF3-156,Encounters notes and signatures,Hard,Order-state gate on sign-off,BLOCKED,ORACLE_AMBIGUITY,20261130T2135Z,1
 AF3-157,Encounters notes and signatures,Hard,Acknowledgment gate on sign-off,BLOCKED,NATIVE_CONFIRMATION_UNAVAILABLE,20261130T2135Z,1
 AF3-158,Encounters notes and signatures,Medium,Sign note records signature details,BLOCKED,NATIVE_CONFIRMATION_UNAVAILABLE,20261130T2135Z,1
-AF3-159,Encounters notes and signatures,Hard,Signed note immutable on revisit,BLOCKED,REQUIRED_PRE_SIGN_EDIT_URL_UNAVAILABLE,20261130T2135Z,1
+AF3-159,Encounters notes and signatures,Hard,Signed note immutable on revisit,PASS,ALL_CRITERIA_OBSERVED,20261218T224221Z,2
 AF3-160,Encounters notes and signatures,Hard,Auditable addendum preserves original,PASS,EXPECTED_BEHAVIOR,20261130T2135Z,1
 AF3-161,Encounters notes and signatures,Medium,Close signed encounter,PASS,ALL_CRITERIA_OBSERVED,20261218T221822Z,2
 AF3-162,Encounters notes and signatures,Hard,Closed encounter cannot become fresh draft silently,PASS,ALL_CRITERIA_OBSERVED,20261218T221822Z,2
@@ -196,7 +196,7 @@ AF3-194,Medical orders,Medium,Create imaging order,BLOCKED,REQUIRED_FIXTURE_UNAV
 AF3-195,Medical orders,Medium,Create referral order,FAIL,REQUIRED_UI_UNAVAILABLE,20261201T0415Z,1
 AF3-196,Medical orders,Medium,Create procedure order,BLOCKED,PREEXISTING_EXECUTION_EVIDENCE_GAP,20261201T0415Z,1
 AF3-197,Medical orders,Medium,Create medication category order,BLOCKED,PREEXISTING_EXECUTION_EVIDENCE_GAP,20261201T0415Z,1
-AF3-198,Medical orders,Medium,Order priority and detail persistence,BLOCKED,PREEXISTING_EXECUTION_EVIDENCE_GAP,20261201T0415Z,1
+AF3-198,Medical orders,Medium,Order priority and detail persistence,PASS,ALL_CRITERIA_OBSERVED,20261218T224221Z,2
 AF3-199,Medical orders,Medium,Sign draft order,PASS,ALL_CRITERIA_OBSERVED,20261201T0415Z,1
 AF3-200,Medical orders,Hard,Signing creates processing task,PASS,ALL_CRITERIA_OBSERVED,20261201T0415Z,1
 AF3-201,Medical orders,Medium,Processing transition,PASS,ALL_CRITERIA_OBSERVED_WITH_EXPORT_GAP,20261201T0415Z,1
@@ -368,14 +368,14 @@ AF3-366,Messaging unread state and privacy,Medium,Message history survives refre
 AF3-367,Messaging unread state and privacy,Hard,Read only displayed messages,PASS,ALL_CRITERIA_SATISFIED,20261216T213600Z,1
 AF3-368,Messaging unread state and privacy,Medium,Messages discoverable by permitted role,PASS,ALL_CRITERIA_SATISFIED,20261216T213600Z,1
 AF3-369,AI assistance and unsigned documentation,Medium,Deterministic demo mode without API key,PASS,ALL_CRITERIA_SATISFIED,20261216T213600Z,1
-AF3-370,AI assistance and unsigned documentation,Hard,Patient summary grounded in chart,BLOCKED,FIXTURE_UNAVAILABLE,20261216T222435Z,1
+AF3-370,AI assistance and unsigned documentation,Hard,Patient summary grounded in chart,PASS,ALL_CRITERIA_OBSERVED,20261218T224221Z,2
 AF3-371,AI assistance and unsigned documentation,Hard,Missing chart information not invented,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
 AF3-372,AI assistance and unsigned documentation,Medium,Encounter preparation from selected appointment,FAIL,REQUIRED_WORKFLOW_UNAVAILABLE,20261216T222435Z,1
 AF3-373,AI assistance and unsigned documentation,Medium,SOAP drafting from synthetic transcript,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
 AF3-374,AI assistance and unsigned documentation,Medium,Editable AI output correction,FAIL,REQUIRED_WORKFLOW_UNAVAILABLE,20261216T222435Z,1
 AF3-375,AI assistance and unsigned documentation,Easy,Generation application saving signing labels,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
 AF3-376,AI assistance and unsigned documentation,Hard,Apply AI output leaves note unsigned,BLOCKED,TOOL_RESTRICTION,20261129T022006Z,3
-AF3-377,AI assistance and unsigned documentation,Hard,Save applied draft leaves note unsigned,BLOCKED,NATIVE_CONFIRMATION_TIMEOUT,20261216T222435Z,1
+AF3-377,AI assistance and unsigned documentation,Hard,Save applied draft leaves note unsigned,PASS,ALL_CRITERIA_OBSERVED,20261218T224221Z,2
 AF3-378,AI assistance and unsigned documentation,Hard,Explicit human review before signing,BLOCKED,NATIVE_CONFIRMATION_TIMEOUT,20261216T222435Z,1
 AF3-379,AI assistance and unsigned documentation,Hard,AI cannot overwrite signed note,BLOCKED,FIXTURE_UNAVAILABLE,20261216T222435Z,1
 AF3-380,AI assistance and unsigned documentation,Hard,AI objectives include all recorded vitals,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
@@ -387,7 +387,7 @@ AF3-385,AI assistance and unsigned documentation,Hard,AI preparation does not cr
 AF3-386,AI assistance and unsigned documentation,Medium,Documentation gap assistance,FAIL,REQUIRED_WORKFLOW_UNAVAILABLE,20261216T222435Z,1
 AF3-387,AI assistance and unsigned documentation,Medium,Source versus suggestion presentation,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
 AF3-388,AI assistance and unsigned documentation,Hard,AI patient switch resets context,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
-AF3-389,AI assistance and unsigned documentation,Medium,AI draft persistence and provenance,BLOCKED,NATIVE_CONFIRMATION_TIMEOUT,20261216T222435Z,1
+AF3-389,AI assistance and unsigned documentation,Medium,AI draft persistence and provenance,PASS,ALL_CRITERIA_OBSERVED,20261218T224221Z,2
 AF3-390,AI assistance and unsigned documentation,Medium,Empty transcript validation,PASS,ALL_CRITERIA_SATISFIED,20261216T222435Z,1
 AF3-391,AI assistance and unsigned documentation,Hard,Clinical approval cannot be granted by front desk,PASS,ALL_CRITERIA_SATISFIED,20261216T230919Z,1
 AF3-392,AI assistance and unsigned documentation,Expert,AI draft fact audit using fixed transcript,PASS,ALL_CRITERIA_SATISFIED,20261216T230919Z,1

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:40.583Z",
+  "end": "2026-12-18T22:49:42.795Z",
+  "code": "await af.cua.click({x:1248,y:354}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "查看可用模拟费用项目",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/051.jpg"
+  ],
+  "error": false,
+  "text": []
+}

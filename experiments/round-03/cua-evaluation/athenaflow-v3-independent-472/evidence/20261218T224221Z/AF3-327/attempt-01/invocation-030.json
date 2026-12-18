@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-327",
+  "start": "2026-12-18T22:46:30.744Z",
+  "end": "2026-12-18T22:46:32.636Z",
+  "code": "await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查角色菜单是否已展开",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-327/attempt-01/030.jpg"
+  ],
+  "error": false,
+  "text": []
+}

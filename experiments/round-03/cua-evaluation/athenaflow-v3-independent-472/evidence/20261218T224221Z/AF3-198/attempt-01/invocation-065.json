@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:51:57.149Z",
+  "end": "2026-12-18T22:51:59.672Z",
+  "code": "await af.reload(); await nodeRepl.write(await af.screenshot({}));",
+  "title": "核验加急优先级与其他字段持久保留",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/065.jpg"
+  ],
+  "error": false,
+  "text": []
+}

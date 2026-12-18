@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:51:30.028Z",
+  "end": "2026-12-18T22:51:34.721Z",
+  "code": "await af.cua.click({x:753,y:796}); await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await af.cua.click({x:1280,y:720}); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "将医嘱优先级改为支持的加急选项",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/062.jpg"
+  ],
+  "error": false,
+  "text": []
+}

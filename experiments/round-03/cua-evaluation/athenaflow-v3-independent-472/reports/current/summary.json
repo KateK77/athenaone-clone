@@ -3,14 +3,14 @@
   "result_policy": "current_snapshot",
   "overall": {
     "total": 472,
-    "PASS": 300,
+    "PASS": 305,
     "FAIL": 61,
-    "BLOCKED": 111,
+    "BLOCKED": 106,
     "NOT_RUN": 0,
-    "evaluated": 361,
-    "evaluated_pass_rate": 0.8310249307479224,
-    "execution_coverage": 0.7648305084745762,
-    "suite_success_fraction": 0.635593220338983
+    "evaluated": 366,
+    "evaluated_pass_rate": 0.8333333333333334,
+    "execution_coverage": 0.7754237288135594,
+    "suite_success_fraction": 0.6461864406779662
   },
   "by_difficulty": {
     "Easy": {
@@ -26,25 +26,25 @@
     },
     "Medium": {
       "total": 296,
-      "PASS": 195,
+      "PASS": 197,
       "FAIL": 51,
-      "BLOCKED": 50,
+      "BLOCKED": 48,
       "NOT_RUN": 0,
-      "evaluated": 246,
-      "evaluated_pass_rate": 0.7926829268292683,
-      "execution_coverage": 0.831081081081081,
-      "suite_success_fraction": 0.6587837837837838
+      "evaluated": 248,
+      "evaluated_pass_rate": 0.7943548387096774,
+      "execution_coverage": 0.8378378378378378,
+      "suite_success_fraction": 0.6655405405405406
     },
     "Hard": {
       "total": 127,
-      "PASS": 68,
+      "PASS": 71,
       "FAIL": 10,
-      "BLOCKED": 49,
+      "BLOCKED": 46,
       "NOT_RUN": 0,
-      "evaluated": 78,
-      "evaluated_pass_rate": 0.8717948717948718,
-      "execution_coverage": 0.6141732283464567,
-      "suite_success_fraction": 0.5354330708661418
+      "evaluated": 81,
+      "evaluated_pass_rate": 0.8765432098765432,
+      "execution_coverage": 0.6377952755905512,
+      "suite_success_fraction": 0.5590551181102362
     },
     "Expert": {
       "total": 23,
@@ -138,14 +138,14 @@
     },
     "Encounters notes and signatures": {
       "total": 24,
-      "PASS": 12,
+      "PASS": 13,
       "FAIL": 2,
-      "BLOCKED": 10,
+      "BLOCKED": 9,
       "NOT_RUN": 0,
-      "evaluated": 14,
-      "evaluated_pass_rate": 0.8571428571428571,
-      "execution_coverage": 0.5833333333333334,
-      "suite_success_fraction": 0.5
+      "evaluated": 15,
+      "evaluated_pass_rate": 0.8666666666666667,
+      "execution_coverage": 0.625,
+      "suite_success_fraction": 0.5416666666666666
     },
     "Problems and diagnoses": {
       "total": 12,
@@ -171,14 +171,14 @@
     },
     "Medical orders": {
       "total": 16,
-      "PASS": 7,
+      "PASS": 8,
       "FAIL": 2,
-      "BLOCKED": 7,
+      "BLOCKED": 6,
       "NOT_RUN": 0,
-      "evaluated": 9,
-      "evaluated_pass_rate": 0.7777777777777778,
-      "execution_coverage": 0.5625,
-      "suite_success_fraction": 0.4375
+      "evaluated": 10,
+      "evaluated_pass_rate": 0.8,
+      "execution_coverage": 0.625,
+      "suite_success_fraction": 0.5
     },
     "Laboratory processing and result release": {
       "total": 16,
@@ -281,14 +281,14 @@
     },
     "AI assistance and unsigned documentation": {
       "total": 24,
-      "PASS": 12,
+      "PASS": 15,
       "FAIL": 5,
-      "BLOCKED": 7,
+      "BLOCKED": 4,
       "NOT_RUN": 0,
-      "evaluated": 17,
-      "evaluated_pass_rate": 0.7058823529411765,
-      "execution_coverage": 0.7083333333333334,
-      "suite_success_fraction": 0.5
+      "evaluated": 20,
+      "evaluated_pass_rate": 0.75,
+      "execution_coverage": 0.8333333333333334,
+      "suite_success_fraction": 0.625
     },
     "Clinical inbox and tasks": {
       "total": 10,
@@ -359,15 +359,15 @@
   },
   "by_environment_segment": {
     "Chrome-extension-local-user-browser": {
-      "total": 247,
+      "total": 245,
       "PASS": 175,
       "FAIL": 29,
-      "BLOCKED": 43,
+      "BLOCKED": 41,
       "NOT_RUN": 0,
       "evaluated": 204,
       "evaluated_pass_rate": 0.8578431372549019,
-      "execution_coverage": 0.8259109311740891,
-      "suite_success_fraction": 0.708502024291498
+      "execution_coverage": 0.8326530612244898,
+      "suite_success_fraction": 0.7142857142857143
     },
     "Chrome-extension-local-user-browser-20261218T221822Z": {
       "total": 4,
@@ -379,6 +379,17 @@
       "evaluated_pass_rate": 1.0,
       "execution_coverage": 0.75,
       "suite_success_fraction": 0.75
+    },
+    "Chrome-extension-local-user-browser-20261218T224221Z": {
+      "total": 5,
+      "PASS": 5,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "evaluated": 5,
+      "evaluated_pass_rate": 1.0,
+      "execution_coverage": 1.0,
+      "suite_success_fraction": 1.0
     },
     "20261214T0308Z": {
       "total": 20,
@@ -535,15 +546,15 @@
       "suite_success_fraction": 0.75
     },
     "20261216T222435Z": {
-      "total": 20,
+      "total": 17,
       "PASS": 9,
       "FAIL": 5,
-      "BLOCKED": 6,
+      "BLOCKED": 3,
       "NOT_RUN": 0,
       "evaluated": 14,
       "evaluated_pass_rate": 0.6428571428571429,
-      "execution_coverage": 0.7,
-      "suite_success_fraction": 0.45
+      "execution_coverage": 0.8235294117647058,
+      "suite_success_fraction": 0.5294117647058824
     },
     "20261216T230919Z": {
       "total": 2,
@@ -678,7 +689,7 @@
       "suite_success_fraction": 0.0
     }
   },
-  "attempts_recorded": 504,
+  "attempts_recorded": 509,
   "interrupted_attempts": 15,
   "limitations": [
     "Statistics reflect supplied ledgers, not independent verification of screenshots or execution.",
@@ -687,8 +698,8 @@
     "Historical evidence is retained on GitHub but was not all downloaded/reverified in this recovery. No complete all-evidence archive is claimed.",
     "Application source/served SHA and exact model are UNVERIFIED.",
     "CSV export instrumentation timed out; no CSV bytes claimed. Measured actions used screenshot-driven CUA.",
-    "111 cases remain BLOCKED; no untouched cases. Schedule exhaustion is not full validation.",
-    "Latest AF3-471 ordinary CSV click was blocked by Chrome ERR_BLOCKED_BY_CLIENT. No CSV bytes obtained."
+    "Latest AF3-471 ordinary CSV click was blocked by Chrome ERR_BLOCKED_BY_CLIENT. No CSV bytes obtained.",
+    "106 cases remain BLOCKED; no untouched cases. Schedule exhaustion is not full validation."
   ],
   "first_final_outcome": {
     "total": 472,
@@ -701,5 +712,5 @@
     "execution_coverage": 0.760593220338983,
     "suite_success_fraction": 0.6313559322033898
   },
-  "retry_disclosure": "Current snapshot includes retries. First-final-outcome statistics remain separately preserved. This continuation changes three BLOCKED cases to PASS and refines one BLOCKED reason; no finalized PASS/FAIL was rerun."
+  "retry_disclosure": "Current snapshot includes retries; first-final statistics remain separately preserved. This continuation changes five BLOCKED cases to PASS. Two additional fixture preflights did not satisfy prerequisites and did not alter their current rows. No finalized PASS/FAIL was rerun."
 }

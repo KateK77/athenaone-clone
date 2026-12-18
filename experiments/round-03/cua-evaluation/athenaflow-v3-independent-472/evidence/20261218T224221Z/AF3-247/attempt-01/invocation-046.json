@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:03.765Z",
+  "end": "2026-12-18T22:49:07.183Z",
+  "code": "await af.cua.keypress({keys:['CTRL','HOME']}); await af.cua.click({x:1290,y:45}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "切换费用录入角色",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/046.jpg"
+  ],
+  "error": false,
+  "text": []
+}

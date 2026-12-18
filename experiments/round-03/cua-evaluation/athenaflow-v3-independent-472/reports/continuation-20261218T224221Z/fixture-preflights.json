@@ -1,0 +1,20 @@
+{
+  "AF3-247": {
+    "scope": "fixture preparation only; not a measured retry",
+    "observation": "ENC206 has five diagnoses but no charges. Billing New Charge with99213/E11.9/1unit/$12.47 was rejected: Charges require a signed encounter. No charge created; form cancelled. Current BLOCKED row unchanged.",
+    "evidence": [
+      "evidence/20261218T224221Z/AF3-247/attempt-01/049.jpg",
+      "evidence/20261218T224221Z/AF3-247/attempt-01/055.jpg",
+      "evidence/20261218T224221Z/AF3-247/attempt-01/056.jpg"
+    ]
+  },
+  "AF3-327": {
+    "scope": "new-candidate fixture inspection only; not a measured retry",
+    "observation": "Patient101 now has receipt79 COPAY-10 $25; it provides Return to bills/Print receipt and returns correctly. Source is Copay, not a successful Patient-source claim payment. Claim163 is only Validated and awaiting billing review. Required patient-payment fixture is still unavailable; current BLOCKED row unchanged.",
+    "evidence": [
+      "evidence/20261218T224221Z/AF3-327/attempt-01/033.jpg",
+      "evidence/20261218T224221Z/AF3-327/attempt-01/034.jpg",
+      "evidence/20261218T224221Z/AF3-327/attempt-01/035.jpg"
+    ]
+  }
+}

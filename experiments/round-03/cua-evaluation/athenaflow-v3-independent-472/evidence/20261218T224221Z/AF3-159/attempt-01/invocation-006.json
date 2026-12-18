@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:43:05.935Z",
+  "end": "2026-12-18T22:43:08.872Z",
+  "code": "await af.cua.click({x:627,y:600}); await af.cua.type({text:'AF3-159 synthetic edit probe; unsaved addendum input only.'}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "验证编辑被引导到独立附注而非原文",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/006.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:51:49.266Z",
+  "end": "2026-12-18T22:51:51.634Z",
+  "code": "await af.cua.click({x:1178,y:745}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "保存医嘱优先级变更",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/064.jpg"
+  ],
+  "error": false,
+  "text": []
+}

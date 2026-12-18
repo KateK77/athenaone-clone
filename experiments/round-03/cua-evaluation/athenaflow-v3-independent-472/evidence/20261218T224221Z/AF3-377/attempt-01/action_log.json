@@ -1,0 +1,103 @@
+{
+  "test_id": "AF3-377",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:47:35.416Z",
+      "end": "2026-12-18T22:47:42.234Z",
+      "code": "await af.cua.keypress({keys:['CTRL','HOME']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备继续 AI 草稿保存测试",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/036.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:47:48.697Z",
+      "end": "2026-12-18T22:47:51.235Z",
+      "code": "await af.cua.click({x:1290,y:44}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "结束患者会话返回医生测试",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/037.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:47:55.762Z",
+      "end": "2026-12-18T22:47:57.956Z",
+      "code": "await af.cua.click({x:1251,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "恢复医生公开演示会话",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/038.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:48:03.091Z",
+      "end": "2026-12-18T22:48:06.807Z",
+      "code": "await af.cua.click({x:888,y:660}); await af.cua.click({x:1063,y:434}); await af.goto('http://127.0.0.1:18310/encounters/209/'); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对已应用 AI 草稿的编辑前状态",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/039.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:48:16.687Z",
+      "end": "2026-12-18T22:48:20.591Z",
+      "code": "await af.cua.click({x:665,y:789}); await af.cua.keypress({keys:['CTRL','END']}); await af.cua.type({text:'\\nAF3_20261218T224221Z_AF3-377: clinician review detail completed for synthetic persistence testing. No actual treatment or patient instructions.'}); await af.cua.click({x:1069,y:765}); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "补充合成审核说明并检查保存入口",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/040.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:48:26.937Z",
+      "end": "2026-12-18T22:48:29.580Z",
+      "code": "await af.cua.click({x:1135,y:266}); await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位保存草稿操作",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/041.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:48:32.887Z",
+      "end": "2026-12-18T22:48:35.140Z",
+      "code": "await af.cua.click({x:986,y:451}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存已应用 AI 草稿一次",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/042.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-377",
+      "start": "2026-12-18T22:48:41.621Z",
+      "end": "2026-12-18T22:48:44.327Z",
+      "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证保存内容持久且仍为未签署",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-377/attempt-01/043.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "measured retry"
+}

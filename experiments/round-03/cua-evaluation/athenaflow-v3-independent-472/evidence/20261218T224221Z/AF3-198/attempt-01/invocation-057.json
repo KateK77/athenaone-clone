@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:50:55.937Z",
+  "end": "2026-12-18T22:50:58.459Z",
+  "code": "await af.cua.click({x:1320,y:43}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "切换医生继续医嘱测试",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/057.jpg"
+  ],
+  "error": false,
+  "text": []
+}

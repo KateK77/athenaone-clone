@@ -1,0 +1,14 @@
+{
+  "caseId": "AF3-327",
+  "start": "2026-12-18T22:47:03.752Z",
+  "end": "2026-12-18T22:47:06.047Z",
+  "code": "await af.cua.click({x:1324,y:578}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+  "title": "检查患者付款收据及返回链接",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-327/attempt-01/034.jpg"
+  ],
+  "error": false,
+  "text": [
+    "http://127.0.0.1:18310/payments/79/receipt/"
+  ]
+}

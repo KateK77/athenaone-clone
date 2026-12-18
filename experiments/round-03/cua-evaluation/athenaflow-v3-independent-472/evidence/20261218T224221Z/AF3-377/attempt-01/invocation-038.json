@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-377",
+  "start": "2026-12-18T22:47:55.762Z",
+  "end": "2026-12-18T22:47:57.956Z",
+  "code": "await af.cua.click({x:1251,y:155}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "恢复医生公开演示会话",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-377/attempt-01/038.jpg"
+  ],
+  "error": false,
+  "text": []
+}

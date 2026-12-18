@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:42:21.095Z",
+  "end": "2026-12-18T22:42:27.135Z",
+  "code": "const af = await browser.user.claimTab(tabs.find(t=>t.id==='432239042')); const vp=await browser.capabilities.get('viewport'); await vp.set({width:1440,height:900}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查当前前台会话与测试页面",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/001.jpg"
+  ],
+  "error": false,
+  "text": []
+}

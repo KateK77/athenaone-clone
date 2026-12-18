@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:50:29.190Z",
+  "end": "2026-12-18T22:50:31.485Z",
+  "code": "await af.cua.click({x:1075,y:714}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "退出未成功保存的费用前置表单",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/056.jpg"
+  ],
+  "error": false,
+  "text": []
+}

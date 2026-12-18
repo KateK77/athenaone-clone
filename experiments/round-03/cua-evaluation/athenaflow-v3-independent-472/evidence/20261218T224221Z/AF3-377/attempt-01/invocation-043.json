@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-377",
+  "start": "2026-12-18T22:48:41.621Z",
+  "end": "2026-12-18T22:48:44.327Z",
+  "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "验证保存内容持久且仍为未签署",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-377/attempt-01/043.jpg"
+  ],
+  "error": false,
+  "text": []
+}

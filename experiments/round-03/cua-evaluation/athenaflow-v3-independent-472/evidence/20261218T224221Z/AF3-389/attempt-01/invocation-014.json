@@ -1,0 +1,14 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:44:10.277Z",
+  "end": "2026-12-18T22:44:12.544Z",
+  "code": "await af.cua.click({x:95,y:770}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+  "title": "查找可追溯的 AI 请求记录",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/014.jpg"
+  ],
+  "error": false,
+  "text": [
+    "http://127.0.0.1:18310/ai/"
+  ]
+}

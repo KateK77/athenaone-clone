@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:27.677Z",
+  "end": "2026-12-18T22:45:29.834Z",
+  "code": "await af.cua.click({x:655,y:373}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "对照摘要中的过敏记录",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/022.jpg"
+  ],
+  "error": false,
+  "text": []
+}

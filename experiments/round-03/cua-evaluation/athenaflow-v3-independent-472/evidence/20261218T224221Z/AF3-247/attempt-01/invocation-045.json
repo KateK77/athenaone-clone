@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:01.460Z",
+  "end": "2026-12-18T22:49:03.593Z",
+  "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "确认主诊断与可选第二诊断",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/045.jpg"
+  ],
+  "error": false,
+  "text": []
+}

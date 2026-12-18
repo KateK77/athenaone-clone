@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:16.442Z",
+  "end": "2026-12-18T22:49:18.603Z",
+  "code": "await af.cua.click({x:1255,y:155}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "打开账务演示登录",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/048.jpg"
+  ],
+  "error": false,
+  "text": []
+}

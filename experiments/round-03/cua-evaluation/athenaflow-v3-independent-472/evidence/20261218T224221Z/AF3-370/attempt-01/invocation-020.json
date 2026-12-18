@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:16.092Z",
+  "end": "2026-12-18T22:45:18.241Z",
+  "code": "await af.cua.click({x:481,y:373}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "对照摘要诊断与病历问题列表",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/020.jpg"
+  ],
+  "error": false,
+  "text": []
+}

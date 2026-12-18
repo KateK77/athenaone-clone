@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:43:33.579Z",
+  "end": "2026-12-18T22:43:35.678Z",
+  "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "读取保存后的 AI 文书内容",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/009.jpg"
+  ],
+  "error": false,
+  "text": []
+}

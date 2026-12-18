@@ -1,0 +1,181 @@
+{
+  "AF3-159": {
+    "reason": "Using later-signed ENC207 and its recorded pre-sign edit URL, revisit preserves signed Version2 SOAP and signature. Only an auditable addendum input is exposed. Typing an unsaved probe there does not alter the original; reload clears the probe and retains the original.",
+    "change": "ENC207 was created and signed after original blocked attempt; prior edit URL is established by AF3-463 saved invocations79-88.",
+    "fixture": {
+      "patient": 101,
+      "encounter": 207,
+      "role": "physician.demo",
+      "prior_edit_url": "http://127.0.0.1:18310/encounters/207/",
+      "prior_edit_provenance": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json"
+    },
+    "criteria": [
+      {
+        "observation": "Signed original remains read-only and unchanged through revisit and an unsaved addendum-input probe.",
+        "shots": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "observation": "Available edit is explicitly Add an auditable correction / Sign addendum. No original draft editor exists; no addendum was submitted.",
+        "shots": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "AF3-198": {
+    "reason": "Later-created laboratory order215 was independently verified Draft/Routine. Changed only Priority to Urgent, saved once and reloaded. Patient101, encounter210, E11.9, Laboratory category, test label, Draft state, no-authorization flag and creation timestamp persisted.",
+    "change": "New order215 exists from the later AF3-469 workflow. This attempt does not replay or reinterpret the old order202 evidence gap.",
+    "fixture": {
+      "patient": 101,
+      "encounter": 210,
+      "order": 215,
+      "role": "physician.demo",
+      "initial_priority": "Routine",
+      "final_priority": "Urgent"
+    },
+    "criteria": [
+      {
+        "observation": "Urgent priority persists after save/reload.",
+        "shots": [
+          60,
+          62,
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "observation": "All other visible order details match baseline, excluding the expected new update event.",
+        "shots": [
+          60,
+          65
+        ]
+      }
+    ]
+  },
+  "AF3-370": {
+    "reason": "Generated current Jamie Alder chart summary and compared each factual category with visible chart tabs. Major categories and pending orders214/215 are covered; all displayed facts match the same patient's chart.",
+    "change": "Later created orders214 Signed and215 Draft supply the formerly missing pending-order fixture.",
+    "fixture": {
+      "patient": 101,
+      "mrn": "AF-100001",
+      "role": "physician.demo",
+      "pending_orders": [
+        214,
+        215
+      ],
+      "recent_encounters": [
+        210,
+        209,
+        207
+      ],
+      "recent_results": [
+        "CBC 13.9 g/dL",
+        "Urinalysis 6.0 pH",
+        "TSH 2.1 mIU/L"
+      ]
+    },
+    "criteria": [
+      {
+        "observation": "Summary covers demographics, four active E11.9 entries, active Metformin/Lisinopril, Penicillin rash, three recent encounters, recent labs and pending orders.",
+        "shots": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          28
+        ]
+      },
+      {
+        "observation": "Identity, age76/Male, diagnoses, active-medication doses/frequencies, allergy, three results/values and order identities match visible chart. Repeated E11.9 entries are present in the source, not invented.",
+        "shots": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          26,
+          28
+        ]
+      }
+    ]
+  },
+  "AF3-377": {
+    "reason": "Independently verified applied AI draft9 in encounter209. Added a synthetic clinician-review detail, saved once as Version5, then reloaded. Added text and original AI-derived sections persist; note remains explicitly Unsigned draft / Documentation Pending.",
+    "change": "Later AF3-468 produced a genuinely applied AI draft9; prior manual assistance in that fixture's application remains disclosed. No new Apply or Sign confirmation was attempted.",
+    "fixture": {
+      "patient": 101,
+      "encounter": 209,
+      "ai_draft": 9,
+      "role": "physician.demo",
+      "before_version": 4,
+      "after_version": 5,
+      "added_marker": "AF3_20261218T224221Z_AF3-377"
+    },
+    "criteria": [
+      {
+        "observation": "Added synthetic review detail and all original SOAP sections persist after Save draft and reload.",
+        "shots": [
+          39,
+          40,
+          41,
+          42,
+          43
+        ]
+      },
+      {
+        "observation": "Save yields Version5 with Documentation Pending and explicit Unsigned draft; no signature action or signature metadata appears.",
+        "shots": [
+          42,
+          43
+        ]
+      }
+    ]
+  },
+  "AF3-389": {
+    "reason": "Independently reopened encounter209 with previously applied/saved AI draft9. Version4 content persists, including recorded transcript, vitals, E11.9 and clinician plan. The page identifies Deterministic AI draft #9; reviewed by physician.demo, and exposes document versions1-3 with authors/times and Version3 content.",
+    "change": "Later applied-and-saved AI draft9 replaces the unavailable prerequisite in encounter203/draft7. Prior fixture application had manual assistance, disclosed in AF3-468 recovery; current test is read-only.",
+    "fixture": {
+      "patient": 101,
+      "encounter": 209,
+      "ai_draft": 9,
+      "note_version": 4,
+      "role": "physician.demo",
+      "mode": "Deterministic demo",
+      "reviewer": "physician.demo"
+    },
+    "criteria": [
+      {
+        "observation": "Reopened note Version4 retains original AI-generated subjective/objective/assessment plus clinician plan.",
+        "shots": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "observation": "Visible provenance is deterministic AI draft9 and reviewer physician.demo; history contains versions1-3 with author/time, and expanded Version3 retains generated transcript/measurements. No unavailable request/model/prompt-version ID is invented.",
+        "shots": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      }
+    ]
+  }
+}

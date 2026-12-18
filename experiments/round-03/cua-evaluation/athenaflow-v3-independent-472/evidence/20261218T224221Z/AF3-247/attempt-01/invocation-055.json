@@ -1,0 +1,14 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:50:09.694Z",
+  "end": "2026-12-18T22:50:12.140Z",
+  "code": "await af.cua.click({x:1193,y:667}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+  "title": "保存费用前置记录并核对编号",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/055.jpg"
+  ],
+  "error": false,
+  "text": [
+    "http://127.0.0.1:18310/records/charges/new/?encounter=206"
+  ]
+}

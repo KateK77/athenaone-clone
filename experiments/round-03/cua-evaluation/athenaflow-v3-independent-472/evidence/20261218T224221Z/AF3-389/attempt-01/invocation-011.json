@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:43:48.708Z",
+  "end": "2026-12-18T22:43:51.616Z",
+  "code": "await af.cua.click({x:493,y:765}); await af.cua.keypress({keys:['END']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "展开应用后文书历史",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/011.jpg"
+  ],
+  "error": false,
+  "text": []
+}

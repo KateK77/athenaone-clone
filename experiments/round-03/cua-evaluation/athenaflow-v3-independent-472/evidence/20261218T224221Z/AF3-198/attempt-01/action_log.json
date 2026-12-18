@@ -1,0 +1,117 @@
+{
+  "test_id": "AF3-198",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:50:55.937Z",
+      "end": "2026-12-18T22:50:58.459Z",
+      "code": "await af.cua.click({x:1320,y:43}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换医生继续医嘱测试",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/057.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:01.375Z",
+      "end": "2026-12-18T22:51:03.650Z",
+      "code": "await af.cua.click({x:1255,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开医生登录页",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/058.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:07.956Z",
+      "end": "2026-12-18T22:51:11.754Z",
+      "code": "await af.cua.click({x:891,y:662}); await af.cua.click({x:1059,y:434}); await af.goto('http://127.0.0.1:18310/patients/101/'); await af.cua.click({x:1045,y:372}); await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "定位后来创建的草稿检验医嘱",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/059.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:16.287Z",
+      "end": "2026-12-18T22:51:18.546Z",
+      "code": "await af.cua.click({x:568,y:736}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查医嘱原始优先级与关联信息",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/060.jpg"
+      ],
+      "error": false,
+      "text": [
+        "http://127.0.0.1:18310/records/orders/215/"
+      ]
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:23.207Z",
+      "end": "2026-12-18T22:51:25.423Z",
+      "code": "await af.cua.click({x:1354,y:136}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开草稿医嘱优先级编辑",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/061.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:30.028Z",
+      "end": "2026-12-18T22:51:34.721Z",
+      "code": "await af.cua.click({x:753,y:796}); await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await af.cua.click({x:1280,y:720}); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "将医嘱优先级改为支持的加急选项",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/062.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:39.672Z",
+      "end": "2026-12-18T22:51:41.857Z",
+      "code": "await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对优先级保存前其余字段",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/063.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:49.266Z",
+      "end": "2026-12-18T22:51:51.634Z",
+      "code": "await af.cua.click({x:1178,y:745}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存医嘱优先级变更",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/064.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-198",
+      "start": "2026-12-18T22:51:57.149Z",
+      "end": "2026-12-18T22:51:59.672Z",
+      "code": "await af.reload(); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核验加急优先级与其他字段持久保留",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-198/attempt-01/065.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "measured retry"
+}

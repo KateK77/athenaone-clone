@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:51:39.672Z",
+  "end": "2026-12-18T22:51:41.857Z",
+  "code": "await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "核对优先级保存前其余字段",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/063.jpg"
+  ],
+  "error": false,
+  "text": []
+}

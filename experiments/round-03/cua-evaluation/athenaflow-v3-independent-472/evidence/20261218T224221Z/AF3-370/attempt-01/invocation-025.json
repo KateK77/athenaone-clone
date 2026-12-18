@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:40.408Z",
+  "end": "2026-12-18T22:45:42.817Z",
+  "code": "await af.cua.click({x:1107,y:373}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "核对摘要中检验结果与数值",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/025.jpg"
+  ],
+  "error": false,
+  "text": []
+}

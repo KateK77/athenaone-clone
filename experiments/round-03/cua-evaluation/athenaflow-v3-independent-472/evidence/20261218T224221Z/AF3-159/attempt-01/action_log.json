@@ -1,0 +1,91 @@
+{
+  "test_id": "AF3-159",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:42:21.095Z",
+      "end": "2026-12-18T22:42:27.135Z",
+      "code": "const af = await browser.user.claimTab(tabs.find(t=>t.id==='432239042')); const vp=await browser.capabilities.get('viewport'); await vp.set({width:1440,height:900}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查当前前台会话与测试页面",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/001.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:42:33.800Z",
+      "end": "2026-12-18T22:42:36.247Z",
+      "code": "await af.cua.click({x:1290,y:44}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换到医生测试角色",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/002.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:42:39.286Z",
+      "end": "2026-12-18T22:42:41.482Z",
+      "code": "await af.cua.click({x:1250,y:156}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "恢复医生演示登录",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/003.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:42:46.537Z",
+      "end": "2026-12-18T22:42:49.717Z",
+      "code": "await af.cua.click({x:889,y:662}); await af.cua.click({x:1067,y:434}); await af.goto('http://127.0.0.1:18310/encounters/207/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核验已签署文书与原编辑地址",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/004.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:42:57.651Z",
+      "end": "2026-12-18T22:43:00.014Z",
+      "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "重访旧编辑页并检查可用更正入口",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/005.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:43:05.935Z",
+      "end": "2026-12-18T22:43:08.872Z",
+      "code": "await af.cua.click({x:627,y:600}); await af.cua.type({text:'AF3-159 synthetic edit probe; unsaved addendum input only.'}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "验证编辑被引导到独立附注而非原文",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/006.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-159",
+      "start": "2026-12-18T22:43:09.023Z",
+      "end": "2026-12-18T22:43:11.430Z",
+      "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认原签署文书未被输入覆盖",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-159/attempt-01/007.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "measured retry"
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:43:41.255Z",
+  "end": "2026-12-18T22:43:43.389Z",
+  "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查 AI 来源和版本历史入口",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/010.jpg"
+  ],
+  "error": false,
+  "text": []
+}

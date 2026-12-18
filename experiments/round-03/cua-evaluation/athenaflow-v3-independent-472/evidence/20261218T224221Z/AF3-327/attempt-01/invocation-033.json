@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-327",
+  "start": "2026-12-18T22:46:54.712Z",
+  "end": "2026-12-18T22:46:57.003Z",
+  "code": "await af.cua.click({x:1270,y:400}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查新增患者付款收据的适用条件",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-327/attempt-01/033.jpg"
+  ],
+  "error": false,
+  "text": []
+}

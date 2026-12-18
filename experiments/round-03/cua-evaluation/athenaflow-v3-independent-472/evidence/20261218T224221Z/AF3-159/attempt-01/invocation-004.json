@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:42:46.537Z",
+  "end": "2026-12-18T22:42:49.717Z",
+  "code": "await af.cua.click({x:889,y:662}); await af.cua.click({x:1067,y:434}); await af.goto('http://127.0.0.1:18310/encounters/207/'); await nodeRepl.write(await af.screenshot({}));",
+  "title": "核验已签署文书与原编辑地址",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/004.jpg"
+  ],
+  "error": false,
+  "text": []
+}

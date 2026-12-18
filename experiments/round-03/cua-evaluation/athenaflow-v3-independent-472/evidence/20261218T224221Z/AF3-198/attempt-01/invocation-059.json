@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-198",
+  "start": "2026-12-18T22:51:07.956Z",
+  "end": "2026-12-18T22:51:11.754Z",
+  "code": "await af.cua.click({x:891,y:662}); await af.cua.click({x:1059,y:434}); await af.goto('http://127.0.0.1:18310/patients/101/'); await af.cua.click({x:1045,y:372}); await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "定位后来创建的草稿检验医嘱",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-198/attempt-01/059.jpg"
+  ],
+  "error": false,
+  "text": []
+}

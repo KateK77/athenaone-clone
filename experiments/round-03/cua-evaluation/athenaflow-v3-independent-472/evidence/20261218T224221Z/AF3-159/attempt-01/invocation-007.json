@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:43:09.023Z",
+  "end": "2026-12-18T22:43:11.430Z",
+  "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "确认原签署文书未被输入覆盖",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/007.jpg"
+  ],
+  "error": false,
+  "text": []
+}

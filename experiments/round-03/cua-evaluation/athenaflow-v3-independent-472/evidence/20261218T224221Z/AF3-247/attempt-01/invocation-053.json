@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:55.581Z",
+  "end": "2026-12-18T22:49:59.669Z",
+  "code": "await af.cua.click({x:761,y:460}); await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await af.cua.click({x:520,y:572}); await af.cua.type({text:'12.47'}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "准备可辨识的模拟费用及初始诊断",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/053.jpg"
+  ],
+  "error": false,
+  "text": []
+}

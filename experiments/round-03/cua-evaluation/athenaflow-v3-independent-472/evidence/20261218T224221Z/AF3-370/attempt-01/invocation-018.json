@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:00.158Z",
+  "end": "2026-12-18T22:45:02.449Z",
+  "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "记录摘要中的结果和待处理医嘱",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/018.jpg"
+  ],
+  "error": false,
+  "text": []
+}

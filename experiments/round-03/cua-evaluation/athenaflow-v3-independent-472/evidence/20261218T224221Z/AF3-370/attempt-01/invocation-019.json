@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:06.542Z",
+  "end": "2026-12-18T22:45:10.924Z",
+  "code": "await af.goto('http://127.0.0.1:18310/patients/101/'); await nodeRepl.write(await af.screenshot({}));",
+  "title": "独立核对摘要对应患者身份",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/019.jpg"
+  ],
+  "error": false,
+  "text": []
+}

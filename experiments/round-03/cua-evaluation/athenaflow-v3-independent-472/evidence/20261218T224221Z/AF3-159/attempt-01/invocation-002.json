@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:42:33.800Z",
+  "end": "2026-12-18T22:42:36.247Z",
+  "code": "await af.cua.click({x:1290,y:44}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "切换到医生测试角色",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/002.jpg"
+  ],
+  "error": false,
+  "text": []
+}

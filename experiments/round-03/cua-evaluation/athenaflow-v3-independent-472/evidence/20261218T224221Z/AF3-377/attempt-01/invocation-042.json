@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-377",
+  "start": "2026-12-18T22:48:32.887Z",
+  "end": "2026-12-18T22:48:35.140Z",
+  "code": "await af.cua.click({x:986,y:451}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "保存已应用 AI 草稿一次",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-377/attempt-01/042.jpg"
+  ],
+  "error": false,
+  "text": []
+}

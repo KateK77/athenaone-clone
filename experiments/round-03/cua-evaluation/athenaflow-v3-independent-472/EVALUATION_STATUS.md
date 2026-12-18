@@ -1,9 +1,9 @@
 # AthenaFlow V3 CUA status
 
-Original frozen 472 cases: **300 PASS, 61 FAIL, 111 BLOCKED, 0 NOT_RUN**.
+Original frozen472 cases: **305 PASS,61 FAIL,106 BLOCKED,0 NOT_RUN**.
 
-Evaluated pass rate 83.10%; execution coverage 76.48%; suite success fraction 63.56%.
+Evaluated pass rate83.33%; execution coverage77.54%; suite success fraction64.62%.
 
-[Latest continuation](reports/continuation-20261218T221822Z/report.md) · [Current statistics](reports/current/summary.md) · [Results](results/results.json) · [Append-only attempts](results/attempts.json).
+[Latest continuation](reports/continuation-20261218T224221Z/report.md) · [Current statistics](reports/current/summary.md) · [Results](results/results.json) · [Append-only attempts](results/attempts.json).
 
-First outcomes preserved separately; current snapshot includes retries. AF3-469/470 original evidence gap remains disclosed. Served commit/model UNVERIFIED. Unmerged evaluation branch; schedule exhaustion is not full validation.
+First outcomes preserved; current snapshot includes retries. Original469/470 evidence gap remains disclosed. Served SHA/model UNVERIFIED. Evaluation branch unmerged; schedule exhaustion is not full validation.

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-327",
+  "start": "2026-12-18T22:46:38.612Z",
+  "end": "2026-12-18T22:46:40.867Z",
+  "code": "await af.cua.click({x:1256,y:156}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "打开患者演示登录入口",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-327/attempt-01/031.jpg"
+  ],
+  "error": false,
+  "text": []
+}

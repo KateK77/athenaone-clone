@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-159",
+  "start": "2026-12-18T22:42:57.651Z",
+  "end": "2026-12-18T22:43:00.014Z",
+  "code": "await af.reload(); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "重访旧编辑页并检查可用更正入口",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-159/attempt-01/005.jpg"
+  ],
+  "error": false,
+  "text": []
+}

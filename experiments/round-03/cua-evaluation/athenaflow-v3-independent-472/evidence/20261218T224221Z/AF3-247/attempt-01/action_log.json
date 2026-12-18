@@ -1,0 +1,165 @@
+{
+  "test_id": "AF3-247",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:48:53.849Z",
+      "end": "2026-12-18T22:48:56.092Z",
+      "code": "await af.goto('http://127.0.0.1:18310/encounters/206/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查多诊断就诊的费用测试前置数据",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/044.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:01.460Z",
+      "end": "2026-12-18T22:49:03.593Z",
+      "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认主诊断与可选第二诊断",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/045.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:03.765Z",
+      "end": "2026-12-18T22:49:07.183Z",
+      "code": "await af.cua.keypress({keys:['CTRL','HOME']}); await af.cua.click({x:1290,y:45}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换费用录入角色",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/046.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:10.980Z",
+      "end": "2026-12-18T22:49:12.921Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认费用角色切换菜单",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/047.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:16.442Z",
+      "end": "2026-12-18T22:49:18.603Z",
+      "code": "await af.cua.click({x:1255,y:155}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开账务演示登录",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/048.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:22.453Z",
+      "end": "2026-12-18T22:49:25.870Z",
+      "code": "await af.cua.click({x:887,y:722}); await af.cua.click({x:1059,y:434}); await af.goto('http://127.0.0.1:18310/encounters/206/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查多诊断就诊的费用录入入口",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/049.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:31.782Z",
+      "end": "2026-12-18T22:49:33.940Z",
+      "code": "await af.cua.click({x:370,y:643}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备新的合成费用测试记录",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/050.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:40.583Z",
+      "end": "2026-12-18T22:49:42.795Z",
+      "code": "await af.cua.click({x:1248,y:354}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看可用模拟费用项目",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/051.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:48.563Z",
+      "end": "2026-12-18T22:49:50.941Z",
+      "code": "await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择并核对首个可用费用项目",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/052.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:49:55.581Z",
+      "end": "2026-12-18T22:49:59.669Z",
+      "code": "await af.cua.click({x:761,y:460}); await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await af.cua.click({x:520,y:572}); await af.cua.type({text:'12.47'}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "准备可辨识的模拟费用及初始诊断",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/053.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:50:03.872Z",
+      "end": "2026-12-18T22:50:05.848Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对费用测试记录保存前的值",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/054.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:50:09.694Z",
+      "end": "2026-12-18T22:50:12.140Z",
+      "code": "await af.cua.click({x:1193,y:667}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "保存费用前置记录并核对编号",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/055.jpg"
+      ],
+      "error": false,
+      "text": [
+        "http://127.0.0.1:18310/records/charges/new/?encounter=206"
+      ]
+    },
+    {
+      "caseId": "AF3-247",
+      "start": "2026-12-18T22:50:29.190Z",
+      "end": "2026-12-18T22:50:31.485Z",
+      "code": "await af.cua.click({x:1075,y:714}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "退出未成功保存的费用前置表单",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-247/attempt-01/056.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "fixture preflight only; no measured result change"
+}

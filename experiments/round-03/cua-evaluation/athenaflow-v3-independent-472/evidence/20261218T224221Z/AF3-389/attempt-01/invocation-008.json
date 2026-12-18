@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:43:24.122Z",
+  "end": "2026-12-18T22:43:26.689Z",
+  "code": "await af.goto('http://127.0.0.1:18310/encounters/209/'); await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查已应用并保存的 AI 草稿",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/008.jpg"
+  ],
+  "error": false,
+  "text": []
+}

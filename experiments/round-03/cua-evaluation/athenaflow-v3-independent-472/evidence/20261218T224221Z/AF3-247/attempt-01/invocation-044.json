@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:48:53.849Z",
+  "end": "2026-12-18T22:48:56.092Z",
+  "code": "await af.goto('http://127.0.0.1:18310/encounters/206/'); await nodeRepl.write(await af.screenshot({}));",
+  "title": "检查多诊断就诊的费用测试前置数据",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/044.jpg"
+  ],
+  "error": false,
+  "text": []
+}

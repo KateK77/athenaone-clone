@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:18.405Z",
+  "end": "2026-12-18T22:45:20.725Z",
+  "code": "await af.cua.click({x:573,y:373}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "对照摘要中的当前用药",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/021.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-247",
+  "start": "2026-12-18T22:49:48.563Z",
+  "end": "2026-12-18T22:49:50.941Z",
+  "code": "await af.cua.keypress({keys:['ARROWDOWN']}); await af.cua.keypress({keys:['ENTER']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "选择并核对首个可用费用项目",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-247/attempt-01/052.jpg"
+  ],
+  "error": false,
+  "text": []
+}

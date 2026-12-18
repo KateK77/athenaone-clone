@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:44:32.635Z",
+  "end": "2026-12-18T22:44:35.411Z",
+  "code": "await af.cua.click({x:620,y:316}); await af.cua.keypress({keys:['J']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "选择同一合成患者检查摘要前置数据",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/015.jpg"
+  ],
+  "error": false,
+  "text": []
+}

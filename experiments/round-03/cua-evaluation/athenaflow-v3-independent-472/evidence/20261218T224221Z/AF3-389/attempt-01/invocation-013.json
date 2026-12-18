@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-389",
+  "start": "2026-12-18T22:44:03.893Z",
+  "end": "2026-12-18T22:44:06.256Z",
+  "code": "await af.cua.click({x:482,y:640}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "读取第 3 版文书保留内容",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-389/attempt-01/013.jpg"
+  ],
+  "error": false,
+  "text": []
+}

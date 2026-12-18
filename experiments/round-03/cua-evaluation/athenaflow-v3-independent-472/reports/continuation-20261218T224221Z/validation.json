@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "PASS": 305,
+    "FAIL": 61,
+    "BLOCKED": 106,
+    "NOT_RUN": 0
+  },
+  "prior_attempts_preserved": true,
+  "unaffected_rows_preserved": true,
+  "new_measured_attempts": 5,
+  "fixture_preflights": 2,
+  "total_attempts": 509,
+  "new_evidence_files": 137,
+  "application_modified": false
+}

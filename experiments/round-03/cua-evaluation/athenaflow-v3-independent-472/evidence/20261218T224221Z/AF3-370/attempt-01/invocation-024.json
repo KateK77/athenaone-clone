@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-370",
+  "start": "2026-12-18T22:45:37.973Z",
+  "end": "2026-12-18T22:45:40.250Z",
+  "code": "await af.cua.click({x:1046,y:373}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "核对摘要新增待处理医嘱前置条件",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-370/attempt-01/024.jpg"
+  ],
+  "error": false,
+  "text": []
+}

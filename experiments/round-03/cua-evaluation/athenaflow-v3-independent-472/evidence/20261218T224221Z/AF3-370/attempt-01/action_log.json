@@ -1,0 +1,175 @@
+{
+  "test_id": "AF3-370",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:44:32.635Z",
+      "end": "2026-12-18T22:44:35.411Z",
+      "code": "await af.cua.click({x:620,y:316}); await af.cua.keypress({keys:['J']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "选择同一合成患者检查摘要前置数据",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/015.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:44:44.064Z",
+      "end": "2026-12-18T22:44:46.542Z",
+      "code": "await af.cua.click({x:832,y:317}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "查看摘要患者选项",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/016.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:44:51.813Z",
+      "end": "2026-12-18T22:44:54.289Z",
+      "code": "await af.cua.click({x:955,y:316}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "生成并检查当前患者摘要",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/017.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:00.158Z",
+      "end": "2026-12-18T22:45:02.449Z",
+      "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "记录摘要中的结果和待处理医嘱",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/018.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:06.542Z",
+      "end": "2026-12-18T22:45:10.924Z",
+      "code": "await af.goto('http://127.0.0.1:18310/patients/101/'); await nodeRepl.write(await af.screenshot({}));",
+      "title": "独立核对摘要对应患者身份",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/019.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:16.092Z",
+      "end": "2026-12-18T22:45:18.241Z",
+      "code": "await af.cua.click({x:481,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "对照摘要诊断与病历问题列表",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/020.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:18.405Z",
+      "end": "2026-12-18T22:45:20.725Z",
+      "code": "await af.cua.click({x:573,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "对照摘要中的当前用药",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/021.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:27.677Z",
+      "end": "2026-12-18T22:45:29.834Z",
+      "code": "await af.cua.click({x:655,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "对照摘要中的过敏记录",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/022.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:29.989Z",
+      "end": "2026-12-18T22:45:32.056Z",
+      "code": "await af.cua.click({x:397,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "对照摘要最近就诊记录",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/023.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:37.973Z",
+      "end": "2026-12-18T22:45:40.250Z",
+      "code": "await af.cua.click({x:1046,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对摘要新增待处理医嘱前置条件",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/024.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:40.408Z",
+      "end": "2026-12-18T22:45:42.817Z",
+      "code": "await af.cua.click({x:1107,y:373}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对摘要中检验结果与数值",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/025.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:48.734Z",
+      "end": "2026-12-18T22:45:50.962Z",
+      "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对最近 CBC 数值",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/026.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:45:51.133Z",
+      "end": "2026-12-18T22:45:54.710Z",
+      "code": "await af.cua.keypress({keys:['CTRL','HOME']}); await af.cua.click({x:1044,y:373}); await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "确认两条待处理医嘱状态",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/027.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-370",
+      "start": "2026-12-18T22:46:00.873Z",
+      "end": "2026-12-18T22:46:03.000Z",
+      "code": "await af.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "保存待处理医嘱与患者一致性的证据",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-370/attempt-01/028.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "measured retry"
+}

@@ -1,0 +1,93 @@
+{
+  "test_id": "AF3-327",
+  "log_type": "Authored records of actual Browser invocations; not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:46:18.291Z",
+      "end": "2026-12-18T22:46:21.848Z",
+      "code": "await af.cua.keypress({keys:['CTRL','HOME']}); await af.cua.click({x:1292,y:45}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "切换到患者角色核对收据",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/029.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:46:30.744Z",
+      "end": "2026-12-18T22:46:32.636Z",
+      "code": "await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查角色菜单是否已展开",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/030.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:46:38.612Z",
+      "end": "2026-12-18T22:46:40.867Z",
+      "code": "await af.cua.click({x:1256,y:156}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "打开患者演示登录入口",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/031.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:46:47.830Z",
+      "end": "2026-12-18T22:46:50.870Z",
+      "code": "await af.cua.click({x:1267,y:723}); await af.cua.click({x:1065,y:434}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查当前患者账单和付款入口",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/032.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:46:54.712Z",
+      "end": "2026-12-18T22:46:57.003Z",
+      "code": "await af.cua.click({x:1270,y:400}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "检查新增患者付款收据的适用条件",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/033.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:47:03.752Z",
+      "end": "2026-12-18T22:47:06.047Z",
+      "code": "await af.cua.click({x:1324,y:578}); await nodeRepl.write(await af.screenshot({})); await nodeRepl.write(await af.url());",
+      "title": "检查患者付款收据及返回链接",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/034.jpg"
+      ],
+      "error": false,
+      "text": [
+        "http://127.0.0.1:18310/payments/79/receipt/"
+      ]
+    },
+    {
+      "caseId": "AF3-327",
+      "start": "2026-12-18T22:47:21.530Z",
+      "end": "2026-12-18T22:47:23.773Z",
+      "code": "await af.cua.click({x:1303,y:135}); await nodeRepl.write(await af.screenshot({}));",
+      "title": "核对患者收据返回账单行为",
+      "evidence_paths": [
+        "evidence/20261218T224221Z/AF3-327/attempt-01/035.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ],
+  "scope": "fixture preflight only; no measured result change"
+}

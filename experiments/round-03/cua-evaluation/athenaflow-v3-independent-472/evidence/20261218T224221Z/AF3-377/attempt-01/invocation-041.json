@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-377",
+  "start": "2026-12-18T22:48:26.937Z",
+  "end": "2026-12-18T22:48:29.580Z",
+  "code": "await af.cua.click({x:1135,y:266}); await af.cua.keypress({keys:['CTRL','END']}); await nodeRepl.write(await af.screenshot({}));",
+  "title": "定位保存草稿操作",
+  "evidence_paths": [
+    "evidence/20261218T224221Z/AF3-377/attempt-01/041.jpg"
+  ],
+  "error": false,
+  "text": []
+}
