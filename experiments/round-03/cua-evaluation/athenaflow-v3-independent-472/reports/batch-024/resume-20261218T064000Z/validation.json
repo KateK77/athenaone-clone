@@ -1,0 +1,10 @@
+{
+  "new_segment_valid": true,
+  "frozen_cases": 472,
+  "prior_current_rows_unchanged": 468,
+  "prior_attempts_preserved": 489,
+  "new_attempts": 4,
+  "new_evidence_hashes_verified": true,
+  "historical_ledger_issue": "Two pre-existing AF3-288 records lack attempt_number; unchanged. Full legacy validator cannot pass this history until separately reconciled.",
+  "application_tests_executed_by_validator": 0
+}

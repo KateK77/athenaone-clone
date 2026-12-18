@@ -1053,5 +1053,17 @@
     "reason": "Interrupted synthetic prescription304 native confirmation; no completed result added.",
     "payload_commit": "55d4a11fbc3258fd54209183215af470f00a5a02",
     "files_verified": 36
+  },
+  {
+    "run_id": "20261218T064000Z",
+    "batch": "batch-024",
+    "status": "UPLOAD_PENDING",
+    "previous_remote_commit": "d20e6bec5a1ad953273cf9b6dceb5a447502da34",
+    "tests": [
+      "AF3-465",
+      "AF3-466",
+      "AF3-467",
+      "AF3-468"
+    ]
   }
 ]

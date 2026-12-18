@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:38:39.691Z",
+  "end": "2026-12-18T06:38:40.975Z",
+  "code": "let draftDialog = await athena.getJsDialog(); await nodeRepl.write(draftDialog ? {type:draftDialog.type}: {dialog:false});",
+  "title": "检查草稿应用确认框",
+  "images": [],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "{\"type\":\"confirm\"}"
+    }
+  ]
+}

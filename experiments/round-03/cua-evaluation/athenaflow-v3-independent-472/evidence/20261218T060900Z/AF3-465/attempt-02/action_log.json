@@ -1,0 +1,65 @@
+[
+  {
+    "seq": 1,
+    "test_id": "AF3-465",
+    "started_at": "2026-12-18T06:09:16.072Z",
+    "ended_at": "2026-12-18T06:09:17.608Z",
+    "code": "await vpDec18.set({width:1440,height:900}); await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对医生演示登录页",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-465/attempt-02/001-login-before.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 2,
+    "test_id": "AF3-465",
+    "started_at": "2026-12-18T06:09:21.816Z",
+    "ended_at": "2026-12-18T06:09:23.691Z",
+    "code": "await tabDec18.cua.click({x:1080,y:432});",
+    "title": "恢复医生登录",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 3,
+    "test_id": "AF3-465",
+    "started_at": "2026-12-18T06:09:23.739Z",
+    "ended_at": "2026-12-18T06:09:25.324Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对续药处方恢复状态",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-465/attempt-02/003-after-login.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/dashboard/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 4,
+    "test_id": "AF3-465",
+    "started_at": "2026-12-18T06:09:31.206Z",
+    "ended_at": "2026-12-18T06:09:32.891Z",
+    "code": "await tabDec18.goto('http://127.0.0.1:18310/records/medications/304/');",
+    "title": "打开已保存处方 304",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 5,
+    "test_id": "AF3-465",
+    "started_at": "2026-12-18T06:09:32.954Z",
+    "ended_at": "2026-12-18T06:09:34.608Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对处方签署与活动历史",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-465/attempt-02/005-status304.jpg"
+    ],
+    "text": [],
+    "isError": false
+  }
+]

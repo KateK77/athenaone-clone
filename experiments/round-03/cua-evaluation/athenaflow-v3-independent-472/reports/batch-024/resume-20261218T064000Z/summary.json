@@ -1,0 +1,184 @@
+{
+  "suite_id": "AthenaFlow-V3-Independent-CUA-472",
+  "counts": {
+    "PASS": 294,
+    "BLOCKED": 111,
+    "FAIL": 61,
+    "NOT_RUN": 6
+  },
+  "evaluated_pass_rate": 0.828169014084507,
+  "execution_coverage": 0.7521186440677966,
+  "suite_success_fraction": 0.6228813559322034,
+  "pending_ids": [
+    "AF3-468",
+    "AF3-469",
+    "AF3-470",
+    "AF3-471",
+    "AF3-472",
+    "AF3-447"
+  ],
+  "partial": true,
+  "current_run": "20261218T064000Z",
+  "version_provenance": "UNVERIFIED; continuation of existing local instance, no source changes made",
+  "limitations": [
+    "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+    "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+    "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+    "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+  ],
+  "by_module": {
+    "Authentication and role boundaries": {
+      "PASS": 17,
+      "BLOCKED": 1
+    },
+    "Global navigation and accessibility": {
+      "PASS": 19,
+      "BLOCKED": 1
+    },
+    "Registration and patient selection": {
+      "BLOCKED": 4,
+      "PASS": 20
+    },
+    "Longitudinal patient chart": {
+      "PASS": 9,
+      "FAIL": 3,
+      "BLOCKED": 2
+    },
+    "Scheduling and waitlist": {
+      "PASS": 20,
+      "BLOCKED": 4,
+      "FAIL": 2
+    },
+    "Front desk check-in": {
+      "FAIL": 5,
+      "PASS": 5,
+      "BLOCKED": 2
+    },
+    "Vitals units and clinical intake": {
+      "PASS": 21,
+      "FAIL": 5
+    },
+    "Encounters notes and signatures": {
+      "PASS": 10,
+      "BLOCKED": 12,
+      "FAIL": 2
+    },
+    "Problems and diagnoses": {
+      "PASS": 12
+    },
+    "Medication management": {
+      "PASS": 10,
+      "FAIL": 2,
+      "BLOCKED": 4
+    },
+    "Medical orders": {
+      "PASS": 7,
+      "BLOCKED": 7,
+      "FAIL": 2
+    },
+    "Laboratory processing and result release": {
+      "PASS": 11,
+      "FAIL": 3,
+      "BLOCKED": 2
+    },
+    "Insurance coverage and eligibility": {
+      "PASS": 9,
+      "FAIL": 4,
+      "BLOCKED": 3
+    },
+    "Charge capture and coding": {
+      "BLOCKED": 6,
+      "PASS": 9,
+      "FAIL": 1
+    },
+    "Claim validation and payer lifecycle": {
+      "BLOCKED": 10,
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "Denials and appeals": {
+      "FAIL": 4,
+      "PASS": 4,
+      "BLOCKED": 4
+    },
+    "Prior authorization": {
+      "PASS": 5,
+      "FAIL": 4,
+      "BLOCKED": 5
+    },
+    "Payments responsibility and receipts": {
+      "PASS": 8,
+      "BLOCKED": 16
+    },
+    "Patient portal workflows": {
+      "PASS": 10,
+      "FAIL": 4,
+      "BLOCKED": 4
+    },
+    "Messaging unread state and privacy": {
+      "PASS": 14,
+      "BLOCKED": 4
+    },
+    "AI assistance and unsigned documentation": {
+      "PASS": 12,
+      "BLOCKED": 7,
+      "FAIL": 5
+    },
+    "Clinical inbox and tasks": {
+      "BLOCKED": 1,
+      "PASS": 9
+    },
+    "Analytics cohorts filters and CSV parity": {
+      "FAIL": 4,
+      "PASS": 13,
+      "BLOCKED": 7
+    },
+    "Read-only interoperability through browser": {
+      "PASS": 5,
+      "FAIL": 4,
+      "BLOCKED": 1
+    },
+    "Administration and safe demo management": {
+      "PASS": 8,
+      "FAIL": 2,
+      "BLOCKED": 1,
+      "NOT_RUN": 1
+    },
+    "Audit trails and readable activity": {
+      "PASS": 7,
+      "FAIL": 3
+    },
+    "Integrated multi-role workflows": {
+      "PASS": 6,
+      "BLOCKED": 3,
+      "NOT_RUN": 5
+    }
+  },
+  "by_difficulty": {
+    "Easy": {
+      "PASS": 25,
+      "BLOCKED": 1
+    },
+    "Medium": {
+      "PASS": 194,
+      "BLOCKED": 51,
+      "FAIL": 51
+    },
+    "Hard": {
+      "PASS": 66,
+      "BLOCKED": 51,
+      "FAIL": 10
+    },
+    "Expert": {
+      "BLOCKED": 8,
+      "PASS": 9,
+      "NOT_RUN": 6
+    }
+  },
+  "first_final_counts": {
+    "PASS": 295,
+    "BLOCKED": 110,
+    "FAIL": 61,
+    "NOT_RUN": 6
+  }
+}

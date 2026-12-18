@@ -1,0 +1,91 @@
+{
+  "AF3-465": {
+    "status": "BLOCKED",
+    "reason_code": "TOOL_NATIVE_CONFIRM_UNAVAILABLE",
+    "reason": "On resume physician reauthenticated and prescription304 is still Draft with only original Created event. Prior actual accept timed out and no signature persisted. Native-sign automation unavailable; no further sign click made to avoid reblocking whole session. Final signature/portal outcome unobserved.",
+    "fixture_bindings": {
+      "patient": 101,
+      "mrn": "AF-100001",
+      "medication_original": 151,
+      "renewal_task": 223,
+      "prescription": 304
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Task223 and prescription304 both Jamie Alder / Metformin500mg; established in prior attempt and prescription reverified."
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Draft persists and review checkbox/sign gate visible; final signature cannot be observed due native confirmation tool failure."
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Local demo UI explicitly simulated prescription; no real pharmacy transmission action observed."
+      }
+    ],
+    "failure_attribution": "TOOL"
+  },
+  "AF3-466": {
+    "status": "BLOCKED",
+    "reason_code": "TOOL_SIGNATURE_PREREQUISITE",
+    "reason": "Created own appointment320 for Jamie Alder on2026-12-18 14:00. Arrived/check-in saved once with25copay. Encounter209 intake/reconciliation saved, E11.9 primary diagnosis213, SOAPVersion2 DocumentationPending. Completing encounter and eligible200claim requires explicit saved-note signature; native confirmation automation previously timed out, with465 resume confirming no signature persisted. Sign not clicked here; claim allocation/report criteria remain unobserved.",
+    "fixture_bindings": {
+      "patient": 101,
+      "appointment": 320,
+      "encounter": 209,
+      "diagnosis": 213,
+      "copay": 25,
+      "note_version": 2
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred."
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred."
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred."
+      }
+    ],
+    "failure_attribution": "TOOL"
+  },
+  "AF3-467": {
+    "status": "BLOCKED",
+    "reason_code": "FIXTURE_LINKED_PATIENT_UNAVAILABLE",
+    "reason": "Verified candidate claim95 Charlotte Alder has balance200 and responsibility75, but known patient.demo links to Jamie Alder, whose relevant claim81 is Paid0 and163 Validated125. Administrator staff-account form has no patient-linkage field. No verified linked patient session for qualifying adjudicated200claim; no responsibility/payment mutation made. Full cross-role criteria unobserved.",
+    "fixture_bindings": {
+      "candidate_claim": 95,
+      "candidate_patient": "Charlotte Alder",
+      "linked_demo_patient": 101
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted."
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted."
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted."
+      }
+    ],
+    "failure_attribution": "FIXTURE"
+  }
+}

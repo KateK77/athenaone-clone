@@ -1,0 +1,538 @@
+[
+  {
+    "seq": 64,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:01.509Z",
+    "ended_at": "2026-12-18T06:15:04.781Z",
+    "code": "await tabDec18.cua.keypress({keys:['Control','Home']}); await tabDec18.cua.click({x:1300,y:41});",
+    "title": "切换账务角色核对部分付款前提",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 65,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:04.845Z",
+    "ended_at": "2026-12-18T06:15:06.347Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看账务角色切换入口",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/065-billing-menu-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 66,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:12.531Z",
+    "ended_at": "2026-12-18T06:15:13.767Z",
+    "code": "await tabDec18.cua.click({x:1250,y:155});",
+    "title": "退出医生账号检查账务",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 67,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:13.823Z",
+    "ended_at": "2026-12-18T06:15:15.307Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看账务登录页",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/067-billing-login-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 68,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:15.364Z",
+    "ended_at": "2026-12-18T06:15:16.642Z",
+    "code": "await tabDec18.cua.click({x:891,y:722});",
+    "title": "选择账务演示账号",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 69,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:16.700Z",
+    "ended_at": "2026-12-18T06:15:18.085Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对账务账号身份",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/069-billing-selected.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 70,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:21.818Z",
+    "ended_at": "2026-12-18T06:15:23.388Z",
+    "code": "await tabDec18.cua.click({x:1076,y:431});",
+    "title": "登录账务演示账号",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 71,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:23.449Z",
+    "ended_at": "2026-12-18T06:15:24.960Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看账务工作台",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/071-billing-home.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 72,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:28.480Z",
+    "ended_at": "2026-12-18T06:15:29.854Z",
+    "code": "await tabDec18.cua.click({x:82,y:566});",
+    "title": "查找患者可付款理赔",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 73,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:29.914Z",
+    "ended_at": "2026-12-18T06:15:31.393Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看理赔筛选条件",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/073-claims-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 74,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:36.171Z",
+    "ended_at": "2026-12-18T06:15:38.906Z",
+    "code": "await tabDec18.cua.click({x:470,y:278}); await tabDec18.cua.type({text:'Jamie Alder'}); await tabDec18.cua.click({x:996,y:278});",
+    "title": "筛选已关联门户患者的理赔",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 75,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:38.965Z",
+    "ended_at": "2026-12-18T06:15:40.520Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对余额 200 的付款前提",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/075-patient-claims.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 76,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:52.167Z",
+    "ended_at": "2026-12-18T06:15:55.166Z",
+    "code": "await tabDec18.cua.click({x:470,y:279}); await tabDec18.cua.keypress({keys:['Control','A']}); await tabDec18.cua.type({text:'Alder'}); await tabDec18.cua.click({x:1007,y:281});",
+    "title": "按患者姓氏核对候选理赔",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 77,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:15:55.236Z",
+    "ended_at": "2026-12-18T06:15:57.163Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对理赔搜索结果",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/077-alder-claims.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 78,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:07.265Z",
+    "ended_at": "2026-12-18T06:16:08.772Z",
+    "code": "await tabDec18.cua.click({x:1328,y:758});",
+    "title": "查看余额 200 的候选理赔",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 79,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:08.826Z",
+    "ended_at": "2026-12-18T06:16:10.201Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对候选理赔责任金额",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/079-claim-candidate-view.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/claims/?q=Alder&status=&sort="
+    ],
+    "isError": false
+  },
+  {
+    "seq": 80,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:17.390Z",
+    "ended_at": "2026-12-18T06:16:18.835Z",
+    "code": "await tabDec18.cua.click({x:1328,y:760});",
+    "title": "打开 Charlotte Alder 理赔",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 81,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:18.892Z",
+    "ended_at": "2026-12-18T06:16:20.541Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "查看候选余额和付款责任",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/081-charlotte-detail.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/claims/?q=Alder&status=&sort="
+    ],
+    "isError": false
+  },
+  {
+    "seq": 82,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:29.544Z",
+    "ended_at": "2026-12-18T06:16:30.841Z",
+    "code": "await tabDec18.cua.click({x:416,y:757});",
+    "title": "查看候选理赔关联详情",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 83,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:30.900Z",
+    "ended_at": "2026-12-18T06:16:32.406Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对候选页面跳转",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/083-candidate-link-view.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/claims/95/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 84,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:42.877Z",
+    "ended_at": "2026-12-18T06:16:44.116Z",
+    "code": "await tabDec18.cua.keypress({keys:['Control','End']});",
+    "title": "核对候选理赔原始付款历史",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 85,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:44.184Z",
+    "ended_at": "2026-12-18T06:16:45.579Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看候选理赔历史与余额",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/085-claim95-bottom.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 86,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:51.702Z",
+    "ended_at": "2026-12-18T06:16:54.015Z",
+    "code": "await tabDec18.cua.keypress({keys:['Control','Home']}); await tabDec18.cua.click({x:1310,y:42});",
+    "title": "检查可用患者门户账号配置",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 87,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:16:54.078Z",
+    "ended_at": "2026-12-18T06:16:55.474Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看角色退出菜单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/087-account-menu-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 88,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:18:50.737Z",
+    "ended_at": "2026-12-18T06:18:56.665Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking account options",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/088-account-menu-current.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 89,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:05.729Z",
+    "ended_at": "2026-12-18T06:19:07.216Z",
+    "code": "await tabDec18.cua.click({x:1250,y:155});",
+    "title": "Switching to account administration",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 90,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:07.286Z",
+    "ended_at": "2026-12-18T06:19:08.680Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking demo login",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/090-login.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 91,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:15.096Z",
+    "ended_at": "2026-12-18T06:19:16.552Z",
+    "code": "await tabDec18.cua.click({x:890,y:590});",
+    "title": "Selecting public administrator demo",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 92,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:16.617Z",
+    "ended_at": "2026-12-18T06:19:18.036Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying selected demo account",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/092-admin-selected.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 93,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:18.099Z",
+    "ended_at": "2026-12-18T06:19:19.841Z",
+    "code": "await tabDec18.cua.click({x:1080,y:432});",
+    "title": "Signing in to demo administration",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 94,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:19.908Z",
+    "ended_at": "2026-12-18T06:19:21.651Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking administration navigation",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/094-admin-home.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 95,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:27.806Z",
+    "ended_at": "2026-12-18T06:19:30.039Z",
+    "code": "await tabDec18.cua.keypress({keys:['Control','f']}); await tabDec18.cua.type({text:'Administration'}); await tabDec18.cua.keypress({keys:['Escape']});",
+    "title": "Locating administration section",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 96,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:30.112Z",
+    "ended_at": "2026-12-18T06:19:31.612Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting administration link",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/096-admin-link.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 97,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:44.713Z",
+    "ended_at": "2026-12-18T06:19:55.890Z",
+    "code": "await tabDec18.cua.scroll({x:180,y:780,scrollY:639,scrollX:0});",
+    "title": "Finding account management",
+    "evidence_paths": [],
+    "text": [
+      "Error: Timed out after 10000ms waiting for CDP command Input.synthesizeScrollGesture."
+    ],
+    "isError": true
+  },
+  {
+    "seq": 98,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:19:55.952Z",
+    "ended_at": "2026-12-18T06:19:57.688Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking available administration tools",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/098-nav-bottom.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 99,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:03.725Z",
+    "ended_at": "2026-12-18T06:20:04.970Z",
+    "code": "await tabDec18.cua.drag({path:[{x:244,y:568},{x:244,y:720},{x:244,y:875}]});",
+    "title": "Revealing lower navigation",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 100,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:05.049Z",
+    "ended_at": "2026-12-18T06:20:06.505Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting lower navigation",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/100-nav-lower.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 101,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:10.537Z",
+    "ended_at": "2026-12-18T06:20:11.806Z",
+    "code": "await tabDec18.cua.click({x:110,y:679});",
+    "title": "Opening administration",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 102,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:11.891Z",
+    "ended_at": "2026-12-18T06:20:13.320Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting account management options",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/102-administration-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 103,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:17.723Z",
+    "ended_at": "2026-12-18T06:20:19.087Z",
+    "code": "await tabDec18.cua.click({x:1310,y:134});",
+    "title": "Inspecting available account fields",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 104,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:19.176Z",
+    "ended_at": "2026-12-18T06:20:20.774Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking patient linkage support",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/104-account-fields.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 105,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:27.450Z",
+    "ended_at": "2026-12-18T06:20:29.032Z",
+    "code": "await tabDec18.cua.click({x:1102,y:408});",
+    "title": "Inspecting supported demo roles",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 106,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:29.098Z",
+    "ended_at": "2026-12-18T06:20:30.690Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying portal account prerequisite",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-467/attempt-01/106-roles-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 107,
+    "test_id": "AF3-467",
+    "started_at": "2026-12-18T06:20:41.425Z",
+    "ended_at": "2026-12-18T06:20:43.788Z",
+    "code": "await tabDec18.cua.keypress({keys:['Escape']}); await tabDec18.cua.click({x:1071,y:714}); await tabDec18.cua.click({x:1310,y:42});",
+    "title": "Leaving account inspection",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  }
+]

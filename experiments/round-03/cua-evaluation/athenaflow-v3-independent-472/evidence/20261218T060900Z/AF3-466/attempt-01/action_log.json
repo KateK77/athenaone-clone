@@ -1,0 +1,706 @@
+[
+  {
+    "seq": 6,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:09:50.043Z",
+    "ended_at": "2026-12-18T06:09:51.506Z",
+    "code": "await tabDec18.cua.click({x:1300,y:42});",
+    "title": "准备切换前台角色测试共付额",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 7,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:09:51.559Z",
+    "ended_at": "2026-12-18T06:09:53.194Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看前台切换菜单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/007-menu.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 8,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:03.241Z",
+    "ended_at": "2026-12-18T06:10:04.437Z",
+    "code": "await tabDec18.cua.click({x:1250,y:156});",
+    "title": "退出医生账号",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 9,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:04.498Z",
+    "ended_at": "2026-12-18T06:10:06.052Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对前台角色登录入口",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/009-login-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 10,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:10.160Z",
+    "ended_at": "2026-12-18T06:10:11.764Z",
+    "code": "await tabDec18.cua.click({x:1273,y:589});",
+    "title": "选择前台演示角色",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 11,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:11.810Z",
+    "ended_at": "2026-12-18T06:10:13.390Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对前台账号",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/011-frontdesk-login.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 12,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:17.095Z",
+    "ended_at": "2026-12-18T06:10:18.821Z",
+    "code": "await tabDec18.cua.click({x:1077,y:431});",
+    "title": "登录前台",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 13,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:18.872Z",
+    "ended_at": "2026-12-18T06:10:20.230Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查找共付额测试预约",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/013-frontdesk-home.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 14,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:25.219Z",
+    "ended_at": "2026-12-18T06:10:26.514Z",
+    "code": "await tabDec18.cua.click({x:1290,y:135});",
+    "title": "建立独立共付额测试预约",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 15,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:26.559Z",
+    "ended_at": "2026-12-18T06:10:27.914Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看预约表单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/015-appointment-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 16,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:33.671Z",
+    "ended_at": "2026-12-18T06:10:38.245Z",
+    "code": "await tabDec18.cua.click({x:485,y:388}); await tabDec18.cua.type({text:'AF-100001'}); await tabDec18.cua.click({x:514,y:445}); await tabDec18.cua.keypress({keys:['ArrowDown']}); await tabDec18.cua.keypress({keys:['Enter']}); await tabDec18.cua.click({x:1007,y:351}); await tabDec18.cua.keypress({keys:['ArrowDown']}); await tabDec18.cua.keypress({keys:['Enter']});",
+    "title": "绑定患者与预约医生",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 17,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:38.298Z",
+    "ended_at": "2026-12-18T06:10:39.751Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对预约身份选择",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/017-bound-appointment.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 18,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:10:52.705Z",
+    "ended_at": "2026-12-18T06:11:01.783Z",
+    "code": "await tabDec18.cua.click({x:515,y:638}); await tabDec18.cua.keypress({keys:['ArrowDown']}); await tabDec18.cua.keypress({keys:['Enter']}); await tabDec18.cua.click({x:1008,y:637}); await tabDec18.cua.keypress({keys:['ArrowDown']}); await tabDec18.cua.keypress({keys:['Enter']}); await tabDec18.cua.click({x:332,y:746}); await tabDec18.cua.keypress({keys:['1']}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['ArrowRight']}); await tabDec18.cua.keypress({keys:['1']}); await tabDec18.cua.keypress({keys:['8']}); await tabDec18.cua.keypress({keys:['ArrowRight']}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['6']}); await tabDec18.cua.keypress({keys:['ArrowRight']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['ArrowRight']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['ArrowRight']}); await tabDec18.cua.keypress({keys:['P']}); await tabDec18.cua.click({x:492,y:855}); await tabDec18.cua.type({text:'AF3_20261218_AF3-466 synthetic copay workflow'});",
+    "title": "填写独立测试预约日期和标记",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 19,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:01.833Z",
+    "ended_at": "2026-12-18T06:11:03.318Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对预约时间与部门",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/019-appointment-filled.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 20,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:07.619Z",
+    "ended_at": "2026-12-18T06:11:09.108Z",
+    "code": "await vpDec18.set({width:1440,height:900}); await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "恢复固定测试视口并核对表单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/020-viewport-recovered.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 21,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:21.289Z",
+    "ended_at": "2026-12-18T06:11:27.098Z",
+    "code": "await tabDec18.cua.click({x:357,y:748}); await tabDec18.cua.keypress({keys:['1']}); await tabDec18.cua.keypress({keys:['8']}); await tabDec18.cua.click({x:385,y:747}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['2']}); await tabDec18.cua.keypress({keys:['6']}); await tabDec18.cua.click({x:452,y:747}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.keypress({keys:['0']}); await tabDec18.cua.click({x:1288,y:745}); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "修正预约日期并核对保存",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 22,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:27.157Z",
+    "ended_at": "2026-12-18T06:11:28.585Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对最终预约日期",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/022-date-verified.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 23,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:32.522Z",
+    "ended_at": "2026-12-18T06:11:34.012Z",
+    "code": "await tabDec18.cua.click({x:1181,y:742});",
+    "title": "保存独立共付额预约",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 24,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:34.063Z",
+    "ended_at": "2026-12-18T06:11:35.464Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对预约保存和签到入口",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/024-saved-appt.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/schedule/320/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 25,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:40.725Z",
+    "ended_at": "2026-12-18T06:11:42.232Z",
+    "code": "await tabDec18.cua.click({x:1193,y:470});",
+    "title": "登记测试预约到院",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 26,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:42.286Z",
+    "ended_at": "2026-12-18T06:11:43.753Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "检查到院后的签到流程",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/026-arrived.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 27,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:49.722Z",
+    "ended_at": "2026-12-18T06:11:51.035Z",
+    "code": "await tabDec18.cua.click({x:1188,y:471});",
+    "title": "打开签到与共付额表单",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 28,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:51.086Z",
+    "ended_at": "2026-12-18T06:11:52.569Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看签到必填项",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/028-checkin-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 29,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:11:59.731Z",
+    "ended_at": "2026-12-18T06:12:06.178Z",
+    "code": "await tabDec18.cua.click({x:325,y:318}); await tabDec18.cua.click({x:811,y:318}); await tabDec18.cua.click({x:325,y:386}); await tabDec18.cua.click({x:811,y:386}); await tabDec18.cua.click({x:325,y:454}); await tabDec18.cua.click({x:992,y:491}); await tabDec18.cua.keypress({keys:['Control','A']}); await tabDec18.cua.type({text:'25'});",
+    "title": "填写测试签到和 25 美元模拟共付额",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 30,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:06.234Z",
+    "ended_at": "2026-12-18T06:12:07.773Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对共付额提交内容",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/030-checkin-ready.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 31,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:12.012Z",
+    "ended_at": "2026-12-18T06:12:13.588Z",
+    "code": "await tabDec18.cua.click({x:1192,y:589});",
+    "title": "保存签到和模拟共付额",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 32,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:13.640Z",
+    "ended_at": "2026-12-18T06:12:15.143Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对签到状态与共付额记录",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/032-checkin-saved.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/schedule/320/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 33,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:21.232Z",
+    "ended_at": "2026-12-18T06:12:22.562Z",
+    "code": "await tabDec18.cua.click({x:1195,y:463});",
+    "title": "打开共付额关联就诊",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 34,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:22.611Z",
+    "ended_at": "2026-12-18T06:12:24.262Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对共付额就诊关联",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/034-encounter.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/encounters/209/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 35,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:27.995Z",
+    "ended_at": "2026-12-18T06:12:29.433Z",
+    "code": "await tabDec18.cua.click({x:1317,y:43});",
+    "title": "切换临床角色处理就诊",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 36,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:29.484Z",
+    "ended_at": "2026-12-18T06:12:30.813Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看退出入口",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/036-menu-clinical-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 37,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:34.519Z",
+    "ended_at": "2026-12-18T06:12:36.426Z",
+    "code": "await tabDec18.cua.click({x:1285,y:155});",
+    "title": "退出前台账号",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 38,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:36.479Z",
+    "ended_at": "2026-12-18T06:12:38.194Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看临床角色登录页",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/038-clinical-login.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 39,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:45.554Z",
+    "ended_at": "2026-12-18T06:12:47.160Z",
+    "code": "await tabDec18.cua.click({x:1081,y:431});",
+    "title": "登录医生处理共付额就诊",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 40,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:47.216Z",
+    "ended_at": "2026-12-18T06:12:48.638Z",
+    "code": "await tabDec18.goto('http://127.0.0.1:18310/encounters/209/');",
+    "title": "查看新建就诊 209",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 41,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:48.688Z",
+    "ended_at": "2026-12-18T06:12:50.267Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对新就诊流程",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/041-enc209-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 42,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:54.448Z",
+    "ended_at": "2026-12-18T06:12:55.921Z",
+    "code": "await tabDec18.cua.click({x:1284,y:135});",
+    "title": "录入合成就诊采集信息",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 43,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:12:55.978Z",
+    "ended_at": "2026-12-18T06:12:57.633Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看采集表单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/043-intake-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 44,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:05.044Z",
+    "ended_at": "2026-12-18T06:13:13.131Z",
+    "code": "await tabDec18.cua.click({x:1003,y:388}); await tabDec18.cua.type({text:'AF3-466 synthetic intake for copay workflow. Fictional baseline vitals, not a real patient. Existing Metformin/Lisinopril and penicillin rash reviewed; history fixture previously verified.'}); await tabDec18.cua.click({x:320,y:558}); await tabDec18.cua.click({x:803,y:558}); await tabDec18.cua.click({x:320,y:625}); await tabDec18.cua.click({x:502,y:839}); await tabDec18.cua.type({text:'120'}); await tabDec18.cua.click({x:1003,y:839}); await tabDec18.cua.type({text:'80'}); await tabDec18.cua.click({x:1300,y:737}); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "填写合成采集数据",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 45,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:13.182Z",
+    "ended_at": "2026-12-18T06:13:14.777Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看生命体征输入",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/045-vitals-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 46,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:22.985Z",
+    "ended_at": "2026-12-18T06:13:30.269Z",
+    "code": "await tabDec18.cua.click({x:494,y:196}); await tabDec18.cua.type({text:'72'}); await tabDec18.cua.click({x:495,y:333}); await tabDec18.cua.type({text:'36.8'}); await tabDec18.cua.click({x:1007,y:333}); await tabDec18.cua.type({text:'98'}); await tabDec18.cua.click({x:496,y:470}); await tabDec18.cua.type({text:'65'}); await tabDec18.cua.click({x:496,y:605}); await tabDec18.cua.type({text:'150'}); await tabDec18.cua.click({x:495,y:742}); await tabDec18.cua.keypress({keys:['Control','A']}); await tabDec18.cua.type({text:'2'});",
+    "title": "填写冻结测试的基准生命体征",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 47,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:30.331Z",
+    "ended_at": "2026-12-18T06:13:31.781Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对合成体征数值",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/047-vitals-ready.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 48,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:35.635Z",
+    "ended_at": "2026-12-18T06:13:41.478Z",
+    "code": "await tabDec18.cua.click({x:1182,y:867});",
+    "title": "保存就诊采集信息",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 49,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:41.533Z",
+    "ended_at": "2026-12-18T06:13:43.047Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对体征保存和就诊状态",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/049-intake-saved.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 50,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:48.823Z",
+    "ended_at": "2026-12-18T06:13:50.185Z",
+    "code": "await tabDec18.cua.click({x:1170,y:693});",
+    "title": "添加测试就诊诊断",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 51,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:13:50.251Z",
+    "ended_at": "2026-12-18T06:13:57.109Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看诊断表单",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/051-diagnosis-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 52,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:03.093Z",
+    "ended_at": "2026-12-18T06:14:08.004Z",
+    "code": "await tabDec18.cua.click({x:1013,y:350}); await tabDec18.cua.keypress({keys:['E']}); await tabDec18.cua.keypress({keys:['Enter']}); await tabDec18.cua.click({x:802,y:603}); await tabDec18.cua.click({x:995,y:781}); await tabDec18.cua.type({text:'AF3-466 synthetic billing fixture diagnosis; not clinical care.'}); await tabDec18.cua.click({x:1301,y:745}); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "填写合成诊断关联",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 53,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:08.064Z",
+    "ended_at": "2026-12-18T06:14:09.523Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对诊断与就诊 209",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/053-diagnosis-ready.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 54,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:15.459Z",
+    "ended_at": "2026-12-18T06:14:16.842Z",
+    "code": "await tabDec18.cua.click({x:1182,y:744});",
+    "title": "保存测试诊断",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 55,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:16.899Z",
+    "ended_at": "2026-12-18T06:14:18.642Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "核对诊断已保存",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/055-diagnosis-saved.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/records/problems/213/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 56,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:18.694Z",
+    "ended_at": "2026-12-18T06:14:20.211Z",
+    "code": "await tabDec18.goto('http://127.0.0.1:18310/encounters/209/'); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "返回就诊编辑文书",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 57,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:20.266Z",
+    "ended_at": "2026-12-18T06:14:21.671Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "查看文书输入区域",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/057-note-form.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 58,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:30.143Z",
+    "ended_at": "2026-12-18T06:14:35.300Z",
+    "code": "await tabDec18.cua.click({x:647,y:196}); await tabDec18.cua.type({text:'AF3-466 subjective: fictional follow-up for copay integration test.'}); await tabDec18.cua.click({x:643,y:398}); await tabDec18.cua.type({text:'AF3-466 objective: synthetic baseline vitals 120/80,72,16,36.8C,98%,65in,150lb,pain2; not real measurements.'}); await tabDec18.cua.click({x:646,y:584}); await tabDec18.cua.type({text:'AF3-466 assessment: synthetic billing fixture E11.9; no clinical decision.'}); await tabDec18.cua.click({x:644,y:785}); await tabDec18.cua.type({text:'AF3-466 plan: local workflow simulation only, reconcile 25 copay against 200 claim.'}); await tabDec18.cua.click({x:1392,y:736}); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "填写独立共付额测试文书",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 59,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:35.355Z",
+    "ended_at": "2026-12-18T06:14:36.822Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "核对文书保存与签署入口",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/059-note-ready.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 60,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:42.866Z",
+    "ended_at": "2026-12-18T06:14:44.238Z",
+    "code": "await tabDec18.cua.click({x:986,y:450});",
+    "title": "保存测试就诊文书草稿",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 61,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:44.297Z",
+    "ended_at": "2026-12-18T06:14:45.795Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "确认文书已保存",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/061-saved-note.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 62,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:45.853Z",
+    "ended_at": "2026-12-18T06:14:47.461Z",
+    "code": "await tabDec18.cua.keypress({keys:['Control','End']});",
+    "title": "检查已保存文书的签署门槛",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 63,
+    "test_id": "AF3-466",
+    "started_at": "2026-12-18T06:14:47.524Z",
+    "ended_at": "2026-12-18T06:14:49.010Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "保留签署前状态证据",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-466/attempt-01/063-signature-gate-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  }
+]

@@ -579,6 +579,19 @@
         "manual_assistance": "463 note already Signed at reconnect; earlier manual signing disclosed. Remaining463 actions and all464 actions autonomous.",
         "viewport_exception": "Initial screenshot1265x578;1440x900 restored before mutation."
       }
+    },
+    {
+      "run_id": "20261218T064000Z",
+      "browser": "Chrome extension",
+      "tool": "mcp__codex_apps__browser_js",
+      "measured_method": "screenshot-driven cua coordinate/key actions",
+      "preflight_only": "one DOM snapshot excluded from outcomes",
+      "viewport": "1440x900 during measured continuation; initial recovery1265x578",
+      "served_sha": "UNVERIFIED",
+      "model": "UNKNOWN_UNEXPOSED",
+      "reasoning": "UNKNOWN_UNEXPOSED",
+      "confirmation_blocker": "accept timed out; Enter stalled",
+      "native_trace_export": false
     }
   ],
   "20261217T001408Z-retest": {

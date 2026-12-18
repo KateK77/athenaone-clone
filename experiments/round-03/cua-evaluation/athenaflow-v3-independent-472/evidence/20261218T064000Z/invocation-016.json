@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:38:43.134Z",
+  "end": "2026-12-18T06:39:44.380Z",
+  "code": "await draftDialog.accept(); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "确认应用模拟草稿",
+  "images": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "Error: Timed out waiting for JavaScript dialog to close."
+    }
+  ]
+}

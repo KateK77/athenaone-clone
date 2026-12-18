@@ -1,0 +1,34 @@
+{
+  "source": "Recovered prior conversation workspace observations.json plus this turn's actual screenshots and tool calls",
+  "case_468": {
+    "status": "NOT_RUN",
+    "reason_code": "INTERRUPTED_NATIVE_CONFIRM",
+    "fixture_bindings": {
+      "patient": 101,
+      "encounter": 209,
+      "ai_draft": 9,
+      "height_in": 65.37,
+      "weight_lb": 147.29,
+      "bmi": 24.2
+    },
+    "observed_result": "Resumed saved intake and unsigned encounter209 Version2 as physician. Generated deterministic AI draft9 with matching 65.37in,147.29lb,BMI24.2 and complete vitals. Review checkbox confirmed checked. Clicked Apply to unsigned draft once. getJsDialog reported confirm; accept timed out waiting for dialog to close. Keyboard Enter attempt did not return and outer wait terminated. Application/signature state UNKNOWN; do not regenerate/reapply before inspection.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Intake, chart and AI draft measurements match; signed-note chain not observed. Unit-toggle/reload step not evidenced by recovered prior log."
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Generation retained unsigned Version2; full unit-drift/signature path not observed."
+      }
+    ]
+  },
+  "limitations": [
+    "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+    "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+    "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+    "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+  ]
+}

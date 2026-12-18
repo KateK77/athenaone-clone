@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:37:42.823Z",
+  "end": "2026-12-18T06:37:46.390Z",
+  "code": "await athena.cua.click({x:1215,y:676}); await athena.cua.type({text:'AF3-468 synthetic unit consistency test. The patient reports a headache for two days. The clinician reviewed the existing penicillin allergy. No examination measurements or treatment decisions were supplied in this transcript.'}); await athena.cua.click({x:1218,y:794}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "生成模拟 AI 文书草稿",
+  "images": [
+    "/workspace/scratch/150202327072/athenaone-evaluation/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261218T064000Z/AF3-468/attempt-01/008.jpg"
+  ],
+  "error": false,
+  "text": []
+}

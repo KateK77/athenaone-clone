@@ -463,13 +463,13 @@
     "AF3-461",
     "AF3-462",
     "AF3-463",
-    "AF3-464"
-  ],
-  "next_test_id": "AF3-465",
-  "pending_ids": [
+    "AF3-464",
     "AF3-465",
     "AF3-466",
-    "AF3-467",
+    "AF3-467"
+  ],
+  "next_test_id": "AF3-468",
+  "pending_ids": [
     "AF3-468",
     "AF3-469",
     "AF3-470",
@@ -477,36 +477,36 @@
     "AF3-472",
     "AF3-447"
   ],
-  "run_id": "20261218T021337Z",
+  "run_id": "20261218T064000Z",
   "last_remote_commit": "55d4a11fbc3258fd54209183215af470f00a5a02",
   "last_uploaded_batch": "batch-023",
   "status": "INTERRUPTED",
-  "resume_instruction": "Resolve native confirmation then inspect medication304 and activity history before replaying any action. Do not recreate prescription or renewal request. Continue465 portal check, then466-472 and447last.",
+  "resume_instruction": "Recover browser native confirmation and inspect encounter209 saved version/AI draft9 before any replay. Do not regenerate or reapply blindly. Resume468 including still-unobserved unit toggle and signed-note comparison; then469-472 and447last. Do not rerun finalized cases without prerequisite change.",
   "last_observed_state": {
     "patient": 101,
-    "task": 223,
-    "medication": 304,
-    "prescription_before_sign": "Draft",
-    "renewal_saved": true,
-    "final_sign_state": "UNKNOWN"
+    "encounter": 209,
+    "ai_draft": 9,
+    "saved_note_version": 2,
+    "saved_status": "Documentation Pending",
+    "apply_result": "UNKNOWN"
   },
-  "browser_recovery": "463 finalPASS: SignedENC207 charge167 approved,claim163Validated noerrors/warnings. 464 finalPASS thread66 bothRead;countsverified. Next465.",
-  "updated_at": "2026-12-18T02:21:56.739902+00:00",
+  "browser_recovery": "Browser native confirmation accept timed out; keyboard fallback did not return. No post-apply state observed.",
+  "updated_at": "2026-12-18T06:43:14.891013+00:00",
   "pending_write": {
-    "test_id": "AF3-465",
-    "record": "medication304",
-    "operation": "Sign prescription",
+    "test_id": "AF3-468",
+    "record": "encounter209 AI draft9",
+    "operation": "Apply to unsigned draft",
     "clicked_once": true,
     "post_state": "UNKNOWN"
   },
   "completed_batch": "batch-023",
-  "upload_status": "VERIFIED",
+  "upload_status": "UPLOAD_PENDING",
   "active_batch": "batch-024",
   "pending_native_confirmation": {
-    "test_id": "AF3-465",
+    "test_id": "AF3-468",
     "type": "confirm",
     "automatic_accept": "TIMED_OUT",
-    "tab_id": "432239042"
+    "keyboard_enter": "DID_NOT_RETURN"
   },
   "current_batch": "batch-024",
   "last_completed_batch": "batch-023",
@@ -701,15 +701,17 @@
   ],
   "partial_batch": true,
   "partial_batch_ids": [
-    "AF3-463",
-    "AF3-464"
+    "AF3-465",
+    "AF3-466",
+    "AF3-467",
+    "AF3-468"
   ],
   "last_uploaded_partial_batch": "batch-024",
   "counts": {
     "PASS": 294,
-    "BLOCKED": 108,
+    "BLOCKED": 111,
     "FAIL": 61,
-    "NOT_RUN": 9
+    "NOT_RUN": 6
   },
   "partial_segment": null,
   "retest_evidence_quality": {
@@ -756,5 +758,5 @@
     "viewport_exception": "Initial screenshot1265x578;1440x900 restored before mutation."
   },
   "active_recovery_report": null,
-  "active_attempt_evidence": "evidence/20261218T021337Z/AF3-465/attempt-01/"
+  "active_attempt_evidence": "evidence/20261218T064000Z/AF3-468/attempt-01/"
 }

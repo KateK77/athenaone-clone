@@ -1,0 +1,15 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:38:29.574Z",
+  "end": "2026-12-18T06:38:33.983Z",
+  "code": "await athena.cua.click({x:1227,y:696}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "应用审核后的 AI 草稿",
+  "images": [],
+  "error": true,
+  "text": [
+    {
+      "type": "text",
+      "text": "Error: Timed out after 2995ms waiting for CDP command Input.dispatchMouseEvent."
+    }
+  ]
+}

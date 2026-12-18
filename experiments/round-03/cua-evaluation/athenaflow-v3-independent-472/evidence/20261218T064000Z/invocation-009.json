@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:37:51.715Z",
+  "end": "2026-12-18T06:37:53.573Z",
+  "code": "await athena.cua.keypress({keys:['PageDown']}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "检查 AI 草稿和未签署状态",
+  "images": [
+    "/workspace/scratch/150202327072/athenaone-evaluation/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261218T064000Z/AF3-468/attempt-01/009.jpg"
+  ],
+  "error": false,
+  "text": []
+}

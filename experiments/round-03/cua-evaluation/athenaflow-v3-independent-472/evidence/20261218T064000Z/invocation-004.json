@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:37:04.631Z",
+  "end": "2026-12-18T06:37:06.505Z",
+  "code": "await athena.cua.click({x:1256,y:154}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "打开演示账号登录",
+  "images": [
+    "/workspace/scratch/150202327072/athenaone-evaluation/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261218T064000Z/AF3-468/attempt-01/004.jpg"
+  ],
+  "error": false,
+  "text": []
+}

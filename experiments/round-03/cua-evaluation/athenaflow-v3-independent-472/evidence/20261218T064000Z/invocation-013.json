@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-468",
+  "start": "2026-12-18T06:38:20.681Z",
+  "end": "2026-12-18T06:38:22.690Z",
+  "code": "await athena.cua.click({x:1120,y:627}); await nodeRepl.write(await athena.screenshot({}));",
+  "title": "勾选草稿审核确认",
+  "images": [
+    "/workspace/scratch/150202327072/athenaone-evaluation/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/evidence/20261218T064000Z/AF3-468/attempt-01/013.jpg"
+  ],
+  "error": false,
+  "text": []
+}

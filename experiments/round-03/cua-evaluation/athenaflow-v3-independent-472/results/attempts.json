@@ -58665,5 +58665,1231 @@
     },
     "action_log_type": "Authored actual Browser CUA invocation log, not native export",
     "outcome_conclusive": false
+  },
+  {
+    "status": "BLOCKED",
+    "reason_code": "TOOL_NATIVE_CONFIRM_UNAVAILABLE",
+    "reason": "On resume physician reauthenticated and prescription304 is still Draft with only original Created event. Prior actual accept timed out and no signature persisted. Native-sign automation unavailable; no further sign click made to avoid reblocking whole session. Final signature/portal outcome unobserved.",
+    "fixture_bindings": {
+      "patient": 101,
+      "mrn": "AF-100001",
+      "medication_original": 151,
+      "renewal_task": 223,
+      "prescription": 304
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "SATISFIED",
+        "observation": "Task223 and prescription304 both Jamie Alder / Metformin500mg; established in prior attempt and prescription reverified.",
+        "evidence_paths": [
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Draft persists and review checkbox/sign gate visible; final signature cannot be observed due native confirmation tool failure.",
+        "evidence_paths": [
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "SATISFIED",
+        "observation": "Local demo UI explicitly simulated prescription; no real pharmacy transmission action observed.",
+        "evidence_paths": [
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      }
+    ],
+    "failure_attribution": "TOOL",
+    "test_id": "AF3-465",
+    "attempt_number": 2,
+    "run_id": "20261218T064000Z",
+    "started_at": "2026-12-18T06:09:00Z",
+    "ended_at": "2026-12-18T06:43:14.891013+00:00",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T064000Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "evidence": [
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "cce6a63b5e57dfb2368d6997492efd73a88a93686bebfd00972147f24109dd2f",
+        "bytes": 1929
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/prior-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "f02cdc5083e07c75d681dfb77c5cf5504fe40a86ebb19fba2e255db1f834af4e",
+        "bytes": 4436
+      }
+    ],
+    "action_log_path": "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+    "observed_result": "On resume physician reauthenticated and prescription304 is still Draft with only original Created event. Prior actual accept timed out and no signature persisted. Native-sign automation unavailable; no further sign click made to avoid reblocking whole session. Final signature/portal outcome unobserved.",
+    "continuation_of_prior_attempt": true,
+    "limitations": [
+      "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+      "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+      "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+      "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+    ],
+    "previous_evidence_references": [
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/002-portal.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/004-patient-login.jpg",
+        "kind": "screenshot",
+        "sha256": "ef9f5d8182558bf7260c2a931d149f672ba66d577fe07ae8d9c2a236905429b0",
+        "bytes": 82324
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/006-home.jpg",
+        "kind": "screenshot",
+        "sha256": "ff438f81801e17bc19cdca5a37d8a5856051f4393cb7ad9715224729c1afb3ce",
+        "bytes": 104502
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/008-medications-view.jpg",
+        "kind": "screenshot",
+        "sha256": "2524ab48336e472e6e2eb80f9cc069137a6d983755a77b74bd5a4c082320e885",
+        "bytes": 106752
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/010-renewal-result.jpg",
+        "kind": "screenshot",
+        "sha256": "3ea0b898d6cd15fa7a22e4d66de67f3f5c692fe447f7d28650504d04bbd1d2db",
+        "bytes": 106292
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/012-renewal-flash.jpg",
+        "kind": "screenshot",
+        "sha256": "b7272195885cade15c0827831090a6c600294552c28d577cadce8d6ec393cdc0",
+        "bytes": 98862
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/014-role-menu-view.jpg",
+        "kind": "screenshot",
+        "sha256": "c01ca673509068f0187030bd6201f60a3caf6947712864037bba6827c0015dab",
+        "bytes": 99289
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/016-physician-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/018-staff-home.jpg",
+        "kind": "screenshot",
+        "sha256": "4d27e43c899e7335ed1945210ad7108241ba596a5496f93085e49deeaa96808b",
+        "bytes": 113148
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/020-inbox-view.jpg",
+        "kind": "screenshot",
+        "sha256": "6367965ba95c8358a1edded857d69febf14c32e07ef38c9e09252033602edf99",
+        "bytes": 109121
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/022-renewal-tasks.jpg",
+        "kind": "screenshot",
+        "sha256": "cc50e906b71939056e9ba80ac460cd0e79181c09be6db3833bfca582152678dd",
+        "bytes": 85292
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/024-renewal-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "db0181bb53578dab2159118b8b82c8f8c27da9c9695660d7aa51b3bfc601018f",
+        "bytes": 99230
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/026-medication-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "64c6b177473368cd84a0ab60d86fa54d38268521e41159b6d686613a6befc232",
+        "bytes": 88025
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/028-medication-bottom-view.jpg",
+        "kind": "screenshot",
+        "sha256": "8e0c99d4fe4e698c745cb9e2fd3dbf5d592c6779c72dd8ff5c20b8ac4165bce7",
+        "bytes": 79345
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/030-medication-list-view.jpg",
+        "kind": "screenshot",
+        "sha256": "505bee12bfa709b7e450c25223af7245ae59ac3d8a8d0b0c46af9646b148e532",
+        "bytes": 107610
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/032-prescription-form.jpg",
+        "kind": "screenshot",
+        "sha256": "69c1e7618850f0f618cd2b9ee4c32618f83fe224b64b6cf215569d385bf069c2",
+        "bytes": 86672
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/034-filled-prescription.jpg",
+        "kind": "screenshot",
+        "sha256": "cd1422361b5ab66b1113f914e9f2568f86d539975a1938c6551753e42d0eaeee",
+        "bytes": 92841
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/036-prescription-lower.jpg",
+        "kind": "screenshot",
+        "sha256": "3c614ca20b6b1096389962ce3b267868770f4672e5d0359ff682da0c42373f37",
+        "bytes": 91404
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/038-saved-prescription.jpg",
+        "kind": "screenshot",
+        "sha256": "9496ee8401dafd79147ce59207c77ed7eb64afb7b115619856331f33cb7770f3",
+        "bytes": 101422
+      },
+      {
+        "path": "evidence/20261218T021337Z/AF3-465/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "61abd32fec2fbfbbe488c5817adff004b1b5ee3f7e3334c718e4c49fceee541b",
+        "bytes": 17705
+      }
+    ],
+    "evidence_gap": "Recovery screenshots unavailable; original uploaded Draft/sign interruption retained."
+  },
+  {
+    "status": "BLOCKED",
+    "reason_code": "TOOL_SIGNATURE_PREREQUISITE",
+    "reason": "Created own appointment320 for Jamie Alder on2026-12-18 14:00. Arrived/check-in saved once with25copay. Encounter209 intake/reconciliation saved, E11.9 primary diagnosis213, SOAPVersion2 DocumentationPending. Completing encounter and eligible200claim requires explicit saved-note signature; native confirmation automation previously timed out, with465 resume confirming no signature persisted. Sign not clicked here; claim allocation/report criteria remain unobserved.",
+    "fixture_bindings": {
+      "patient": 101,
+      "appointment": 320,
+      "encounter": 209,
+      "diagnosis": 213,
+      "copay": 25,
+      "note_version": 2
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-466/attempt-01/019-appointment-filled.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/013-frontdesk-home.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/047-vitals-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/015-appointment-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/017-bound-appointment.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/061-saved-note.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/007-menu.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/059-note-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/011-frontdesk-login.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/053-diagnosis-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/032-checkin-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/045-vitals-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/063-signature-gate-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/051-diagnosis-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/020-viewport-recovered.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/009-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/049-intake-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/026-arrived.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/036-menu-clinical-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/057-note-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/041-enc209-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/055-diagnosis-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/024-saved-appt.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/030-checkin-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/022-date-verified.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/028-checkin-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/043-intake-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/034-encounter.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/038-clinical-login.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-466/attempt-01/019-appointment-filled.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/013-frontdesk-home.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/047-vitals-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/015-appointment-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/017-bound-appointment.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/061-saved-note.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/007-menu.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/059-note-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/011-frontdesk-login.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/053-diagnosis-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/032-checkin-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/045-vitals-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/063-signature-gate-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/051-diagnosis-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/020-viewport-recovered.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/009-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/049-intake-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/026-arrived.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/036-menu-clinical-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/057-note-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/041-enc209-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/055-diagnosis-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/024-saved-appt.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/030-checkin-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/022-date-verified.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/028-checkin-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/043-intake-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/034-encounter.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/038-clinical-login.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "25 copay saved at check-in, but full signed-encounter/eligible200claim allocation flow not completed due unavailable native-sign confirmation. No claim allocation or revenue result inferred.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-466/attempt-01/019-appointment-filled.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/013-frontdesk-home.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/047-vitals-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/015-appointment-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/017-bound-appointment.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/061-saved-note.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/007-menu.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/059-note-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/011-frontdesk-login.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/053-diagnosis-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/032-checkin-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/045-vitals-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/063-signature-gate-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/051-diagnosis-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/020-viewport-recovered.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/009-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/049-intake-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/026-arrived.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/036-menu-clinical-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/057-note-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/041-enc209-view.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/055-diagnosis-saved.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/024-saved-appt.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/030-checkin-ready.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/022-date-verified.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/028-checkin-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/043-intake-form.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/034-encounter.jpg",
+          "evidence/20261218T060900Z/AF3-466/attempt-01/038-clinical-login.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      }
+    ],
+    "failure_attribution": "TOOL",
+    "test_id": "AF3-466",
+    "attempt_number": 1,
+    "run_id": "20261218T064000Z",
+    "started_at": "2026-12-18T06:09:50.043Z",
+    "ended_at": "2026-12-18T06:43:14.891013+00:00",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T064000Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "evidence": [
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/019-appointment-filled.jpg",
+        "kind": "screenshot",
+        "sha256": "44f8d240d406389e8c64c45af1d31c20eef66a1405fa5b0d8084d58d7527e75c",
+        "bytes": 62034
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/013-frontdesk-home.jpg",
+        "kind": "screenshot",
+        "sha256": "013d530ec7590f71490f8f039a8fce250976e198beb48a7550367c4b56a06fe2",
+        "bytes": 107713
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/047-vitals-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "8a1dc8a2fea3df5d215c5498bf281131afc5dde647eadbd396d6b6c4cec22003",
+        "bytes": 78240
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/015-appointment-form.jpg",
+        "kind": "screenshot",
+        "sha256": "a82fdd17761e983ab631bbbb3f2ceef8917dd6384df020e333591e9a02b00b0c",
+        "bytes": 79755
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/017-bound-appointment.jpg",
+        "kind": "screenshot",
+        "sha256": "f2367227462588208fe02e9a3a4cb41ff6c71e513a8b42c781f08588add2b491",
+        "bytes": 88997
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/061-saved-note.jpg",
+        "kind": "screenshot",
+        "sha256": "259b9129ae2865cc3997370f44157cf35112e34cfe46bc8b8aa96ac1350af540",
+        "bytes": 124931
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/007-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "b609f69ad2576d3c9fec07d032f6b9bcbb5ee4213501c6c5d3c0fdfe612e638e",
+        "bytes": 101487
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/059-note-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "bf52bee638db02234b16b26b56715e05c5eda0c318bb001cefd29997215e6284",
+        "bytes": 83615
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "ae96bd7fb08281ca26b79f7afe8a36da9bf66a3c05cc2c0f078e951af516386d",
+        "bytes": 25296
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/011-frontdesk-login.jpg",
+        "kind": "screenshot",
+        "sha256": "512f9b958c5058cca2e002758d38bb0d2b1257866448ab4969115b2d879a5a65",
+        "bytes": 82444
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/053-diagnosis-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "991b974315a7bbdd8a4ec2f68cfa6994bab90bfb0dd18c38a79ff35dbf44b0a8",
+        "bytes": 92014
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/032-checkin-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "e1f3c089ed65b33c359493af8df57a917f79de6406252d07250bd0902f090405",
+        "bytes": 96940
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/045-vitals-form.jpg",
+        "kind": "screenshot",
+        "sha256": "0e946eb96e0cbb5001a37d294e4a235ef3f116d84a19ecfef7a027f389441a19",
+        "bytes": 74426
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/063-signature-gate-view.jpg",
+        "kind": "screenshot",
+        "sha256": "455be3ec64cb8ace98bab6541fa3f006fea2c77b38b62c4a169063e3667e9cb9",
+        "bytes": 82958
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/051-diagnosis-form.jpg",
+        "kind": "screenshot",
+        "sha256": "c13e8fbf0637bdf0feebace9dbd938b3461c006898c811f9c40f0ada8fe3903d",
+        "bytes": 91994
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/020-viewport-recovered.jpg",
+        "kind": "screenshot",
+        "sha256": "fd9a26ec8d07b5f624cdb7429b214261d57e458d7fd91b3a61a3f640dd49513f",
+        "bytes": 95052
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/009-login-form.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/049-intake-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "f4be474d82152e306b01f2e2e6ef3546fc7ecb3468ffea628cd524ca5136c713",
+        "bytes": 124236
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/026-arrived.jpg",
+        "kind": "screenshot",
+        "sha256": "f7ee8611f80726b67a847a382174c1e1af90904320d2e68429cee93c4554296d",
+        "bytes": 98261
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/036-menu-clinical-view.jpg",
+        "kind": "screenshot",
+        "sha256": "18499a1695a4f1091a52ab4fc33821327265bf1448b38f33a66a452ca0b5649b",
+        "bytes": 59423
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/057-note-form.jpg",
+        "kind": "screenshot",
+        "sha256": "1dd5ec8f00148cd6a23d0181f611a9d8d3ab4a14ae1555c69d5f667155ab606b",
+        "bytes": 84074
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/041-enc209-view.jpg",
+        "kind": "screenshot",
+        "sha256": "ec01df152159159c52f1d377df6a33fc3e130bc6cd051cd43d471cbe30f97286",
+        "bytes": 112595
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/055-diagnosis-saved.jpg",
+        "kind": "screenshot",
+        "sha256": "8b09c1acf5466b268d575d73f51dab132710126cc09f4cfebf945d64f437c778",
+        "bytes": 95667
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/024-saved-appt.jpg",
+        "kind": "screenshot",
+        "sha256": "d51cf73e772aa7c2d8551df3f02648f49cf7627a20cc7e76dc1fa48b27558671",
+        "bytes": 99482
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/030-checkin-ready.jpg",
+        "kind": "screenshot",
+        "sha256": "2bbf5b46654e66dd2a82773763bb5e9864aad217c14f8371a38d467a464db811",
+        "bytes": 73883
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/022-date-verified.jpg",
+        "kind": "screenshot",
+        "sha256": "1bf395d2690e398f06128981e5883c0b377127e19a8796c53604b88247995d39",
+        "bytes": 89188
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/028-checkin-form.jpg",
+        "kind": "screenshot",
+        "sha256": "50f68cb4dd7d19e49b9be6661f109638c28009ac569ac23123a56bab26e37e10",
+        "bytes": 70022
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/043-intake-form.jpg",
+        "kind": "screenshot",
+        "sha256": "f76e625a8dc1aa0566a0eb22e3d0763d0764b2e482da42e6f86aed6fe630d84a",
+        "bytes": 94163
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/034-encounter.jpg",
+        "kind": "screenshot",
+        "sha256": "6f2f2a3bfef0d8e90b89b8af96ea03b4dcddc31854e2aaee038c96e1018604e9",
+        "bytes": 55956
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-466/attempt-01/038-clinical-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "cce6a63b5e57dfb2368d6997492efd73a88a93686bebfd00972147f24109dd2f",
+        "bytes": 1929
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/prior-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "f02cdc5083e07c75d681dfb77c5cf5504fe40a86ebb19fba2e255db1f834af4e",
+        "bytes": 4436
+      }
+    ],
+    "action_log_path": "evidence/20261218T060900Z/AF3-466/attempt-01/action_log.json",
+    "observed_result": "Created own appointment320 for Jamie Alder on2026-12-18 14:00. Arrived/check-in saved once with25copay. Encounter209 intake/reconciliation saved, E11.9 primary diagnosis213, SOAPVersion2 DocumentationPending. Completing encounter and eligible200claim requires explicit saved-note signature; native confirmation automation previously timed out, with465 resume confirming no signature persisted. Sign not clicked here; claim allocation/report criteria remain unobserved.",
+    "continuation_of_prior_attempt": true,
+    "limitations": [
+      "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+      "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+      "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+      "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+    ]
+  },
+  {
+    "status": "BLOCKED",
+    "reason_code": "FIXTURE_LINKED_PATIENT_UNAVAILABLE",
+    "reason": "Verified candidate claim95 Charlotte Alder has balance200 and responsibility75, but known patient.demo links to Jamie Alder, whose relevant claim81 is Paid0 and163 Validated125. Administrator staff-account form has no patient-linkage field. No verified linked patient session for qualifying adjudicated200claim; no responsibility/payment mutation made. Full cross-role criteria unobserved.",
+    "fixture_bindings": {
+      "candidate_claim": 95,
+      "candidate_patient": "Charlotte Alder",
+      "linked_demo_patient": 101
+    },
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-467/attempt-01/073-claims-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/087-account-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/079-claim-candidate-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/088-account-menu-current.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/090-login.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/071-billing-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/069-billing-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/085-claim95-bottom.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/083-candidate-link-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/106-roles-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/104-account-fields.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/100-nav-lower.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/081-charlotte-detail.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/075-patient-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/102-administration-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/096-admin-link.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/067-billing-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/077-alder-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/065-billing-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/092-admin-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/094-admin-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/098-nav-bottom.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-467/attempt-01/073-claims-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/087-account-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/079-claim-candidate-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/088-account-menu-current.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/090-login.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/071-billing-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/069-billing-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/085-claim95-bottom.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/083-candidate-link-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/106-roles-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/104-account-fields.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/100-nav-lower.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/081-charlotte-detail.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/075-patient-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/102-administration-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/096-admin-link.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/067-billing-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/077-alder-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/065-billing-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/092-admin-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/094-admin-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/098-nav-bottom.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C3",
+        "verdict": "UNOBSERVED",
+        "observation": "Required adjudicated200claim with linked patient session could not be established through available UI; no30payment submitted.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-467/attempt-01/073-claims-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/087-account-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/079-claim-candidate-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/088-account-menu-current.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/090-login.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/071-billing-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/069-billing-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/085-claim95-bottom.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/083-candidate-link-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/106-roles-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/104-account-fields.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/100-nav-lower.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/081-charlotte-detail.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/075-patient-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/102-administration-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/096-admin-link.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/067-billing-login-form.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/077-alder-claims.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/065-billing-menu-view.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/092-admin-selected.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/094-admin-home.jpg",
+          "evidence/20261218T060900Z/AF3-467/attempt-01/098-nav-bottom.jpg",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+          "reports/batch-024/resume-20261218T064000Z/prior-observations.json"
+        ]
+      }
+    ],
+    "failure_attribution": "FIXTURE",
+    "test_id": "AF3-467",
+    "attempt_number": 1,
+    "run_id": "20261218T064000Z",
+    "started_at": "2026-12-18T06:15:01.509Z",
+    "ended_at": "2026-12-18T06:43:14.891013+00:00",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T064000Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "evidence": [
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/073-claims-view.jpg",
+        "kind": "screenshot",
+        "sha256": "50cc446b49c6bfe9f115696de289b014fa806f8c91676e54501592e2a768bf05",
+        "bytes": 118135
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/087-account-menu-view.jpg",
+        "kind": "screenshot",
+        "sha256": "6a108b5b95aebe34010c9a8c00965501fdca6a8f75771bc638e1e0ec2d930983",
+        "bytes": 108982
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/079-claim-candidate-view.jpg",
+        "kind": "screenshot",
+        "sha256": "e8fd9fa742f9ebb9e1868b94b7e71786bd5f9b31ceeff14cdfbedd0713d338f2",
+        "bytes": 115489
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/088-account-menu-current.jpg",
+        "kind": "screenshot",
+        "sha256": "6a108b5b95aebe34010c9a8c00965501fdca6a8f75771bc638e1e0ec2d930983",
+        "bytes": 108982
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/090-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/071-billing-home.jpg",
+        "kind": "screenshot",
+        "sha256": "4bd80b9a39a07ebe048df20ff5d64978d2d5885325107ddc81f3ceb9746576ec",
+        "bytes": 110064
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "ae867fb5dbce319d30db91bd605577d47f813134f20bde581e0a8ddbfdb2e0d9",
+        "bytes": 16558
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/069-billing-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "7c60213498831394c1380e53cde1830b16642b13579a2afab223747b3ff81a27",
+        "bytes": 82236
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/085-claim95-bottom.jpg",
+        "kind": "screenshot",
+        "sha256": "a725301b71925c4ac2794f7d7e5708a71bf0c852689d5961ef7134eae514ecea",
+        "bytes": 112314
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/083-candidate-link-view.jpg",
+        "kind": "screenshot",
+        "sha256": "5bd343e46bcd5da361fe1a1d772e82acfcda920fffe60fa13f5d5160a7bbbdff",
+        "bytes": 106693
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/106-roles-view.jpg",
+        "kind": "screenshot",
+        "sha256": "be49b4e0b007ff990be7ad2245709c7bbbc285cf853b9352c0df5f1385e07e86",
+        "bytes": 78304
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/104-account-fields.jpg",
+        "kind": "screenshot",
+        "sha256": "88a092d9d4a34d58eada0dc9a3e10cb04238b03fc8dcd5eec9343426e45f2cdf",
+        "bytes": 76313
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/100-nav-lower.jpg",
+        "kind": "screenshot",
+        "sha256": "57a91aa8bacb76ddc4655d8dcbb23b6a90c57ba9b15c2118a33b2ea8bb90bacf",
+        "bytes": 112624
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/081-charlotte-detail.jpg",
+        "kind": "screenshot",
+        "sha256": "e8fd9fa742f9ebb9e1868b94b7e71786bd5f9b31ceeff14cdfbedd0713d338f2",
+        "bytes": 115489
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/075-patient-claims.jpg",
+        "kind": "screenshot",
+        "sha256": "034590668d05fd6d6c817cc2907cb0900a36046e0c99e6291b5e1d9ab25c0360",
+        "bytes": 71150
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/102-administration-view.jpg",
+        "kind": "screenshot",
+        "sha256": "751484c488451d525cf7acce41627acc5f1b3e6e634fd99ab136f7bfe95cd206",
+        "bytes": 109151
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/096-admin-link.jpg",
+        "kind": "screenshot",
+        "sha256": "9a47ba0f38242613b92fb7076dc0423e438690a2358e922bd307df25fdafd561",
+        "bytes": 113227
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/067-billing-login-form.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/077-alder-claims.jpg",
+        "kind": "screenshot",
+        "sha256": "888c48c9295ce1a1bb316ec5db456e04f1a74a3ea2f0526ff508073d00922686",
+        "bytes": 115200
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/065-billing-menu-view.jpg",
+        "kind": "screenshot",
+        "sha256": "a8e224a23295f75454d3cf6db784a8b28440e0615c76a886f6162bec2c0d8fe3",
+        "bytes": 125420
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/092-admin-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "df6a5a130faf444b2d77120dbbb9b66a04160176faccd7c6e25502f41c2e7f40",
+        "bytes": 82197
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/094-admin-home.jpg",
+        "kind": "screenshot",
+        "sha256": "9a47ba0f38242613b92fb7076dc0423e438690a2358e922bd307df25fdafd561",
+        "bytes": 113227
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-467/attempt-01/098-nav-bottom.jpg",
+        "kind": "screenshot",
+        "sha256": "ed89b566573e5b2a8dfa82ade880f4083d4aa19b46a2841c8520875af1446d01",
+        "bytes": 113509
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "cce6a63b5e57dfb2368d6997492efd73a88a93686bebfd00972147f24109dd2f",
+        "bytes": 1929
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/prior-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "f02cdc5083e07c75d681dfb77c5cf5504fe40a86ebb19fba2e255db1f834af4e",
+        "bytes": 4436
+      }
+    ],
+    "action_log_path": "evidence/20261218T060900Z/AF3-467/attempt-01/action_log.json",
+    "observed_result": "Verified candidate claim95 Charlotte Alder has balance200 and responsibility75, but known patient.demo links to Jamie Alder, whose relevant claim81 is Paid0 and163 Validated125. Administrator staff-account form has no patient-linkage field. No verified linked patient session for qualifying adjudicated200claim; no responsibility/payment mutation made. Full cross-role criteria unobserved.",
+    "continuation_of_prior_attempt": true,
+    "limitations": [
+      "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+      "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+      "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+      "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+    ]
+  },
+  {
+    "status": "NOT_RUN",
+    "reason_code": "INTERRUPTED_NATIVE_CONFIRM",
+    "fixture_bindings": {
+      "patient": 101,
+      "encounter": 209,
+      "ai_draft": 9,
+      "height_in": 65.37,
+      "weight_lb": 147.29,
+      "bmi": 24.2
+    },
+    "observed_result": "Resumed saved intake and unsigned encounter209 Version2 as physician. Generated deterministic AI draft9 with matching 65.37in,147.29lb,BMI24.2 and complete vitals. Review checkbox confirmed checked. Clicked Apply to unsigned draft once. getJsDialog reported confirm; accept timed out waiting for dialog to close. Keyboard Enter attempt did not return and outer wait terminated. Application/signature state UNKNOWN; do not regenerate/reapply before inspection.",
+    "criteria_results": [
+      {
+        "criterion_id": "C1",
+        "verdict": "UNOBSERVED",
+        "observation": "Intake, chart and AI draft measurements match; signed-note chain not observed. Unit-toggle/reload step not evidenced by recovered prior log.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-468/attempt-01/112-nurse-selected.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/110-login.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/140-vitals-tab-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/114-nurse-home.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/124-chart-encounters-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/138-chart-values.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/118-patients-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/134-pre-save.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/116-encounters-list.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/126-schedule-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/128-encounter-before.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/108-role-menu.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/122-chart.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/130-intake-fields.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/120-mrn-result.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/132-vitals-fields.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/136-saved-intake.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/002.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/007.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/009.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/004.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/012.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/013.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/011.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/010.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/008.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/005.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/003.jpg",
+          "evidence/20261218T064000Z/invocation-007.json",
+          "evidence/20261218T064000Z/invocation-004.json",
+          "evidence/20261218T064000Z/invocation-005.json",
+          "evidence/20261218T064000Z/invocation-003.json",
+          "evidence/20261218T064000Z/invocation-012.json",
+          "evidence/20261218T064000Z/invocation-009.json",
+          "evidence/20261218T064000Z/invocation-013.json",
+          "evidence/20261218T064000Z/invocation-002.json",
+          "evidence/20261218T064000Z/invocation-008.json",
+          "evidence/20261218T064000Z/invocation-014.json",
+          "evidence/20261218T064000Z/invocation-006.json",
+          "evidence/20261218T064000Z/invocation-015.json",
+          "evidence/20261218T064000Z/invocation-010.json",
+          "evidence/20261218T064000Z/invocation-011.json",
+          "evidence/20261218T064000Z/invocation-016.json",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json"
+        ]
+      },
+      {
+        "criterion_id": "C2",
+        "verdict": "UNOBSERVED",
+        "observation": "Generation retained unsigned Version2; full unit-drift/signature path not observed.",
+        "evidence_paths": [
+          "evidence/20261218T060900Z/AF3-468/attempt-01/112-nurse-selected.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/110-login.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/140-vitals-tab-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/action_log.json",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/114-nurse-home.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/124-chart-encounters-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/138-chart-values.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/118-patients-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/134-pre-save.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/116-encounters-list.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/126-schedule-view.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/128-encounter-before.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/108-role-menu.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/122-chart.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/130-intake-fields.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/120-mrn-result.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/132-vitals-fields.jpg",
+          "evidence/20261218T060900Z/AF3-468/attempt-01/136-saved-intake.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/002.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/007.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/009.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/004.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/012.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/013.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/011.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/010.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/008.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/005.jpg",
+          "evidence/20261218T064000Z/AF3-468/attempt-01/003.jpg",
+          "evidence/20261218T064000Z/invocation-007.json",
+          "evidence/20261218T064000Z/invocation-004.json",
+          "evidence/20261218T064000Z/invocation-005.json",
+          "evidence/20261218T064000Z/invocation-003.json",
+          "evidence/20261218T064000Z/invocation-012.json",
+          "evidence/20261218T064000Z/invocation-009.json",
+          "evidence/20261218T064000Z/invocation-013.json",
+          "evidence/20261218T064000Z/invocation-002.json",
+          "evidence/20261218T064000Z/invocation-008.json",
+          "evidence/20261218T064000Z/invocation-014.json",
+          "evidence/20261218T064000Z/invocation-006.json",
+          "evidence/20261218T064000Z/invocation-015.json",
+          "evidence/20261218T064000Z/invocation-010.json",
+          "evidence/20261218T064000Z/invocation-011.json",
+          "evidence/20261218T064000Z/invocation-016.json",
+          "reports/batch-024/resume-20261218T064000Z/recovered-observations.json"
+        ]
+      }
+    ],
+    "test_id": "AF3-468",
+    "attempt_number": 1,
+    "run_id": "20261218T064000Z",
+    "started_at": "2026-12-18T06:20:43.855Z",
+    "ended_at": "2026-12-18T06:43:14.891013+00:00",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T064000Z",
+    "application_commit": null,
+    "commit_verification": "UNVERIFIED",
+    "evidence": [
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/112-nurse-selected.jpg",
+        "kind": "screenshot",
+        "sha256": "e0ecb010921bb90fe6934e0fa9bfabe9b622611d88d03f39fe0bd77214e459d1",
+        "bytes": 82192
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/110-login.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/140-vitals-tab-view.jpg",
+        "kind": "screenshot",
+        "sha256": "15db9e058be76da71591755820ef329c69c2a5abcc73f1ed9b729f17cde5611e",
+        "bytes": 133201
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "c67d9bd4b64f958896d2ac2024752c8c665dc4b9da91de67fd3400286b6d96ce",
+        "bytes": 13022
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/114-nurse-home.jpg",
+        "kind": "screenshot",
+        "sha256": "92345e7d1d620cf5c5598126cd827626d2171152d9825c183fbf50183e905589",
+        "bytes": 112623
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/124-chart-encounters-view.jpg",
+        "kind": "screenshot",
+        "sha256": "afccf7f019cc3c4a5791d3e92675194e9dc2bc40bd1892e20377ea786460b1e4",
+        "bytes": 96059
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/138-chart-values.jpg",
+        "kind": "screenshot",
+        "sha256": "8097685cf6cc27ec6821731d515561f966fcfc587a5b8da077190a41bc69ae62",
+        "bytes": 103559
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/118-patients-view.jpg",
+        "kind": "screenshot",
+        "sha256": "4ecbfe18d2b720d2f075e5c1ace0a5ba0141f591f9a008e76ef31079b0725492",
+        "bytes": 110178
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/134-pre-save.jpg",
+        "kind": "screenshot",
+        "sha256": "7a2611ce6b313f5fdd28e7155f3cc7758c81d3dc3f6c7efe7c0118085eeff001",
+        "bytes": 77351
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/116-encounters-list.jpg",
+        "kind": "screenshot",
+        "sha256": "c6d9639a967a5e24f63f99a998cb7ea0a6a3d824286e4a1ef17932315df5b412",
+        "bytes": 113996
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/126-schedule-view.jpg",
+        "kind": "screenshot",
+        "sha256": "b83e221640601de07c174905dcbd6371d522f8ef27025a0472fb1346e3beb403",
+        "bytes": 92134
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/128-encounter-before.jpg",
+        "kind": "screenshot",
+        "sha256": "cae5f1af0509147d64db6d4c51bd37054703250f830247222a46bf6063201bfa",
+        "bytes": 122229
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/108-role-menu.jpg",
+        "kind": "screenshot",
+        "sha256": "a2690fa649f413d33fb76b207c238dd9ac661f5a80fa714ccd4c9e28e772f6b8",
+        "bytes": 110673
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/122-chart.jpg",
+        "kind": "screenshot",
+        "sha256": "37acd37a011c5a8e2e0c32b4713d145c868ee9df0500e7498b10acf93d371b39",
+        "bytes": 103910
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/130-intake-fields.jpg",
+        "kind": "screenshot",
+        "sha256": "134a328c054fcc91fd0afd1c29cd23326e544ed13876e3d2ae595b4a1bd15247",
+        "bytes": 105380
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/120-mrn-result.jpg",
+        "kind": "screenshot",
+        "sha256": "5c887a2b491ecffc23070cbe40b615276ecf7e28b1f089b8a6d8cb5ddaa0106d",
+        "bytes": 80991
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/132-vitals-fields.jpg",
+        "kind": "screenshot",
+        "sha256": "41e0e732cb7432de2633011db449267a3e7c0d3da6c360394588702a17d29ba9",
+        "bytes": 75933
+      },
+      {
+        "path": "evidence/20261218T060900Z/AF3-468/attempt-01/136-saved-intake.jpg",
+        "kind": "screenshot",
+        "sha256": "27c4c20b39901972943d7507f25c1094a17644a6fb6c30fe8decaf8c00083211",
+        "bytes": 119438
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/002.jpg",
+        "kind": "screenshot",
+        "sha256": "0823b73cac3a6b9cb305bd79aa67ad40793de1a1ac02fa85bb1823ea078175a3",
+        "bytes": 103969
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/007.jpg",
+        "kind": "screenshot",
+        "sha256": "aef10221215670370f2b28f63a44bae9487d51f4245bb6e71793722148c1ef93",
+        "bytes": 118482
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/009.jpg",
+        "kind": "screenshot",
+        "sha256": "4f98c5ed95dc325f64443e34a1246e618d7ba03243645bed53324f8059be5334",
+        "bytes": 124438
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/004.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/012.jpg",
+        "kind": "screenshot",
+        "sha256": "c3833161b3d632b3d9143b2dc9b231320d5c11525e13e4be598d20a5911dfedb",
+        "bytes": 109017
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/013.jpg",
+        "kind": "screenshot",
+        "sha256": "8dd7bc12f6934d79cc9db923f32a1981e6c0122c136d04dc737cdd5defc12d02",
+        "bytes": 106679
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/011.jpg",
+        "kind": "screenshot",
+        "sha256": "ee819aec5a1414f83ff2e67cf730a39b42a93ed38e795f3cf394a0977cf3bc45",
+        "bytes": 104804
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/010.jpg",
+        "kind": "screenshot",
+        "sha256": "fcd298f42b39e711dba6cf4c9a1185ae3644fd1962fb20deb9b9e92881d4f190",
+        "bytes": 116857
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/008.jpg",
+        "kind": "screenshot",
+        "sha256": "80bb50763f2550514544289f8bb5a3078fd1d931caf01671a5eed561de2c68e3",
+        "bytes": 124378
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/005.jpg",
+        "kind": "screenshot",
+        "sha256": "6f14b3d9edfebe7afe36bcb5487aaf647ce032b09193118e92713fdff148826e",
+        "bytes": 112110
+      },
+      {
+        "path": "evidence/20261218T064000Z/AF3-468/attempt-01/003.jpg",
+        "kind": "screenshot",
+        "sha256": "064908012f9397ace9dd26aa1c8c990dd8fe3502eb9b005a914d3c2ffad13be2",
+        "bytes": 121743
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-007.json",
+        "kind": "authored_action_log",
+        "sha256": "6c10417caf1ddac51655f27164638569f498484d94a88e9a38a5d913abe96b1d",
+        "bytes": 434
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-004.json",
+        "kind": "authored_action_log",
+        "sha256": "d94b3adaa24141c49132f13b3fc2cf5db283eaba17491ce49f14781431c1f80d",
+        "bytes": 474
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-005.json",
+        "kind": "authored_action_log",
+        "sha256": "64099b73f88e5e062f376704ee6ed0a5d1b5910de8cb0927c1ec32101928e329",
+        "bytes": 474
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-003.json",
+        "kind": "authored_action_log",
+        "sha256": "63cb1881b628a73848b7fc86ecba83f88224afc26992e3bbbac0707fda668ec3",
+        "bytes": 504
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-012.json",
+        "kind": "authored_action_log",
+        "sha256": "5b18e1e2c6bcbdd6d1ac53a90c100c5c896bf95e2c9b8d0e53a1bd4d39fd7157",
+        "bytes": 520
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-009.json",
+        "kind": "authored_action_log",
+        "sha256": "a14adbf4b0af9f77f689c655aa771d03ac4bfd8d362b0598e1005844dd297ff9",
+        "bytes": 492
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-013.json",
+        "kind": "authored_action_log",
+        "sha256": "658460729de5852c2867689036c403fcbc782fd2cae17676a87da3378ae47321",
+        "bytes": 474
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-002.json",
+        "kind": "authored_action_log",
+        "sha256": "3c4f36ee8297bcf10d3f9e06f844b2993150ac2623c436fa47273f3ee6058585",
+        "bytes": 486
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-008.json",
+        "kind": "authored_action_log",
+        "sha256": "e1660b34db3c236fba3e22aa6fae7e97c0ab4e2f06b10a1291909aba0e0be188",
+        "bytes": 778
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-014.json",
+        "kind": "authored_action_log",
+        "sha256": "3d05bb1f683afdf529123c8b83861df7f43725c9df52ee762939f650a0d5c9bd",
+        "bytes": 429
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-006.json",
+        "kind": "authored_action_log",
+        "sha256": "6da3a5399e3869ef35dd9bc5d3e468d10f44d648b688f018aefea3de5f4284c8",
+        "bytes": 528
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-015.json",
+        "kind": "authored_action_log",
+        "sha256": "d6c325267ba96a06bd235d8062be728b018018d53d94fad83cbac77fc6a0b3a4",
+        "bytes": 404
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-010.json",
+        "kind": "authored_action_log",
+        "sha256": "6e08feb93ebcc73d3e40cf170c28dcbbba486ca5f804b7a6114fa48b8a355ae2",
+        "bytes": 482
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-011.json",
+        "kind": "authored_action_log",
+        "sha256": "126c4a84668b7abb2d6adc48fab2dc9e766405be11b9d8839421f229d787f05f",
+        "bytes": 488
+      },
+      {
+        "path": "evidence/20261218T064000Z/invocation-016.json",
+        "kind": "authored_action_log",
+        "sha256": "d967994804b65978eb7127b66d953cacc2986a0cf6715d64e27468cf537f34d1",
+        "bytes": 390
+      },
+      {
+        "path": "reports/batch-024/resume-20261218T064000Z/recovered-observations.json",
+        "kind": "authored_action_log",
+        "sha256": "cce6a63b5e57dfb2368d6997492efd73a88a93686bebfd00972147f24109dd2f",
+        "bytes": 1929
+      }
+    ],
+    "action_log_path": "evidence/20261218T060900Z/AF3-468/attempt-01/action_log.json",
+    "reason": "Resumed saved intake and unsigned encounter209 Version2 as physician. Generated deterministic AI draft9 with matching 65.37in,147.29lb,BMI24.2 and complete vitals. Review checkbox confirmed checked. Clicked Apply to unsigned draft once. getJsDialog reported confirm; accept timed out waiting for dialog to close. Keyboard Enter attempt did not return and outer wait terminated. Application/signature state UNKNOWN; do not regenerate/reapply before inspection.",
+    "continuation_of_prior_attempt": true,
+    "limitations": [
+      "Initial DOM snapshot was read-only recovery inspection, excluded from measured test evidence.",
+      "First viewport screenshot was displayed but not saved because evidence command exceeded argument length; later screenshots saved normally.",
+      "Prior AF3-465 resume observations recovered, but its 20261218T060900Z evidence directory is empty; retain original uploaded interruption evidence and disclose recovery screenshot gap.",
+      "No native browser trace export. Stored invocation records and authored observations are distinct from native traces."
+    ]
   }
 ]

@@ -3785,5 +3785,37 @@
     "physician": "physician.demo",
     "patient_account": "patient.demo",
     "prescription_url": "http://127.0.0.1:18310/records/medications/304/"
+  },
+  "continuations": {
+    "20261218T064000Z": {
+      "AF3-465": {
+        "patient": 101,
+        "mrn": "AF-100001",
+        "medication_original": 151,
+        "renewal_task": 223,
+        "prescription": 304
+      },
+      "AF3-466": {
+        "patient": 101,
+        "appointment": 320,
+        "encounter": 209,
+        "diagnosis": 213,
+        "copay": 25,
+        "note_version": 2
+      },
+      "AF3-467": {
+        "candidate_claim": 95,
+        "candidate_patient": "Charlotte Alder",
+        "linked_demo_patient": 101
+      },
+      "AF3-468": {
+        "patient": 101,
+        "encounter": 209,
+        "ai_draft": 9,
+        "height_in": 65.37,
+        "weight_lb": 147.29,
+        "bmi": 24.2
+      }
+    }
   }
 }

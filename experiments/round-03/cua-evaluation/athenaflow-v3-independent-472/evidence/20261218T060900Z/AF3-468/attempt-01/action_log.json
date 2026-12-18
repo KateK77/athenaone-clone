@@ -1,0 +1,412 @@
+[
+  {
+    "seq": 108,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:43.855Z",
+    "ended_at": "2026-12-18T06:20:45.359Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking role switch",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/108-role-menu.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 109,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:52.095Z",
+    "ended_at": "2026-12-18T06:20:53.478Z",
+    "code": "await tabDec18.cua.click({x:1255,y:155});",
+    "title": "Opening nurse demo login",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 110,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:53.566Z",
+    "ended_at": "2026-12-18T06:20:55.401Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking demo login page",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/110-login.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 111,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:55.462Z",
+    "ended_at": "2026-12-18T06:20:56.926Z",
+    "code": "await tabDec18.cua.click({x:1080,y:662});",
+    "title": "Selecting nurse demo",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 112,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:57.020Z",
+    "ended_at": "2026-12-18T06:20:58.506Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying nurse selection",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/112-nurse-selected.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 113,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:20:58.621Z",
+    "ended_at": "2026-12-18T06:21:00.173Z",
+    "code": "await tabDec18.cua.click({x:1080,y:432});",
+    "title": "Signing in as nurse",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 114,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:00.241Z",
+    "ended_at": "2026-12-18T06:21:01.871Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting nurse workspace",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/114-nurse-home.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 115,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:07.508Z",
+    "ended_at": "2026-12-18T06:21:08.976Z",
+    "code": "await tabDec18.cua.click({x:90,y:422});",
+    "title": "Opening encounter workspace",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 116,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:09.056Z",
+    "ended_at": "2026-12-18T06:21:10.569Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting encounter creation",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/116-encounters-list.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 117,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:18.859Z",
+    "ended_at": "2026-12-18T06:21:20.325Z",
+    "code": "await tabDec18.cua.click({x:78,y:375});",
+    "title": "Selecting unit-conversion test patient",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 118,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:20.400Z",
+    "ended_at": "2026-12-18T06:21:21.947Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting patient search",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/118-patients-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 119,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:27.872Z",
+    "ended_at": "2026-12-18T06:21:30.384Z",
+    "code": "await tabDec18.cua.click({x:420,y:278}); await tabDec18.cua.type({text:'AF-100001'}); await tabDec18.cua.click({x:485,y:335});",
+    "title": "Finding patient by MRN",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 120,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:30.450Z",
+    "ended_at": "2026-12-18T06:21:31.906Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying selected patient identity",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/120-mrn-result.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 121,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:36.721Z",
+    "ended_at": "2026-12-18T06:21:38.186Z",
+    "code": "await tabDec18.cua.click({x:340,y:465});",
+    "title": "Opening verified synthetic chart",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 122,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:38.250Z",
+    "ended_at": "2026-12-18T06:21:39.736Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({})); await nodeRepl.write(await tabDec18.url());",
+    "title": "Inspecting encounter creation options",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/122-chart.jpg"
+    ],
+    "text": [
+      "http://127.0.0.1:18310/patients/101/"
+    ],
+    "isError": false
+  },
+  {
+    "seq": 123,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:43.649Z",
+    "ended_at": "2026-12-18T06:21:45.210Z",
+    "code": "await tabDec18.cua.click({x:394,y:372});",
+    "title": "Inspecting patient encounter controls",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 124,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:45.292Z",
+    "ended_at": "2026-12-18T06:21:46.788Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking available visit workflow",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/124-chart-encounters-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 125,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:53.442Z",
+    "ended_at": "2026-12-18T06:21:54.860Z",
+    "code": "await tabDec18.cua.click({x:82,y:326});",
+    "title": "Checking visit setup options",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 126,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:21:54.937Z",
+    "ended_at": "2026-12-18T06:21:56.344Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting nurse schedule",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/126-schedule-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 127,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:01.322Z",
+    "ended_at": "2026-12-18T06:22:02.785Z",
+    "code": "await tabDec18.goto('http://127.0.0.1:18310/encounters/209/');",
+    "title": "Opening verified draft encounter for intake",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 128,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:02.864Z",
+    "ended_at": "2026-12-18T06:22:04.612Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying encounter before unit test",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/128-encounter-before.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 129,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:08.960Z",
+    "ended_at": "2026-12-18T06:22:10.207Z",
+    "code": "await tabDec18.cua.click({x:1280,y:134});",
+    "title": "Opening nurse intake form",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 130,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:10.275Z",
+    "ended_at": "2026-12-18T06:22:11.849Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting measurement fields",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/130-intake-fields.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 131,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:20.262Z",
+    "ended_at": "2026-12-18T06:22:28.034Z",
+    "code": "await tabDec18.cua.click({x:1008,y:387}); await tabDec18.cua.keypress({keys:['Control','a']}); await tabDec18.cua.type({text:'AF3-468 synthetic unit conversion intake. Verified reuse of draft encounter209; fictional test measurements only. Existing medications, allergy and history reviewed.'}); await tabDec18.cua.click({x:490,y:839}); await tabDec18.cua.type({text:'120'}); await tabDec18.cua.click({x:998,y:839}); await tabDec18.cua.type({text:'80'}); await tabDec18.cua.keypress({keys:['PageDown']});",
+    "title": "Entering synthetic intake measurements",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 132,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:28.124Z",
+    "ended_at": "2026-12-18T06:22:29.652Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting remaining vital fields",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/132-vitals-fields.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 133,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:37.402Z",
+    "ended_at": "2026-12-18T06:22:43.933Z",
+    "code": "await tabDec18.cua.click({x:500,y:196}); await tabDec18.cua.type({text:'72'}); await tabDec18.cua.click({x:500,y:333}); await tabDec18.cua.type({text:'36.8'}); await tabDec18.cua.click({x:1000,y:333}); await tabDec18.cua.type({text:'98'}); await tabDec18.cua.click({x:500,y:469}); await tabDec18.cua.type({text:'65.37'}); await tabDec18.cua.click({x:500,y:605}); await tabDec18.cua.type({text:'147.29'});",
+    "title": "Entering frozen unit-conversion values",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 134,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:44.004Z",
+    "ended_at": "2026-12-18T06:22:45.527Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Verifying measurements before saving",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/134-pre-save.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 135,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:45.591Z",
+    "ended_at": "2026-12-18T06:22:46.973Z",
+    "code": "await tabDec18.cua.click({x:1180,y:865});",
+    "title": "Saving nurse intake once",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 136,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:47.061Z",
+    "ended_at": "2026-12-18T06:22:48.621Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking saved unit measurements",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/136-saved-intake.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 137,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:53.115Z",
+    "ended_at": "2026-12-18T06:22:54.467Z",
+    "code": "await tabDec18.cua.click({x:1102,y:134});",
+    "title": "Opening chart measurement display",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 138,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:22:54.538Z",
+    "ended_at": "2026-12-18T06:22:55.969Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Checking chart values and units",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/138-chart-values.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 139,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:23:01.403Z",
+    "ended_at": "2026-12-18T06:23:02.636Z",
+    "code": "await tabDec18.cua.click({x:986,y:372});",
+    "title": "Opening recorded vital signs",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 140,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:23:02.728Z",
+    "ended_at": "2026-12-18T06:23:04.216Z",
+    "code": "await nodeRepl.write(await tabDec18.screenshot({}));",
+    "title": "Inspecting saved measurement controls",
+    "evidence_paths": [
+      "evidence/20261218T060900Z/AF3-468/attempt-01/140-vitals-tab-view.jpg"
+    ],
+    "text": [],
+    "isError": false
+  },
+  {
+    "seq": 141,
+    "test_id": "AF3-468",
+    "started_at": "2026-12-18T06:23:09.303Z",
+    "ended_at": "2026-12-18T06:23:10.713Z",
+    "code": "await tabDec18.cua.click({x:590,y:855});",
+    "title": "Opening newly saved measurements",
+    "evidence_paths": [],
+    "text": [],
+    "isError": false
+  }
+]
