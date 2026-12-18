@@ -1080,5 +1080,18 @@
     "commit": "13eb8ccb52a33c8302df1e4e388c3cc3bf800930",
     "verified_files": 64,
     "verified_at": "2026-12-18T07:36:21.817Z"
+  },
+  {
+    "run_id": "20261218T214900Z",
+    "batches": [
+      "batch-024",
+      "batch-025"
+    ],
+    "commit": "5d3d8c43e332303b3a6b2436b9d9813b4d0d937d",
+    "status": "VERIFIED",
+    "verified_at": "2026-12-18T22:07:01.646Z",
+    "files": 192,
+    "receipt": "reports/recovery-20261218T214900Z/remote-verification.json",
+    "note": "This ledger update is a follow-up commit; it does not contain its own commit hash."
   }
 ]

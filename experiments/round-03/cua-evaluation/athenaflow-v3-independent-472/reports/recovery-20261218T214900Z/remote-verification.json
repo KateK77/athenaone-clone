@@ -1,0 +1,19 @@
+{
+  "payload_commit": "5d3d8c43e332303b3a6b2436b9d9813b4d0d937d",
+  "previous_head": "beb3223d7178ceb69a3a030bfb14b2dd93036771",
+  "verified_at": "2026-12-18T22:07:01.646Z",
+  "uploaded_files": 192,
+  "all_uploaded_git_blob_hashes_match": true,
+  "remote_tree_truncated": false,
+  "counts": {
+    "PASS": 297,
+    "FAIL": 61,
+    "BLOCKED": 114,
+    "NOT_RUN": 0
+  },
+  "limitations": [
+    "Original run20261218T075212Z evidence unavailable; not included or claimed recovered.",
+    "Archive includes current metadata and this recovery evidence only.",
+    "Historical remote files preserved; only new192 files verified here."
+  ]
+}
