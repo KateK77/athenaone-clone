@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:19:05.396Z",
+  "end": "2026-12-18T22:19:06.885Z",
+  "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/');",
+  "title": "重新检查签署就诊",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

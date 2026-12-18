@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-162",
+  "start": "2026-12-18T22:21:35.865Z",
+  "end": "2026-12-18T22:21:38.915Z",
+  "code": "await retryTab.cua.click({x:472,y:780}); await retryTab.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "复核关闭后的文书版本历史",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-162/attempt-01/022.jpg"
+  ],
+  "error": false,
+  "text": []
+}

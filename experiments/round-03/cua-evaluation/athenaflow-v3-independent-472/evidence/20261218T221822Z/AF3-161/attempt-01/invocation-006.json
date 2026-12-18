@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:18:41.820Z",
+  "end": "2026-12-18T22:18:43.803Z",
+  "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "核对已签署就诊当前状态",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/006.jpg"
+  ],
+  "error": false,
+  "text": []
+}

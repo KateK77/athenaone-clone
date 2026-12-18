@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:18:59.448Z",
+  "end": "2026-12-18T22:19:00.876Z",
+  "code": "await retryTab.cua.click({x:1257,y:155});",
+  "title": "结束管理员会话",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

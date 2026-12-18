@@ -1,0 +1,174 @@
+{
+  "test_id": "AF3-161",
+  "log_type": "Authored record of actual Browser CUA invocations, not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:18:40.047Z",
+      "end": "2026-12-18T22:18:41.569Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "检查后来创建的已签署就诊能否用于受阻项",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:18:41.820Z",
+      "end": "2026-12-18T22:18:43.803Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "核对已签署就诊当前状态",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/006.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:18:54.897Z",
+      "end": "2026-12-18T22:18:56.619Z",
+      "code": "await retryTab.cua.click({x:1282,y:45});",
+      "title": "切换到该用例要求的医生角色",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:18:56.784Z",
+      "end": "2026-12-18T22:18:59.296Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "检查角色退出入口",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/008.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:18:59.448Z",
+      "end": "2026-12-18T22:19:00.876Z",
+      "code": "await retryTab.cua.click({x:1257,y:155});",
+      "title": "结束管理员会话",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:19:01.031Z",
+      "end": "2026-12-18T22:19:02.889Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "确认医生登录入口",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/010.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:19:03.040Z",
+      "end": "2026-12-18T22:19:05.244Z",
+      "code": "await retryTab.cua.click({x:889,y:662}); await retryTab.cua.click({x:1070,y:433});",
+      "title": "登录医生演示账号",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:19:05.396Z",
+      "end": "2026-12-18T22:19:06.885Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/');",
+      "title": "重新检查签署就诊",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:19:07.038Z",
+      "end": "2026-12-18T22:19:08.607Z",
+      "code": "await retryTab.cua.keypress({keys:['Control','End']});",
+      "title": "查看签署就诊的关闭操作",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:19:08.761Z",
+      "end": "2026-12-18T22:19:10.590Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "保存关闭前状态",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/014.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:20:30.343Z",
+      "end": "2026-12-18T22:20:32.501Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "检查已签署就诊关闭入口",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/015.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:20:35.527Z",
+      "end": "2026-12-18T22:20:37.822Z",
+      "code": "await retryTab.cua.click({x:380,y:572}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "关闭已签署合成就诊",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/016.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:20:44.430Z",
+      "end": "2026-12-18T22:20:47.031Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/'); await retryTab.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "核验关闭后签名与文书保留",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/017.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:20:52.540Z",
+      "end": "2026-12-18T22:20:54.948Z",
+      "code": "await retryTab.cua.keypress({keys:['CTRL','HOME']}); await retryTab.cua.click({x:1311,y:136}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "复查患者病历中的就诊历史",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/018.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-161",
+      "start": "2026-12-18T22:21:00.510Z",
+      "end": "2026-12-18T22:21:02.569Z",
+      "code": "await retryTab.cua.click({x:398,y:372}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "检查已关闭就诊历史",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-161/attempt-01/019.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ]
+}

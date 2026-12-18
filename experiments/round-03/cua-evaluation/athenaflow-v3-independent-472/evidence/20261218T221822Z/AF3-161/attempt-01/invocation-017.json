@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:20:44.430Z",
+  "end": "2026-12-18T22:20:47.031Z",
+  "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/'); await retryTab.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "核验关闭后签名与文书保留",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/017.jpg"
+  ],
+  "error": false,
+  "text": []
+}

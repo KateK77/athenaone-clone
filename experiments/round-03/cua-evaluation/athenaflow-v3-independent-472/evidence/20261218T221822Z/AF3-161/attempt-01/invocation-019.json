@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:21:00.510Z",
+  "end": "2026-12-18T22:21:02.569Z",
+  "code": "await retryTab.cua.click({x:398,y:372}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "检查已关闭就诊历史",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/019.jpg"
+  ],
+  "error": false,
+  "text": []
+}

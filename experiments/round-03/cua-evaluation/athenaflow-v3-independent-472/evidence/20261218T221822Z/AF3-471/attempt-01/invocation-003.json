@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T22:18:29.136Z",
+  "end": "2026-12-18T22:18:30.529Z",
+  "code": "await retryTab.cua.click({x:1316,y:135});",
+  "title": "通过页面按钮导出 CSV",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

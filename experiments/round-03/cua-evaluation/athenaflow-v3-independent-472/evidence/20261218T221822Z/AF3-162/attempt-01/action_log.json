@@ -1,0 +1,54 @@
+{
+  "test_id": "AF3-162",
+  "log_type": "Authored record of actual Browser CUA invocations, not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-162",
+      "start": "2026-12-18T22:21:19.483Z",
+      "end": "2026-12-18T22:21:21.866Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/'); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "访问已关闭就诊的原编辑地址",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-162/attempt-01/020.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-162",
+      "start": "2026-12-18T22:21:29.113Z",
+      "end": "2026-12-18T22:21:31.378Z",
+      "code": "await retryTab.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "核验关闭文书仅保留审计更正入口",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-162/attempt-01/021.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-162",
+      "start": "2026-12-18T22:21:35.865Z",
+      "end": "2026-12-18T22:21:38.915Z",
+      "code": "await retryTab.cua.click({x:472,y:780}); await retryTab.cua.keypress({keys:['PAGEDOWN']}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "复核关闭后的文书版本历史",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-162/attempt-01/022.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-162",
+      "start": "2026-12-18T22:21:43.426Z",
+      "end": "2026-12-18T22:21:45.739Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/'); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "确认原编辑地址持续保持关闭状态",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-162/attempt-01/023.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ]
+}

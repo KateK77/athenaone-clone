@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:18:56.784Z",
+  "end": "2026-12-18T22:18:59.296Z",
+  "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "检查角色退出入口",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/008.jpg"
+  ],
+  "error": false,
+  "text": []
+}

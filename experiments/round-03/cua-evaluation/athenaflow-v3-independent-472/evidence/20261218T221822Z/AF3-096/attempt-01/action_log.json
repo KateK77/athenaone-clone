@@ -1,0 +1,119 @@
+{
+  "test_id": "AF3-096",
+  "log_type": "Authored record of actual Browser CUA invocations, not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:21:45.894Z",
+      "end": "2026-12-18T22:21:48.620Z",
+      "code": "await retryTab.cua.click({x:887,y:231}); await nodeRepl.write(await retryTab.screenshot({})); await nodeRepl.write(await retryTab.url());",
+      "title": "检查就诊关闭后的预约工作流",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/024.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/records/schedule/315/"
+        }
+      ]
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:21:55.582Z",
+      "end": "2026-12-18T22:21:57.875Z",
+      "code": "await retryTab.cua.click({x:1193,y:347}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "准备完成预约的合成测试前置状态",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/025.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:02.146Z",
+      "end": "2026-12-18T22:22:04.330Z",
+      "code": "await retryTab.cua.click({x:1180,y:417}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "推进预约前置状态至就诊中",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/026.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:07.190Z",
+      "end": "2026-12-18T22:22:09.668Z",
+      "code": "await retryTab.cua.click({x:1185,y:415}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "核验已关闭文书满足预约完成条件",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/027.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:12.538Z",
+      "end": "2026-12-18T22:22:14.973Z",
+      "code": "await retryTab.cua.click({x:1292,y:45}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "切换前台验证预约离院操作",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/028.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:18.163Z",
+      "end": "2026-12-18T22:22:20.403Z",
+      "code": "await retryTab.cua.click({x:1255,y:156}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "打开公开演示登录页",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/029.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:23.926Z",
+      "end": "2026-12-18T22:22:27.306Z",
+      "code": "await retryTab.cua.click({x:1270,y:590}); await retryTab.cua.click({x:1075,y:432}); await retryTab.goto('http://127.0.0.1:18310/records/schedule/315/'); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "核验前台角色的离院入口",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/030.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:29.942Z",
+      "end": "2026-12-18T22:22:32.172Z",
+      "code": "await retryTab.cua.click({x:1183,y:348}); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "完成合成预约离院操作",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/031.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-096",
+      "start": "2026-12-18T22:22:39.032Z",
+      "end": "2026-12-18T22:22:41.395Z",
+      "code": "await retryTab.goto('http://127.0.0.1:18310/records/schedule/315/'); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "复核离院状态与临床完成历史持久保存",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-096/attempt-01/032.jpg"
+      ],
+      "error": false,
+      "text": []
+    }
+  ]
+}

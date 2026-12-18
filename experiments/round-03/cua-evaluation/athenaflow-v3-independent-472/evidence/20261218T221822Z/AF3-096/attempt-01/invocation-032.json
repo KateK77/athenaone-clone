@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:22:39.032Z",
+  "end": "2026-12-18T22:22:41.395Z",
+  "code": "await retryTab.goto('http://127.0.0.1:18310/records/schedule/315/'); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "复核离院状态与临床完成历史持久保存",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/032.jpg"
+  ],
+  "error": false,
+  "text": []
+}

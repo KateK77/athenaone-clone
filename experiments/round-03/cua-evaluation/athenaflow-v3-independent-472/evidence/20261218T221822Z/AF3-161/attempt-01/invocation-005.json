@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:18:40.047Z",
+  "end": "2026-12-18T22:18:41.569Z",
+  "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/');",
+  "title": "检查后来创建的已签署就诊能否用于受阻项",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

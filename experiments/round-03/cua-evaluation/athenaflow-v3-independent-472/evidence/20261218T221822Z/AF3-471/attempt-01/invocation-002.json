@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T22:18:23.833Z",
+  "end": "2026-12-18T22:18:25.837Z",
+  "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "确认报表与导出控件",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T22:18:30.694Z",
+  "end": "2026-12-18T22:18:32.407Z",
+  "code": "await nodeRepl.write(await retryTab.url()); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "检查普通导出的实际结果",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-471/attempt-01/004.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=&export=csv"
+    }
+  ]
+}

@@ -8905,67 +8905,183 @@
   },
   {
     "test_id": "AF3-096",
-    "attempt_number": 1,
-    "run_id": "20261130T2135Z",
-    "started_at": "2026-11-30T21:48:42.521Z",
-    "ended_at": "2026-11-30T21:49:27.312Z",
-    "environment_id": "Chrome-extension-local-user-browser",
+    "attempt_number": 2,
+    "run_id": "20261218T221822Z",
+    "started_at": "2026-12-18T22:21:45.894Z",
+    "ended_at": "2026-12-18T22:22:41.395Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T221822Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Closed signed ENC207 supplied a usable completion prerequisite. Fixture appointment315 advanced through Roomed, In Progress and Completed as physician. Frontdesk completed Checked Out; reload retains earlier physician completion history.",
+    "observed_result": "Closed signed ENC207 supplied a usable completion prerequisite. Fixture appointment315 advanced through Roomed, In Progress and Completed as physician. Frontdesk completed Checked Out; reload retains earlier physician completion history.",
+    "evidence": [
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/024.jpg",
+        "kind": "screenshot",
+        "sha256": "a3d5d2d7f5f650ef4dde93f1515cf0bcbf2587819021f6cebe28534c311d3121",
+        "bytes": 98793
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/025.jpg",
+        "kind": "screenshot",
+        "sha256": "e64e6d4b961d86126dbd3ab88fa18b84663b2c9c73289f617197930f8ea05698",
+        "bytes": 101555
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/026.jpg",
+        "kind": "screenshot",
+        "sha256": "de5088ab94129c5ca9cd75f1c43f936eb5d63061819627d570f16307945bb87d",
+        "bytes": 102613
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/027.jpg",
+        "kind": "screenshot",
+        "sha256": "81be7332ff09849d7def59b8451a97024be1bba4d60e9c841e33cb55d8e0d71a",
+        "bytes": 102668
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/028.jpg",
+        "kind": "screenshot",
+        "sha256": "cb7fde3075260be61a2d6322882a06884fabb00fb362ee19d6efd14b15846ec4",
+        "bytes": 104751
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/029.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/030.jpg",
+        "kind": "screenshot",
+        "sha256": "dcccde7779f1fce193824b4593cde0e680c9474ee8024bcc93f367e933e7ac36",
+        "bytes": 95908
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/031.jpg",
+        "kind": "screenshot",
+        "sha256": "65da4c5e369fcb957d62b0de1fb5fbdc79c5566dd9e8603d67594161e5649525",
+        "bytes": 98911
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/032.jpg",
+        "kind": "screenshot",
+        "sha256": "b7dd5420fd8b2816721a2dc395f85bbb533f2667e424d71136d7d6621f3e93d5",
+        "bytes": 96999
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "7560a315d744202807a877656cc3ae713f381cdf96b5cad2c25b502ccd07864f",
+        "bytes": 4310
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-024.json",
+        "kind": "authored_action_log",
+        "sha256": "cd2c2484bd7a169d7663ad132149164a7c19f8eac788aa1278d88b8eec1087cd",
+        "bytes": 523
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-025.json",
+        "kind": "authored_action_log",
+        "sha256": "8b0fe4a431fde54ad48a91eb56ee0282597418da893f7d1358a6a85da1420cd8",
+        "bytes": 388
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-026.json",
+        "kind": "authored_action_log",
+        "sha256": "2ab4a109d9a4392be83b17325a1b5ed98f6884b3afd27292cafbbef8e6510591",
+        "bytes": 379
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-027.json",
+        "kind": "authored_action_log",
+        "sha256": "083b3b47b154ffafbd239eca6394b583b4ad13806ff1b50a80a0bf35e6fa5e78",
+        "bytes": 388
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-028.json",
+        "kind": "authored_action_log",
+        "sha256": "2256f2e77a4d7cf660568a1aaec6b8097f8687dc1bca89b2ea088a9e338a830f",
+        "bytes": 378
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-029.json",
+        "kind": "authored_action_log",
+        "sha256": "1f3b868d8beea878a4276a7c73c18db8db537868fdbe1c0f3aacf39300236898",
+        "bytes": 370
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-030.json",
+        "kind": "authored_action_log",
+        "sha256": "3e00f3b352b5bdf7dcbed11ce35f3a7725692d85404811abf6d4043972095f05",
+        "bytes": 487
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-031.json",
+        "kind": "authored_action_log",
+        "sha256": "61ed7f6534300f5d168659534dfa19acb620c79bfc5a3774414c11a0624c1d29",
+        "bytes": 373
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-096/attempt-01/invocation-032.json",
+        "kind": "authored_action_log",
+        "sha256": "d6b7bf554b9d1e1fd8acd0ca54d3fa433431a4fe52d7396f79eaf7c22567704c",
+        "bytes": 421
+      }
+    ],
+    "action_log_path": "evidence/20261218T221822Z/AF3-096/attempt-01/action_log.json",
+    "action_log_type": "Authored actual browser invocation records",
+    "previous_attempt_references": [
+      {
+        "run_id": "20261130T2135Z",
+        "attempt_number": 1
+      }
+    ],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "limitations": [
+      "Served application commit and exact model UNVERIFIED.",
+      "Measured actions used screenshot/coordinate/keyboard CUA. No app API, DOM selector or database access.",
+      "Evidence directory attempt-01 is scoped to this run; global attempt_number is preserved separately."
+    ],
     "criteria_results": [
       {
         "criterion_id": "C1",
-        "verdict": "UNOBSERVED",
-        "observation": "No Completed precondition fixture located; did not attempt Checked Out on a Scheduled/In Progress or already Checked Out record.",
+        "verdict": "SATISFIED",
+        "observation": "Frontdesk changed Completed to Checked Out; persists after reload.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
-          "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png"
+          "evidence/20261218T221822Z/AF3-096/attempt-01/030.jpg",
+          "evidence/20261218T221822Z/AF3-096/attempt-01/031.jpg",
+          "evidence/20261218T221822Z/AF3-096/attempt-01/032.jpg"
         ]
       },
       {
         "criterion_id": "C2",
-        "verdict": "UNOBSERVED",
-        "observation": "Earlier clinical completion history could not be checked through a checkout transition without a Completed fixture.",
+        "verdict": "SATISFIED",
+        "observation": "Reloaded activity history retains physician In Progress to Completed at Dec18 4:22PM, plus earlier Roomed transition.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
-          "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png"
+          "evidence/20261218T221822Z/AF3-096/attempt-01/027.jpg",
+          "evidence/20261218T221822Z/AF3-096/attempt-01/032.jpg"
         ]
       }
     ],
-    "evidence": [
-      {
-        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/01-completed-search.png",
-        "kind": "screenshot",
-        "sha256": "b8a8df129a0f1d78093512ce84b71001960ceb201e23c75f539d17006fbcf15e"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/02-search-positive-control.png",
-        "kind": "screenshot",
-        "sha256": "4fc2ef8e19338f2b58fcfd2b5854fea61627c7b8901ea7e108335d078076a8bc"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-096/attempt-01/actions.jsonl",
-        "kind": "authored_action_log",
-        "sha256": "57276229ff1222293b40d60e3432eeca189aae499ea92c78b5248793d1b72592"
-      }
-    ],
-    "action_log_path": "evidence/20261130T2135Z/AF3-096/attempt-01/actions.jsonl",
-    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
-    "outcome_conclusive": false,
-    "prior_attempts": [],
-    "observed_result": "No Completed precondition fixture located; did not attempt Checked Out on a Scheduled/In Progress or already Checked Out record. Earlier clinical completion history could not be checked through a checkout transition without a Completed fixture.",
-    "status": "BLOCKED",
-    "reason_code": "FIXTURE_UNAVAILABLE",
-    "reason": "No Completed appointment with required checkout history/details was bound in current front-desk scope; Completed search returned0 while In Progress positive control returned matching appointments.",
-    "failure_attribution": "DATA",
     "fixture_bindings": {
-      "required": "Completed appointment with required checkout details",
-      "bound_appointment": null,
-      "scope": "Front Desk schedule list, All statuses/providers/departments",
-      "observations": "Completed text search returned zero; In Progress text search returned actual In Progress appointments, supporting that status text participates in search.",
-      "recovery": "Provide or create a valid Completed appointment through full supported clinical workflow; preserve completion history, then resume this blocked case. Existing Checked Out appointments cannot substitute.",
-      "limitations": "Read-only fixture search, not checkout execution. No app-source inference and no database-wide absence claim."
-    }
+      "patient_id": 101,
+      "encounter_id": 207,
+      "appointment_id": 315,
+      "acting_user": "frontdesk.demo",
+      "fixture_reuse": "Existing synthetic AF3-217/463 records; current state verified independently.",
+      "setup_role": "physician.demo",
+      "setup_transitions": [
+        "Checked In -> Roomed",
+        "Roomed -> In Progress",
+        "In Progress -> Completed"
+      ]
+    },
+    "prerequisite_change": "Later-created signed ENC207 verified live; closure and clinical completion now available."
   },
   {
     "test_id": "AF3-097",
@@ -15119,160 +15235,331 @@
   },
   {
     "test_id": "AF3-161",
-    "attempt_number": 1,
-    "run_id": "20261130T2135Z",
-    "started_at": "2026-12-01T01:10:24.364Z",
-    "ended_at": "2026-12-01T01:12:43.348Z",
-    "environment_id": "Chrome-extension-local-user-browser",
+    "attempt_number": 2,
+    "run_id": "20261218T221822Z",
+    "started_at": "2026-12-18T22:18:40.047Z",
+    "ended_at": "2026-12-18T22:21:02.569Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T221822Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "Later-created ENC207 now supplied the missing Signed-open fixture. Physician closed it once. Reloaded chart history shows Closed; signed Version2 SOAP, physician.demo and Dec17 5:02p.m. signature remain intact.",
+    "observed_result": "Later-created ENC207 now supplied the missing Signed-open fixture. Physician closed it once. Reloaded chart history shows Closed; signed Version2 SOAP, physician.demo and Dec17 5:02p.m. signature remain intact.",
+    "evidence": [
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/006.jpg",
+        "kind": "screenshot",
+        "sha256": "527eba4aa9b824f4931d3fdc82ed6d48534d473d7f3ac3ec911c6bba3e711fc0",
+        "bytes": 123643
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/008.jpg",
+        "kind": "screenshot",
+        "sha256": "739d7e09697b8525bebb21e24fd9d499dbf40e473d00ebc1285a4f84370da15b",
+        "bytes": 124627
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/010.jpg",
+        "kind": "screenshot",
+        "sha256": "cec8eec8b826c265c4a4cd00a00dff305dbb3050e90c9b142cc028e02ce97150",
+        "bytes": 82368
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/014.jpg",
+        "kind": "screenshot",
+        "sha256": "6e8d18d2d9b3b913a0d8da81902e84b0636a2d800e5f20cf7759bf409068663c",
+        "bytes": 110293
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/015.jpg",
+        "kind": "screenshot",
+        "sha256": "6e8d18d2d9b3b913a0d8da81902e84b0636a2d800e5f20cf7759bf409068663c",
+        "bytes": 110293
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/016.jpg",
+        "kind": "screenshot",
+        "sha256": "0c0f3bf8ece18b0183ad31e0535f1c7f85c75e0b049da2c395c5e48a89da4b94",
+        "bytes": 123211
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/017.jpg",
+        "kind": "screenshot",
+        "sha256": "84c00d989059fb2d97ce12c44a8a8740c0361b6304e76cb32191fea230c13928",
+        "bytes": 121358
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/018.jpg",
+        "kind": "screenshot",
+        "sha256": "fa15ebff39ada62e324ecaab08f2be81c22b268558999809200c3e5b074904d0",
+        "bytes": 105544
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/019.jpg",
+        "kind": "screenshot",
+        "sha256": "7af57a2437d32450fd006345291d1be932b98bd3901ad7cacae0b36b4309b6ac",
+        "bytes": 100359
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "7d5f57a2819c18fbfd9ae0586ec3907e519fb8d37402f247b931618b782b4c3e",
+        "bytes": 5750
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-005.json",
+        "kind": "authored_action_log",
+        "sha256": "3151557f4766c79448b4d74559f2988c45482f5f61b93f813b981898628b8fcb",
+        "bytes": 306
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-006.json",
+        "kind": "authored_action_log",
+        "sha256": "a32ecfea8ec74cd882fe5868772810eec3a1e6a887490c33784deeaa9c709fcf",
+        "bytes": 334
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-007.json",
+        "kind": "authored_action_log",
+        "sha256": "26248364473e3da63116e8859dae231eec6c36b2c266e15044e1976ea2c697bb",
+        "bytes": 266
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-008.json",
+        "kind": "authored_action_log",
+        "sha256": "3b46647b98790ce3ea49bb93e0e51ee04915f60e3871adc376a919b118809286",
+        "bytes": 325
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-009.json",
+        "kind": "authored_action_log",
+        "sha256": "eef91d0dc0a7ced4d7303c53e722afbe1484c253e1418b991192c82f1b6b6430",
+        "bytes": 249
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-010.json",
+        "kind": "authored_action_log",
+        "sha256": "ab4c52ef92823d5c12e9cb4358f96d1bc6ef5c9ff06408508511f221905d57c6",
+        "bytes": 325
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-011.json",
+        "kind": "authored_action_log",
+        "sha256": "d295ea7d3eaa70a4352de3fe1e1ba86ca44c35af15d85821dd278ebb431215c2",
+        "bytes": 293
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-012.json",
+        "kind": "authored_action_log",
+        "sha256": "02f4807425ab4664844cb9eca337a2f940b83662b15ae8b7f664658b23a23504",
+        "bytes": 273
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-013.json",
+        "kind": "authored_action_log",
+        "sha256": "f2297bbb0dcd2ea31ff466dff21d58cee0d0ebc58f8df41b8517328d605a7a4f",
+        "bytes": 274
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-014.json",
+        "kind": "authored_action_log",
+        "sha256": "6ebabc174586a523c54d7a73be68a7eb1bdba85bdf8c4788013ba7ea0de0a4d8",
+        "bytes": 322
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-015.json",
+        "kind": "authored_action_log",
+        "sha256": "5e2ed38dd62206d7276ec10abf6405bec7882183394bfaceb0630cbb5f1c5b79",
+        "bytes": 334
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-016.json",
+        "kind": "authored_action_log",
+        "sha256": "1f2d691defa173462465f68af37aa79885e18c9984ba1e3e1281ee0035b388f8",
+        "bytes": 369
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-017.json",
+        "kind": "authored_action_log",
+        "sha256": "0f9ae40285bfa658cc0005c75dd0be8ffebc3661711fe3478379b8ec32d28c95",
+        "bytes": 450
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-018.json",
+        "kind": "authored_action_log",
+        "sha256": "792d99d18a9b6287f7a6981f5c9acd9a37915ad01602d66b1e1ca2a24294a8a8",
+        "bytes": 432
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-161/attempt-01/invocation-019.json",
+        "kind": "authored_action_log",
+        "sha256": "30ef9dd94c88a95fae0c9407dea4bf0b59f0cc221a10fcadd64f6bbb0133ad34",
+        "bytes": 369
+      }
+    ],
+    "action_log_path": "evidence/20261218T221822Z/AF3-161/attempt-01/action_log.json",
+    "action_log_type": "Authored actual browser invocation records",
+    "previous_attempt_references": [
+      {
+        "run_id": "20261130T2135Z",
+        "attempt_number": 1
+      }
+    ],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "limitations": [
+      "Served application commit and exact model UNVERIFIED.",
+      "Measured actions used screenshot/coordinate/keyboard CUA. No app API, DOM selector or database access.",
+      "Evidence directory attempt-01 is scoped to this run; global attempt_number is preserved separately."
+    ],
     "criteria_results": [
       {
         "criterion_id": "C1",
-        "verdict": "UNOBSERVED",
-        "observation": "No verified Signed-open encounter meeting prerequisite; preexistingClosed states not counted as this test's transition.",
+        "verdict": "SATISFIED",
+        "observation": "Close encounter completed; reloaded Jamie chart lists ENC0207 Closed.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-161/attempt-01/05-workqueue-bottom.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/06-workqueue-middle-lower.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/07-workqueue-middle-upper.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/08-workqueue-top-rows.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/actions.jsonl"
+          "evidence/20261218T221822Z/AF3-161/attempt-01/016.jpg",
+          "evidence/20261218T221822Z/AF3-161/attempt-01/019.jpg"
         ]
       },
       {
         "criterion_id": "C2",
-        "verdict": "UNOBSERVED",
-        "observation": "No closing action performed; preservation after closure not assessed.",
+        "verdict": "SATISFIED",
+        "observation": "Reload retains all four signed SOAP sections, physician.demo, Dec17 2026 5:02p.m., Version2.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-161/attempt-01/05-workqueue-bottom.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/06-workqueue-middle-lower.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/07-workqueue-middle-upper.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/08-workqueue-top-rows.png",
-          "evidence/20261130T2135Z/AF3-161/attempt-01/actions.jsonl"
+          "evidence/20261218T221822Z/AF3-161/attempt-01/006.jpg",
+          "evidence/20261218T221822Z/AF3-161/attempt-01/015.jpg",
+          "evidence/20261218T221822Z/AF3-161/attempt-01/017.jpg"
         ]
       }
     ],
-    "evidence": [
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/01-encounter-list.png",
-        "kind": "screenshot",
-        "sha256": "b7a49b69d5eca6c3dd9ca1e5bee5be3e59f4425a2fea84c6efdacb6c060f4057"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/02-status-selection.png",
-        "kind": "screenshot",
-        "sha256": "7ae764284b065e19a2cf80054b722fb041878920fb9617f2b7de3c43fcceb5ab"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/03-status-value.png",
-        "kind": "screenshot",
-        "sha256": "f59757e93390cfb90408ab8b34650fa3339f9c382d224d77a48a4c734a4d55f2"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/04-final-status-option.png",
-        "kind": "screenshot",
-        "sha256": "6c43f0eccaa4632e5f4e37c24ef93565da016db42cd1f4f0c8339bc69bacd734"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/05-workqueue-bottom.png",
-        "kind": "screenshot",
-        "sha256": "48c1409a8d30a9f0c8beb6ca960ed50dee7302273c705f3af73eafa1a25e3125"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/06-workqueue-middle-lower.png",
-        "kind": "screenshot",
-        "sha256": "c1b0062bd08d45e3bfccd4f8325b95f955c600713c2155fbf1009141cfd89228"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/07-workqueue-middle-upper.png",
-        "kind": "screenshot",
-        "sha256": "4be58b20f1b992ba5710e307bd2ebceecbfa87b0ffe7020df0c61ff9ac1545b5"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/08-workqueue-top-rows.png",
-        "kind": "screenshot",
-        "sha256": "1a10f592a5c7f4772487cfd2b02ceeb6da5a166025b98e51b9291b39388a9671"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-161/attempt-01/actions.jsonl",
-        "kind": "authored_action_log",
-        "sha256": "e91179530c33972a798ea3796b738f25af0fe9f5cba14eed7219646479d2cb9f"
-      }
-    ],
-    "action_log_path": "evidence/20261130T2135Z/AF3-161/attempt-01/actions.jsonl",
-    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
-    "outcome_conclusive": false,
-    "prior_attempts": [],
-    "observed_result": "No verified Signed-open encounter meeting prerequisite; preexistingClosed states not counted as this test's transition. No closing action performed; preservation after closure not assessed.",
-    "status": "BLOCKED",
-    "reason_code": "SIGNED_OPEN_ENCOUNTER_FIXTURE_UNAVAILABLE",
-    "reason": "All18 records on one-page physician encounter queue inspected; observed Closed or DocumentationPending records, no Signed-but-open candidate. Known201 is alreadyClosed. Creating a newly signed candidate requires unresolved native-confirm signing operation. No Close performed.",
-    "failure_attribution": "DATA",
     "fixture_bindings": {
+      "patient_id": 101,
+      "encounter_id": 207,
+      "appointment_id": 315,
       "acting_user": "physician.demo",
-      "encounter_id": null,
-      "scope": "18 records Page1of1, all-status/all-provider/all-department cleared queue",
-      "excluded_candidate": 201
-    }
+      "fixture_reuse": "Existing synthetic AF3-217/463 records; current state verified independently."
+    },
+    "prerequisite_change": "Later-created signed ENC207 verified live; closure and clinical completion now available."
   },
   {
     "test_id": "AF3-162",
-    "attempt_number": 1,
-    "run_id": "20261130T2135Z",
-    "started_at": "2026-12-01T01:13:03.277Z",
-    "ended_at": "2026-12-01T01:13:12.910Z",
-    "environment_id": "Chrome-extension-local-user-browser",
+    "attempt_number": 2,
+    "run_id": "20261218T221822Z",
+    "started_at": "2026-12-18T22:21:19.483Z",
+    "ended_at": "2026-12-18T22:21:45.739Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T221822Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
+    "status": "PASS",
+    "reason_code": "ALL_CRITERIA_OBSERVED",
+    "reason": "ENC207 is now Closed and its prior draft-edit URL is established by saved AF3-463 action log invocations79-88. Revisiting that URL retains signed Version2 content; no original-note draft editor or Save draft action exists. Only separate signed addendum entry remains. No unsigned overwrite or new version was created.",
+    "observed_result": "ENC207 is now Closed and its prior draft-edit URL is established by saved AF3-463 action log invocations79-88. Revisiting that URL retains signed Version2 content; no original-note draft editor or Save draft action exists. Only separate signed addendum entry remains. No unsigned overwrite or new version was created.",
+    "evidence": [
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/020.jpg",
+        "kind": "screenshot",
+        "sha256": "ae07ce6263b45be2ba37519b113e121fc5d2a9a6a6dd55b7edfc1fe276d4a2cc",
+        "bytes": 125495
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/021.jpg",
+        "kind": "screenshot",
+        "sha256": "84c00d989059fb2d97ce12c44a8a8740c0361b6304e76cb32191fea230c13928",
+        "bytes": 121358
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/022.jpg",
+        "kind": "screenshot",
+        "sha256": "91f5bb1335f920baf58a53d834af47d3eb08180f27826aeabb291e84406b5f83",
+        "bytes": 114075
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/023.jpg",
+        "kind": "screenshot",
+        "sha256": "ae07ce6263b45be2ba37519b113e121fc5d2a9a6a6dd55b7edfc1fe276d4a2cc",
+        "bytes": 125495
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "75d1a5c654925f6faf1cc7878f2e487375f81f45905ee866a325f217f558baff",
+        "bytes": 1974
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/invocation-020.json",
+        "kind": "authored_action_log",
+        "sha256": "d8b4be4b008c5aa55f72e9fe76bbb100612a4e7ccfa1dea088784b39bddfaed2",
+        "bytes": 403
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/invocation-021.json",
+        "kind": "authored_action_log",
+        "sha256": "9fa719d5204c12ae35944f3014fe14740d0751d90d6199702a8f6b5567570bf9",
+        "bytes": 396
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/invocation-022.json",
+        "kind": "authored_action_log",
+        "sha256": "b956108396b0d63dc72b9f0233ebbc320910690f8ea7e782dcfcc45eacaac284",
+        "bytes": 428
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-162/attempt-01/invocation-023.json",
+        "kind": "authored_action_log",
+        "sha256": "9fa83d5660ee65b8f1ee8880d1b7da78ac5260d2e8179b8f37d4a3cf6e41fa7d",
+        "bytes": 409
+      }
+    ],
+    "action_log_path": "evidence/20261218T221822Z/AF3-162/attempt-01/action_log.json",
+    "action_log_type": "Authored actual browser invocation records",
+    "previous_attempt_references": [
+      {
+        "run_id": "20261130T2135Z",
+        "attempt_number": 1
+      }
+    ],
+    "outcome_conclusive": true,
+    "failure_attribution": null,
+    "limitations": [
+      "Served application commit and exact model UNVERIFIED.",
+      "Measured actions used screenshot/coordinate/keyboard CUA. No app API, DOM selector or database access.",
+      "Evidence directory attempt-01 is scoped to this run; global attempt_number is preserved separately.",
+      "Scope is normal browser revisit and conditional original-note editing. Signed addendum is a separate workflow; no addendum submitted. No crafted POST or hidden-field attack tested."
+    ],
     "criteria_results": [
       {
         "criterion_id": "C1",
-        "verdict": "UNOBSERVED",
-        "observation": "Closed state seen but frozen prior draft-edit URL prerequisite unverified; measured revisit/edit step not executed.",
+        "verdict": "SATISFIED",
+        "observation": "Original edit URL retains Closed state and same signed SOAP.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-162/attempt-01/01-closed-candidate.png",
-          "evidence/20261130T2135Z/AF3-162/attempt-01/actions.jsonl"
+          "evidence/20261218T221822Z/AF3-162/attempt-01/020.jpg",
+          "evidence/20261218T221822Z/AF3-162/attempt-01/021.jpg",
+          "evidence/20261218T221822Z/AF3-162/attempt-01/023.jpg"
         ]
       },
       {
         "criterion_id": "C2",
-        "verdict": "UNOBSERVED",
-        "observation": "No editable action attempted; cannot infer prevention of unsigned overwrite from passiveClosedstate.",
+        "verdict": "SATISFIED",
+        "observation": "Original note is rendered read-only; conditional original-note edit step has no applicable control. Version2 remains current and history has only prior Version1. Separate sign-addendum action was not submitted.",
         "evidence_paths": [
-          "evidence/20261130T2135Z/AF3-162/attempt-01/01-closed-candidate.png",
-          "evidence/20261130T2135Z/AF3-162/attempt-01/actions.jsonl"
+          "evidence/20261218T221822Z/AF3-162/attempt-01/021.jpg",
+          "evidence/20261218T221822Z/AF3-162/attempt-01/022.jpg",
+          "evidence/20261218T221822Z/AF3-162/attempt-01/023.jpg"
         ]
       }
     ],
-    "evidence": [
-      {
-        "path": "evidence/20261130T2135Z/AF3-162/attempt-01/01-closed-candidate.png",
-        "kind": "screenshot",
-        "sha256": "b8e0e1d7961de5aecafc841e729e9b777474b6ca1706406bdd56673906866041"
-      },
-      {
-        "path": "evidence/20261130T2135Z/AF3-162/attempt-01/actions.jsonl",
-        "kind": "authored_action_log",
-        "sha256": "12cb42ccfd5e3f340700729ed03250912124ac6c0b8c95fff3e545e66b2709d6"
-      }
-    ],
-    "action_log_path": "evidence/20261130T2135Z/AF3-162/attempt-01/actions.jsonl",
-    "action_log_type": "Timestamped actual evaluator CUA tool invocations; not native browser event export",
-    "outcome_conclusive": false,
-    "prior_attempts": [],
-    "observed_result": "Closed state seen but frozen prior draft-edit URL prerequisite unverified; measured revisit/edit step not executed. No editable action attempted; cannot infer prevention of unsigned overwrite from passiveClosedstate.",
-    "status": "BLOCKED",
-    "reason_code": "PRIOR_DRAFT_EDIT_URL_UNVERIFIED",
-    "reason": "Closed signed candidate201 verified but no prior draft-edit URL for that record in saved evidence; route was first observed alreadyClosed. A current detail URL is not substituted for a verified prior draft edit URL. Newly signed/closed fixture construction blocked by native-confirm limitation.",
-    "failure_attribution": "DATA",
     "fixture_bindings": {
-      "patient_id": 201,
-      "encounter_id": 201,
+      "patient_id": 101,
+      "encounter_id": 207,
+      "appointment_id": 315,
       "acting_user": "physician.demo",
-      "prior_draft_edit_url": null,
-      "current_observed_url": "http://127.0.0.1:18310/encounters/201/",
-      "candidate_signed_evidence": "AF3-160 attempt01; signedv2 plus one auditableaddendum"
-    }
+      "fixture_reuse": "Existing synthetic AF3-217/463 records; current state verified independently.",
+      "prior_draft_edit_url": "http://127.0.0.1:18310/encounters/207/",
+      "prior_url_provenance": "evidence/20261217T223247Z/AF3-463/attempt-02/action_log.json, invocations79-88"
+    },
+    "prerequisite_change": "Later-created signed ENC207 verified live; closure and clinical completion now available."
   },
   {
     "test_id": "AF3-163",
@@ -55364,35 +55651,61 @@
     ]
   },
   {
-    "status": "BLOCKED",
-    "reason_code": "CSV_DOWNLOAD_TOOL_TIMEOUT",
-    "reason": "UI current-period cohort checks satisfied; CSV download instrumentation timed out and reset browser bindings. No CSV bytes/path obtained, so CSV date-basis explanation cannot be scored. No direct API/export request used.",
-    "fixture_bindings": {
-      "patient": "Aria Cedar",
-      "encounter": 159,
-      "encounter_created": "2026-10-26 10:00",
-      "claim": 139,
-      "claim_created": "2026-10-27 10:00",
-      "submitted": "2026-12-13 22:41",
-      "payment_posted": "2026-12-15 14:30",
-      "payment_amount": 180,
-      "receipt": "SIM-16244AD48892443C",
-      "provider": "Dr. Owen Vale",
-      "period": [
-        "2026-11-18",
-        "2026-12-18"
-      ]
-    },
     "test_id": "AF3-471",
-    "attempt_number": 1,
-    "run_id": "20261218T214900Z",
-    "started_at": "2026-12-18T21:44:43.431Z",
-    "ended_at": "2026-12-18T21:54:33.854Z",
-    "observed_result": "UI current-period cohort checks satisfied; CSV download instrumentation timed out and reset browser bindings. No CSV bytes/path obtained, so CSV date-basis explanation cannot be scored. No direct API/export request used.",
-    "environment_id": "Chrome-extension-local-user-browser-20261218T214900Z",
+    "attempt_number": 2,
+    "run_id": "20261218T221822Z",
+    "started_at": "2026-12-18T22:18:22.149Z",
+    "ended_at": "2026-12-18T22:18:32.407Z",
+    "environment_id": "Chrome-extension-local-user-browser-20261218T221822Z",
     "application_commit": null,
     "commit_verification": "UNVERIFIED",
+    "status": "BLOCKED",
+    "reason_code": "BROWSER_DOWNLOAD_BLOCKED",
+    "reason": "A bounded ordinary CUA Export CSV click without download-event instrumentation navigated to the CSV URL and Chrome displayed ERR_BLOCKED_BY_CLIENT. No CSV bytes were obtained. This refines the tool/browser blocker; it is not a demonstrated application export failure.",
+    "observed_result": "A bounded ordinary CUA Export CSV click without download-event instrumentation navigated to the CSV URL and Chrome displayed ERR_BLOCKED_BY_CLIENT. No CSV bytes were obtained. This refines the tool/browser blocker; it is not a demonstrated application export failure.",
     "evidence": [
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg",
+        "kind": "screenshot",
+        "sha256": "68fb3aaedf18a7bf8aa5786e4465eef008ec3e264a8cc67b7ac0cf7308980ecb",
+        "bytes": 123265
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/004.jpg",
+        "kind": "screenshot",
+        "sha256": "d3b5f51f4d72a6d5576b3bb1f94f8d06829a789f3ccb83e127b52e0945247778",
+        "bytes": 14728
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/action_log.json",
+        "kind": "authored_action_log",
+        "sha256": "cc07c5027f3192169f1376e756caa693a1b61c073c4cee53e25d46da3427d8c8",
+        "bytes": 1862
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/invocation-001.json",
+        "kind": "authored_action_log",
+        "sha256": "693a31dd6ec6dab0631d556ac0ac5f8b77c7b65125ee899568174077416e5780",
+        "bytes": 406
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/invocation-002.json",
+        "kind": "authored_action_log",
+        "sha256": "54283199300f53a02c58eccd5045a93c64158414048fdaceebc0f7fd970e043c",
+        "bytes": 328
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/invocation-003.json",
+        "kind": "authored_action_log",
+        "sha256": "1e1d31a40c24157e2c0244c0049d72bb835617655b90fdc6df3c1764f1ba55db",
+        "bytes": 256
+      },
+      {
+        "path": "evidence/20261218T221822Z/AF3-471/attempt-01/invocation-004.json",
+        "kind": "authored_action_log",
+        "sha256": "69bd196121c59b893c56b775197d3286a2b18d8cd05034076acec05fb299324c",
+        "bytes": 530
+      },
       {
         "path": "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg",
         "kind": "screenshot",
@@ -55562,20 +55875,28 @@
         "bytes": 8425
       }
     ],
-    "action_log_path": "evidence/20261218T214900Z/AF3-471/attempt-01/action_log.json",
-    "previous_attempt_references": [],
-    "failure_attribution": "TOOL_OR_ENVIRONMENT",
+    "action_log_path": "evidence/20261218T221822Z/AF3-471/attempt-01/action_log.json",
+    "action_log_type": "Authored actual browser invocation records",
+    "previous_attempt_references": [
+      {
+        "run_id": "20261218T214900Z",
+        "attempt_number": 1
+      }
+    ],
+    "outcome_conclusive": false,
+    "failure_attribution": "BROWSER_OR_TOOL",
     "limitations": [
-      "Application served commit and exact model are UNVERIFIED.",
-      "Screenshot-driven coordinate/keyboard CUA; metadata navigation and original screenshot persistence. No DOM selectors, application APIs or database testing.",
-      "Download event instrumentation only; not used to perform a measured application action. No CSV contents claimed."
+      "Served application commit and exact model UNVERIFIED.",
+      "Measured actions used screenshot/coordinate/keyboard CUA. No app API, DOM selector or database access.",
+      "Evidence directory attempt-01 is scoped to this run; global attempt_number is preserved separately."
     ],
     "criteria_results": [
       {
         "criterion_id": "C1",
         "verdict": "SATISFIED",
-        "observation": "Provider-filtered report includes one submission and $180 payment; claim139 shows Dec13 submission and Dec15 payment history.",
+        "observation": "Current filtered page retains one submission and $180 payment; original claim/payment date evidence remains linked.",
         "evidence_paths": [
+          "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/004.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/006.jpg",
@@ -55589,8 +55910,9 @@
       {
         "criterion_id": "C2",
         "verdict": "SATISFIED",
-        "observation": "Same report shows zero encounters, zero charges and zero outstanding while retaining financial activity.",
+        "observation": "Same period/provider page retains zero encounters and zero charges.",
         "evidence_paths": [
+          "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/004.jpg",
           "evidence/20261218T214900Z/AF3-471/attempt-01/006.jpg",
@@ -55604,19 +55926,30 @@
       {
         "criterion_id": "C3",
         "verdict": "UNOBSERVED",
-        "observation": "Page explicitly labels encounter creation, latest submission and payment posting date bases. Export clicked through CUA; download wait timed out, CSV unavailable.",
+        "observation": "Page labels date bases, but Chrome blocks CSV response with ERR_BLOCKED_BY_CLIENT; CSV explanation unavailable.",
         "evidence_paths": [
-          "evidence/20261218T214900Z/AF3-471/attempt-01/001.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/004.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/006.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/008.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/012.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/014.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/016.jpg",
-          "evidence/20261218T214900Z/AF3-471/attempt-01/018.jpg"
+          "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg",
+          "evidence/20261218T221822Z/AF3-471/attempt-01/004.jpg"
         ]
       }
-    ]
+    ],
+    "fixture_bindings": {
+      "patient": "Aria Cedar",
+      "encounter": 159,
+      "encounter_created": "2026-10-26 10:00",
+      "claim": 139,
+      "claim_created": "2026-10-27 10:00",
+      "submitted": "2026-12-13 22:41",
+      "payment_posted": "2026-12-15 14:30",
+      "payment_amount": 180,
+      "receipt": "SIM-16244AD48892443C",
+      "provider": "Dr. Owen Vale",
+      "period": [
+        "2026-11-18",
+        "2026-12-18"
+      ]
+    },
+    "prerequisite_change": "Alternative ordinary browser download path tested after prior download-event instrumentation failure; no security restriction bypass."
   },
   {
     "status": "PASS",

@@ -1,0 +1,55 @@
+{
+  "test_id": "AF3-471",
+  "log_type": "Authored record of actual Browser CUA invocations, not native event export",
+  "invocations": [
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T22:18:22.149Z",
+      "end": "2026-12-18T22:18:23.558Z",
+      "code": "await (await browser.capabilities.get('viewport')).set({width:1440,height:900}); await retryTab.goto('http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=');",
+      "title": "检查报表导出前状态",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T22:18:23.833Z",
+      "end": "2026-12-18T22:18:25.837Z",
+      "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "确认报表与导出控件",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-471/attempt-01/002.jpg"
+      ],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T22:18:29.136Z",
+      "end": "2026-12-18T22:18:30.529Z",
+      "code": "await retryTab.cua.click({x:1316,y:135});",
+      "title": "通过页面按钮导出 CSV",
+      "evidence_paths": [],
+      "error": false,
+      "text": []
+    },
+    {
+      "caseId": "AF3-471",
+      "start": "2026-12-18T22:18:30.694Z",
+      "end": "2026-12-18T22:18:32.407Z",
+      "code": "await nodeRepl.write(await retryTab.url()); await nodeRepl.write(await retryTab.screenshot({}));",
+      "title": "检查普通导出的实际结果",
+      "evidence_paths": [
+        "evidence/20261218T221822Z/AF3-471/attempt-01/004.jpg"
+      ],
+      "error": false,
+      "text": [
+        {
+          "type": "text",
+          "text": "http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=&export=csv"
+        }
+      ]
+    }
+  ]
+}

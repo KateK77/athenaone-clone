@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:18:54.897Z",
+  "end": "2026-12-18T22:18:56.619Z",
+  "code": "await retryTab.cua.click({x:1282,y:45});",
+  "title": "切换到该用例要求的医生角色",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

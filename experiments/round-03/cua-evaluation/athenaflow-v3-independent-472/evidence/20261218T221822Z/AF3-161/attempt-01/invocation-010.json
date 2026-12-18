@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:19:01.031Z",
+  "end": "2026-12-18T22:19:02.889Z",
+  "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "确认医生登录入口",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/010.jpg"
+  ],
+  "error": false,
+  "text": []
+}

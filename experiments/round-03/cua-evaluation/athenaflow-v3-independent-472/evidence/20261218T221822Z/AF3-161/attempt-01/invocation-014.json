@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:19:08.761Z",
+  "end": "2026-12-18T22:19:10.590Z",
+  "code": "await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "保存关闭前状态",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/014.jpg"
+  ],
+  "error": false,
+  "text": []
+}

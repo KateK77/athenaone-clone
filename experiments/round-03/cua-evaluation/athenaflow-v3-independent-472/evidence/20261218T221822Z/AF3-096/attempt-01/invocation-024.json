@@ -1,0 +1,17 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:21:45.894Z",
+  "end": "2026-12-18T22:21:48.620Z",
+  "code": "await retryTab.cua.click({x:887,y:231}); await nodeRepl.write(await retryTab.screenshot({})); await nodeRepl.write(await retryTab.url());",
+  "title": "检查就诊关闭后的预约工作流",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/024.jpg"
+  ],
+  "error": false,
+  "text": [
+    {
+      "type": "text",
+      "text": "http://127.0.0.1:18310/records/schedule/315/"
+    }
+  ]
+}

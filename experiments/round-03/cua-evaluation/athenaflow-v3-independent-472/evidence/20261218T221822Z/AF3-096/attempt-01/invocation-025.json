@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:21:55.582Z",
+  "end": "2026-12-18T22:21:57.875Z",
+  "code": "await retryTab.cua.click({x:1193,y:347}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "准备完成预约的合成测试前置状态",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/025.jpg"
+  ],
+  "error": false,
+  "text": []
+}

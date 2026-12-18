@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:19:07.038Z",
+  "end": "2026-12-18T22:19:08.607Z",
+  "code": "await retryTab.cua.keypress({keys:['Control','End']});",
+  "title": "查看签署就诊的关闭操作",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

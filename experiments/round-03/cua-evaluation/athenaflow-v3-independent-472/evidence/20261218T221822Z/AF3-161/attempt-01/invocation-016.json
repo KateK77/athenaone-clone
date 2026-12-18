@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-161",
+  "start": "2026-12-18T22:20:35.527Z",
+  "end": "2026-12-18T22:20:37.822Z",
+  "code": "await retryTab.cua.click({x:380,y:572}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "关闭已签署合成就诊",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-161/attempt-01/016.jpg"
+  ],
+  "error": false,
+  "text": []
+}

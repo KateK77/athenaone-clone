@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:22:02.146Z",
+  "end": "2026-12-18T22:22:04.330Z",
+  "code": "await retryTab.cua.click({x:1180,y:417}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "推进预约前置状态至就诊中",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/026.jpg"
+  ],
+  "error": false,
+  "text": []
+}

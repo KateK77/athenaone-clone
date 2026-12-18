@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:22:23.926Z",
+  "end": "2026-12-18T22:22:27.306Z",
+  "code": "await retryTab.cua.click({x:1270,y:590}); await retryTab.cua.click({x:1075,y:432}); await retryTab.goto('http://127.0.0.1:18310/records/schedule/315/'); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "核验前台角色的离院入口",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/030.jpg"
+  ],
+  "error": false,
+  "text": []
+}

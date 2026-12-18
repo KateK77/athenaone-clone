@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:22:29.942Z",
+  "end": "2026-12-18T22:22:32.172Z",
+  "code": "await retryTab.cua.click({x:1183,y:348}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "完成合成预约离院操作",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/031.jpg"
+  ],
+  "error": false,
+  "text": []
+}

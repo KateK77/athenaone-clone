@@ -1,0 +1,10 @@
+{
+  "caseId": "AF3-471",
+  "start": "2026-12-18T22:18:22.149Z",
+  "end": "2026-12-18T22:18:23.558Z",
+  "code": "await (await browser.capabilities.get('viewport')).set({width:1440,height:900}); await retryTab.goto('http://127.0.0.1:18310/reports/?start=2026-11-18&end=2026-12-18&provider=11&department=');",
+  "title": "检查报表导出前状态",
+  "evidence_paths": [],
+  "error": false,
+  "text": []
+}

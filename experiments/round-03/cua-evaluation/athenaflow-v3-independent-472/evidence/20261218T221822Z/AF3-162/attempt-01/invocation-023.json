@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-162",
+  "start": "2026-12-18T22:21:43.426Z",
+  "end": "2026-12-18T22:21:45.739Z",
+  "code": "await retryTab.goto('http://127.0.0.1:18310/encounters/207/'); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "确认原编辑地址持续保持关闭状态",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-162/attempt-01/023.jpg"
+  ],
+  "error": false,
+  "text": []
+}

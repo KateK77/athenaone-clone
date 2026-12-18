@@ -1,0 +1,12 @@
+{
+  "caseId": "AF3-096",
+  "start": "2026-12-18T22:22:07.190Z",
+  "end": "2026-12-18T22:22:09.668Z",
+  "code": "await retryTab.cua.click({x:1185,y:415}); await nodeRepl.write(await retryTab.screenshot({}));",
+  "title": "核验已关闭文书满足预约完成条件",
+  "evidence_paths": [
+    "evidence/20261218T221822Z/AF3-096/attempt-01/027.jpg"
+  ],
+  "error": false,
+  "text": []
+}

@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "PASS": 300,
+    "FAIL": 61,
+    "BLOCKED": 111,
+    "NOT_RUN": 0
+  },
+  "prior_attempts_preserved": true,
+  "unaffected_rows_preserved": true,
+  "new_attempts": 4,
+  "total_attempts": 504,
+  "frozen_files_unchanged": true,
+  "application_modified": false
+}
