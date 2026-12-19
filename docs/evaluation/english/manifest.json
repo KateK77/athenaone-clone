@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "language_revision": "en-2026-12-18-r1",
+  "source_snapshot": "620aad472b595d4cb449",
+  "cases": 472,
+  "outcomes": {
+    "PASS": 305,
+    "FAIL": 61,
+    "BLOCKED": 106,
+    "NOT_RUN": 0,
+    "NOT_APPLICABLE": 0,
+    "SKIPPED": 0,
+    "ERROR": 0,
+    "INTERRUPTED": 0,
+    "INVALID": 0
+  },
+  "original_detail_sha256": "9a51429d1fa9e7d8f7c4a8ccb61317fd5886d00df4c9b161bbe01d38402987bd",
+  "original_source_commit": "361de2544af10adfe2b73b23f4dddb4fd4f63979",
+  "original_definitions": "https://github.com/KateK77/athenaone-clone/blob/361de2544af10adfe2b73b23f4dddb4fd4f63979/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/frozen/all_tests.json",
+  "original_results": "https://github.com/KateK77/athenaone-clone/blob/361de2544af10adfe2b73b23f4dddb4fd4f63979/experiments/round-03/cua-evaluation/athenaflow-v3-independent-472/results/results.json",
+  "source_url_base": "https://healthcare-cua-observatory.onrender.com",
+  "files": {
+    "tests.json": "5c6fa5b72a46a5bd8f817bc7bddc36fe93add9d4dc00213cfb20f3a84b0cdda1",
+    "complete-records.jsonl.gz": "6f5be2f39252c58a467fc5f01ea82d2ac3b7311234b6b190f78db4528a58d854"
+  }
+}

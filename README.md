@@ -1,5 +1,10 @@
 # AthenaFlow — Healthcare Practice Platform
 
+## English evaluation records
+
+[Read the English test definitions, detailed results, historical attempts and evidence references](docs/evaluation/english/README.md). This version preserves the original test IDs, verdicts and screenshot evidence. Historical source artifacts remain archived for provenance.
+
+
 An independent, educational Django simulation inspired by the **workflows** of athenaOne. AthenaFlow is not affiliated with athenahealth and contains no proprietary source, artwork, private APIs, real patient data, or external clinical connections.
 
 The application connects registration, scheduling, clinical intake, physician documentation, orders, laboratory review, billing, simulated claims, and a patient portal. It is a working research prototype, **not a complete reproduction of the commercial product**. The feature inventory and limitations distinguish implemented workflows from simplified and missing requirements.
